@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-23",
+  "url": "http://127.0.0.1:5193/",
+  "desktop": {
+    "viewport": "390x844",
+    "dpr": 2,
+    "level1RealSimulationRescued": 12,
+    "zeroRescuePersisted": true,
+    "fullRescuePersisted": true,
+    "partialBest10FixtureRetainedOnExit": true,
+    "fullProgressFixtureGateNavigation": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "level7Best16": true,
+    "keyboardScroll": true,
+    "wheelScroll": true,
+    "mouseDragNoActivation": true,
+    "cacheNotRebuiltDuringScroll": true
+  },
+  "mobile": {
+    "viewport": "320x568",
+    "dpr": 2,
+    "touchDragNoActivation": true,
+    "tabScrollPositionPreserved": true,
+    "modalBlocksScroll": true
+  },
+  "fixtureIsolation": "All QA storage changes were in isolated Playwright browser contexts; user browser save was untouched.",
+  "pageErrors": []
+}

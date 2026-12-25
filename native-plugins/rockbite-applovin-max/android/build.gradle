@@ -1,0 +1,59 @@
+apply plugin: 'com.android.library'
+
+android {
+    namespace = "com.rockbite.mobile.applovinmax"
+    compileSdk = project.hasProperty('compileSdkVersion') ? rootProject.ext.compileSdkVersion : 36
+    defaultConfig {
+        minSdkVersion project.hasProperty('minSdkVersion') ? rootProject.ext.minSdkVersion : 24
+        targetSdkVersion project.hasProperty('targetSdkVersion') ? rootProject.ext.targetSdkVersion : 36
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+    lintOptions {
+        abortOnError = false
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
+    }
+}
+
+repositories {
+    google()
+    mavenCentral()
+}
+
+dependencies {
+    implementation project(':capacitor-android')
+    implementation "com.google.firebase:firebase-analytics:${rootProject.ext.firebaseAnalyticsVersion}"
+    implementation "androidx.appcompat:appcompat:${project.hasProperty('androidxAppCompatVersion') ? rootProject.ext.androidxAppCompatVersion : '1.7.1'}"
+    implementation "androidx.core:core:${project.hasProperty('androidxCoreVersion') ? rootProject.ext.androidxCoreVersion : '1.17.0'}"
+    // Keep in step with the iOS AppLovin-MAX-Swift-Package version in ../Package.swift.
+    implementation('com.applovin:applovin-sdk:13.6.4') { version { strictly '13.6.4' } }
+    // MAX mediation adapters, pinned to releases compatible with 13.6.4. The final component is
+    // AppLovin's adapter revision. iOS pins its own packages; network SDK versions differ by platform.
+    // Google bidding + AdMob: Google Mobile Ads 25.5.0. Needs the APPLICATION_ID meta-data (src/main/AndroidManifest.xml).
+    implementation 'com.applovin.mediation:google-adapter:25.5.0.0'
+    // Meta Audience Network 6.22.0 (needs compileSdk 36 and AGP 8.9.1+). MetaPrivacy sets its data processing options.
+    implementation 'com.applovin.mediation:facebook-adapter:6.22.0.1'
+    // AQ's remaining networks. AppLovin is included in the MAX SDK itself.
+    // Versions and privacy/startup verification: docs/platform/max-mediation.md.
+    implementation 'com.applovin.mediation:mintegral-adapter:17.2.31.0'
+    implementation 'com.applovin.mediation:moloco-adapter:4.15.0.0'
+    implementation 'com.applovin.mediation:inmobi-adapter:11.6.0.0'
+    implementation 'com.applovin.mediation:unityads-adapter:4.22.0.0'
+    implementation 'com.applovin.mediation:vungle-adapter:7.8.1.0'
+    implementation 'com.applovin.mediation:ironsource-adapter:9.8.0.0.0'
+    implementation 'com.applovin.mediation:bytedance-adapter:8.5.0.2.0'
+    implementation 'com.applovin.mediation:fyber-adapter:8.5.1.0'
+    implementation 'com.applovin.mediation:yandex-adapter:8.6.0.0'
+    implementation 'com.applovin.mediation:bidmachine-adapter:3.8.0.1'
+    implementation 'com.applovin.mediation:ogury-presage-adapter:6.4.0.0'
+    implementation 'com.applovin.mediation:chartboost-adapter:9.14.1.1'
+    implementation 'com.applovin.mediation:bigoads-adapter:6.3.0.0'
+    testImplementation "junit:junit:${rootProject.ext.junitVersion}"
+    testImplementation 'org.mockito:mockito-core:5.20.0'
+}

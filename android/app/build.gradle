@@ -1,0 +1,124 @@
+apply plugin: 'com.android.application'
+
+def json = new groovy.json.JsonSlurper()
+def clientVersion = json.parse(file('../../package.json')).version
+def clientParts = clientVersion.tokenize('.').collect { it as int }
+def serviceCode = System.getenv('ANDROID_VERSION_CODE')
+if ((System.getenv('CI') || System.getenv('GITHUB_ACTIONS')) && serviceCode == null) {
+    throw new GradleException('ANDROID_VERSION_CODE is required in CI; allocate it through the version service')
+}
+if (serviceCode != null && (!(serviceCode ==~ /[1-9][0-9]*/) || serviceCode.toBigInteger() > 2100000000)) {
+    throw new GradleException('Invalid service-assigned Android version code')
+}
+def resolvedCode = serviceCode != null ? serviceCode.toInteger() : clientParts[0] * 1000000 + clientParts[1] * 1000 + clientParts[2]
+
+def syncedConfig = file('src/main/assets/capacitor.config.json')
+def nativeConfig = syncedConfig.exists() ? json.parse(syncedConfig) : [:]
+def appIdentity = json.parse(file('../../config/app.json')).appId
+def firebaseRegistration = json.parse(file('../../config/android-auth.json'))
+def googleServicesFile = file('google-services.json')
+def uploadProperties = new Properties()
+def uploadSettings = file(System.getenv('GET_THEM_OUT_UPLOAD_PROPERTIES') ?: new File(gradle.gradleUserHomeDir, 'get-them-out/upload.properties'))
+if (uploadSettings.exists()) {
+    uploadSettings.withInputStream { uploadProperties.load(it) }
+} else if (System.getenv('GITHUB_ACTIONS')) {
+    throw new GradleException('CI upload signing properties are required for debug and release')
+}
+
+android {
+    namespace = appIdentity
+    compileSdk = rootProject.ext.compileSdkVersion
+    defaultConfig {
+        applicationId appIdentity
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode resolvedCode
+        versionName clientVersion
+        resValue "string", "game_services_project_id", nativeConfig.plugins?.RockbitePlayerIdentity?.projectId ?: ""
+        resValue "string", "game_services_server_client_id", nativeConfig.plugins?.RockbitePlayerIdentity?.serverClientId ?: ""
+        // The privacy bridge uses these resources when initializing Firebase after consent.
+        if (!googleServicesFile.exists() && firebaseRegistration.androidAppId) {
+            resValue "string", "google_app_id", firebaseRegistration.androidAppId
+            resValue "string", "google_api_key", firebaseRegistration.androidApiKey
+            resValue "string", "gcm_defaultSenderId", firebaseRegistration.senderId
+            resValue "string", "project_id", firebaseRegistration.projectId
+        }
+        manifestPlaceholders.admobAppId = nativeConfig.plugins?.RockbitePrivacy?.admobAndroidAppId ?: json.parse(file('../../config/android-ads.json')).admobAppId
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        aaptOptions {
+             // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
+             // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
+            ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
+        }
+    }
+    signingConfigs {
+        if (uploadSettings.exists()) {
+            release {
+                storeFile new File(uploadSettings.parentFile, uploadProperties.getProperty('storeFile'))
+                storePassword uploadProperties.getProperty('storePassword')
+                keyAlias uploadProperties.getProperty('keyAlias')
+                keyPassword uploadProperties.getProperty('keyPassword')
+            }
+        }
+    }
+    buildTypes {
+        debug {
+            if (uploadSettings.exists() && System.getenv('GITHUB_ACTIONS')) signingConfig signingConfigs.release
+            resValue "string", "capawesome_live_update_default_channel", "dev"
+        }
+        release {
+            if (uploadSettings.exists()) signingConfig signingConfigs.release
+            resValue "string", "capawesome_live_update_default_channel", "prod"
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+repositories {
+    flatDir{
+        dirs '../capacitor-cordova-android-plugins/src/main/libs', 'libs'
+    }
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
+    implementation "androidx.coordinatorlayout:coordinatorlayout:$androidxCoordinatorLayoutVersion"
+    implementation "androidx.core:core-splashscreen:$coreSplashScreenVersion"
+    implementation project(':capacitor-android')
+    testImplementation "junit:junit:$junitVersion"
+    androidTestImplementation "androidx.test.ext:junit:$androidxJunitVersion"
+    androidTestImplementation "androidx.test.espresso:espresso-core:$androidxEspressoCoreVersion"
+    implementation project(':capacitor-cordova-android-plugins')
+}
+
+apply from: 'capacitor.build.gradle'
+
+// Check the final Capacitor asset consumed by the native bridge in CI and local releases.
+def verifyReleaseGoogleSignIn = tasks.register('verifyReleaseGoogleSignIn') {
+    doLast {
+        if (!firebaseRegistration.androidAppId) return
+        def defaults = firebaseRegistration
+        def auth = syncedConfig.exists() ? json.parse(syncedConfig).plugins?.RockbiteFirebaseIdentity : null
+        def fields = ['providers', 'projectId', 'senderId', 'androidAppId', 'androidApiKey', 'googleWebClientId']
+        if (!auth || !fields.every { auth[it] && auth[it] == defaults[it] } ||
+                !auth.providers.split(/\s*,\s*/).contains('google') || !(auth.projectId ==~ /[a-z][a-z0-9-]+/) ||
+                !(auth.senderId ==~ /[0-9]+/) || !(auth.androidAppId ==~ "1:${auth.senderId}:android:[0-9a-f]+") ||
+                !(auth.androidApiKey ==~ /AIza[A-Za-z0-9_-]{35}/) ||
+                !(auth.googleWebClientId ==~ /${auth.senderId}-[a-z0-9]+\.apps\.googleusercontent\.com/)) {
+            throw new GradleException('Android releases require the Google sign-in registration from config/android-auth.json. Run cap sync android and check for conflicting Firebase environment overrides.')
+        }
+    }
+}
+tasks.matching { it.name == 'preReleaseBuild' }.configureEach { dependsOn verifyReleaseGoogleSignIn }
+
+if (googleServicesFile.exists()) {
+    def services = json.parse(googleServicesFile)
+    def client = services.client.find { it.client_info.android_client_info?.package_name == appIdentity }
+    if (services.project_info.project_id != firebaseRegistration.projectId ||
+            client?.client_info?.mobilesdk_app_id != firebaseRegistration.androidAppId) {
+        throw new GradleException('google-services.json must match the game registration in config/android-auth.json.')
+    }
+    apply plugin: 'com.google.gms.google-services'
+}

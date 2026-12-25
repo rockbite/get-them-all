@@ -1,0 +1,50 @@
+.player-profile .facts {
+  align-items: baseline;
+  row-gap: 12px;
+}
+.player-profile dd, .player-profile h2 {
+  overflow-wrap: anywhere;
+}
+.player-profile summary {
+  cursor: pointer;
+  color: var(--accent-text);
+}
+.player-profile img {
+  vertical-align: middle;
+}
+.player-profile .mono {
+  user-select: all;
+}
+.player-profile li {
+  margin-top: 6px;
+}
+.player-results small {
+  display: block;
+  color: var(--text-muted);
+}
+.player-results td {
+  white-space: nowrap;
+}
+.player-results nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.player-results nav span {
+  margin-right: auto;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.player-name {
+  white-space: pre-wrap;
+}
+
+.moderation { display:flex; flex-wrap:wrap; align-items:end; gap:16px; }
+.moderation label { flex:1 1 180px; }
+.moderation label[hidden] { display:none; }
+.moderation .wide { flex-basis:100%; }
+.moderation textarea { width:100%; resize:vertical; }
+.ban-reason { white-space:pre-wrap; overflow-wrap:anywhere; max-width:42em; }

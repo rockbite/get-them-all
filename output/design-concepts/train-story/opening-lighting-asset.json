@@ -1,0 +1,8 @@
+{
+  "mode": "built-in ImageGen",
+  "key": "train-engine-lit",
+  "reference": "/Users/haykkirakosyan/StudioProjects/get-them-out/assets/raw/train/train-engine.png",
+  "prompt": "Use case: lighting-weather edit. This is an EXACT registered lit variant of the reference transparent locomotive sprite for an in-game power-on animation. Change ONLY the two dark cabin windows: make the inside of both cab windows glow a beautiful warm amber/golden light, with slightly darker edges, soft glass reflections and subtle warm illumination on the surrounding ivory window frames. The whole window surfaces should read as powered lights, without turning into white glare. Keep the same window outlines. EVERYTHING ELSE must stay identically positioned and the same shape: cab roof, orange boiler, chimney, cream bands, all wheels, coupler, framing, camera perspective and dimensions. No extra lamps, radio, antenna, people, text, steam or background. Preserve transparent background and original silhouette. No external halo. Soft matte clay 3D finish matching the reference. Output same image size and composition.",
+  "source": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-e1b652b8-dc3c-463e-8272-787eadb4d4fc.png",
+  "output": "assets/raw/train/train-engine-lit.png"
+}

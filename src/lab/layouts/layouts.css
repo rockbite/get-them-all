@@ -1,0 +1,35 @@
+.frame { width: min(100cqw, calc(100cqh * 390 / 844)); aspect-ratio: 390 / 844; }
+.inspector { grid-template-rows: minmax(0, 1fr) auto; }
+.controls { padding-block: 22px; }
+.controls > label, legend { font-size: 13px; font-weight: 650; }
+.controls > label { display: block; margin-bottom: 8px; }
+.cycle { display: grid; grid-template-columns: 36px 1fr 36px; gap: 5px; }
+.cycle button, select, input[type=number] { border: 1px solid var(--edge); border-radius: 5px; background: white; color: var(--ink); padding: 7px; font: inherit; }
+.cycle button { font-size: 20px; padding: 0; }
+select { width: 100%; min-width: 0; font-size: 14px; }
+.controls p, .masthead a { font-size: 12px; color: var(--muted); line-height: 1.5; }
+#context { margin: 7px 0 25px; }
+fieldset { margin: 20px 0 0; padding: 12px 0; border: 0; border-top: 1px solid var(--edge); display: grid; gap: 8px; }
+legend { padding-right: 8px; }
+fieldset label { display: flex; align-items: center; justify-content: space-between; font-size: 12px; }
+fieldset input[type=number] { width: 50%; }
+#rotation { width: 100%; accent-color: var(--accent); }
+#pivot { position: absolute; z-index: 2; pointer-events: none; width: 13px; height: 13px; margin: -6.5px; border-radius: 50%; border: 2px solid white; background: var(--accent); box-shadow: 0 0 0 1px #422919aa; }
+@media (max-width: 650px) {
+  .workbench { grid-template-columns: 1fr; grid-template-rows: minmax(220px, 55%) minmax(0, 1fr); }
+  .inspector { border-left: 0; }
+}
+.controls details { border-top: 1px solid var(--edge); padding: 12px 0; font-size: 13px; }
+.controls details:first-of-type { margin-bottom: 12px; }
+.controls summary { cursor: pointer; font-weight: 650; }
+.controls details[open] > :nth-child(2) { margin-top: 12px; }
+.controls button, #new-id { border: 1px solid var(--edge); border-radius: 5px; background: white; padding: 6px; }
+#terminal, #paint { width: 60%; }
+.new-layout { display: flex; gap: 4px; margin-top: 5px; }
+#new-id { min-width: 0; flex: 1; }
+#terrain table { width: 100%; border-collapse: collapse; font-size: 11px; margin: 12px 0 4px; }
+#terrain th { text-align: left; color: var(--muted); }
+#terrain td { padding: 2px; }
+#terrain td input, #terrain td select { width: 100%; min-width: 0; padding: 4px; font-size: 12px; }
+.review { display: grid; gap: 8px; font-size: 13px; padding: 10px 0; }
+.review a { color: var(--accent); }

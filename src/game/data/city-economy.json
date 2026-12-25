@@ -1,0 +1,22 @@
+{
+  "lastEarlyCity": 22,
+  "earlyPriceStep": 0.1,
+  "latePriceOffset": 19,
+  "stationUnlock": "5e0",
+  "firstRankPrice": "3e0",
+  "stationPriceStep": 50,
+  "secondVenuePriceStep": 10,
+  "standRankGrowth": 1.26,
+  "rankGrowth": 1.2,
+  "finishPriceFactor": 1.1,
+  "prepSecondsPerStation": 5,
+  "firstStationEarlyRanks": 4,
+  "earlyDishValue": "6e0",
+  "dishValue": "8e0",
+  "earlyDishGrowth": 1.17,
+  "dishGrowth": 1.08,
+  "stationValueStep": 40,
+  "secondVenueValueStep": 10,
+  "tierLevels": [10, 25, 50, 75, 100, 150, 200, 250, 300],
+  "tierValueFactor": 2
+}

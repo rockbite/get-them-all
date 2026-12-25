@@ -1,0 +1,611 @@
+{
+  "id": "volcano-evacuation",
+  "version": 4,
+  "requiresCatalog": 20,
+  "schemaVersion": 1,
+  "format": "get-them-out.lte-skin",
+  "name": "Volcano Evacuation",
+  "description": "The volcano has woken up. Get everyone to safety!",
+  "translations": {
+    "ar": {
+      "name": "إجلاء بسبب البركان",
+      "description": "استيقظ البركان! انقل الجميع إلى برّ الأمان.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائقة الحافلة",
+        "medic": "الطبيب",
+        "transit-vest": "سائق القطار المحلي",
+        "ferry-captain": "سائقة القطار",
+        "beekeeper": "رئيسة الإنقاذ",
+        "mayor": "العمدة",
+        "admiral": "الأدميرال",
+        "firefighter": "رئيسة الإطفاء"
+      },
+      "messages": {
+        "Send the helicopter": "أرسل المروحية",
+        "Finish the video to send the helicopter.": "أكمل مشاهدة الفيديو لإرسال المروحية.",
+        "Subway": "مخرج الملجأ",
+        "Bus Stop": "حافلة الإجلاء",
+        "Ambulance Bay": "شاحنة الإنقاذ",
+        "Local Train": "التلفريك",
+        "Shinkansen": "قطار الإنقاذ"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "أنقذ {count} من الركاب واحمهم لمدة 5 دقائق."
+        }
+      }
+    },
+    "de": {
+      "name": "Evakuierung am Vulkan",
+      "description": "Der Vulkan ist erwacht! Bring alle in Sicherheit.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Triebfahrzeugführer",
+        "ferry-captain": "Lokführerin",
+        "beekeeper": "Rettungsleiterin",
+        "mayor": "Bürgermeister",
+        "admiral": "Admiral",
+        "firefighter": "Feuerwehrchefin"
+      },
+      "messages": {
+        "Send the helicopter": "Helikopter schicken",
+        "Finish the video to send the helicopter.": "Sieh das Video zu Ende, um den Helikopter zu schicken.",
+        "Subway": "Schutzraumausgang",
+        "Bus Stop": "Evakuierungsbus",
+        "Ambulance Bay": "Rettungswagen",
+        "Local Train": "Seilbahn",
+        "Shinkansen": "Rettungszug"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Befreie {count} Fahrgäste. 5 Min. Schutz.",
+          "one": "Befreie {count} Fahrgast. 5 Min. Schutz."
+        }
+      }
+    },
+    "es": {
+      "name": "Evacuación volcánica",
+      "description": "¡El volcán ha despertado! Pon a todos a salvo.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductora de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista de cercanías",
+        "ferry-captain": "Maquinista",
+        "beekeeper": "Jefa de rescate",
+        "mayor": "Alcalde",
+        "admiral": "Almirante",
+        "firefighter": "Jefa de bomberos"
+      },
+      "messages": {
+        "Send the helicopter": "Enviar el helicóptero",
+        "Finish the video to send the helicopter.": "Termina de ver el vídeo para enviar el helicóptero.",
+        "Subway": "Salida del refugio",
+        "Bus Stop": "Autobús de evacuación",
+        "Ambulance Bay": "Camión de rescate",
+        "Local Train": "Teleférico",
+        "Shinkansen": "Tren de rescate"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Libera a {count} pasajeros. 5 min a salvo.",
+          "one": "Libera a {count} pasajero. 5 min a salvo."
+        }
+      }
+    },
+    "fr": {
+      "name": "Évacuation volcanique",
+      "description": "Le volcan se réveille ! Mets tout le monde à l’abri.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "ferry-captain": "Conductrice de train",
+        "beekeeper": "Cheffe des secours",
+        "mayor": "Maire",
+        "admiral": "Amiral",
+        "firefighter": "Cheffe des pompiers"
+      },
+      "messages": {
+        "Send the helicopter": "Envoyer l’hélicoptère",
+        "Finish the video to send the helicopter.": "Regarde la vidéo jusqu’au bout pour envoyer l’hélicoptère.",
+        "Subway": "Sortie de l’abri",
+        "Bus Stop": "Bus d’évacuation",
+        "Ambulance Bay": "Camion de secours",
+        "Local Train": "Téléphérique",
+        "Shinkansen": "Train de secours"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Libère {count} passagers. 5 min de protection.",
+          "one": "Libère {count} passager. 5 min de protection."
+        }
+      }
+    },
+    "hy": {
+      "name": "Տարհանում հրաբխի մոտ",
+      "description": "Հրաբուխն արթնացել է։ Բոլորին ապահով վայր հասցրու։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Գնացքի մեքենավար",
+        "ferry-captain": "Մեքենավար",
+        "beekeeper": "Փրկարար խմբի պետ",
+        "mayor": "Քաղաքապետ",
+        "admiral": "Ծովակալ",
+        "firefighter": "Հրշեջ խմբի պետ"
+      },
+      "messages": {
+        "Send the helicopter": "Ուղարկել ուղղաթիռը",
+        "Finish the video to send the helicopter.": "Դիտիր տեսանյութը մինչև վերջ՝ ուղղաթիռն ուղարկելու համար։",
+        "Subway": "Ապաստարանի ելք",
+        "Bus Stop": "Տարհանման ավտոբուս",
+        "Ambulance Bay": "Փրկարար մեքենա",
+        "Local Train": "Ճոպանուղի",
+        "Shinkansen": "Փրկարար գնացք"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Փրկիր {count} ուղևորի։ 5 րոպե պաշտպանություն։"
+        }
+      }
+    },
+    "it": {
+      "name": "Evacuazione dal vulcano",
+      "description": "Il vulcano si è risvegliato! Porta tutti al sicuro.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista regionale",
+        "ferry-captain": "Macchinista",
+        "beekeeper": "Capo dei soccorsi",
+        "mayor": "Sindaco",
+        "admiral": "Ammiraglio",
+        "firefighter": "Caposquadra dei pompieri"
+      },
+      "messages": {
+        "Send the helicopter": "Invia l’elicottero",
+        "Finish the video to send the helicopter.": "Guarda il video fino alla fine per inviare l’elicottero.",
+        "Subway": "Uscita del rifugio",
+        "Bus Stop": "Bus di evacuazione",
+        "Ambulance Bay": "Camion di soccorso",
+        "Local Train": "Funivia",
+        "Shinkansen": "Treno di soccorso"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Libera {count} passeggeri. Protezione per 5 min.",
+          "one": "Libera {count} passeggero. Protezione per 5 min."
+        }
+      }
+    },
+    "ja": {
+      "name": "火山からの避難",
+      "description": "火山が目を覚ました！みんなを安全な場所へ避難させよう。",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "ferry-captain": "運転士",
+        "beekeeper": "救助隊長",
+        "mayor": "市長",
+        "admiral": "提督",
+        "firefighter": "消防署長"
+      },
+      "messages": {
+        "Send the helicopter": "ヘリを出動させる",
+        "Finish the video to send the helicopter.": "動画を最後まで視聴するとヘリが出動します。",
+        "Subway": "避難所の出口",
+        "Bus Stop": "避難バス",
+        "Ambulance Bay": "救助トラック",
+        "Local Train": "ロープウェイ",
+        "Shinkansen": "救助列車"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "乗客{count}人を救出し、5分間守ろう。"
+        }
+      }
+    },
+    "ko": {
+      "name": "화산 대피",
+      "description": "화산이 깨어났어요! 모두를 안전한 곳으로 대피시키세요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "의무병",
+        "transit-vest": "열차 기관사",
+        "ferry-captain": "기관사",
+        "beekeeper": "구조대장",
+        "mayor": "시장",
+        "admiral": "제독",
+        "firefighter": "소방서장"
+      },
+      "messages": {
+        "Send the helicopter": "헬기 출동",
+        "Finish the video to send the helicopter.": "동영상을 끝까지 시청하면 헬기가 출동합니다.",
+        "Subway": "대피소 출구",
+        "Bus Stop": "대피 버스",
+        "Ambulance Bay": "구조 트럭",
+        "Local Train": "케이블카",
+        "Shinkansen": "구조 열차"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "승객 {count}명 구출 및 5분간 보호"
+        }
+      }
+    },
+    "pl": {
+      "name": "Ewakuacja spod wulkanu",
+      "description": "Wulkan się obudził! Zabierz wszystkich w bezpieczne miejsce.",
+      "cast": {
+        "rail-conductor": "Motorniczy metra",
+        "transit-driver": "Kierowczyni autobusu",
+        "medic": "Ratownik medyczny",
+        "transit-vest": "Maszynista kolei lokalnej",
+        "ferry-captain": "Maszynistka",
+        "beekeeper": "Szefowa ratowników",
+        "mayor": "Burmistrz",
+        "admiral": "Admirał",
+        "firefighter": "Komendantka straży"
+      },
+      "messages": {
+        "Send the helicopter": "Wyślij helikopter",
+        "Finish the video to send the helicopter.": "Obejrzyj film do końca, aby wysłać helikopter.",
+        "Subway": "Wyjście ze schronu",
+        "Bus Stop": "Autobus ewakuacyjny",
+        "Ambulance Bay": "Wóz ratunkowy",
+        "Local Train": "Kolejka linowa",
+        "Shinkansen": "Pociąg ratunkowy"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Uratuj {count} pasażerów. 5 min ochrony.",
+          "one": "Uratuj {count} pasażera. 5 min ochrony.",
+          "few": "Uratuj {count} pasażerów. 5 min ochrony.",
+          "many": "Uratuj {count} pasażerów. 5 min ochrony."
+        }
+      }
+    },
+    "pt-BR": {
+      "name": "Evacuação vulcânica",
+      "description": "O vulcão acordou! Leve todos para um lugar seguro.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "ferry-captain": "Maquinista",
+        "beekeeper": "Chefe de resgate",
+        "mayor": "Prefeito",
+        "admiral": "Almirante",
+        "firefighter": "Chefe dos bombeiros"
+      },
+      "messages": {
+        "Send the helicopter": "Enviar helicóptero",
+        "Finish the video to send the helicopter.": "Assista ao vídeo até o fim para enviar o helicóptero.",
+        "Subway": "Saída do abrigo",
+        "Bus Stop": "Ônibus de evacuação",
+        "Ambulance Bay": "Caminhão de resgate",
+        "Local Train": "Teleférico",
+        "Shinkansen": "Trem de resgate"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Liberte {count} passageiros. Proteção por 5 min.",
+          "one": "Liberte {count} passageiro. Proteção por 5 min."
+        }
+      }
+    },
+    "ru": {
+      "name": "Эвакуация у вулкана",
+      "description": "Проснулся вулкан! Спаси всех жителей.",
+      "cast": {
+        "rail-conductor": "Машинист метро",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист электрички",
+        "ferry-captain": "Машинистка поезда",
+        "beekeeper": "Начальник спасателей",
+        "mayor": "Мэр",
+        "admiral": "Адмирал",
+        "firefighter": "Начальник пожарных"
+      },
+      "messages": {
+        "Send the helicopter": "Вызвать вертолёт",
+        "Finish the video to send the helicopter.": "Досмотри видео, чтобы вызвать вертолёт.",
+        "Subway": "Выход из укрытия",
+        "Bus Stop": "Эвакуационный автобус",
+        "Ambulance Bay": "Машина спасателей",
+        "Local Train": "Канатная дорога",
+        "Shinkansen": "Спасательный поезд"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Спаси {count} пассажиров. Защита на 5 мин.",
+          "one": "Спаси {count} пассажира. Защита на 5 мин.",
+          "few": "Спаси {count} пассажиров. Защита на 5 мин.",
+          "many": "Спаси {count} пассажиров. Защита на 5 мин."
+        }
+      }
+    },
+    "tr": {
+      "name": "Yanardağ Tahliyesi",
+      "description": "Yanardağ uyandı! Herkesi güvenli bir yere götür.",
+      "cast": {
+        "rail-conductor": "Makinist",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık Görevlisi",
+        "transit-vest": "Banliyö Makinisti",
+        "ferry-captain": "Makinist",
+        "beekeeper": "Kurtarma Şefi",
+        "mayor": "Belediye Başkanı",
+        "admiral": "Amiral",
+        "firefighter": "İtfaiye Şefi"
+      },
+      "messages": {
+        "Send the helicopter": "Helikopter gönder",
+        "Finish the video to send the helicopter.": "Helikopteri göndermek için videoyu sonuna kadar izle.",
+        "Subway": "Sığınak Çıkışı",
+        "Bus Stop": "Tahliye Otobüsü",
+        "Ambulance Bay": "Kurtarma Kamyonu",
+        "Local Train": "Teleferik",
+        "Shinkansen": "Kurtarma treni"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "{count} yolcuyu kurtar. 5 dk koruma."
+        }
+      }
+    },
+    "uk": {
+      "name": "Евакуація біля вулкана",
+      "description": "Прокинувся вулкан! Врятуй усіх жителів.",
+      "cast": {
+        "rail-conductor": "Машиніст",
+        "transit-driver": "Водійка автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст електрички",
+        "ferry-captain": "Машиністка потяга",
+        "beekeeper": "Керівниця рятувальників",
+        "mayor": "Міський голова",
+        "admiral": "Адмірал",
+        "firefighter": "Очільниця пожежної частини"
+      },
+      "messages": {
+        "Send the helicopter": "Викликати гелікоптер",
+        "Finish the video to send the helicopter.": "Додивись відео, щоб викликати гелікоптер.",
+        "Subway": "Вихід з укриття",
+        "Bus Stop": "Евакуаційний автобус",
+        "Ambulance Bay": "Авто рятувальників",
+        "Local Train": "Канатна дорога",
+        "Shinkansen": "Рятувальний потяг"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Врятуй {count} пасажирів. Захист на 5 хв.",
+          "one": "Врятуй {count} пасажира. Захист на 5 хв.",
+          "few": "Врятуй {count} пасажирів. Захист на 5 хв.",
+          "many": "Врятуй {count} пасажирів. Захист на 5 хв."
+        }
+      }
+    },
+    "zh": {
+      "name": "火山疏散",
+      "description": "火山苏醒了！快把所有人送到安全地带。",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "ferry-captain": "列车司机",
+        "beekeeper": "救援队长",
+        "mayor": "市长",
+        "admiral": "舰队司令",
+        "firefighter": "消防队长"
+      },
+      "messages": {
+        "Send the helicopter": "派出直升机",
+        "Finish the video to send the helicopter.": "看完视频即可派出直升机。",
+        "Subway": "避难所出口",
+        "Bus Stop": "疏散巴士",
+        "Ambulance Bay": "救援车",
+        "Local Train": "缆车",
+        "Shinkansen": "救援列车"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "救回{count}名乘客，获得5分钟保护。"
+        }
+      }
+    },
+    "en": {
+      "description": "The volcano has woken up. Get everyone to safety!",
+      "messages": {
+        "Send the helicopter": "Send the helicopter",
+        "Finish the video to send the helicopter.": "Finish the video to send the helicopter.",
+        "Subway": "Shelter Exit",
+        "Bus Stop": "Evacuation Bus",
+        "Ambulance Bay": "Rescue Truck",
+        "Local Train": "Cable Car",
+        "Shinkansen": "Rescue Train"
+      }
+    }
+  },
+  "eventClass": "volcano-evacuation",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "3a04bed00e09f708793c01bde073cad5c96c3aa3155bec3c8ea2bdca0472afce",
+      "bytes": 78448
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "01edb02ecb8009b0765647e928098736fa3ebd275e8707cbf22e9a2d0f388cf9",
+      "bytes": 18040
+    },
+    "action-art": {
+      "file": "action-art.webp",
+      "sha256": "cacf2f38687f702198d99ef5ee9cc3d1dc6445675c1440e61777067d31272031",
+      "bytes": 55196
+    },
+    "action-icon": {
+      "file": "action-icon.webp",
+      "sha256": "69b79d9d51d513aecdbf28bbb5ade528441a78cf17a1a442f395dee918154cec",
+      "bytes": 16722
+    },
+    "behavior": {
+      "file": "behavior.mjs",
+      "sha256": "2b7a33b248949ba842f8349b8ff29faa19386f3e7a76e85ef6b7ee8502cee311",
+      "bytes": 145572
+    },
+    "monster": {
+      "file": "monster.glb",
+      "sha256": "0448d27e3c7046b32b176f859a310172c2101d54996747ebb18a4f8770ca80ea",
+      "bytes": 65980
+    },
+    "bridge": {
+      "file": "bridge.glb",
+      "sha256": "c49fbb7c17313e06edb427703f0865a1ebc849ea0fbb2f5ca15fcd6fd0acf1de",
+      "bytes": 15816
+    }
+  },
+  "scene": {
+    "wallColor": "#ffede1",
+    "floorColor": "#c6a59f",
+    "doorColor": "#826253",
+    "humanColor": "#38304a",
+    "sleepingHumanColor": "#a61927"
+  },
+  "venues": [
+    {
+      "stations": 5,
+      "layoutId": "ferry-terminal",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "presentation": {
+        "id": "caldera-valley",
+        "layout": {
+          "slots": [
+            {
+              "depth": 7.34,
+              "side": 3.04,
+              "yaw": 46
+            },
+            {
+              "depth": 16.15,
+              "side": -3.95,
+              "yaw": -19
+            },
+            {
+              "depth": 25.72,
+              "side": 4.1,
+              "yaw": -137
+            },
+            {
+              "depth": 35.57,
+              "side": -2.28,
+              "yaw": -33
+            },
+            {
+              "depth": 45.96,
+              "side": 4.08,
+              "yaw": -149
+            }
+          ],
+          "stations": {
+            "a": {
+              "slot": 0,
+              "type": "subway"
+            },
+            "b": {
+              "slot": 1,
+              "type": "bus"
+            },
+            "c": {
+              "slot": 2,
+              "type": "ambulance"
+            },
+            "d": {
+              "slot": 3,
+              "type": "local-train"
+            },
+            "e": {
+              "slot": 4,
+              "type": "train"
+            }
+          },
+          "openingView": {
+            "focusDepth": 8.88,
+            "zoom": 0.416,
+            "yaw": -15
+          }
+        }
+      }
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Train Driver"
+      }
+    },
+    "support": [],
+    "globals": [
+      {
+        "art": "beekeeper",
+        "name": "Rescue Chief"
+      },
+      {
+        "art": "mayor",
+        "name": "Mayor"
+      }
+    ],
+    "collectors": [
+      {
+        "art": "admiral",
+        "name": "Admiral"
+      },
+      {
+        "art": "firefighter",
+        "name": "Fire Chief"
+      }
+    ]
+  },
+  "behaviorConfig": {
+    "elevation": 42,
+    "arrivalsPerGrab": 8,
+    "restSeconds": 4,
+    "protectionSeconds": 300
+  }
+}

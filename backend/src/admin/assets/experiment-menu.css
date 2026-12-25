@@ -1,0 +1,32 @@
+.experiment-menu {
+  position: relative;
+  width: max-content;
+  margin-left: auto;
+}
+.experiment-menu > summary {
+  display: inline-flex;
+  margin: 0;
+  min-width: 36px;
+  letter-spacing: 2px;
+}
+.experiment-menu > summary::before { display: none; }
+.experiment-menu-items {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 5;
+  width: max-content;
+  min-width: 155px;
+  padding: 4px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-panel);
+  box-shadow: 0 8px 24px #0006;
+}
+.experiment-menu-items :is(button, .btn) {
+  width: 100%;
+  justify-content: flex-start;
+  background: transparent;
+  border-color: transparent;
+}
+.experiment-menu-items :is(button, .btn):hover { background: var(--surface-2); }

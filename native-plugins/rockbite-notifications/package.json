@@ -1,0 +1,15 @@
+{
+  "name": "@rockbite/capacitor-notifications",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Get Them Out notification helpers: Firebase status, the iOS FCM token and the app notification settings screen. TypeScript side: app/src/platform/notifications.",
+  "license": "UNLICENSED",
+  "capacitor": {
+    "android": {
+      "src": "android"
+    },
+    "ios": {
+      "src": "ios"
+    }
+  }
+}

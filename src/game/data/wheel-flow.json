@@ -1,0 +1,13 @@
+{
+  "finalMotor": { "rank": 8, "factor": 0.8 },
+  "campaignTurbineWings": 6,
+  "denseDepartureThreshold": 24,
+  "maximumSimulatedPassengers": 200000,
+  "sparseMotorUtilization": 0.8,
+  "firstRestaurantMotorFactors": [
+    1,
+    2.7,
+    1.6,
+    1
+  ]
+}

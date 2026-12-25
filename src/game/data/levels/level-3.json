@@ -1,0 +1,59 @@
+{
+  "id": "level-3",
+  "layoutId": "ambulance-bay",
+  "openingOutingSize": 3,
+  "maxStationLevel": 75,
+  "starLevels": [10, 25, 50, 75],
+  "crowdSeconds": 30,
+  "crowdTarget": 3500,
+  "stations": [
+    { "id": "a", "firstCost": 3.3, "value": 2, "outingRange": [3, 48], "interval": 5, "stars": [ "walkers", "value", "walkers", "value" ] },
+    { "id": "b", "firstCost": 165, "value": 80, "outingRange": [6, 30], "interval": 10, "stars": [ "walkers", "value", "walkers", "value" ] },
+    { "id": "c", "firstCost": 8250, "value": 3200, "outingRange": [9, 24], "interval": 15, "stars": [ "walkers", "value", "walkers", "value" ] }
+  ],
+  "upgrades": [
+    { "id": "plaza-1", "price": 9.9, "crowd": 1.25 },
+    { "id": "walk-1", "price": 63, "walkSpeed": 1.15 },
+    { "id": "tip-1", "price": 400, "fling": 1.5 },
+    { "id": "a-people-1", "price": 1100, "station": "a", "value": 2, "slotLoadMultiplier": 2 },
+    { "id": "plaza-2", "price": 2500, "crowd": 1.25 },
+    { "id": "walk-2", "price": 16000, "walkSpeed": 1.15 },
+    { "id": "a-value-1", "price": 33000, "station": "a", "value": 3 },
+    { "id": "b-people-1", "price": 55000, "station": "b", "value": 2, "slotLoadMultiplier": 2 },
+    { "id": "tip-2", "price": 100000, "fling": 1.5 },
+    { "id": "plaza-3", "price": 650000, "crowd": 1.25 },
+    { "id": "a-people-2", "price": 881000, "station": "a", "value": 2, "slotLoadMultiplier": 2 },
+    { "id": "b-value-1", "price": 1650000, "station": "b", "value": 3 },
+    { "id": "c-people-1", "price": 2750000, "station": "c", "value": 2, "slotLoadMultiplier": 2 },
+    { "id": "walk-3", "price": 4100000, "walkSpeed": 1.15 },
+    { "id": "all-value-1", "price": 16600000, "value": 5 },
+    { "id": "b-people-2", "price": 44000000, "station": "b", "value": 2, "slotLoadMultiplier": 2 },
+    { "id": "c-value-1", "price": 82500000, "station": "c", "value": 3 },
+    { "id": "c-people-2", "price": 2210000000, "station": "c", "value": 2, "slotLoadMultiplier": 2 }
+  ],
+  "door": {
+    "gear": [3, 3.9, 5.1, 6.6, 1300000],
+    "flywheel": [3, 3.9, 5.1],
+    "motor": [3, 3.9, 5.1, 6.6, 41000],
+    "size": [3],
+    "blade": [2500]
+  },
+  "finishPrice": 6570000000,
+  "questsShown": 2,
+  "quests": [
+    { "id": "open-b", "type": "open-station", "station": "b" },
+    { "id": "first-passengers", "type": "admit", "count": 10 },
+
+    { "id": "open-c", "type": "open-station", "station": "c" },
+    { "id": "first-fares", "type": "earn-rings", "amount": "5000" },
+
+    { "id": "star-c-10", "type": "station-level", "station": "c", "level": 10 },
+    { "id": "first-blades", "type": "door", "upgrade": "blade", "level": 1 },
+
+    { "id": "star-c-25", "type": "station-level", "station": "c", "level": 25 },
+    { "id": "rush-hour", "type": "admit", "count": 1000 },
+
+    { "id": "star-c-50", "type": "station-level", "station": "c", "level": 50 },
+    { "id": "busy-interchange", "type": "earn-rings", "amount": "100000000" }
+  ]
+}

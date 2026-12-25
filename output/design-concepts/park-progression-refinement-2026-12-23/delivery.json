@@ -1,0 +1,30 @@
+{
+  "generator": "Built-in image_gen",
+  "date": "2026-12-23",
+  "type": "Portrait gameplay concept mockups; not engine screenshots",
+  "gameImplementationChanged": false,
+  "prompts": [
+    "prompts-and-notes.json",
+    "refinement-prompts.json"
+  ],
+  "selected": [
+    {
+      "key": "01-early-one-attraction",
+      "title": "Early park — one attraction",
+      "source": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-01a3ebb0-9b67-46a8-b53a-1523becc7be3.png",
+      "path": "/Users/haykkirakosyan/StudioProjects/get-them-out/output/design-concepts/park-progression-refinement-2026-12-23/01-early-one-attraction.png"
+    },
+    {
+      "key": "02-middle-three-attractions",
+      "title": "Growing park — three attractions",
+      "source": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-a8623491-9bb7-46ab-9580-bac28175a086.png",
+      "path": "/Users/haykkirakosyan/StudioProjects/get-them-out/output/design-concepts/park-progression-refinement-2026-12-23/02-middle-three-attractions.png"
+    },
+    {
+      "key": "03-advanced-seven-attractions",
+      "title": "Expanded park — seven attractions",
+      "source": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-c99a0d81-1ad5-4abb-9259-4cfa6399e282.png",
+      "path": "/Users/haykkirakosyan/StudioProjects/get-them-out/output/design-concepts/park-progression-refinement-2026-12-23/03-advanced-seven-attractions.png"
+    }
+  ]
+}

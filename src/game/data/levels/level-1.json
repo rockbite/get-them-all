@@ -1,0 +1,35 @@
+{
+  "id": "level-1",
+  "layoutId": "subway",
+  "maxStationLevel": 25,
+  "starLevels": [5, 10, 15, 25],
+  "crowdSeconds": 12,
+  "crowdTarget": 300,
+  "stations": [
+    {
+      "id": "a", "firstCost": 20, "value": 2, "interval": 1.67, "startWalkers": 5,
+      "stars": [ "walkers", "walkers", "walkers", "value" ],
+      "walkerRateRange": [24, 384]
+    }
+  ],
+  "upgrades": [
+    { "id": "bring-a-friend", "title": "Buddy System", "price": "1.7e1", "arrivalParty": 2 },
+    { "id": "motor-tune-up", "title": "Backup Drive", "price": 30, "motorSpeed": 1.25 },
+    { "id": "bring-the-family", "title": "Family Boarding", "price": 175, "arrivalParty": 3, "requires": "bring-a-friend" },
+    { "id": "frequent-trains", "title": "Priority Signals", "price": 250, "arrivalInterval": 0.8 }
+  ],
+  "door": {
+    "gear": [5, 20, 60],
+    "flywheel": [25, 120],
+    "motor": [40, 90, 200],
+    "size": [],
+    "blade": []
+  },
+  "finishPrice": 1750,
+  "questsShown": 1,
+  "quests": [
+    { "id": "admit", "type": "admit", "count": 3 },
+    { "id": "first-gear", "type": "door", "upgrade": "gear", "level": 1 },
+    { "id": "reach-rings", "type": "earn-rings", "amount": "2100" }
+  ]
+}

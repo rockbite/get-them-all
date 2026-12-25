@@ -1,0 +1,733 @@
+{
+  "subway": {
+    "slots": [
+      {
+        "depth": 5.6,
+        "side": 0,
+        "yaw": 0
+      }
+    ],
+    "stations": {
+      "a": {
+        "slot": 0,
+        "type": "subway"
+      }
+    },
+    "openingView": {
+      "focusDepth": 3.2,
+      "zoom": 0.65,
+      "yaw": -10
+    }
+  },
+  "bus-interchange": {
+    "slots": [
+      {
+        "depth": 5.446,
+        "side": 3.819,
+        "yaw": 34
+      },
+      {
+        "depth": 6.687,
+        "side": -2.202,
+        "yaw": -12
+      }
+    ],
+    "stations": {
+      "a": {
+        "slot": 0,
+        "type": "subway"
+      },
+      "b": {
+        "slot": 1,
+        "type": "bus"
+      }
+    },
+    "openingView": {
+      "focusDepth": 4.3,
+      "zoom": 0.61,
+      "yaw": -10
+    }
+  },
+  "ambulance-bay": {
+    "slots": [
+      {
+        "depth": 4.17,
+        "side": 3.899,
+        "yaw": 34
+      },
+      {
+        "depth": 6.408,
+        "side": -2.289,
+        "yaw": -12
+      },
+      {
+        "depth": 12.281,
+        "side": 4.441,
+        "yaw": -157
+      }
+    ],
+    "stations": {
+      "a": {
+        "slot": 0,
+        "type": "subway"
+      },
+      "b": {
+        "slot": 1,
+        "type": "bus"
+      },
+      "c": {
+        "slot": 2,
+        "type": "ambulance"
+      }
+    },
+    "openingView": {
+      "focusDepth": 4.3,
+      "zoom": 0.58,
+      "yaw": -10
+    }
+  },
+  "commuter-hub": {
+    "slots": [
+      {
+        "depth": 4.059,
+        "side": 4.519,
+        "yaw": 34
+      },
+      {
+        "depth": 3.292,
+        "side": -3.213,
+        "yaw": -12
+      },
+      {
+        "depth": 10.327,
+        "side": 4.087,
+        "yaw": -157
+      },
+      {
+        "depth": 16.304,
+        "side": -1.046,
+        "yaw": -14
+      }
+    ],
+    "stations": {
+      "a": {
+        "slot": 0,
+        "type": "subway"
+      },
+      "b": {
+        "slot": 1,
+        "type": "bus"
+      },
+      "c": {
+        "slot": 2,
+        "type": "ambulance"
+      },
+      "d": {
+        "slot": 3,
+        "type": "local-train"
+      }
+    },
+    "openingView": {
+      "focusDepth": 7,
+      "zoom": 0.55,
+      "yaw": -10
+    }
+  },
+  "ferry-terminal": {
+    "slots": [
+      {
+        "depth": 3.534,
+        "side": 4.109,
+        "yaw": 26
+      },
+      {
+        "depth": 3.509,
+        "side": -3.996,
+        "yaw": 0
+      },
+      {
+        "depth": 10.608,
+        "side": 4.728,
+        "yaw": -157
+      },
+      {
+        "depth": 11.475,
+        "side": -3.354,
+        "yaw": -14
+      },
+      {
+        "depth": 18.612,
+        "side": 1.238,
+        "yaw": 16
+      }
+    ],
+    "stations": {
+      "a": {
+        "slot": 0,
+        "type": "subway"
+      },
+      "b": {
+        "slot": 1,
+        "type": "bus"
+      },
+      "c": {
+        "slot": 2,
+        "type": "ambulance"
+      },
+      "d": {
+        "slot": 3,
+        "type": "local-train"
+      },
+      "e": {
+        "slot": 4,
+        "type": "ferry"
+      }
+    },
+    "openingView": {
+      "focusDepth": 7,
+      "zoom": 0.52,
+      "yaw": -10
+    }
+  },
+  "heliport-six": {
+    "slots": [
+      {
+        "depth": 4.267,
+        "side": 5.243,
+        "yaw": 51
+      },
+      {
+        "depth": 4.21,
+        "side": -4.055,
+        "yaw": 0
+      },
+      {
+        "depth": 10.661,
+        "side": 5.319,
+        "yaw": -157
+      },
+      {
+        "depth": 11.91,
+        "side": -3.205,
+        "yaw": -14
+      },
+      {
+        "depth": 19.049,
+        "side": 4.865,
+        "yaw": 16
+      },
+      {
+        "depth": 20.091,
+        "side": -3.073,
+        "yaw": 0
+      }
+    ],
+    "stations": {
+      "a": {
+        "slot": 0,
+        "type": "subway"
+      },
+      "b": {
+        "slot": 1,
+        "type": "bus"
+      },
+      "c": {
+        "slot": 2,
+        "type": "ambulance"
+      },
+      "d": {
+        "slot": 3,
+        "type": "local-train"
+      },
+      "e": {
+        "slot": 4,
+        "type": "ferry"
+      },
+      "f": {
+        "slot": 5,
+        "type": "train"
+      }
+    },
+    "openingView": {
+      "focusDepth": 7,
+      "zoom": 0.5,
+      "yaw": -10
+    }
+  },
+  "heliport": {
+    "slots": [
+      {
+        "depth": 4.267,
+        "side": 5.243,
+        "yaw": 51
+      },
+      {
+        "depth": 4.21,
+        "side": -4.055,
+        "yaw": 0
+      },
+      {
+        "depth": 10.661,
+        "side": 5.319,
+        "yaw": -157
+      },
+      {
+        "depth": 11.91,
+        "side": -3.205,
+        "yaw": -14
+      },
+      {
+        "depth": 19.049,
+        "side": 4.865,
+        "yaw": 16
+      },
+      {
+        "depth": 20.091,
+        "side": -3.073,
+        "yaw": 0
+      },
+      {
+        "depth": 26.345,
+        "side": 1.335,
+        "yaw": 27
+      }
+    ],
+    "stations": {
+      "a": {
+        "slot": 0,
+        "type": "subway"
+      },
+      "b": {
+        "slot": 1,
+        "type": "bus"
+      },
+      "c": {
+        "slot": 2,
+        "type": "ambulance"
+      },
+      "d": {
+        "slot": 3,
+        "type": "local-train"
+      },
+      "e": {
+        "slot": 4,
+        "type": "ferry"
+      },
+      "f": {
+        "slot": 5,
+        "type": "train"
+      },
+      "g": {
+        "slot": 6,
+        "type": "helipad"
+      }
+    },
+    "openingView": {
+      "focusDepth": 7,
+      "zoom": 0.5,
+      "yaw": -10
+    }
+  },
+  "international-airport": {
+    "slots": [
+      {
+        "depth": 5.031,
+        "side": 5.603,
+        "yaw": 33
+      },
+      {
+        "depth": 4.872,
+        "side": -3.925,
+        "yaw": 0
+      },
+      {
+        "depth": 12.166,
+        "side": 6.193,
+        "yaw": -157
+      },
+      {
+        "depth": 12.88,
+        "side": -3.12,
+        "yaw": -14
+      },
+      {
+        "depth": 19.037,
+        "side": 5.34,
+        "yaw": 16
+      },
+      {
+        "depth": 21.303,
+        "side": -4.271,
+        "yaw": 0
+      },
+      {
+        "depth": 27.308,
+        "side": 4.308,
+        "yaw": 48
+      },
+      {
+        "depth": 31.499,
+        "side": -4.788,
+        "yaw": -8
+      },
+      {
+        "depth": 41.173,
+        "side": 4.058,
+        "yaw": -162
+      },
+      {
+        "depth": 48.767,
+        "side": -2.548,
+        "yaw": -14
+      }
+    ],
+    "stations": {
+      "a": {
+        "slot": 0,
+        "type": "subway"
+      },
+      "b": {
+        "slot": 1,
+        "type": "bus"
+      },
+      "c": {
+        "slot": 2,
+        "type": "ambulance"
+      },
+      "d": {
+        "slot": 3,
+        "type": "local-train"
+      },
+      "e": {
+        "slot": 4,
+        "type": "ferry"
+      },
+      "f": {
+        "slot": 5,
+        "type": "train"
+      },
+      "g": {
+        "slot": 6,
+        "type": "helipad"
+      },
+      "h": {
+        "slot": 7,
+        "type": "twin-prop"
+      },
+      "i": {
+        "slot": 8,
+        "type": "jumbo"
+      },
+      "j": {
+        "slot": 9,
+        "type": "zeppelin"
+      }
+    },
+    "openingView": {
+      "focusDepth": 7,
+      "zoom": 0.48,
+      "yaw": -10
+    }
+  },
+  "stage-zero": {
+    "slots": [
+      {
+        "depth": 12,
+        "side": -1.5,
+        "yaw": -9
+      }
+    ],
+    "stations": {
+      "a": {
+        "slot": 0,
+        "type": "starship"
+      }
+    },
+    "openingView": {
+      "focusDepth": 13.5,
+      "zoom": 0.71,
+      "yaw": -10
+    }
+  },
+  "flood-harbor": {
+    "slots": [
+      {
+        "depth": 4.65,
+        "side": 4.4,
+        "yaw": 90
+      },
+      {
+        "depth": 5.6,
+        "side": -4.4,
+        "yaw": -90
+      },
+      {
+        "depth": 10.0,
+        "side": 6.5,
+        "yaw": 90
+      },
+      {
+        "depth": 11.7,
+        "side": -6.5,
+        "yaw": -90
+      },
+      {
+        "depth": 15.5,
+        "side": 6.65,
+        "yaw": 90
+      },
+      {
+        "depth": 18.3,
+        "side": -6.65,
+        "yaw": -90
+      },
+      {
+        "depth": 21.8,
+        "side": 6.8,
+        "yaw": 90
+      }
+    ],
+    "stations": {
+      "a": {
+        "slot": 0,
+        "type": "ferry",
+        "model": "rescue-boat",
+        "paint": "#ed6046"
+      },
+      "b": {
+        "slot": 1,
+        "type": "ferry",
+        "model": "rescue-boat",
+        "paint": "#e9a426"
+      },
+      "c": {
+        "slot": 2,
+        "type": "ferry",
+        "model": "rescue-boat",
+        "paint": "#287be0"
+      },
+      "d": {
+        "slot": 3,
+        "type": "ferry",
+        "model": "rescue-boat",
+        "paint": "#259781"
+      },
+      "e": {
+        "slot": 4,
+        "type": "ferry",
+        "model": "rescue-boat",
+        "paint": "#895cb0"
+      },
+      "f": {
+        "slot": 5,
+        "type": "ferry",
+        "model": "rescue-boat",
+        "paint": "#d54655"
+      },
+      "g": {
+        "slot": 6,
+        "type": "ferry",
+        "model": "rescue-boat",
+        "paint": "#2faac0"
+      }
+    },
+    "openingView": {
+      "focusDepth": 5.2,
+      "zoom": 0.58,
+      "yaw": -9.65
+    },
+    "terrain": {
+      "water": "#80c3c2",
+      "shore": [
+        {
+          "depth": -46,
+          "left": -150,
+          "right": 150
+        },
+        {
+          "depth": -3,
+          "left": -100,
+          "right": 100
+        },
+        {
+          "depth": -1,
+          "left": -23,
+          "right": 23
+        },
+        {
+          "depth": -0.78,
+          "left": -14.8,
+          "right": 14.8
+        },
+        {
+          "depth": 1.95,
+          "left": -14.8,
+          "right": 14.8
+        },
+        {
+          "depth": 2.3,
+          "left": -14.8,
+          "right": 14.8
+        },
+        {
+          "depth": 2.6,
+          "left": -3.1,
+          "right": 3.1
+        },
+        {
+          "depth": 7.375,
+          "left": -3.1,
+          "right": 3.1
+        },
+        {
+          "depth": 7.5,
+          "left": -3.2,
+          "right": 3.2
+        },
+        {
+          "depth": 7.625,
+          "left": -5.3,
+          "right": 5.3
+        },
+        {
+          "depth": 7.75,
+          "left": -5.4,
+          "right": 5.4
+        },
+        {
+          "depth": 30.625,
+          "left": -5.4,
+          "right": 5.4
+        },
+        {
+          "depth": 30.75,
+          "left": -5.55,
+          "right": 5.55
+        },
+        {
+          "depth": 30.875,
+          "left": -21.6,
+          "right": 21.6
+        },
+        {
+          "depth": 31,
+          "left": -21.75,
+          "right": 21.75
+        },
+        {
+          "depth": 62.75,
+          "left": -21.75,
+          "right": 21.75
+        },
+        {
+          "depth": 63,
+          "left": -21.57,
+          "right": 21.57
+        },
+        {
+          "depth": 63.125,
+          "left": 0,
+          "right": 0
+        }
+      ],
+      "props": [],
+      "paving": "#f1e5d6",
+      "terraced": {
+        "dryApron": 2.6,
+        "transition": 0.5,
+        "bridgeHalfWidth": 1.32,
+        "treadBevel": 0.12,
+        "squareStart": 25,
+        "squareFlare": 0,
+        "endRetreat": 0.48,
+        "canalHeight": -0.55,
+        "freeboard": 0.435,
+        "profile": [
+          [
+            0,
+            -0.36
+          ],
+          [
+            0.12,
+            -0.332
+          ],
+          [
+            0.16,
+            -0.189
+          ],
+          [
+            0.62,
+            -0.16
+          ],
+          [
+            0.66,
+            -0.03
+          ],
+          [
+            1,
+            -0.006
+          ]
+        ],
+        "midRise": 0.50
+      }
+    },
+    "packageOnly": true
+  },
+  "area-51": {
+    "slots": [
+      {
+        "depth": 7.34,
+        "side": 2.96,
+        "yaw": 46
+      },
+      {
+        "depth": 16.15,
+        "side": -3.07,
+        "yaw": -19
+      },
+      {
+        "depth": 25.72,
+        "side": 3.25,
+        "yaw": -137
+      },
+      {
+        "depth": 35.57,
+        "side": -1.48,
+        "yaw": -33
+      },
+      {
+        "depth": 45.96,
+        "side": 3.35,
+        "yaw": 31
+      }
+    ],
+    "stations": {
+      "a": {
+        "slot": 0,
+        "type": "subway"
+      },
+      "b": {
+        "slot": 1,
+        "type": "bus"
+      },
+      "c": {
+        "slot": 2,
+        "type": "ambulance"
+      },
+      "d": {
+        "slot": 3,
+        "type": "local-train"
+      },
+      "e": {
+        "slot": 4,
+        "type": "ferry"
+      }
+    },
+    "openingView": {
+      "focusDepth": 9.39,
+      "zoom": 0.538,
+      "yaw": -15
+    },
+    "packageOnly": true
+  }
+}

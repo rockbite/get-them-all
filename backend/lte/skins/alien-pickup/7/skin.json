@@ -1,0 +1,586 @@
+{
+  "id": "alien-pickup",
+  "version": 7,
+  "requiresCatalog": 20,
+  "schemaVersion": 1,
+  "format": "get-them-out.lte-skin",
+  "name": "Alien Pickup",
+  "description": "Watch for the warning ring! Get everyone through the gate before the flying saucer swoops in.",
+  "translations": {
+    "es": {
+      "name": "Abducción alienígena",
+      "description": "¡Atento al círculo de aviso! Haz que todos crucen la puerta antes de que baje el platillo volante.",
+      "cast": {
+        "ufo-spotter": "Pip",
+        "pilot": "Jet",
+        "medic": "Dra. Nova",
+        "rail-conductor": "Rayo",
+        "ferry-captain": "Capitán",
+        "dispatcher": "Eco",
+        "executive": "Orión",
+        "explorer": "Vigía"
+      },
+      "messages": {
+        "Launch the decoy": "Lanza el señuelo",
+        "Finish the video to launch the decoy.": "Termina de ver el vídeo para lanzar el señuelo.",
+        "Subway": "Búnker de radar",
+        "Bus Stop": "Bus cohete",
+        "Ambulance Bay": "Cápsula de rescate",
+        "Local Train": "Expreso lunar",
+        "Ferry Slip": "Aeromuelle"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Libera a {count} pasajeros. 5 min a salvo.",
+          "one": "Libera a {count} pasajero. 5 min a salvo."
+        }
+      }
+    },
+    "de": {
+      "name": "Besuch aus dem All",
+      "description": "Achte auf den Warnkreis! Bring alle durchs Tor, bevor die fliegende Untertasse herabsaust.",
+      "cast": {
+        "ufo-spotter": "Pip",
+        "pilot": "Jet",
+        "medic": "Dr. Nova",
+        "rail-conductor": "Blitz",
+        "ferry-captain": "Käpt’n",
+        "dispatcher": "Echo",
+        "executive": "Orion",
+        "explorer": "Späher"
+      },
+      "messages": {
+        "Launch the decoy": "Köder starten",
+        "Finish the video to launch the decoy.": "Sieh dir das Video bis zum Ende an, um den Köder zu starten.",
+        "Subway": "Radarbunker",
+        "Bus Stop": "Raketenbus",
+        "Ambulance Bay": "Rettungskapsel",
+        "Local Train": "Mondexpress",
+        "Ferry Slip": "Schwebedock"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Befreie {count} Fahrgäste. 5 Min. Schutz.",
+          "one": "Befreie {count} Fahrgast. 5 Min. Schutz."
+        }
+      }
+    },
+    "fr": {
+      "name": "Enlèvement extraterrestre",
+      "description": "Surveille le cercle d’alerte ! Fais passer tout le monde par le portail avant que la soucoupe volante ne fonce sur eux.",
+      "cast": {
+        "ufo-spotter": "Pip",
+        "pilot": "Jet",
+        "medic": "Dr Nova",
+        "rail-conductor": "Éclair",
+        "ferry-captain": "Capitaine",
+        "dispatcher": "Écho",
+        "executive": "Orion",
+        "explorer": "Éclaireur"
+      },
+      "messages": {
+        "Launch the decoy": "Lancer le leurre",
+        "Finish the video to launch the decoy.": "Regarde la vidéo en entier pour lancer le leurre.",
+        "Subway": "Bunker radar",
+        "Bus Stop": "Bus fusée",
+        "Ambulance Bay": "Capsule de secours",
+        "Local Train": "Express lunaire",
+        "Ferry Slip": "Quai flottant"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Libère {count} passagers. 5 min de protection.",
+          "one": "Libère {count} passager. 5 min de protection."
+        }
+      }
+    },
+    "it": {
+      "name": "Rapimento alieno",
+      "description": "Occhio al cerchio di allarme! Fai passare tutti dal cancello prima che piombi il disco volante.",
+      "cast": {
+        "ufo-spotter": "Pip",
+        "pilot": "Jet",
+        "medic": "Dott. Nova",
+        "rail-conductor": "Fulmine",
+        "ferry-captain": "Capitano",
+        "dispatcher": "Eco",
+        "executive": "Orione",
+        "explorer": "Vedetta"
+      },
+      "messages": {
+        "Launch the decoy": "Lancia l’esca",
+        "Finish the video to launch the decoy.": "Guarda il video fino alla fine per lanciare l’esca.",
+        "Subway": "Bunker radar",
+        "Bus Stop": "Bus razzo",
+        "Ambulance Bay": "Capsula di soccorso",
+        "Local Train": "Espresso lunare",
+        "Ferry Slip": "Molo volante"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Libera {count} passeggeri. Protezione per 5 min.",
+          "one": "Libera {count} passeggero. Protezione per 5 min."
+        }
+      }
+    },
+    "pt-BR": {
+      "name": "Abdução alienígena",
+      "description": "Fique de olho no círculo de alerta! Faça todo mundo passar pelo portão antes que o disco voador desça.",
+      "cast": {
+        "ufo-spotter": "Pip",
+        "pilot": "Jet",
+        "medic": "Dra. Nova",
+        "rail-conductor": "Raio",
+        "ferry-captain": "Capitão",
+        "dispatcher": "Eco",
+        "executive": "Órion",
+        "explorer": "Vigia"
+      },
+      "messages": {
+        "Launch the decoy": "Lançar a isca",
+        "Finish the video to launch the decoy.": "Assista ao vídeo até o fim para lançar a isca.",
+        "Subway": "Bunker de radar",
+        "Bus Stop": "Ônibus-foguete",
+        "Ambulance Bay": "Cápsula de resgate",
+        "Local Train": "Expresso lunar",
+        "Ferry Slip": "Doca aérea"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Liberte {count} passageiros. Proteção por 5 min.",
+          "one": "Liberte {count} passageiro. Proteção por 5 min."
+        }
+      }
+    },
+    "ru": {
+      "name": "Похищение пришельцами",
+      "description": "Следи за сигнальным кругом! Проведи всех через ворота, пока не прилетела летающая тарелка.",
+      "cast": {
+        "ufo-spotter": "Пип",
+        "pilot": "Джет",
+        "medic": "Доктор Нова",
+        "rail-conductor": "Болт",
+        "ferry-captain": "Шкипер",
+        "dispatcher": "Эхо",
+        "executive": "Орион",
+        "explorer": "Скаут"
+      },
+      "messages": {
+        "Launch the decoy": "Запустить приманку",
+        "Finish the video to launch the decoy.": "Досмотри видео, чтобы запустить приманку.",
+        "Subway": "Бункер связи",
+        "Bus Stop": "Ракетобус",
+        "Ambulance Bay": "Спаскапсула",
+        "Local Train": "Лунный экспресс",
+        "Ferry Slip": "Воздушный причал"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Спаси {count} пассажиров. Защита на 5 мин.",
+          "one": "Спаси {count} пассажира. Защита на 5 мин.",
+          "few": "Спаси {count} пассажиров. Защита на 5 мин.",
+          "many": "Спаси {count} пассажиров. Защита на 5 мин."
+        }
+      }
+    },
+    "tr": {
+      "name": "Uzaylılar İnsan Kaçırıyor",
+      "description": "Uyarı çemberine dikkat et! Uçan daire alçalmadan herkesi kapıdan geçir.",
+      "cast": {
+        "ufo-spotter": "Pip",
+        "pilot": "Jet",
+        "medic": "Dr. Nova",
+        "rail-conductor": "Şimşek",
+        "ferry-captain": "Kaptan",
+        "dispatcher": "Yankı",
+        "executive": "Orion",
+        "explorer": "İzci"
+      },
+      "messages": {
+        "Launch the decoy": "Yemi fırlat",
+        "Finish the video to launch the decoy.": "Yemi fırlatmak için videoyu sonuna kadar izle.",
+        "Subway": "Radar Sığınağı",
+        "Bus Stop": "Roket Otobüs",
+        "Ambulance Bay": "Kurtarma Kapsülü",
+        "Local Train": "Ay Ekspresi",
+        "Ferry Slip": "Hava İskelesi"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "{count} yolcuyu kurtar. 5 dk koruma."
+        }
+      }
+    },
+    "ar": {
+      "name": "اختطاف فضائي",
+      "description": "انتبه لدائرة التحذير! ساعد الجميع على عبور البوابة قبل أن ينقض الطبق الطائر.",
+      "cast": {
+        "ufo-spotter": "بيب",
+        "pilot": "جيت",
+        "medic": "د. نوفا",
+        "rail-conductor": "برق",
+        "ferry-captain": "الربان",
+        "dispatcher": "صدى",
+        "executive": "أوريون",
+        "explorer": "كشاف"
+      },
+      "messages": {
+        "Launch the decoy": "أطلق الطُّعم",
+        "Finish the video to launch the decoy.": "شاهد الفيديو حتى النهاية لإطلاق الطُّعم.",
+        "Subway": "ملجأ الرادار",
+        "Bus Stop": "حافلة صاروخية",
+        "Ambulance Bay": "كبسولة الإنقاذ",
+        "Local Train": "قطار القمر",
+        "Ferry Slip": "رصيف الحوامات"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "أنقذ {count} من الركاب واحمهم لمدة 5 دقائق."
+        }
+      }
+    },
+    "hy": {
+      "name": "Այլմոլորակայինների առևանգում",
+      "description": "Ուշադրություն դարձրու նախազգուշացնող օղակին։ Բոլորին անցկացրու դարպասով, մինչև թռչող ափսեն իջնի։",
+      "cast": {
+        "ufo-spotter": "Պիպ",
+        "pilot": "Ջեթ",
+        "medic": "Դոկտոր Նովա",
+        "rail-conductor": "Կայծակ",
+        "ferry-captain": "Նավապետ",
+        "dispatcher": "Արձագանք",
+        "executive": "Օրիոն",
+        "explorer": "Հետախույզ"
+      },
+      "messages": {
+        "Launch the decoy": "Արձակիր խայծը",
+        "Finish the video to launch the decoy.": "Դիտիր տեսանյութը մինչև վերջ՝ խայծն արձակելու համար։",
+        "Subway": "Ռադարի բունկեր",
+        "Bus Stop": "Հրթիռային ավտոբուս",
+        "Ambulance Bay": "Փրկարար պատիճ",
+        "Local Train": "Լուսնային ճեպընթաց",
+        "Ferry Slip": "Օդային նավամատույց"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Փրկիր {count} ուղևորի։ 5 րոպե պաշտպանություն։"
+        }
+      }
+    },
+    "uk": {
+      "name": "Викрадення прибульцями",
+      "description": "Стеж за сигнальним колом! Проведи всіх через ворота, поки не прилетіла літаюча тарілка.",
+      "cast": {
+        "ufo-spotter": "Піп",
+        "pilot": "Джет",
+        "medic": "Доктор Нова",
+        "rail-conductor": "Болт",
+        "ferry-captain": "Шкіпер",
+        "dispatcher": "Ехо",
+        "executive": "Оріон",
+        "explorer": "Скаут"
+      },
+      "messages": {
+        "Launch the decoy": "Запустити приманку",
+        "Finish the video to launch the decoy.": "Додивися відео, щоб запустити приманку.",
+        "Subway": "Радарний бункер",
+        "Bus Stop": "Ракетобус",
+        "Ambulance Bay": "Рятувальна капсула",
+        "Local Train": "Місячний експрес",
+        "Ferry Slip": "Повітряна пристань"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Врятуй {count} пасажирів. Захист на 5 хв.",
+          "one": "Врятуй {count} пасажира. Захист на 5 хв.",
+          "few": "Врятуй {count} пасажирів. Захист на 5 хв.",
+          "many": "Врятуй {count} пасажирів. Захист на 5 хв."
+        }
+      }
+    },
+    "pl": {
+      "name": "Porwanie przez kosmitów",
+      "description": "Wypatruj okręgu ostrzegawczego! Przeprowadź wszystkich przez bramę, zanim nadleci latający spodek.",
+      "cast": {
+        "ufo-spotter": "Pip",
+        "pilot": "Jet",
+        "medic": "Dr Nova",
+        "rail-conductor": "Błysk",
+        "ferry-captain": "Szyper",
+        "dispatcher": "Echo",
+        "executive": "Orion",
+        "explorer": "Zwiadowca"
+      },
+      "messages": {
+        "Launch the decoy": "Wypuść przynętę",
+        "Finish the video to launch the decoy.": "Obejrzyj film do końca, aby wypuścić przynętę.",
+        "Subway": "Bunkier radarowy",
+        "Bus Stop": "Rakietobus",
+        "Ambulance Bay": "Kapsuła ratunkowa",
+        "Local Train": "Ekspres księżycowy",
+        "Ferry Slip": "Port poduszkowców"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "Uratuj {count} pasażerów. 5 min ochrony.",
+          "one": "Uratuj {count} pasażera. 5 min ochrony.",
+          "few": "Uratuj {count} pasażerów. 5 min ochrony.",
+          "many": "Uratuj {count} pasażerów. 5 min ochrony."
+        }
+      }
+    },
+    "zh": {
+      "name": "外星接客",
+      "description": "注意地上的警示圈！赶在飞碟冲下来之前，让大家都通过大门。",
+      "cast": {
+        "ufo-spotter": "皮普",
+        "pilot": "杰特",
+        "medic": "诺娃医生",
+        "rail-conductor": "闪电",
+        "ferry-captain": "船长",
+        "dispatcher": "回声",
+        "executive": "猎户",
+        "explorer": "侦察员"
+      },
+      "messages": {
+        "Launch the decoy": "发射诱饵",
+        "Finish the video to launch the decoy.": "看完视频即可发射诱饵。",
+        "Subway": "雷达地堡",
+        "Bus Stop": "火箭巴士",
+        "Ambulance Bay": "救援舱",
+        "Local Train": "月球快车",
+        "Ferry Slip": "气垫船码头"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "救回{count}名乘客，获得5分钟保护。"
+        }
+      }
+    },
+    "ja": {
+      "name": "宇宙人のお迎え",
+      "description": "警告のリングに注目！空飛ぶ円盤が降りてくる前に、全員をゲートの向こうへ避難させよう。",
+      "cast": {
+        "ufo-spotter": "ピップ",
+        "pilot": "ジェット",
+        "medic": "ノヴァ先生",
+        "rail-conductor": "ボルト",
+        "ferry-captain": "船長",
+        "dispatcher": "エコー",
+        "executive": "オリオン",
+        "explorer": "スカウト"
+      },
+      "messages": {
+        "Launch the decoy": "おとりを発射",
+        "Finish the video to launch the decoy.": "動画を最後まで見ると、おとりを発射できます。",
+        "Subway": "レーダー基地",
+        "Bus Stop": "ロケットバス",
+        "Ambulance Bay": "救助ポッド",
+        "Local Train": "月面特急",
+        "Ferry Slip": "ホバー乗り場"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "乗客{count}人を救出し、5分間守ろう。"
+        }
+      }
+    },
+    "ko": {
+      "name": "외계인 픽업",
+      "description": "경고 표시가 뜨는 곳을 잘 보세요! 비행접시가 내려오기 전에 모두 게이트를 통과시키세요.",
+      "cast": {
+        "ufo-spotter": "핍",
+        "pilot": "제트",
+        "medic": "노바 박사",
+        "rail-conductor": "볼트",
+        "ferry-captain": "선장",
+        "dispatcher": "에코",
+        "executive": "오리온",
+        "explorer": "스카우트"
+      },
+      "messages": {
+        "Launch the decoy": "미끼 발사",
+        "Finish the video to launch the decoy.": "동영상을 끝까지 시청하면 미끼를 발사할 수 있어요.",
+        "Subway": "레이더 벙커",
+        "Bus Stop": "로켓 버스",
+        "Ambulance Bay": "구조 캡슐",
+        "Local Train": "달빛 특급",
+        "Ferry Slip": "호버 선착장"
+      },
+      "plurals": {
+        "Free {count} passengers. Safe for 5 min.": {
+          "other": "승객 {count}명 구출 및 5분간 보호"
+        }
+      }
+    },
+    "en": {
+      "messages": {
+        "Subway": "Radar Bunker",
+        "Bus Stop": "Rocket Bus",
+        "Ambulance Bay": "Rescue Pod",
+        "Local Train": "Moon Express",
+        "Ferry Slip": "Hover Dock"
+      }
+    }
+  },
+  "eventClass": "alien-pickup",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "7848297c27d25c38fdd12d04753ae7453a83fc0aaaa8f9851c1fe8cadb9e93e5",
+      "bytes": 35460
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "63a12d3e33a0c89cacfd8f123d066df8818cc5fe86f6fdb7c7669242723a5fc7",
+      "bytes": 6430
+    },
+    "behavior": {
+      "file": "behavior.mjs",
+      "sha256": "3ccc7c4a1d244fbda83acf093b8e0b12d5efc30e5f611199ce3fde214e10ce6e",
+      "bytes": 93622
+    },
+    "action-icon": {
+      "file": "action-icon.webp",
+      "sha256": "ffc39ed148507d548edf7d0ae307b095e2ee64c4fc14530934c2a6748811e0cd",
+      "bytes": 6530
+    },
+    "action-art": {
+      "file": "action-art.webp",
+      "sha256": "a0dc27ac8f7f23e325f39c2fa65f82b7f642575b390227bf211a9a61cbf7ca09",
+      "bytes": 32602
+    }
+  },
+  "scene": {
+    "wallColor": "#f6e8e3",
+    "floorColor": "#b9abc4",
+    "doorColor": "#a7d938",
+    "humanColor": "#393548",
+    "sleepingHumanColor": "#9794ab"
+  },
+  "venues": [
+    {
+      "stations": 5,
+      "layoutId": "ferry-terminal",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "presentation": {
+        "id": "area-51",
+        "layout": {
+          "slots": [
+            {
+              "depth": 7.34,
+              "side": 2.96,
+              "yaw": 46
+            },
+            {
+              "depth": 16.15,
+              "side": -3.07,
+              "yaw": -19
+            },
+            {
+              "depth": 25.72,
+              "side": 3.25,
+              "yaw": -137
+            },
+            {
+              "depth": 35.57,
+              "side": -1.48,
+              "yaw": -33
+            },
+            {
+              "depth": 45.96,
+              "side": 3.35,
+              "yaw": 31
+            }
+          ],
+          "stations": {
+            "a": {
+              "slot": 0,
+              "type": "subway"
+            },
+            "b": {
+              "slot": 1,
+              "type": "bus"
+            },
+            "c": {
+              "slot": 2,
+              "type": "ambulance"
+            },
+            "d": {
+              "slot": 3,
+              "type": "local-train"
+            },
+            "e": {
+              "slot": 4,
+              "type": "ferry"
+            }
+          },
+          "openingView": {
+            "focusDepth": 9.39,
+            "zoom": 0.538,
+            "yaw": -15
+          }
+        }
+      }
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "ufo-spotter",
+        "name": "Pip"
+      },
+      "bus": {
+        "art": "pilot",
+        "name": "Jet"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Dr. Nova"
+      },
+      "local-train": {
+        "art": "rail-conductor",
+        "name": "Bolt"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Skipper"
+      }
+    },
+    "support": [],
+    "globals": [
+      {
+        "art": "dispatcher",
+        "name": "Echo"
+      },
+      {
+        "art": "executive",
+        "name": "Orion"
+      },
+      {
+        "art": "explorer",
+        "name": "Scout"
+      }
+    ],
+    "collectors": []
+  },
+  "behaviorConfig": {
+    "castArt": {
+      "ufo-spotter": "pip-alien",
+      "pilot": "jet-test-pilot",
+      "medic": "nova-researcher",
+      "rail-conductor": "bolt-mechanic",
+      "ferry-captain": "skipper-sheriff",
+      "dispatcher": "echo-radio",
+      "executive": "orion-agent",
+      "explorer": "scout-witness"
+    },
+    "elevation": 42
+  }
+}

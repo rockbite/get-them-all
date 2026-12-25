@@ -1,0 +1,299 @@
+{
+  "id": "volcano-evacuation",
+  "version": 3,
+  "requiresCatalog": 9,
+  "schemaVersion": 1,
+  "format": "get-them-out.lte-skin",
+  "name": "Volcano Evacuation",
+  "description": "Lava is reaching the valley. Open the airport gates so everyone can get out.",
+  "translations": {
+    "ar": {
+      "name": "إجلاء بسبب البركان",
+      "description": "الحمم تصل إلى الوادي. افتح بوابات المطار ليتمكن الجميع من المغادرة.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائقة الحافلة",
+        "medic": "الطبيب",
+        "transit-vest": "سائق القطار المحلي",
+        "ferry-captain": "قبطانة العبّارة",
+        "beekeeper": "رئيسة الإنقاذ",
+        "mayor": "العمدة",
+        "admiral": "الأدميرال",
+        "firefighter": "رئيسة الإطفاء"
+      }
+    },
+    "de": {
+      "name": "Evakuierung am Vulkan",
+      "description": "Die Lava erreicht das Tal. Öffne die Tore am Flughafen, damit alle entkommen.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Triebfahrzeugführer",
+        "ferry-captain": "Fährkapitänin",
+        "beekeeper": "Rettungsleiterin",
+        "mayor": "Bürgermeister",
+        "admiral": "Admiral",
+        "firefighter": "Feuerwehrchefin"
+      }
+    },
+    "es": {
+      "name": "Evacuación volcánica",
+      "description": "La lava está llegando al valle. Abre las puertas del aeropuerto para que todos puedan salir.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductora de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista de cercanías",
+        "ferry-captain": "Capitana de ferri",
+        "beekeeper": "Jefa de rescate",
+        "mayor": "Alcalde",
+        "admiral": "Almirante",
+        "firefighter": "Jefa de bomberos"
+      }
+    },
+    "fr": {
+      "name": "Évacuation volcanique",
+      "description": "La lave atteint la vallée. Ouvrez les portes de l’aéroport pour que tout le monde puisse partir.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "ferry-captain": "Capitaine de ferry",
+        "beekeeper": "Cheffe des secours",
+        "mayor": "Maire",
+        "admiral": "Amiral",
+        "firefighter": "Cheffe des pompiers"
+      }
+    },
+    "hy": {
+      "name": "Տարհանում հրաբխի մոտ",
+      "description": "Լավան հասնում է հովիտ։ Բացիր օդանավակայանի դարպասները, որ բոլորը կարողանան հեռանալ։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Գնացքի մեքենավար",
+        "ferry-captain": "Լաստանավի նավապետ",
+        "beekeeper": "Փրկարար խմբի պետ",
+        "mayor": "Քաղաքապետ",
+        "admiral": "Ծովակալ",
+        "firefighter": "Հրշեջ խմբի պետ"
+      }
+    },
+    "it": {
+      "name": "Evacuazione dal vulcano",
+      "description": "La lava sta raggiungendo la valle. Apri i cancelli dell’aeroporto per far uscire tutti.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista regionale",
+        "ferry-captain": "Capitana del traghetto",
+        "beekeeper": "Capo dei soccorsi",
+        "mayor": "Sindaco",
+        "admiral": "Ammiraglio",
+        "firefighter": "Caposquadra dei pompieri"
+      }
+    },
+    "ja": {
+      "name": "火山からの避難",
+      "description": "火山から流れ出すマグマが街に近づいている。空港のゲートを開けて、全員を避難させよう。",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "ferry-captain": "フェリー船長",
+        "beekeeper": "救助隊長",
+        "mayor": "市長",
+        "admiral": "提督",
+        "firefighter": "消防署長"
+      }
+    },
+    "ko": {
+      "name": "화산 대피",
+      "description": "용암이 마을로 밀려오고 있어요. 공항 게이트를 열어 모두가 대피할 수 있게 해 주세요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "의무병",
+        "transit-vest": "열차 기관사",
+        "ferry-captain": "페리 선장",
+        "beekeeper": "구조대장",
+        "mayor": "시장",
+        "admiral": "제독",
+        "firefighter": "소방서장"
+      }
+    },
+    "pl": {
+      "name": "Ewakuacja spod wulkanu",
+      "description": "Lawa dociera do doliny. Otwórz bramki na lotnisku, aby wszyscy mogli się ewakuować.",
+      "cast": {
+        "rail-conductor": "Motorniczy metra",
+        "transit-driver": "Kierowczyni autobusu",
+        "medic": "Ratownik medyczny",
+        "transit-vest": "Maszynista kolei lokalnej",
+        "ferry-captain": "Kapitanka promu",
+        "beekeeper": "Szefowa ratowników",
+        "mayor": "Burmistrz",
+        "admiral": "Admirał",
+        "firefighter": "Komendantka straży"
+      }
+    },
+    "pt-BR": {
+      "name": "Evacuação vulcânica",
+      "description": "A lava está chegando ao vale. Abra os portões do aeroporto para que todos possam sair.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "ferry-captain": "Capitã da balsa",
+        "beekeeper": "Chefe de resgate",
+        "mayor": "Prefeito",
+        "admiral": "Almirante",
+        "firefighter": "Chefe dos bombeiros"
+      }
+    },
+    "ru": {
+      "name": "Эвакуация у вулкана",
+      "description": "Лава подступает к долине. Откройте ворота аэропорта, чтобы все успели выбраться.",
+      "cast": {
+        "rail-conductor": "Машинист метро",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист электрички",
+        "ferry-captain": "Капитан парома",
+        "beekeeper": "Начальник спасателей",
+        "mayor": "Мэр",
+        "admiral": "Адмирал",
+        "firefighter": "Начальник пожарных"
+      }
+    },
+    "tr": {
+      "name": "Yanardağ Tahliyesi",
+      "description": "Lavlar vadiye ulaşıyor. Herkesin çıkabilmesi için havaalanının kapılarını aç.",
+      "cast": {
+        "rail-conductor": "Makinist",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık Görevlisi",
+        "transit-vest": "Banliyö Makinisti",
+        "ferry-captain": "Vapur Kaptanı",
+        "beekeeper": "Kurtarma Şefi",
+        "mayor": "Belediye Başkanı",
+        "admiral": "Amiral",
+        "firefighter": "İtfaiye Şefi"
+      }
+    },
+    "uk": {
+      "name": "Евакуація біля вулкана",
+      "description": "Лава підступає до долини. Відчиніть ворота аеропорту, щоб усі встигли вибратися.",
+      "cast": {
+        "rail-conductor": "Машиніст",
+        "transit-driver": "Водійка автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст електрички",
+        "ferry-captain": "Капітанка порома",
+        "beekeeper": "Керівниця рятувальників",
+        "mayor": "Міський голова",
+        "admiral": "Адмірал",
+        "firefighter": "Очільниця пожежної частини"
+      }
+    },
+    "zh": {
+      "name": "火山疏散",
+      "description": "火山下的山谷已是一片火海。打开机场大门，让所有人安全撤离。",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "ferry-captain": "渡轮船长",
+        "beekeeper": "救援队长",
+        "mayor": "市长",
+        "admiral": "舰队司令",
+        "firefighter": "消防队长"
+      }
+    }
+  },
+  "eventClass": "none",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "39c635b4c2b5fb9952e086f36f411bb0e4a604d3c4cdb1557696e79612aae2b0",
+      "bytes": 44724
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "4e53111730c2729906c2752edfb7155cf79469b1945c684927f97b35cea3944b",
+      "bytes": 9618
+    }
+  },
+  "scene": {
+    "wallColor": "#f4dbce",
+    "floorColor": "#edd9cf",
+    "doorColor": "#ef9b49",
+    "humanColor": "#665b70",
+    "sleepingHumanColor": "#93bac8"
+  },
+  "venues": [
+    {
+      "stations": 5,
+      "layoutId": "ferry-terminal",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Ferry Captain"
+      }
+    },
+    "support": [],
+    "globals": [
+      {
+        "art": "beekeeper",
+        "name": "Rescue Chief"
+      },
+      {
+        "art": "mayor",
+        "name": "Mayor"
+      }
+    ],
+    "collectors": [
+      {
+        "art": "admiral",
+        "name": "Admiral"
+      },
+      {
+        "art": "firefighter",
+        "name": "Fire Chief"
+      }
+    ]
+  }
+}

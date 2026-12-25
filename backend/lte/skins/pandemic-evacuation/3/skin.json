@@ -1,0 +1,557 @@
+{
+  "id": "pandemic-evacuation",
+  "version": 3,
+  "requiresCatalog": 9,
+  "schemaVersion": 1,
+  "format": "get-them-out.lte-skin",
+  "name": "Pandemic Evacuation",
+  "description": "Evacuation shuttles are waiting at the terminal. Help the medical team get everyone through the gate and on board.",
+  "translations": {
+    "ar": {
+      "name": "الإخلاء من الوباء",
+      "description": "حافلات الإجلاء تنتظر عند المحطة. ساعد الفريق الطبي على إرشاد الجميع عبر البوابة إلى الحافلات.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائقة الحافلة",
+        "medic": "الطبيب",
+        "transit-vest": "سائق القطار المحلي",
+        "ferry-captain": "قبطانة العبّارة",
+        "ground-crew": "مهندس السكك",
+        "surgeon": "طيار الإنقاذ",
+        "pilot": "طيار الرحلات المحلية",
+        "army-officer": "قائد الطائرة",
+        "bellhop": "قبطان المنطاد",
+        "dispatcher": "منسق القطارات",
+        "police": "رئيسة النقل",
+        "firefighter": "رئيسة الإطفاء",
+        "inspector": "المسّاحة",
+        "construction": "رئيس الطاقم الأرضي",
+        "candidate": "المراقب الجوي",
+        "explorer": "حارس المحمية",
+        "beekeeper": "رئيسة الإنقاذ",
+        "marine": "جندي البحرية",
+        "mayor": "العمدة",
+        "hazmat": "أخصائي المواد الخطرة",
+        "nurse": "المسعف الميداني",
+        "admiral": "الأدميرال"
+      }
+    },
+    "de": {
+      "name": "Pandemie-Evakuierung",
+      "description": "Die Busse für die Evakuierung warten am Terminal. Hilf dem medizinischen Team, alle durch das Tor und in die Busse zu lotsen.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Triebfahrzeugführer",
+        "ferry-captain": "Fährkapitänin",
+        "ground-crew": "Bahningenieur",
+        "surgeon": "Rettungspilot",
+        "pilot": "Regionalpilot",
+        "army-officer": "Flugkapitän",
+        "bellhop": "Luftschiffkapitän",
+        "dispatcher": "Fahrdienstleiter",
+        "police": "Verkehrschefin",
+        "firefighter": "Feuerwehrchefin",
+        "inspector": "Vermesserin",
+        "construction": "Bodencrew-Chef",
+        "candidate": "Fluglotse",
+        "explorer": "Ranger",
+        "beekeeper": "Rettungsleiterin",
+        "marine": "Marinesoldat",
+        "mayor": "Bürgermeister",
+        "hazmat": "Gefahrgutexperte",
+        "nurse": "Feldsanitäter",
+        "admiral": "Admiral"
+      }
+    },
+    "es": {
+      "name": "Evacuación por pandemia",
+      "description": "Los autobuses de evacuación esperan en la terminal. Ayuda al equipo médico a que todos crucen la puerta y suban a bordo.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductora de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista de cercanías",
+        "ferry-captain": "Capitana de ferri",
+        "ground-crew": "Ingeniero ferroviario",
+        "surgeon": "Piloto de rescate",
+        "pilot": "Piloto regional",
+        "army-officer": "Comandante de vuelo",
+        "bellhop": "Capitán de dirigible",
+        "dispatcher": "Operador ferroviario",
+        "police": "Jefa de transporte",
+        "firefighter": "Jefa de bomberos",
+        "inspector": "Topógrafa",
+        "construction": "Jefe de tierra",
+        "candidate": "Controlador aéreo",
+        "explorer": "Guardabosques",
+        "beekeeper": "Jefa de rescate",
+        "marine": "Infante de marina",
+        "mayor": "Alcalde",
+        "hazmat": "Especialista en riesgos",
+        "nurse": "Sanitario",
+        "admiral": "Almirante"
+      }
+    },
+    "fr": {
+      "name": "Alerte pandémique",
+      "description": "Les navettes d’évacuation attendent au terminal. Aide l’équipe médicale à faire passer tout le monde par le portillon avant l’embarquement.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "ferry-captain": "Capitaine de ferry",
+        "ground-crew": "Ingénieur ferroviaire",
+        "surgeon": "Pilote de secours",
+        "pilot": "Pilote régional",
+        "army-officer": "Commandant de bord",
+        "bellhop": "Capitaine de dirigeable",
+        "dispatcher": "Régulateur ferroviaire",
+        "police": "Cheffe des transports",
+        "firefighter": "Cheffe des pompiers",
+        "inspector": "Géomètre",
+        "construction": "Chef de piste",
+        "candidate": "Contrôleur aérien",
+        "explorer": "Garde forestier",
+        "beekeeper": "Cheffe des secours",
+        "marine": "Fusilier marin",
+        "mayor": "Maire",
+        "hazmat": "Spécialiste des risques",
+        "nurse": "Secouriste",
+        "admiral": "Amiral"
+      }
+    },
+    "hy": {
+      "name": "Տարհանում համավարակից",
+      "description": "Տարհանման ավտոբուսները սպասում են կայարանում։ Օգնիր բուժանձնակազմին բոլորին անցկացնել դարպասով և նստեցնել ավտոբուսները։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Գնացքի մեքենավար",
+        "ferry-captain": "Լաստանավի նավապետ",
+        "ground-crew": "Երկաթուղային ինժեներ",
+        "surgeon": "Փրկարար օդաչու",
+        "pilot": "Տեղական չվերթի օդաչու",
+        "army-officer": "Օդանավի հրամանատար",
+        "bellhop": "Դիրիժաբլի հրամանատար",
+        "dispatcher": "Երկաթուղու կարգավար",
+        "police": "Տրանսպորտի պետ",
+        "firefighter": "Հրշեջ խմբի պետ",
+        "inspector": "Տեղագրող",
+        "construction": "Ցամաքային ծառայության պետ",
+        "candidate": "Օդային երթևեկության կարգավար",
+        "explorer": "Անտառապահ",
+        "beekeeper": "Փրկարար խմբի պետ",
+        "marine": "Ծովային հետևակային",
+        "mayor": "Քաղաքապետ",
+        "hazmat": "Վտանգավոր նյութերի մասնագետ",
+        "nurse": "Դաշտային բժիշկ",
+        "admiral": "Ծովակալ"
+      }
+    },
+    "it": {
+      "name": "Evacuazione pandemica",
+      "description": "Le navette per l’evacuazione aspettano al terminal. Aiuta il personale medico a far passare tutti dal varco e a farli salire a bordo.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista regionale",
+        "ferry-captain": "Capitana del traghetto",
+        "ground-crew": "Ingegnere ferroviario",
+        "surgeon": "Pilota di soccorso",
+        "pilot": "Pilota regionale",
+        "army-officer": "Comandante di linea",
+        "bellhop": "Capitano del dirigibile",
+        "dispatcher": "Capomovimento",
+        "police": "Capo trasporti",
+        "firefighter": "Caposquadra dei pompieri",
+        "inspector": "Topografa",
+        "construction": "Caposquadra di terra",
+        "candidate": "Controllore di volo",
+        "explorer": "Guardaparco",
+        "beekeeper": "Capo dei soccorsi",
+        "marine": "Fante di marina",
+        "mayor": "Sindaco",
+        "hazmat": "Specialista NBCR",
+        "nurse": "Soccorritore",
+        "admiral": "Ammiraglio"
+      }
+    },
+    "ja": {
+      "name": "感染流行下の避難",
+      "description": "ターミナルでは避難用のバスが待機中。救護チームと力を合わせて、みんなをゲートからバスへ連れていこう。",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "ferry-captain": "フェリー船長",
+        "ground-crew": "鉄道技師",
+        "surgeon": "救助ヘリ操縦士",
+        "pilot": "近距離便パイロット",
+        "army-officer": "旅客機の機長",
+        "bellhop": "飛行船の船長",
+        "dispatcher": "鉄道指令員",
+        "police": "交通局長",
+        "firefighter": "消防署長",
+        "inspector": "測量士",
+        "construction": "地上班長",
+        "candidate": "航空管制官",
+        "explorer": "レンジャー",
+        "beekeeper": "救助隊長",
+        "marine": "海兵隊員",
+        "mayor": "市長",
+        "hazmat": "危険物処理員",
+        "nurse": "救護隊員",
+        "admiral": "提督"
+      }
+    },
+    "ko": {
+      "name": "감염병 대피",
+      "description": "터미널에 대피 버스가 대기 중이에요. 의료진을 도와 모두가 게이트를 지나 버스에 오를 수 있게 해 주세요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "의무병",
+        "transit-vest": "열차 기관사",
+        "ferry-captain": "페리 선장",
+        "ground-crew": "철도 기술자",
+        "surgeon": "구조 헬기 조종사",
+        "pilot": "지역 항공 조종사",
+        "army-officer": "여객기 기장",
+        "bellhop": "비행선 선장",
+        "dispatcher": "열차 관제사",
+        "police": "교통 책임자",
+        "firefighter": "소방서장",
+        "inspector": "측량사",
+        "construction": "지상반장",
+        "candidate": "항공 관제사",
+        "explorer": "산림 경비원",
+        "beekeeper": "구조대장",
+        "marine": "해병",
+        "mayor": "시장",
+        "hazmat": "위험물 담당관",
+        "nurse": "현장 의무관",
+        "admiral": "제독"
+      }
+    },
+    "pl": {
+      "name": "Ewakuacja w pandemii",
+      "description": "Autobusy ewakuacyjne czekają na terminalu. Pomóż ratownikom przeprowadzić wszystkich przez bramkę i wprowadzić do autobusów.",
+      "cast": {
+        "rail-conductor": "Motorniczy metra",
+        "transit-driver": "Kierowczyni autobusu",
+        "medic": "Ratownik medyczny",
+        "transit-vest": "Maszynista kolei lokalnej",
+        "ferry-captain": "Kapitanka promu",
+        "ground-crew": "Inżynier kolei",
+        "surgeon": "Pilot ratunkowy",
+        "pilot": "Pilot regionalny",
+        "army-officer": "Kapitan samolotu",
+        "bellhop": "Kapitan sterowca",
+        "dispatcher": "Dyżurny ruchu",
+        "police": "Szefowa transportu",
+        "firefighter": "Komendantka straży",
+        "inspector": "Geodetka",
+        "construction": "Szef obsługi naziemnej",
+        "candidate": "Kontroler lotów",
+        "explorer": "Strażnik parku",
+        "beekeeper": "Szefowa ratowników",
+        "marine": "Piechur morski",
+        "mayor": "Burmistrz",
+        "hazmat": "Specjalista ds. skażeń",
+        "nurse": "Ratownik polowy",
+        "admiral": "Admirał"
+      }
+    },
+    "pt-BR": {
+      "name": "Evacuação na pandemia",
+      "description": "Os ônibus de evacuação estão esperando no terminal. Ajude a equipe médica a levar todos até os ônibus, passando pela catraca.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "ferry-captain": "Capitã da balsa",
+        "ground-crew": "Engenheiro ferroviário",
+        "surgeon": "Piloto de resgate",
+        "pilot": "Piloto regional",
+        "army-officer": "Comandante de voo",
+        "bellhop": "Capitão do dirigível",
+        "dispatcher": "Controlador ferroviário",
+        "police": "Chefe de transportes",
+        "firefighter": "Chefe dos bombeiros",
+        "inspector": "Topógrafa",
+        "construction": "Chefe de solo",
+        "candidate": "Controlador de voo",
+        "explorer": "Guarda-florestal",
+        "beekeeper": "Chefe de resgate",
+        "marine": "Fuzileiro naval",
+        "mayor": "Prefeito",
+        "hazmat": "Técnico Hazmat",
+        "nurse": "Socorrista de campo",
+        "admiral": "Almirante"
+      }
+    },
+    "ru": {
+      "name": "Эвакуация при пандемии",
+      "description": "У терминала ждут эвакуационные автобусы. Помоги медикам провести всех через турникет и посадить в автобусы.",
+      "cast": {
+        "rail-conductor": "Машинист метро",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист электрички",
+        "ferry-captain": "Капитан парома",
+        "ground-crew": "Путевой инженер",
+        "surgeon": "Пилот-спасатель",
+        "pilot": "Пилот местных линий",
+        "army-officer": "Командир авиалайнера",
+        "bellhop": "Капитан дирижабля",
+        "dispatcher": "Диспетчер поездов",
+        "police": "Начальник транспорта",
+        "firefighter": "Начальник пожарных",
+        "inspector": "Геодезист",
+        "construction": "Начальник перрона",
+        "candidate": "Авиадиспетчер",
+        "explorer": "Егерь",
+        "beekeeper": "Начальник спасателей",
+        "marine": "Морпех",
+        "mayor": "Мэр",
+        "hazmat": "Специалист химзащиты",
+        "nurse": "Полевой медик",
+        "admiral": "Адмирал"
+      }
+    },
+    "tr": {
+      "name": "Salgın Tahliyesi",
+      "description": "Tahliye servisleri terminalde bekliyor. Sağlık ekibine yardım et, herkesi turnikeden geçirip servislere bindir.",
+      "cast": {
+        "rail-conductor": "Makinist",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık Görevlisi",
+        "transit-vest": "Banliyö Makinisti",
+        "ferry-captain": "Vapur Kaptanı",
+        "ground-crew": "Demiryolu Mühendisi",
+        "surgeon": "Kurtarma Pilotu",
+        "pilot": "Bölgesel Hat Pilotu",
+        "army-officer": "Kaptan Pilot",
+        "bellhop": "Zeplin Kaptanı",
+        "dispatcher": "Tren Hareket Memuru",
+        "police": "Ulaşım Şefi",
+        "firefighter": "İtfaiye Şefi",
+        "inspector": "Haritacı",
+        "construction": "Yer Hizmetleri Şefi",
+        "candidate": "Hava Trafik Kontrolörü",
+        "explorer": "Korucu",
+        "beekeeper": "Kurtarma Şefi",
+        "marine": "Deniz Piyadesi",
+        "mayor": "Belediye Başkanı",
+        "hazmat": "Tehlikeli Madde Uzmanı",
+        "nurse": "Saha Sağlıkçısı",
+        "admiral": "Amiral"
+      }
+    },
+    "uk": {
+      "name": "Евакуація під час пандемії",
+      "description": "Біля термінала чекають евакуаційні автобуси. Допоможи медикам провести всіх через турнікет і посадити в автобуси.",
+      "cast": {
+        "rail-conductor": "Машиніст",
+        "transit-driver": "Водійка автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст електрички",
+        "ferry-captain": "Капітанка порома",
+        "ground-crew": "Залізничний інженер",
+        "surgeon": "Пілот-рятувальник",
+        "pilot": "Пілот місцевих рейсів",
+        "army-officer": "Командир літака",
+        "bellhop": "Капітан дирижабля",
+        "dispatcher": "Залізничний диспетчер",
+        "police": "Керівниця перевезень",
+        "firefighter": "Очільниця пожежної частини",
+        "inspector": "Геодезистка",
+        "construction": "Начальник наземної служби",
+        "candidate": "Авіадиспетчер",
+        "explorer": "Лісничий",
+        "beekeeper": "Керівниця рятувальників",
+        "marine": "Морпіх",
+        "mayor": "Міський голова",
+        "hazmat": "Фахівець із хімзахисту",
+        "nurse": "Санітар",
+        "admiral": "Адмірал"
+      }
+    },
+    "zh": {
+      "name": "疫区疏散",
+      "description": "疏散用的公交车正在车站等候。和医护人员一起带大家通过大门，坐上公交车。",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "ferry-captain": "渡轮船长",
+        "ground-crew": "铁路工程师",
+        "surgeon": "救援飞行员",
+        "pilot": "通勤机飞行员",
+        "army-officer": "客机机长",
+        "bellhop": "飞艇艇长",
+        "dispatcher": "铁路调度员",
+        "police": "交通主管",
+        "firefighter": "消防队长",
+        "inspector": "测绘员",
+        "construction": "地勤主管",
+        "candidate": "空管员",
+        "explorer": "护林员",
+        "beekeeper": "救援队长",
+        "marine": "海军陆战队员",
+        "mayor": "市长",
+        "hazmat": "危化品专员",
+        "nurse": "战地医护员",
+        "admiral": "舰队司令"
+      }
+    }
+  },
+  "eventClass": "none",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "422d882e9af479fa98f877d6b5d0ed8aa09a59e0b5c6ce89277d49c2ef5dc8e9",
+      "bytes": 43202
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "d8e59c12418682d11c48b5e037d366c386f577ea1d8ec94980cb9817aa27f00d",
+      "bytes": 7472
+    }
+  },
+  "scene": {
+    "wallColor": "#e4f1e9",
+    "floorColor": "#f4eee6",
+    "doorColor": "#f1b54c",
+    "humanColor": "#56575c",
+    "sleepingHumanColor": "#92c5aa"
+  },
+  "venues": [
+    {
+      "stations": 10,
+      "layoutId": "international-airport",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Ferry Captain"
+      },
+      "train": {
+        "art": "ground-crew",
+        "name": "Rail Engineer"
+      },
+      "helipad": {
+        "art": "surgeon",
+        "name": "Rescue Pilot"
+      },
+      "twin-prop": {
+        "art": "pilot",
+        "name": "Commuter Pilot"
+      },
+      "jumbo": {
+        "art": "army-officer",
+        "name": "Airline Captain"
+      },
+      "zeppelin": {
+        "art": "bellhop",
+        "name": "Airship Captain"
+      }
+    },
+    "support": [
+      {
+        "art": "dispatcher",
+        "name": "Rail Dispatcher"
+      },
+      {
+        "art": "police",
+        "name": "Transit Chief"
+      },
+      {
+        "art": "firefighter",
+        "name": "Fire Chief"
+      },
+      {
+        "art": "inspector",
+        "name": "Surveyor"
+      },
+      {
+        "art": "construction",
+        "name": "Ground Chief"
+      },
+      {
+        "art": "candidate",
+        "name": "Air Controller"
+      },
+      {
+        "art": "explorer",
+        "name": "Ranger"
+      },
+      {
+        "art": "beekeeper",
+        "name": "Rescue Chief"
+      },
+      {
+        "art": "marine",
+        "name": "Marine"
+      },
+      {
+        "art": "mayor",
+        "name": "Mayor"
+      }
+    ],
+    "globals": [
+      {
+        "art": "hazmat",
+        "name": "Hazmat Officer"
+      },
+      {
+        "art": "nurse",
+        "name": "Field Medic"
+      }
+    ],
+    "collectors": [
+      {
+        "art": "admiral",
+        "name": "Admiral"
+      }
+    ]
+  }
+}

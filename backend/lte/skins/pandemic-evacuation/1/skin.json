@@ -1,0 +1,352 @@
+{
+  "format": "get-them-out.lte-skin",
+  "schemaVersion": 1,
+  "id": "pandemic-evacuation",
+  "version": 1,
+  "requiresCatalog": 7,
+  "name": "Pandemic Evacuation",
+  "description": "Evacuation shuttles are waiting at the terminal. Help the medical team get everyone through the gate and on board.",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "422d882e9af479fa98f877d6b5d0ed8aa09a59e0b5c6ce89277d49c2ef5dc8e9",
+      "bytes": 43202
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "d8e59c12418682d11c48b5e037d366c386f577ea1d8ec94980cb9817aa27f00d",
+      "bytes": 7472
+    }
+  },
+  "scene": {
+    "wallColor": "#e4f1e9",
+    "doorColor": "#f1b54c",
+    "floorColor": "#f4eee6",
+    "humanColor": "#56575c"
+  },
+  "venues": [
+    {
+      "stations": 5,
+      "layoutId": "ferry-terminal",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Ferry Captain"
+      }
+    },
+    "support": [
+      {
+        "art": "dispatcher",
+        "name": "Rail Dispatcher"
+      },
+      {
+        "art": "police",
+        "name": "Transit Chief"
+      },
+      {
+        "art": "firefighter",
+        "name": "Fire Chief"
+      },
+      {
+        "art": "inspector",
+        "name": "Surveyor"
+      },
+      {
+        "art": "construction",
+        "name": "Ground Chief"
+      }
+    ],
+    "globals": [
+      {
+        "art": "hazmat",
+        "name": "Hazmat Officer"
+      },
+      {
+        "art": "nurse",
+        "name": "Field Medic"
+      }
+    ],
+    "collectors": []
+  },
+  "eventClass": "none",
+  "translations": {
+    "ar": {
+      "name": "الإخلاء من الوباء",
+      "description": "حافلات الإجلاء تنتظر عند المحطة. ساعد الفريق الطبي على إرشاد الجميع عبر البوابة إلى الحافلات.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائقة الحافلة",
+        "medic": "الطبيب",
+        "transit-vest": "سائق القطار المحلي",
+        "ferry-captain": "قبطانة العبّارة",
+        "dispatcher": "منسق القطارات",
+        "police": "رئيسة النقل",
+        "firefighter": "رئيسة الإطفاء",
+        "inspector": "المسّاحة",
+        "construction": "رئيس الطاقم الأرضي",
+        "hazmat": "أخصائي المواد الخطرة",
+        "nurse": "المسعف الميداني"
+      }
+    },
+    "de": {
+      "name": "Pandemie-Evakuierung",
+      "description": "Die Busse für die Evakuierung warten am Terminal. Hilf dem medizinischen Team, alle durch das Tor und in die Busse zu lotsen.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Triebfahrzeugführer",
+        "ferry-captain": "Fährkapitänin",
+        "dispatcher": "Fahrdienstleiter",
+        "police": "Verkehrschefin",
+        "firefighter": "Feuerwehrchefin",
+        "inspector": "Vermesserin",
+        "construction": "Bodencrew-Chef",
+        "hazmat": "Gefahrgutexperte",
+        "nurse": "Feldsanitäter"
+      }
+    },
+    "es": {
+      "name": "Evacuación por pandemia",
+      "description": "Los autobuses de evacuación esperan en la terminal. Ayuda al equipo médico a que todos crucen la puerta y suban a bordo.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductora de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista de cercanías",
+        "ferry-captain": "Capitana de ferri",
+        "dispatcher": "Operador ferroviario",
+        "police": "Jefa de transporte",
+        "firefighter": "Jefa de bomberos",
+        "inspector": "Topógrafa",
+        "construction": "Jefe de tierra",
+        "hazmat": "Especialista en riesgos",
+        "nurse": "Sanitario"
+      }
+    },
+    "fr": {
+      "name": "Alerte pandémique",
+      "description": "Les navettes d’évacuation attendent au terminal. Aide l’équipe médicale à faire passer tout le monde par le portillon avant l’embarquement.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "ferry-captain": "Capitaine de ferry",
+        "dispatcher": "Régulateur ferroviaire",
+        "police": "Cheffe des transports",
+        "firefighter": "Cheffe des pompiers",
+        "inspector": "Géomètre",
+        "construction": "Chef de piste",
+        "hazmat": "Spécialiste des risques",
+        "nurse": "Secouriste"
+      }
+    },
+    "hy": {
+      "name": "Տարհանում համավարակից",
+      "description": "Տարհանման ավտոբուսները սպասում են կայարանում։ Օգնիր բուժանձնակազմին բոլորին անցկացնել դարպասով և նստեցնել ավտոբուսները։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Գնացքի մեքենավար",
+        "ferry-captain": "Լաստանավի նավապետ",
+        "dispatcher": "Երկաթուղու կարգավար",
+        "police": "Տրանսպորտի պետ",
+        "firefighter": "Հրշեջ խմբի պետ",
+        "inspector": "Տեղագրող",
+        "construction": "Ցամաքային ծառայության պետ",
+        "hazmat": "Վտանգավոր նյութերի մասնագետ",
+        "nurse": "Դաշտային բժիշկ"
+      }
+    },
+    "it": {
+      "name": "Evacuazione pandemica",
+      "description": "Le navette per l’evacuazione aspettano al terminal. Aiuta il personale medico a far passare tutti dal varco e a farli salire a bordo.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista regionale",
+        "ferry-captain": "Capitana del traghetto",
+        "dispatcher": "Capomovimento",
+        "police": "Capo trasporti",
+        "firefighter": "Caposquadra dei pompieri",
+        "inspector": "Topografa",
+        "construction": "Caposquadra di terra",
+        "hazmat": "Specialista NBCR",
+        "nurse": "Soccorritore"
+      }
+    },
+    "ja": {
+      "name": "感染流行下の避難",
+      "description": "ターミナルでは避難用のバスが待機中。救護チームと力を合わせて、みんなをゲートからバスへ連れていこう。",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "ferry-captain": "フェリー船長",
+        "dispatcher": "鉄道指令員",
+        "police": "交通局長",
+        "firefighter": "消防署長",
+        "inspector": "測量士",
+        "construction": "地上班長",
+        "hazmat": "危険物処理員",
+        "nurse": "救護隊員"
+      }
+    },
+    "ko": {
+      "name": "감염병 대피",
+      "description": "터미널에 대피 버스가 대기 중이에요. 의료진을 도와 모두가 게이트를 지나 버스에 오를 수 있게 해 주세요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "의무병",
+        "transit-vest": "열차 기관사",
+        "ferry-captain": "페리 선장",
+        "dispatcher": "열차 관제사",
+        "police": "교통 책임자",
+        "firefighter": "소방서장",
+        "inspector": "측량사",
+        "construction": "지상반장",
+        "hazmat": "위험물 담당관",
+        "nurse": "현장 의무관"
+      }
+    },
+    "pl": {
+      "name": "Ewakuacja w pandemii",
+      "description": "Autobusy ewakuacyjne czekają na terminalu. Pomóż ratownikom przeprowadzić wszystkich przez bramkę i wprowadzić do autobusów.",
+      "cast": {
+        "rail-conductor": "Motorniczy metra",
+        "transit-driver": "Kierowczyni autobusu",
+        "medic": "Ratownik medyczny",
+        "transit-vest": "Maszynista kolei lokalnej",
+        "ferry-captain": "Kapitanka promu",
+        "dispatcher": "Dyżurny ruchu",
+        "police": "Szefowa transportu",
+        "firefighter": "Komendantka straży",
+        "inspector": "Geodetka",
+        "construction": "Szef obsługi naziemnej",
+        "hazmat": "Specjalista ds. skażeń",
+        "nurse": "Ratownik polowy"
+      }
+    },
+    "pt-BR": {
+      "name": "Evacuação na pandemia",
+      "description": "Os ônibus de evacuação estão esperando no terminal. Ajude a equipe médica a levar todos até os ônibus, passando pela catraca.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "ferry-captain": "Capitã da balsa",
+        "dispatcher": "Controlador ferroviário",
+        "police": "Chefe de transportes",
+        "firefighter": "Chefe dos bombeiros",
+        "inspector": "Topógrafa",
+        "construction": "Chefe de solo",
+        "hazmat": "Técnico Hazmat",
+        "nurse": "Socorrista de campo"
+      }
+    },
+    "ru": {
+      "name": "Эвакуация при пандемии",
+      "description": "У терминала ждут эвакуационные автобусы. Помоги медикам провести всех через турникет и посадить в автобусы.",
+      "cast": {
+        "rail-conductor": "Машинист метро",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист электрички",
+        "ferry-captain": "Капитан парома",
+        "dispatcher": "Диспетчер поездов",
+        "police": "Начальник транспорта",
+        "firefighter": "Начальник пожарных",
+        "inspector": "Геодезист",
+        "construction": "Начальник перрона",
+        "hazmat": "Специалист химзащиты",
+        "nurse": "Полевой медик"
+      }
+    },
+    "tr": {
+      "name": "Salgın Tahliyesi",
+      "description": "Tahliye servisleri terminalde bekliyor. Sağlık ekibine yardım et, herkesi turnikeden geçirip servislere bindir.",
+      "cast": {
+        "rail-conductor": "Makinist",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık Görevlisi",
+        "transit-vest": "Banliyö Makinisti",
+        "ferry-captain": "Vapur Kaptanı",
+        "dispatcher": "Tren Hareket Memuru",
+        "police": "Ulaşım Şefi",
+        "firefighter": "İtfaiye Şefi",
+        "inspector": "Haritacı",
+        "construction": "Yer Hizmetleri Şefi",
+        "hazmat": "Tehlikeli Madde Uzmanı",
+        "nurse": "Saha Sağlıkçısı"
+      }
+    },
+    "uk": {
+      "name": "Евакуація під час пандемії",
+      "description": "Біля термінала чекають евакуаційні автобуси. Допоможи медикам провести всіх через турнікет і посадити в автобуси.",
+      "cast": {
+        "rail-conductor": "Машиніст",
+        "transit-driver": "Водійка автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст електрички",
+        "ferry-captain": "Капітанка порома",
+        "dispatcher": "Залізничний диспетчер",
+        "police": "Керівниця перевезень",
+        "firefighter": "Очільниця пожежної частини",
+        "inspector": "Геодезистка",
+        "construction": "Начальник наземної служби",
+        "hazmat": "Фахівець із хімзахисту",
+        "nurse": "Санітар"
+      }
+    },
+    "zh": {
+      "name": "疫区疏散",
+      "description": "疏散用的公交车正在车站等候。和医护人员一起带大家通过大门，坐上公交车。",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "ferry-captain": "渡轮船长",
+        "dispatcher": "铁路调度员",
+        "police": "交通主管",
+        "firefighter": "消防队长",
+        "inspector": "测绘员",
+        "construction": "地勤主管",
+        "hazmat": "危化品专员",
+        "nurse": "战地医护员"
+      }
+    }
+  }
+}

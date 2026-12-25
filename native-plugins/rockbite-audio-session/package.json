@@ -1,0 +1,16 @@
+{
+  "name": "@rockbite/capacitor-audio-session",
+  "version": "0.1.0",
+  "private": true,
+  "description": "iOS: puts the game's AVAudioSession in .ambient at load and after interruptions.",
+  "license": "UNLICENSED",
+  "files": [
+    "Package.swift",
+    "ios/Sources"
+  ],
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    }
+  }
+}

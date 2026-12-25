@@ -1,0 +1,13 @@
+{
+  "firstCityPeak": "5780",
+  "lastCityPeak": "50000",
+  "peakCity": 60,
+  "levelsPerCity": 7,
+  "firstLevelPeakShare": 0.2,
+  "singleStationCap": 100,
+  "openingLoadUpgrades": 2,
+  "stepsPerLevel": 12,
+  "staircaseBase": 16,
+  "maxPlateauLeadFraction": 0.03,
+  "progressClock": "reference-time"
+}

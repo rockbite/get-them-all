@@ -1,0 +1,16 @@
+{
+  "app": "vfx-editor",
+  "kind": "project",
+  "version": 1,
+  "id": "get-them-out-hud",
+  "name": "Get Them Out HUD",
+  "settings": {
+    "effectDataPath": "effects",
+    "outputPath": "out/vfx",
+    "assetRootPath": "assets",
+    "allowExternalOutput": false,
+    "lastEffectFile": "upgrade-general.json"
+  },
+  "createdAt": "2026-11-22T19:30:00Z",
+  "updatedAt": "2026-11-22T19:30:00Z"
+}

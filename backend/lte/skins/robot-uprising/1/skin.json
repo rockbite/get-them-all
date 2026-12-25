@@ -1,0 +1,243 @@
+{
+  "format": "get-them-out.lte-skin",
+  "schemaVersion": 1,
+  "id": "robot-uprising",
+  "version": 1,
+  "requiresCatalog": 7,
+  "name": "Robot Uprising",
+  "description": "Robots have taken over the streets. Evacuate the terminal before they reach the gate.",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "ee2116066329319f97a3505127ea1bdbb9240423bc9b2e9a98e01d071a530f31",
+      "bytes": 55974
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "7c67dd2224b6139c05cebdf4f04cc5c2ff101322ef3985513ede7e9f4bdffe33",
+      "bytes": 9690
+    }
+  },
+  "scene": {
+    "wallColor": "#aebdcc",
+    "floorColor": "#d9d0c4",
+    "doorColor": "#e89b46",
+    "humanColor": "#526983"
+  },
+  "venues": [
+    {
+      "stations": 5,
+      "layoutId": "ferry-terminal",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Ferry Captain"
+      }
+    },
+    "support": [],
+    "globals": [
+      {
+        "art": "construction",
+        "name": "Ground Chief"
+      }
+    ],
+    "collectors": []
+  },
+  "eventClass": "none",
+  "translations": {
+    "ar": {
+      "name": "انتفاضة الروبوتات",
+      "description": "استولت الروبوتات على الشوارع. أخلِ المحطة قبل أن تصل إلى البوابة.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائقة الحافلة",
+        "medic": "الطبيب",
+        "transit-vest": "سائق القطار المحلي",
+        "ferry-captain": "قبطانة العبّارة",
+        "construction": "رئيس الطاقم الأرضي"
+      }
+    },
+    "de": {
+      "name": "Aufstand der Roboter",
+      "description": "Roboter haben die Straßen besetzt. Räume das Terminal, bevor sie das Tor erreichen.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Triebfahrzeugführer",
+        "ferry-captain": "Fährkapitänin",
+        "construction": "Bodencrew-Chef"
+      }
+    },
+    "es": {
+      "name": "Rebelión de los robots",
+      "description": "Los robots han tomado las calles. Evacúa la terminal antes de que lleguen a la puerta.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductora de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista de cercanías",
+        "ferry-captain": "Capitana de ferri",
+        "construction": "Jefe de tierra"
+      }
+    },
+    "fr": {
+      "name": "Révolte des robots",
+      "description": "Les robots ont pris le contrôle des rues. Évacue le terminal avant qu’ils atteignent la porte.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "ferry-captain": "Capitaine de ferry",
+        "construction": "Chef de piste"
+      }
+    },
+    "hy": {
+      "name": "Ռոբոտների ապստամբություն",
+      "description": "Ռոբոտները գրավել են փողոցները։ Տարհանիր մարդկանց տերմինալից, մինչև ռոբոտները հասնեն դարպասին։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Գնացքի մեքենավար",
+        "ferry-captain": "Լաստանավի նավապետ",
+        "construction": "Ցամաքային ծառայության պետ"
+      }
+    },
+    "it": {
+      "name": "Rivolta dei robot",
+      "description": "I robot hanno occupato le strade. Evacua il terminal prima che raggiungano il cancello.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista regionale",
+        "ferry-captain": "Capitana del traghetto",
+        "construction": "Caposquadra di terra"
+      }
+    },
+    "ja": {
+      "name": "ロボットの反乱",
+      "description": "街中がロボットだらけだ。ゲートにたどり着く前に、ターミナルのみんなを避難させよう。",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "ferry-captain": "フェリー船長",
+        "construction": "地上班長"
+      }
+    },
+    "ko": {
+      "name": "로봇의 반란",
+      "description": "로봇들이 거리를 점령했어요. 로봇들이 게이트에 도착하기 전에 터미널에 있는 사람들을 대피시키세요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "의무병",
+        "transit-vest": "열차 기관사",
+        "ferry-captain": "페리 선장",
+        "construction": "지상반장"
+      }
+    },
+    "pl": {
+      "name": "Bunt robotów",
+      "description": "Roboty opanowały ulice. Ewakuuj terminal, zanim dotrą do bramy.",
+      "cast": {
+        "rail-conductor": "Motorniczy metra",
+        "transit-driver": "Kierowczyni autobusu",
+        "medic": "Ratownik medyczny",
+        "transit-vest": "Maszynista kolei lokalnej",
+        "ferry-captain": "Kapitanka promu",
+        "construction": "Szef obsługi naziemnej"
+      }
+    },
+    "pt-BR": {
+      "name": "Revolta dos robôs",
+      "description": "Os robôs tomaram as ruas. Evacue o terminal antes que eles cheguem ao portão.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "ferry-captain": "Capitã da balsa",
+        "construction": "Chefe de solo"
+      }
+    },
+    "ru": {
+      "name": "Восстание роботов",
+      "description": "Роботы захватили улицы. Эвакуируй людей из терминала, пока роботы не добрались до ворот.",
+      "cast": {
+        "rail-conductor": "Машинист метро",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист электрички",
+        "ferry-captain": "Капитан парома",
+        "construction": "Начальник перрона"
+      }
+    },
+    "tr": {
+      "name": "Robot İsyanı",
+      "description": "Robotlar sokakları ele geçirdi. Kapıya ulaşmadan terminali tahliye et.",
+      "cast": {
+        "rail-conductor": "Makinist",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık Görevlisi",
+        "transit-vest": "Banliyö Makinisti",
+        "ferry-captain": "Vapur Kaptanı",
+        "construction": "Yer Hizmetleri Şefi"
+      }
+    },
+    "uk": {
+      "name": "Повстання роботів",
+      "description": "Роботи захопили вулиці. Евакуюй людей із термінала, поки роботи не дісталися до воріт.",
+      "cast": {
+        "rail-conductor": "Машиніст",
+        "transit-driver": "Водійка автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст електрички",
+        "ferry-captain": "Капітанка порома",
+        "construction": "Начальник наземної служби"
+      }
+    },
+    "zh": {
+      "name": "机器人起义",
+      "description": "城里到处都是机器人。趁它们还没到达大门，赶快疏散客运站里的人。",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "ferry-captain": "渡轮船长",
+        "construction": "地勤主管"
+      }
+    }
+  }
+}

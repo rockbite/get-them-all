@@ -1,0 +1,14 @@
+{
+  "projectId": "",
+  "environmentId": "",
+  "apiServiceId": "",
+  "runnerServiceId": "",
+  "postgresServiceId": "",
+  "redisServiceId": "",
+  "webServiceId": "",
+  "apiUrl": "",
+  "publicApiUrl": "",
+  "region": "",
+  "redisPrefix": "",
+  "productionDeploymentId": ""
+}

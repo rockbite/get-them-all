@@ -1,0 +1,353 @@
+{
+  "format": "get-them-out.lte-skin",
+  "schemaVersion": 1,
+  "id": "flash-freeze",
+  "version": 3,
+  "requiresCatalog": 9,
+  "name": "Flash Freeze",
+  "description": "The whole city iced over in a minute. Keep the gate turning and get everybody somewhere warm.",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "000e9bafac9d5ace809ba43a89cdf54734952f6c0bc44ba58becfd8bfa7c4ac2",
+      "bytes": 46260
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "d2279ff39b1ec6672ea100b43292db839f8b84b563ff181495ec5d4cf8f62887",
+      "bytes": 15110
+    }
+  },
+  "scene": {
+    "wallColor": "#e9f1fd",
+    "floorColor": "#cbdcf2",
+    "doorColor": "#edac53",
+    "humanColor": "#4e526a",
+    "sleepingHumanColor": "#dda785"
+  },
+  "venues": [
+    {
+      "stations": 5,
+      "layoutId": "ferry-terminal",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Ferry Captain"
+      }
+    },
+    "support": [
+      {
+        "art": "police",
+        "name": "Transit Chief"
+      },
+      {
+        "art": "dispatcher",
+        "name": "Rail Dispatcher"
+      },
+      {
+        "art": "explorer",
+        "name": "Ranger"
+      },
+      {
+        "art": "hazmat",
+        "name": "Hazmat Officer"
+      },
+      {
+        "art": "construction",
+        "name": "Ground Chief"
+      }
+    ],
+    "globals": [
+      {
+        "art": "nurse",
+        "name": "Field Medic"
+      },
+      {
+        "art": "firefighter",
+        "name": "Fire Chief"
+      }
+    ],
+    "collectors": []
+  },
+  "eventClass": "none",
+  "translations": {
+    "ar": {
+      "name": "تجمّد مفاجئ",
+      "description": "غطّى الجليد المدينة كلها في دقيقة واحدة. واصل تدوير البوابة وأوصل الجميع إلى مكان دافئ.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائق الحافلة",
+        "medic": "المسعف",
+        "transit-vest": "سائق القطار",
+        "ferry-captain": "قبطان العبّارة",
+        "police": "رئيس النقل",
+        "dispatcher": "منسق القطارات",
+        "explorer": "حارس المحمية",
+        "hazmat": "مسؤول المواد الخطرة",
+        "construction": "رئيس الطاقم الأرضي",
+        "nurse": "المسعف الميداني",
+        "firefighter": "رئيس الإطفاء"
+      }
+    },
+    "de": {
+      "name": "Kälteeinbruch",
+      "description": "In einer Minute ist die ganze Stadt zugefroren. Halte das Drehkreuz in Bewegung und bring alle ins Warme.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Lokführer",
+        "ferry-captain": "Fährkapitänin",
+        "police": "Verkehrschefin",
+        "dispatcher": "Fahrdienstleiter",
+        "explorer": "Ranger",
+        "hazmat": "Gefahrgutexperte",
+        "construction": "Bodencrew-Chef",
+        "nurse": "Feldsanitäter",
+        "firefighter": "Feuerwehrchefin"
+      }
+    },
+    "es": {
+      "name": "Helada repentina",
+      "description": "La ciudad se ha congelado en un minuto. Mantén el torno en marcha y lleva a todos a un lugar cálido.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductor de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista",
+        "ferry-captain": "Capitán de ferri",
+        "police": "Jefe de transporte",
+        "dispatcher": "Jefe de circulación",
+        "explorer": "Guardabosques",
+        "hazmat": "Especialista en riesgos químicos",
+        "construction": "Jefe de tierra",
+        "nurse": "Médico de campaña",
+        "firefighter": "Jefe de bomberos"
+      }
+    },
+    "fr": {
+      "name": "Gel éclair",
+      "description": "La ville entière a gelé en une minute. Fais tourner le tourniquet et mets tout le monde au chaud.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "ferry-captain": "Capitaine de ferry",
+        "police": "Cheffe des transports",
+        "dispatcher": "Régulateur ferroviaire",
+        "explorer": "Garde forestier",
+        "hazmat": "Spécialiste des risques",
+        "construction": "Chef de piste",
+        "nurse": "Secouriste",
+        "firefighter": "Cheffe des pompiers"
+      }
+    },
+    "hy": {
+      "name": "Հանկարծակի սառնամանիք",
+      "description": "Ամբողջ քաղաքը մեկ րոպեում սառույցով է պատվել։ Շարունակիր պտտել անցադուռը և բոլորին տաք տեղ հասցրու։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Մեքենավար",
+        "ferry-captain": "Լաստանավի կապիտան",
+        "police": "Տրանսպորտի պետ",
+        "dispatcher": "Երկաթուղու կարգավար",
+        "explorer": "Անտառապահ",
+        "hazmat": "Վտանգավոր նյութերի մասնագետ",
+        "construction": "Ցամաքային ծառայության պետ",
+        "nurse": "Դաշտային բժիշկ",
+        "firefighter": "Հրշեջ ծառայության պետ"
+      }
+    },
+    "it": {
+      "name": "Gelo improvviso",
+      "description": "In un minuto il ghiaccio ha ricoperto tutta la città. Fai girare il tornello e porta tutti al caldo.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista",
+        "ferry-captain": "Capitano del traghetto",
+        "police": "Capo dei trasporti",
+        "dispatcher": "Capomovimento",
+        "explorer": "Guardaparco",
+        "hazmat": "Specialista NBCR",
+        "construction": "Capo del personale di terra",
+        "nurse": "Medico da campo",
+        "firefighter": "Capo dei pompieri"
+      }
+    },
+    "ja": {
+      "name": "突然の大寒波",
+      "description": "突然の寒波が街をおそった。回転ゲートを動かして、みんなをあたたかい場所に避難させよう。",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "ferry-captain": "フェリー船長",
+        "police": "交通局長",
+        "dispatcher": "鉄道指令員",
+        "explorer": "レンジャー",
+        "hazmat": "危険物処理員",
+        "construction": "地上班長",
+        "nurse": "救護隊員",
+        "firefighter": "消防署長"
+      }
+    },
+    "ko": {
+      "name": "급속 동결",
+      "description": "도시 전체가 순식간에 얼어붙고 있어요. 회전문을 계속 돌려 모두를 안전한 곳으로 대피시키세요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "구급대원",
+        "transit-vest": "열차 기관사",
+        "ferry-captain": "페리 선장",
+        "police": "교통 책임자",
+        "dispatcher": "열차 관제사",
+        "explorer": "레인저",
+        "hazmat": "위험물 담당관",
+        "construction": "지상반장",
+        "nurse": "현장 의무관",
+        "firefighter": "소방서장"
+      }
+    },
+    "pl": {
+      "name": "Nagły mróz",
+      "description": "W minutę całe miasto skuł lód. Obracaj bramkę i pomóż wszystkim dotrzeć w ciepłe miejsce.",
+      "cast": {
+        "rail-conductor": "Konduktor",
+        "transit-driver": "Kierowca autobusu",
+        "medic": "Ratownik",
+        "transit-vest": "Maszynista",
+        "ferry-captain": "Kapitan promu",
+        "police": "Szef transportu",
+        "dispatcher": "Dyżurny ruchu",
+        "explorer": "Strażnik parku",
+        "hazmat": "Specjalista ds. skażeń",
+        "construction": "Szef obsługi naziemnej",
+        "nurse": "Ratownik polowy",
+        "firefighter": "Komendant straży"
+      }
+    },
+    "pt-BR": {
+      "name": "Frio repentino",
+      "description": "A cidade inteira congelou em um minuto. Continue girando a catraca e leve todos para um lugar aquecido.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "ferry-captain": "Capitã da balsa",
+        "police": "Chefe de transportes",
+        "dispatcher": "Controlador ferroviário",
+        "explorer": "Guarda-florestal",
+        "hazmat": "Técnico Hazmat",
+        "construction": "Chefe de solo",
+        "nurse": "Socorrista de campo",
+        "firefighter": "Chefe dos bombeiros"
+      }
+    },
+    "ru": {
+      "name": "Внезапные заморозки",
+      "description": "За минуту весь город покрылся льдом. Вращайте турникет и помогите всем добраться до тёплого укрытия.",
+      "cast": {
+        "rail-conductor": "Машинист",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист поезда",
+        "ferry-captain": "Капитан парома",
+        "police": "Начальник транспорта",
+        "dispatcher": "Диспетчер поездов",
+        "explorer": "Егерь",
+        "hazmat": "Специалист химзащиты",
+        "construction": "Начальник перрона",
+        "nurse": "Полевой медик",
+        "firefighter": "Начальник пожарных"
+      }
+    },
+    "tr": {
+      "name": "Ani Don",
+      "description": "Bir dakikada bütün şehir buz tuttu. Turnikeyi döndürmeye devam et ve herkesi sıcak bir yere ulaştır.",
+      "cast": {
+        "rail-conductor": "Kondüktör",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık görevlisi",
+        "transit-vest": "Tren Makinisti",
+        "ferry-captain": "Vapur Kaptanı",
+        "police": "Ulaşım Şefi",
+        "dispatcher": "Tren Hareket Memuru",
+        "explorer": "Korucu",
+        "hazmat": "Tehlikeli Madde Uzmanı",
+        "construction": "Yer Hizmetleri Şefi",
+        "nurse": "Saha Sağlıkçısı",
+        "firefighter": "İtfaiye Şefi"
+      }
+    },
+    "uk": {
+      "name": "Раптові морози",
+      "description": "За хвилину все місто вкрилося кригою. Обертай турнікет і допоможи всім дістатися до теплого прихистку.",
+      "cast": {
+        "rail-conductor": "Провідник",
+        "transit-driver": "Водій автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст",
+        "ferry-captain": "Капітан порома",
+        "police": "Керівник перевезень",
+        "dispatcher": "Залізничний диспетчер",
+        "explorer": "Лісничий",
+        "hazmat": "Фахівець із хімзахисту",
+        "construction": "Шеф наземних служб",
+        "nurse": "Польовий медик",
+        "firefighter": "Керівник пожежників"
+      }
+    },
+    "zh": {
+      "name": "骤然冰封",
+      "description": "短短一分钟，全城都结了冰。让转门持续转动，把大家送到暖和的地方。",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "ferry-captain": "渡轮船长",
+        "police": "交通主管",
+        "dispatcher": "铁路调度员",
+        "explorer": "护林员",
+        "hazmat": "危化品专员",
+        "construction": "地勤主管",
+        "nurse": "战地医护员",
+        "firefighter": "消防队长"
+      }
+    }
+  }
+}

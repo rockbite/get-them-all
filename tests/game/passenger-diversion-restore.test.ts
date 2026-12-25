@@ -1,0 +1,40 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { Gate } from '../../src/game/Gate';
+import { DensePassengers } from '../../src/game/crowd/DensePassengers';
+import { DoorTraffic } from '../../src/game/crowd/DoorTraffic';
+import { levelForCity } from '../../src/game/economy/Balance';
+import { LevelRun } from '../../src/game/economy/LevelRun';
+import preferred from '../../src/game/preferred.json';
+import { readSettings } from '../../src/game/settings';
+import { stationLayout } from '../../src/game/stations/StationLayout';
+
+for (const automated of [false, true]) test(
+  `${automated ? 'Automating' : 'Tapping'} a partially restored station keeps visible and upcoming diverted fares unpaid`, t => {
+  const run = new LevelRun(levelForCity(1, 1));
+  const { places } = stationLayout(run.def);
+  const counts = (first: number) => places.map((_, i) => i === 0 ? first : 0);
+  const gate = new Gate(), settings = readSettings(preferred);
+  t.after(() => gate.dispose());
+  gate.apply(settings);
+  gate.setUpgrades(run.door, settings, true);
+  for (const place of places) place.place(gate.radius);
+  const crowd = new DensePassengers(Object.assign(run, { restingLoads: counts(2) }), places, gate, new DoorTraffic());
+  const color = 0x54e637;
+  crowd.restoreDiverted({ unpaid: counts(0), resting: counts(2) });
+  assert.equal(crowd.unload(0, 1, false, undefined, 'sleeping'), 1);
+  assert.equal(crowd.wakeStation(0, automated ? undefined : 2), 1);
+  const claimed = { unpaid: counts(2), resting: counts(0) };
+  assert.deepEqual(crowd.divertedLoads(), claimed);
+  assert.ok(crowd.divertOne(color));
+  assert.equal(crowd.divertOne(color), false);
+  assert.deepEqual(crowd.divertedLoads(), claimed);
+  assert.equal(crowd.unload(0, 1, false, undefined, automated ? undefined : 'claimed'), 1);
+  assert.equal(crowd.divertNearby(10, 4), 0);
+  assert.ok(crowd.divertOne(color));
+  assert.equal(crowd.divertedCount, 2);
+  assert.deepEqual(crowd.divertedLoads(), claimed);
+  crowd.releaseDiverted();
+  assert.deepEqual(crowd.divertedLoads(), { unpaid: counts(0), resting: counts(0) });
+  assert.equal(crowd.unpaidByStation[0], 2);
+});

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Advertising ID for ad attribution and frequency capping. Declare it in Play Console's ads/data-safety forms. -->
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+
+    <application>
+        <!-- Yandex defaults to starting at process launch. MAX initializes it after privacy. -->
+        <meta-data
+            android:name="com.yandex.mobile.ads.AUTOMATIC_SDK_INITIALIZATION"
+            android:value="false" />
+        <!-- BidMachine 3.8.0 performs pre-initialization here. Its initialize() repeats that work. -->
+        <provider
+            android:name="io.bidmachine.BidMachineInitProvider"
+            android:authorities="${applicationId}.bidmachineinitprovider"
+            tools:node="remove" />
+        <!-- Keep AndroidX lifecycle setup, but defer Unity's SDK prewarming until privacy completes. -->
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="${applicationId}.androidx-startup"
+            tools:node="merge">
+            <meta-data
+                android:name="com.unity3d.services.core.configuration.AdsSdkInitializer"
+                tools:node="remove" />
+        </provider>
+        <!--
+          Required by the Google Mobile Ads SDK that the Google bidding adapter brings in: it crashes at
+          launch without it. app/android/app/build.gradle supplies ${admobAppId}: the game's AdMob app id,
+          or Google's sample id in debug builds only. Release builds fail in Gradle while it is empty or
+          the sample.
+        -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="${admobAppId}" />
+        <!-- Google app measurement waits until MAX initializes the Google adapter after the consent gate. -->
+        <meta-data
+            android:name="com.google.android.gms.ads.DELAY_APP_MEASUREMENT_INIT"
+            android:value="true" />
+        <!--
+          Meta Audience Network would start itself at process launch through this provider, before the
+          consent gate. MAX's Meta adapter initializes it explicitly when MAX initializes, after consent.
+        -->
+        <provider
+            android:name="com.facebook.ads.AudienceNetworkContentProvider"
+            android:authorities="${applicationId}.AudienceNetworkContentProvider"
+            tools:node="remove" />
+        <!--
+          AppLovin's launch-time provider (MAX 13.6.4) starts a thread at process start that reads the
+          advertising id and app set id, before the consent gate. AppLovin documents no flag to turn it
+          off, so the provider is removed. RockbiteAppLovinMaxPlugin.initialize calls
+          AppLovinSdk.getInstance(context) and initialize() after consent, which sets up the SDK's
+          context and activity tracking itself. Re-check this when bumping the AppLovin SDK.
+        -->
+        <provider
+            android:name="com.applovin.sdk.AppLovinInitProvider"
+            android:authorities="${applicationId}.applovininitprovider"
+            tools:node="remove" />
+    </application>
+</manifest>

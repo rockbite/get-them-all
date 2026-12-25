@@ -1,0 +1,25 @@
+{
+  "id": "supply_run",
+  "version": 6,
+  "unlockAtCampaignLevel": 5,
+  "durationHours": 96,
+  "recurrenceHours": 168,
+  "products": [
+    { "sku": "com.rockbite.getthemout.sandwich_1", "gems": "150", "listPriceUsd": 1.99 },
+    { "sku": "com.rockbite.getthemout.sandwich_2", "gems": "300", "listPriceUsd": 4.99 }
+  ],
+  "steps": [
+    { "id": "departure", "claim": "free", "reward": { "kind": "gems", "amount": "10" } },
+    { "id": "crew_pay", "claim": "ad", "videos": 1, "reward": { "kind": "cash", "amount": "100" } },
+    { "id": "packing_bonus", "claim": "free", "reward": { "kind": "cash", "amount": "50" } },
+    { "id": "gem_pouch", "claim": "iap", "sku": "com.rockbite.getthemout.sandwich_1" },
+    { "id": "first_delivery", "claim": "free", "reward": { "kind": "box", "size": "small" } },
+    { "id": "overtime", "claim": "ad", "videos": 1, "reward": { "kind": "cash", "amount": "250" } },
+    { "id": "crew_bonus", "claim": "free", "reward": { "kind": "gems", "amount": "15" } },
+    { "id": "night_shift", "claim": "ad", "videos": 1, "reward": { "kind": "gems", "amount": "50" } },
+    { "id": "morning_delivery", "claim": "free", "reward": { "kind": "cash", "amount": "300" } },
+    { "id": "gem_case", "claim": "iap", "sku": "com.rockbite.getthemout.sandwich_2" },
+    { "id": "return_trip", "claim": "free", "reward": { "kind": "cash", "amount": "700" } },
+    { "id": "last_delivery", "claim": "free", "reward": { "kind": "box", "size": "big" } }
+  ]
+}

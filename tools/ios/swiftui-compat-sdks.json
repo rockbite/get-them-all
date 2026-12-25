@@ -1,0 +1,130 @@
+[
+  {
+    "framework": "YandexMobileAds",
+    "version": "8.8.0",
+    "fingerprints": [
+      {
+        "original": "5f496bc5f9e8b1db1a22cc38148e7ee7fcad79b51b8233ca52ddcfe0e0bca7ed",
+        "patched": "2c3af08182f81072481f67de983417ef358177073aaf55982085f040a3146a60",
+        "count": 2532
+      },
+      {
+        "original": "158336e05e2ba38c1ceb85e837310dac76af706a7128fcc52ba21e314c2ec37e",
+        "patched": "c3f74ed8ae4c5696a6b7b06605e14a4a0b86818b2c7c726a470410cc599b2c65",
+        "count": 5064
+      }
+    ]
+  },
+  {
+    "framework": "IronSource",
+    "version": "9.8.0",
+    "fingerprints": [
+      {
+        "original": "65aad94a839ac99a79e9cbed04af0fdfbaafb67cfd9263d456bf9c0a2df5617e",
+        "patched": "54fde3d2d529f534c20e5e5c2116e60411211a15d06960b0061ebaf114eb4a5f",
+        "count": 2
+      },
+      {
+        "original": "6d50644766bc760429e352b32243cdc5d91e36a6ebf46f3b7d70a8885d6127f6",
+        "patched": "a6377509db4c586df81ea604c8db23971bf37d40d7c5c4e7a8ae63aa110fa483",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "framework": "UnityAds",
+    "version": "4.22.0",
+    "fingerprints": [
+      {
+        "original": "c6f95c55b3f9c7f74f1e976c5dbf8177f342efffd09f129b25357aa701da9e78",
+        "patched": "29a1e1d3912b2937d32300e73e96f941e81f843bce6ff3b60f0fa51a73ba0ba5",
+        "count": 2
+      },
+      {
+        "original": "4df759ef77e1a71724f1c5a50533e0769655c3c2a7d1d406dbbc604dc08b2136",
+        "patched": "ecde6423610a68fa5bdf210add685e8a2774e94fd3a6198eee1514a149722eb9",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "framework": "ChartboostSDK",
+    "version": "9.14.2",
+    "fingerprints": [
+      {
+        "original": "9f5d5a11d4ad171974b5681a0793ec3131a1e5c426bdb5e788769ecc11a2b175",
+        "patched": "a72f0ed592c7e6da316b0a0138cfe25722c63b8ab3c4f5599997fdeabbc4802a",
+        "count": 1
+      },
+      {
+        "original": "c8a162b8e86555deb1011afb22fd45a12235d8310550f9531a77d09c0f7bba78",
+        "patched": "3cb93edd4e0eafd663e9c620842c04f6f0e06a637ca51ed8b53e3273fcf78d5a",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "framework": "IASDKCore",
+    "version": "8.5.3",
+    "fingerprints": [
+      {
+        "original": "0528a461aaa964b2ba66ddf417163ab61e4c8ded1ab9d5580c857f16f09ee494",
+        "patched": "79bdda8342d2e208394e65a165731aaff00917be80735408798073b0b9e63286",
+        "count": 2
+      },
+      {
+        "original": "5875ccee83ea3f04e941dcd0441c0d8661051440ea6534dfe5d8f935bf92ddbf",
+        "patched": "ba6bdb567d21752fd07276a5f16ae0b7f234e61dca99ea2995f4eea08478d054",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "framework": "MTGSDK",
+    "version": "8.2.0",
+    "fingerprints": [
+      {
+        "original": "b65984c060044d74e2490dafb53aaa60b7fd2758c5f5a94daa1ffa8ddcb76b94",
+        "patched": "ad96490d52fb8fa45b03aeb22886f5e69ef20eccfaed7713579092c237e00ae6",
+        "count": 4
+      },
+      {
+        "original": "c9ccf5f1d8f29406caf2b288aa76e8bb5a7043009464a86039c5ea8d191ecaf1",
+        "patched": "00d7cffd2a8592976cb9500d87ae8049b027fd48316dd813185c6f1e36044502",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "framework": "AppLovinMediationMolocoAdapter",
+    "version": "4.13.1.0",
+    "fingerprints": [
+      {
+        "original": "c03d984ceea24f9e3929fd84706da4be1101c105cd5207f32aaa83ad6cf43560",
+        "patched": "b8ae15c2a32af744a33370f2dbf0bba6f0ca0208a8f55362ff4422381d3c8fd2",
+        "count": 2
+      },
+      {
+        "original": "f7590b2d87ead3317275d22ec89f566eb7de50b628520f1030cf6f368dc05c37",
+        "patched": "c90e2013f7fd115b7050dc14848e2f245c4a6437a9e710003cab3cc812eda540",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "framework": "FirebaseAnalytics",
+    "version": "12.19.2",
+    "fingerprints": [
+      {
+        "original": "4cc0644216df9e19ff3529e23e36ee3a05214cb75b37591d8381a2527be4fe49",
+        "patched": "a49656d1256d0ac344c63e332cf8357d9dbd6404281a23e76e02b1b7b7c94547",
+        "count": 1
+      },
+      {
+        "original": "29b0dc2f3047759b1b6438f1b6eafbdd667011d5604ba62e09e3804ee05d5ba9",
+        "patched": "792deb25e355d1dc88a726b9936059f248bdc1ab1f7cfa28b84e52b0bf4efafb",
+        "count": 2
+      }
+    ]
+  }
+]

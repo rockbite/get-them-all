@@ -1,0 +1,5 @@
+{
+  "openingSeats": [6, 12, 20, 28, 36, 44, 52, 60, 68, 76],
+  "walkersPerSecond": { "firstStation": 30, "tenthStation": 100, "peakCityFactor": 3 },
+  "rankCurve": { "minimumBend": 1, "maximumBend": 10, "maximumRankGainFraction": 0.2 }
+}

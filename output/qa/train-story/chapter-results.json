@@ -1,0 +1,152 @@
+{
+  "log": [
+    {
+      "event": "puzzle-1",
+      "gems": "1.2000000000000002e1",
+      "completed": 0,
+      "pending": null,
+      "levels": 1
+    },
+    {
+      "event": "quest-1-pending-reload",
+      "gems": "0",
+      "completed": 0,
+      "pending": 1,
+      "levels": 1
+    },
+    {
+      "event": "quest-1-complete",
+      "gems": "0",
+      "completed": 1,
+      "pending": null,
+      "levels": 1
+    },
+    {
+      "event": "puzzle-2",
+      "gems": "1.2000000000000002e1",
+      "completed": 1,
+      "pending": null,
+      "levels": 2
+    },
+    {
+      "event": "quest-2-complete",
+      "gems": "4.000000000000001e0",
+      "completed": 2,
+      "pending": null,
+      "levels": 2
+    },
+    {
+      "event": "puzzle-3",
+      "gems": "1.6000000000000003e1",
+      "completed": 2,
+      "pending": null,
+      "levels": 3
+    },
+    {
+      "event": "quest-3-complete",
+      "gems": "6.000000000000003e0",
+      "completed": 3,
+      "pending": null,
+      "levels": 3
+    },
+    {
+      "event": "puzzle-4",
+      "gems": "1.8000000000000003e1",
+      "completed": 3,
+      "pending": null,
+      "levels": 4
+    },
+    {
+      "event": "quest-4-complete",
+      "gems": "8.000000000000002e0",
+      "completed": 4,
+      "pending": null,
+      "levels": 4
+    },
+    {
+      "event": "puzzle-5",
+      "gems": "2.0000000000000004e1",
+      "completed": 4,
+      "pending": null,
+      "levels": 5
+    },
+    {
+      "event": "puzzle-6",
+      "gems": "3.2000000000000006e1",
+      "completed": 4,
+      "pending": null,
+      "levels": 6
+    },
+    {
+      "event": "quest-5-pending-reload",
+      "gems": "1.0000000000000004e1",
+      "completed": 4,
+      "pending": 5,
+      "levels": 6
+    },
+    {
+      "event": "quest-5-complete",
+      "gems": "1.0000000000000004e1",
+      "completed": 5,
+      "pending": null,
+      "levels": 6
+    },
+    {
+      "event": "puzzle-7",
+      "gems": "2.600000000000001e1",
+      "completed": 5,
+      "pending": null,
+      "levels": 7
+    },
+    {
+      "event": "quest-6-complete",
+      "gems": "2.0000000000000107e0",
+      "completed": 6,
+      "pending": null,
+      "levels": 7
+    },
+    {
+      "event": "puzzle-8",
+      "gems": "1.4000000000000012e1",
+      "completed": 6,
+      "pending": null,
+      "levels": 8
+    },
+    {
+      "event": "puzzle-9",
+      "gems": "2.6000000000000014e1",
+      "completed": 6,
+      "pending": null,
+      "levels": 9
+    },
+    {
+      "event": "quest-7-complete",
+      "gems": "1.0000000000000013e1",
+      "completed": 7,
+      "pending": null,
+      "levels": 9
+    },
+    {
+      "event": "puzzle-10",
+      "gems": "2.2000000000000015e1",
+      "completed": 7,
+      "pending": null,
+      "levels": 10
+    },
+    {
+      "event": "quest-8-complete",
+      "gems": "0",
+      "completed": 8,
+      "pending": null,
+      "levels": 10
+    },
+    {
+      "event": "chapter-complete-reload",
+      "gems": "0",
+      "completed": 8,
+      "pending": null,
+      "levels": 10
+    }
+  ],
+  "errors": []
+}

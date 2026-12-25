@@ -1,0 +1,174 @@
+{
+  "format": "get-them-out.lte-skin",
+  "schemaVersion": 1,
+  "id": "godzilla-evacuation",
+  "version": 15,
+  "requiresCatalog": 6,
+  "name": "Monster Evacuation",
+  "description": "Something enormous is wading in from the bay. Get everybody through before it reaches the terminal.",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220",
+      "bytes": 33580
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab",
+      "bytes": 6840
+    },
+    "monster": {
+      "file": "monster.glb",
+      "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7",
+      "bytes": 316092
+    },
+    "behavior": {
+      "file": "behavior.mjs",
+      "sha256": "e90cba5d9712022eb4e079788899ed12beb09ed5554197e013ff53fe6ee208bd",
+      "bytes": 43615
+    },
+    "action-art": {
+      "file": "action-art.webp",
+      "sha256": "ecddbd4eb46434b471b5ef5fbc177a8eacca2bde48962cb0718551bf3114ff3b",
+      "bytes": 32544
+    }
+  },
+  "scene": {
+    "wallColor": "#ebf3f4",
+    "doorColor": "#91bad9",
+    "humanColor": "#686c6e",
+    "floorColor": "#ebeef0"
+  },
+  "venues": [
+    {
+      "stations": 5,
+      "layoutId": "ferry-terminal",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ]
+    },
+    {
+      "stations": 10,
+      "layoutId": "international-airport",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Ferry Captain"
+      },
+      "train": {
+        "art": "ground-crew",
+        "name": "Rail Engineer"
+      },
+      "helipad": {
+        "art": "surgeon",
+        "name": "Rescue Pilot"
+      },
+      "twin-prop": {
+        "art": "pilot",
+        "name": "Commuter Pilot"
+      },
+      "jumbo": {
+        "art": "army-officer",
+        "name": "Airline Captain"
+      },
+      "zeppelin": {
+        "art": "bellhop",
+        "name": "Airship Captain"
+      }
+    },
+    "support": [
+      {
+        "art": "dispatcher",
+        "name": "Rail Dispatcher"
+      },
+      {
+        "art": "police",
+        "name": "Transit Chief"
+      },
+      {
+        "art": "construction",
+        "name": "Ground Chief"
+      },
+      {
+        "art": "firefighter",
+        "name": "Fire Chief"
+      },
+      {
+        "art": "hazmat",
+        "name": "Hazmat Officer"
+      },
+      {
+        "art": "candidate",
+        "name": "Air Controller"
+      },
+      {
+        "art": "explorer",
+        "name": "Ranger"
+      },
+      {
+        "art": "inspector",
+        "name": "Surveyor"
+      },
+      {
+        "art": "beekeeper",
+        "name": "Rescue Chief"
+      },
+      {
+        "art": "nurse",
+        "name": "Field Medic"
+      }
+    ],
+    "globals": [
+      {
+        "art": "marine",
+        "name": "Marine"
+      },
+      {
+        "art": "mayor",
+        "name": "Mayor"
+      }
+    ],
+    "collectors": [
+      {
+        "art": "admiral",
+        "name": "Admiral"
+      }
+    ]
+  },
+  "eventClass": "godzilla-evacuation"
+}

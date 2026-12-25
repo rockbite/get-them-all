@@ -1,0 +1,22 @@
+export default {
+  "Also boosts walkers already worth {base}× from other managers.": "Բարձրացնում է նաև այլ կառավարիչների տված {base}× արժեքով մարդկանց արժեքը։",
+  "Campaign ability · Lv. {level}": "Արշավի ունակություն · Մակ. {level}",
+  "At max level, prizes upgrade your lowest-level owned event exclusive. If none can upgrade, you get {amount} cash.": "Առավելագույն մակարդակում մրցանակը բարձրացնում է քո ամենացածր մակարդակի հատուկ իրադարձության կերպարի մակարդակը։ Եթե բարձրացնել հնարավոր չէ, ստանում ես {amount} կանխիկ։",
+  "Zombie Outbreak": "Զոմբիների գրոհ",
+  "Frost Medic": "Բևեռային բուժակ",
+  "Patient Zero": "Զրոյական պացիենտ",
+  "Deepwater Diver": "Խորջրյա ջրասուզակ",
+  "Raptor Wrangler": "Ռապտորների վարժեցնող",
+  "UFO Spotter": "ՉԹՕ դիտորդ",
+  "Blasting Engineer": "Պայթեցման ինժեներ",
+  "Triage Captain": "Տեսակավորման խմբի ղեկավար",
+  "Dispatch Automaton": "Մեկնումների ավտոմատ",
+  "Kaiju Tracker": "Կայձյուի հետախույզ",
+  "For every 10 walkers through the door, earn {bonus} of the highest walker value in that group as bonus rings.": "Դռնով անցած յուրաքանչյուր 10 հոգու համար ստացիր լրացուցիչ օղակներ՝ խմբի ամենաարժեքավոր մարդու արժեքի {bonus}-ի չափով։",
+  "At each station, walkers on every fourth trip are worth {multiple}× as much.": "Ամեն կայարանի յուրաքանչյուր չորրորդ ուղերթով եկող մարդկանց արժեքը բազմապատկվում է {multiple}-ով։",
+  "Station upgrades to level 25 and above cost {bonus} fewer rings.": "Կայարանը 25 կամ ավելի բարձր մակարդակի հասցնելը {bonus} քիչ օղակ է պահանջում։",
+  "After you upgrade a station, its next 10 walkers are worth {multiple}× as much.": "Կայարանը բարելավելուց հետո այնտեղից եկող հաջորդ 10 հոգու արժեքը բազմապատկվում է {multiple}-ով։",
+  "If the queue cannot fill half the seats in one wheel turn, trips take {bonus} less time and their walkers are worth {valueBonus} more.": "Եթե հերթում մեկ պտույտի տեղերի կեսից քիչ մարդ կա, ուղերթը տևում է {bonus}-ով պակաս, իսկ մարդկանց արժեքն աճում է {valueBonus}-ով։",
+  "Earn this manager in {event} by reaching the final milestone or finishing in the top 3. Do both for an extra level.": "«{event}» միջոցառման ժամանակ հասիր վերջին նշաձողին կամ զբաղեցրու առաջին 3 տեղերից մեկը՝ այս կառավարչին ստանալու համար։ Կատարիր երկուսն էլ ևս մեկ մակարդակ ստանալու համար։",
+  "Unlock or upgrade {name} by one level.": "Բացիր {name} կերպարին կամ բարձրացրու նրա մակարդակը մեկով։"
+} as const;

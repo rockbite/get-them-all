@@ -1,0 +1,670 @@
+{
+  "ladder": [
+    1,
+    1,
+    2,
+    4,
+    5,
+    7,
+    10,
+    12,
+    15,
+    19,
+    22,
+    26,
+    31,
+    35,
+    40
+  ],
+  "laterCardsPerLevel": 5,
+  "unlockBonus": 0.1,
+  "rarities": {
+    "common": {
+      "bonusPerCard": 0.003,
+      "cashPerCard": "35",
+      "gemsPerMissingCard": "6",
+      "cap": 30
+    },
+    "rare": {
+      "bonusPerCard": 0.0075,
+      "cashPerCard": "90",
+      "gemsPerMissingCard": "15",
+      "cap": 30
+    },
+    "epic": {
+      "bonusPerCard": 0.02,
+      "cashPerCard": "220",
+      "gemsPerMissingCard": "40",
+      "cap": 20
+    },
+    "legendary": {
+      "bonusPerCard": 0.05,
+      "cashPerCard": "550",
+      "gemsPerMissingCard": "100",
+      "cap": 15
+    }
+  },
+  "eventProgression": {
+    "bonusPerCard": 0.01,
+    "cashPerCard": "300",
+    "gemsPerMissingCard": "100",
+    "cap": 10
+  },
+  "dailyCash": { "free": "50", "ad": "50" },
+  "cashPacks": {
+    "cash-small": { "gems": "50", "cash": "250" },
+    "cash-medium": { "gems": "180", "cash": "1000" },
+    "cash-large": { "gems": "500", "cash": "3000" }
+  },
+  "boxes": {
+    "small": {
+      "gems": "30",
+      "draws": 2,
+      "odds": {
+        "common": 80,
+        "rare": 16,
+        "epic": 4,
+        "legendary": 0,
+        "event": 0
+      }
+    },
+    "big": {
+      "gems": "150",
+      "draws": 6,
+      "odds": {
+        "common": 45,
+        "rare": 30,
+        "epic": 20,
+        "legendary": 5,
+        "event": 0
+      }
+    },
+    "event": {
+      "gems": "375",
+      "draws": 6,
+      "odds": {
+        "common": 45,
+        "rare": 28,
+        "epic": 12,
+        "legendary": 5,
+        "event": 10
+      }
+    }
+  },
+  "venues": {
+    "tutorialManagerStartingProfit": 0.03,
+    "tutorialBoxes": [
+      ["rail-conductor", "rail-conductor"],
+      ["transit-driver"],
+      ["medic", "dispatcher"]
+    ],
+    "boxes": [
+      1,
+      1,
+      2,
+      3,
+      3,
+      3,
+      5
+    ],
+    "cash": [
+      "50",
+      "50",
+      "50",
+      "100",
+      "100",
+      "100",
+      "150"
+    ],
+    "firstCitySeeds": [
+      ["rail-conductor"],
+      ["transit-driver"],
+      [
+        "medic",
+        "dispatcher"
+      ],
+      [
+        "transit-vest",
+        "police"
+      ],
+      [
+        "ferry-captain",
+        "mayor"
+      ],
+      [
+        "ground-crew",
+        "surgeon",
+        "candidate"
+      ],
+      [
+        "pilot",
+        "army-officer",
+        "bellhop",
+        "firefighter"
+      ]
+    ]
+  },
+  "questCash": "15",
+  "away": {
+    "secondsPerCash": 720,
+    "capHours": 24
+  },
+  "eventReward": {
+    "cards": 3,
+    "cash": "600"
+  },
+  "abilitySteps": [
+    1,
+    5,
+    10,
+    15
+  ],
+  "abilities": {
+    "doubleGroup": [
+      0.04,
+      0.08,
+      0.12,
+      0.16
+    ],
+    "instantArrival": [
+      0.04,
+      0.08,
+      0.12,
+      0.16
+    ],
+    "highValueBonus": [
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "eighthPassengerFare": [6, 6, 6, 6],
+    "awayCapBonus": [
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "highValueChance": [
+      0.08,
+      0.12,
+      0.16,
+      0.2
+    ],
+    "highestValueBonus": [
+      0.25,
+      0.5,
+      0.75,
+      1
+    ]
+  },
+  "eventChancePerLevel": {
+    "highValueChance": 0.012,
+    "highestValueChance": 0.0025
+  },
+  "roster": [
+    {
+      "id": "rail-conductor",
+      "name": "Conductor",
+      "rarity": "common",
+      "scope": "station",
+      "assignment": "Subway",
+      "ability": "doubleGroup",
+      "transports": [
+        "subway"
+      ]
+    },
+    {
+      "id": "transit-driver",
+      "name": "Bus Driver",
+      "rarity": "common",
+      "scope": "station",
+      "assignment": "Bus Stop",
+      "ability": "doubleGroup",
+      "transports": [
+        "bus"
+      ]
+    },
+    {
+      "id": "medic",
+      "name": "Medic",
+      "rarity": "common",
+      "scope": "station",
+      "assignment": "Ambulance Bay",
+      "ability": "doubleGroup",
+      "transports": [
+        "ambulance"
+      ]
+    },
+    {
+      "id": "transit-vest",
+      "name": "Train Operator",
+      "rarity": "common",
+      "scope": "station",
+      "assignment": "Local Train",
+      "ability": "doubleGroup",
+      "transports": [
+        "local-train"
+      ]
+    },
+    {
+      "id": "ferry-captain",
+      "name": "Ferry Captain",
+      "rarity": "common",
+      "scope": "station",
+      "assignment": "Ferry Slip",
+      "ability": "doubleGroup",
+      "transports": [
+        "ferry"
+      ]
+    },
+    {
+      "id": "ground-crew",
+      "name": "Rail Engineer",
+      "rarity": "common",
+      "scope": "station",
+      "assignment": "Shinkansen",
+      "ability": "doubleGroup",
+      "transports": [
+        "train"
+      ]
+    },
+    {
+      "id": "surgeon",
+      "name": "Rescue Pilot",
+      "rarity": "common",
+      "scope": "station",
+      "assignment": "Rooftop Helipad",
+      "ability": "doubleGroup",
+      "transports": [
+        "helipad"
+      ]
+    },
+    {
+      "id": "pilot",
+      "name": "Commuter Pilot",
+      "rarity": "common",
+      "scope": "station",
+      "assignment": "Twin-Prop",
+      "ability": "doubleGroup",
+      "transports": [
+        "twin-prop"
+      ]
+    },
+    {
+      "id": "army-officer",
+      "name": "Airline Captain",
+      "rarity": "common",
+      "scope": "station",
+      "assignment": "Jumbo Jet",
+      "ability": "doubleGroup",
+      "transports": [
+        "jumbo"
+      ]
+    },
+    {
+      "id": "bellhop",
+      "name": "Airship Captain",
+      "rarity": "common",
+      "scope": "station",
+      "assignment": "Zeppelin Dock",
+      "ability": "doubleGroup",
+      "transports": [
+        "zeppelin"
+      ]
+    },
+    {
+      "id": "dispatcher",
+      "name": "Alex Chen",
+      "rarity": "rare",
+      "scope": "group",
+      "assignment": "Rail",
+      "ability": "instantArrival",
+      "transports": [
+        "subway",
+        "local-train",
+        "train"
+      ]
+    },
+    {
+      "id": "police",
+      "name": "Morgan Ellis",
+      "rarity": "rare",
+      "scope": "group",
+      "assignment": "Road & Water",
+      "ability": "instantArrival",
+      "transports": [
+        "bus",
+        "ambulance",
+        "ferry"
+      ]
+    },
+    {
+      "id": "candidate",
+      "name": "Air Controller",
+      "rarity": "rare",
+      "scope": "group",
+      "assignment": "Air",
+      "ability": "instantArrival",
+      "transports": [
+        "helipad",
+        "twin-prop",
+        "jumbo",
+        "zeppelin"
+      ]
+    },
+    {
+      "id": "mayor",
+      "name": "Mayor",
+      "rarity": "epic",
+      "scope": "global",
+      "assignment": "All stations",
+      "ability": "highValueBonus",
+      "transports": []
+    },
+    {
+      "id": "firefighter",
+      "name": "Fire Chief",
+      "rarity": "epic",
+      "scope": "global",
+      "assignment": "All stations",
+      "ability": "awayCapBonus",
+      "transports": []
+    },
+    {
+      "id": "smiling-president",
+      "name": "President",
+      "rarity": "legendary",
+      "scope": "global",
+      "assignment": "All stations",
+      "ability": "highValueChance",
+      "transports": []
+    },
+    {
+      "id": "executive",
+      "name": "Director",
+      "rarity": "legendary",
+      "scope": "global",
+      "assignment": "All stations",
+      "ability": "highestValueBonus",
+      "transports": []
+    },
+    {
+      "id": "nasser",
+      "name": "Nasser",
+      "rarity": "legendary",
+      "scope": "global",
+      "premiumExclusive": true,
+      "assignment": "Head of Guest Services",
+      "ability": "eighthPassengerFare",
+      "transports": []
+    },
+    {
+      "id": "astronaut",
+      "name": "Astronaut",
+      "rarity": "epic",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "highValueChance",
+      "transports": [],
+      "event": "Moonfall"
+    },
+    {
+      "id": "admiral",
+      "name": "Admiral",
+      "rarity": "epic",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "highestValueChance",
+      "transports": [],
+      "event": "The Great Flood"
+    },
+    {
+      "id": "explorer",
+      "name": "Ranger",
+      "rarity": "epic",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "highValueChance",
+      "transports": [],
+      "event": "Dinosaur Breakout"
+    },
+    {
+      "id": "beekeeper",
+      "name": "Rescue Chief",
+      "rarity": "epic",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "highValueChance",
+      "transports": [],
+      "event": "Volcano Evacuation"
+    },
+    {
+      "id": "nurse",
+      "name": "Field Medic",
+      "rarity": "epic",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "highValueChance",
+      "transports": [],
+      "event": "Flash Freeze"
+    },
+    {
+      "id": "inspector",
+      "name": "Surveyor",
+      "rarity": "epic",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "highValueChance",
+      "transports": [],
+      "event": "Alien Pickup"
+    },
+    {
+      "id": "hazmat",
+      "name": "Hazmat Officer",
+      "rarity": "epic",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "highestValueChance",
+      "transports": [],
+      "event": "Pandemic Evacuation"
+    },
+    {
+      "id": "marine",
+      "name": "Marine",
+      "rarity": "epic",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "highestValueChance",
+      "transports": [],
+      "event": "Monster Evacuation"
+    },
+    {
+      "id": "construction",
+      "name": "Ground Chief",
+      "rarity": "epic",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "highestValueChance",
+      "transports": [],
+      "event": "Robot Uprising"
+    },
+    {
+      "id": "frost-medic",
+      "name": "Frost Medic",
+      "rarity": "legendary",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "highValueChance",
+      "transports": [],
+      "event": "Flash Freeze",
+      "eventExclusive": true,
+      "powers": [
+        {
+          "ability": "highValueChance",
+          "unlock": 0.2,
+          "perLevel": 0.03
+        }
+      ]
+    },
+    {
+      "id": "barricade-marshal",
+      "name": "Patient Zero",
+      "rarity": "legendary",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "outbreakBonus",
+      "transports": [],
+      "event": "Zombie Outbreak",
+      "eventExclusive": true,
+      "powers": [
+        {
+          "ability": "outbreakBonus",
+          "unlock": 1,
+          "perLevel": 0.25
+        }
+      ]
+    },
+    {
+      "id": "deepwater-diver",
+      "name": "Deepwater Diver",
+      "rarity": "legendary",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "highValueBonus",
+      "transports": [],
+      "event": "The Great Flood",
+      "eventExclusive": true,
+      "powers": [
+        {
+          "ability": "highValueBonus",
+          "unlock": 1,
+          "perLevel": 0.25
+        },
+        {
+          "ability": "highValueChance",
+          "unlock": 0.05,
+          "perLevel": 0.005
+        }
+      ]
+    },
+    {
+      "id": "raptor-wrangler",
+      "name": "Raptor Wrangler",
+      "rarity": "legendary",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "fourthTripFareBonus",
+      "transports": [],
+      "event": "Dinosaur Breakout",
+      "eventExclusive": true,
+      "powers": [
+        {
+          "ability": "fourthTripFareBonus",
+          "unlock": 2,
+          "perLevel": 0.5
+        }
+      ]
+    },
+    {
+      "id": "ufo-spotter",
+      "name": "UFO Spotter",
+      "rarity": "legendary",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "highestValueChance",
+      "transports": [],
+      "event": "Alien Pickup",
+      "eventExclusive": true,
+      "powers": [
+        {
+          "ability": "highestValueChance",
+          "unlock": 0.05,
+          "perLevel": 0.01
+        }
+      ]
+    },
+    {
+      "id": "blasting-engineer",
+      "name": "Blasting Engineer",
+      "rarity": "legendary",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "deepLevelDiscount",
+      "transports": [],
+      "event": "Volcano Evacuation",
+      "eventExclusive": true,
+      "powers": [
+        {
+          "ability": "deepLevelDiscount",
+          "unlock": 0.3,
+          "perLevel": 0.04
+        }
+      ]
+    },
+    {
+      "id": "triage-captain",
+      "name": "Triage Captain",
+      "rarity": "legendary",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "postUpgradeFareBonus",
+      "transports": [],
+      "event": "Pandemic Evacuation",
+      "eventExclusive": true,
+      "powers": [
+        {
+          "ability": "postUpgradeFareBonus",
+          "unlock": 1,
+          "perLevel": 0.25
+        }
+      ]
+    },
+    {
+      "id": "dispatch-automaton",
+      "name": "Dispatch Automaton",
+      "rarity": "legendary",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "expressTripTimeReduction",
+      "transports": [],
+      "event": "Robot Uprising",
+      "eventExclusive": true,
+      "powers": [
+        {
+          "ability": "expressTripTimeReduction",
+          "unlock": 0.3333333333333333,
+          "perLevel": 0.03333333333333333
+        },
+        {
+          "ability": "expressTripFareBonus",
+          "unlock": 0.2,
+          "perLevel": 0.03
+        }
+      ]
+    },
+    {
+      "id": "kaiju-tracker",
+      "name": "Kaiju Tracker",
+      "rarity": "legendary",
+      "scope": "event",
+      "assignment": "All stations",
+      "ability": "highestValueBonus",
+      "transports": [],
+      "event": "Monster Evacuation",
+      "eventExclusive": true,
+      "powers": [
+        {
+          "ability": "highestValueBonus",
+          "unlock": 1,
+          "perLevel": 0.25
+        },
+        {
+          "ability": "highestValueChance",
+          "unlock": 0.01,
+          "perLevel": 0.003
+        }
+      ]
+    }
+  ]
+}

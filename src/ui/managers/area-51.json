@@ -1,0 +1,14 @@
+{
+  "size": 256,
+  "columns": 4,
+  "cast": {
+    "ufo-spotter": "pip-alien",
+    "pilot": "jet-test-pilot",
+    "medic": "nova-researcher",
+    "rail-conductor": "bolt-mechanic",
+    "ferry-captain": "skipper-sheriff",
+    "dispatcher": "echo-radio",
+    "executive": "orion-agent",
+    "explorer": "scout-witness"
+  }
+}

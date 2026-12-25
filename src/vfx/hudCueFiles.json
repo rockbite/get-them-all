@@ -1,0 +1,15 @@
+{
+  "button-tap": "button-tap.json",
+  "slot-ready": "slot-ready.json",
+  "slot-reveal": "slot-reveal.json",
+  "slot-unlock": "slot-reveal.json",
+  "confetti": "confetti.json",
+  "max-upgrade": "upgrade-general-max.json",
+  "combo": "combo.json",
+  "hundred-combo": "hundred-combo.json",
+  "quest-collect": "quest-collect.json",
+  "upgrade-general": "upgrade-general.json",
+  "manager-level-up-gold": "manager-level-up-gold.json",
+  "activation-2x": "activation-2x.json",
+  "idle-2x": "idle-2x.json"
+}

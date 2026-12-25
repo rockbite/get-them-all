@@ -1,0 +1,101 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSUserTrackingUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow tracking to measure which ads brought players to Get Them Out."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permite el seguimiento para medir qué anuncios atrajeron jugadores a Get Them Out."
+          }
+        },
+        "hy": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Թույլ տվեք հետևել ձեր գործունեությանը՝ պարզելու համար, թե որ գովազդների միջոցով են խաղացողները գտել Get Them Out խաղը։"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسمح بالتتبع لمعرفة الإعلانات التي جذبت اللاعبين إلى Get Them Out."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erlaube Tracking, damit wir messen können, über welche Anzeigen Spieler zu Get Them Out gefunden haben."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorisez le suivi pour savoir quelles publicités ont permis aux joueurs de découvrir Get Them Out."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consenti il tracciamento per aiutarci a capire quali annunci hanno portato i giocatori a Get Them Out."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "どの広告を通じてGet Them Outを始めたかを測定するため、トラッキングを許可してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "어떤 광고를 통해 플레이어가 Get Them Out를 알게 되었는지 확인할 수 있도록 추적을 허용해 주세요."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zezwól na śledzenie, abyśmy mogli sprawdzić, które reklamy przyciągnęły graczy do Get Them Out."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permita o rastreamento para identificar quais anúncios trouxeram jogadores para Get Them Out."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешите отслеживание, чтобы мы могли узнать, какая реклама привела игроков в Get Them Out."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hangi reklamların Get Them Out oyununa oyuncu kazandırdığını ölçmemiz için takibe izin ver."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дозвольте відстеження, щоб ми могли визначити, завдяки якій рекламі гравці знайшли Get Them Out."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允许跟踪，以便我们了解玩家通过哪些广告发现了 Get Them Out。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

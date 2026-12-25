@@ -1,0 +1,43 @@
+{
+  "id": "level-2",
+  "layoutId": "bus-interchange",
+  "openingOutingSize": 2,
+  "maxStationLevel": 50,
+  "starLevels": [10, 25, 50],
+  "crowdSeconds": 30,
+  "crowdTarget": 2500,
+  "stations": [
+    { "id": "a", "firstCost": 3.3, "value": 2, "outingRange": [2, 36], "interval": 5, "stars": [ "walkers", "value", "walkers" ] },
+    { "id": "b", "firstCost": 165, "value": 80, "outingRange": [4, 22], "interval": 10, "stars": [ "walkers", "value", "walkers" ] }
+  ],
+  "upgrades": [
+    { "id": "plaza-1", "price": 9.9, "crowd": 1.25 },
+    { "id": "walk-1", "price": 45, "walkSpeed": 1.15 },
+    { "id": "tip-1", "price": 200, "fling": 1.5 },
+    { "id": "plaza-2", "price": 900, "crowd": 1.25 },
+    { "id": "a-people-1", "price": 1100, "station": "a", "value": 2, "slotLoadMultiplier": 2 },
+    { "id": "walk-2", "price": 4100, "walkSpeed": 1.15 },
+    { "id": "a-value-1", "price": 10000, "station": "a", "value": 2 },
+    { "id": "tip-2", "price": 18000, "fling": 1.5 },
+    { "id": "b-people-1", "price": 55000, "station": "b", "value": 2, "slotLoadMultiplier": 2 },
+    { "id": "plaza-3", "price": 82000, "crowd": 1.25 },
+    { "id": "b-value-1", "price": 500000, "station": "b", "value": 2 }
+  ],
+  "door": {
+    "gear": [3, 3.9, 5.1, 26000],
+    "flywheel": [3, 3.9, 820000],
+    "motor": [3, 3.9, 5.1, 820],
+    "size": [250],
+    "blade": []
+  },
+  "finishPrice": 1400000,
+  "questsShown": 1,
+  "quests": [
+    { "id": "subway-5", "type": "station-level", "station": "a", "level": 5 },
+    { "id": "open-b", "type": "open-station", "station": "b" },
+    { "id": "star-b-10", "type": "station-level", "station": "b", "level": 10 },
+    { "id": "star-b-25", "type": "station-level", "station": "b", "level": 25 },
+    { "id": "widen-door", "type": "door", "upgrade": "size", "level": 1 },
+    { "id": "star-a-50", "type": "station-level", "station": "a", "level": 50 }
+  ]
+}

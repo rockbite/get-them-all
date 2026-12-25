@@ -1,0 +1,38 @@
+{
+  "jumbo": {
+    "length": 7.69,
+    "span": 6.96,
+    "halfWidth": 0.414,
+    "doorX": 1.98,
+    "doorWidth": 0.37,
+    "sill": 0.482,
+    "stairRun": 0.72,
+    "propellers": [],
+    "aftExit": {
+      "doorX": -2.16,
+      "sill": 0.546,
+      "halfWidth": 0.383
+    }
+  },
+  "twin-prop": {
+    "length": 4.72,
+    "span": 4.8,
+    "halfWidth": 0.283,
+    "doorX": 0.9,
+    "doorWidth": 0.44,
+    "sill": 0.385,
+    "stairRun": 0.6,
+    "propellers": [
+      [
+        0.545,
+        0.585,
+        1.0
+      ],
+      [
+        0.545,
+        0.585,
+        -1.0
+      ]
+    ]
+  }
+}

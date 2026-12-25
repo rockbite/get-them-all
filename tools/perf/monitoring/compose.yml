@@ -1,0 +1,38 @@
+name: et-performance-observability
+services:
+  prometheus:
+    image: prom/prometheus:v3.16.0
+    user: "0:0"
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ${HOME}/.local/share/et-perf-monitor/metrics-token:/run/secrets/metrics-token:ro
+      - timeseries:/prometheus
+    ports: ["127.0.0.1:5311:9090"]
+  samples:
+    image: node:22-bookworm-slim
+    command: [node, /app/samples.mjs]
+    volumes:
+      - ./samples.mjs:/app/samples.mjs:ro
+      - ${HOME}/.local/share/et-perf-monitor/samples:/samples:ro
+  blackbox:
+    image: prom/blackbox-exporter:v0.29.1
+    command: [--config.file=/etc/blackbox/config.yml]
+    volumes:
+      - ../../../monitoring/blackbox/config.yml:/etc/blackbox/config.yml:ro
+  grafana:
+    build: ../../../monitoring/grafana
+    environment:
+      DASHBOARD_AUTH_MODE: local
+      NODE_ENV: development
+      DASHBOARD_ROOT_URL: http://localhost:5310/
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_PLUGINS_PREINSTALL_DISABLED: "true"
+    volumes:
+      - ../../../monitoring/grafana/provisioning/dashboards:/etc/grafana/provisioning/dashboards:ro
+      - ../../../monitoring/grafana/provisioning/datasources:/etc/grafana/provisioning/datasources:ro
+      - ${HOME}/.local/share/et-perf-monitor/dashboards:/var/lib/grafana/dashboards:ro
+      - grafana:/var/lib/grafana
+    ports: ["127.0.0.1:5310:3000"]
+volumes:
+  timeseries:
+  grafana:

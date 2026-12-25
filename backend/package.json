@@ -1,0 +1,46 @@
+{
+  "name": "get-them-out-lte-backend",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "lint": "tsc --noEmit",
+    "test": "node --env-file=dev.env --import tsx --test test/*.test.ts",
+    "admin:editor": "esbuild src/admin/editor/jsonEditor.ts --bundle --format=esm --minify --target=es2022 --legal-comments=none --outfile=src/admin/assets/editor.js",
+    "test:perf": "node --import tsx --test perf/remote/*.test.ts"
+  },
+  "dependencies": {
+    "@apple/app-store-server-library": "^3.1.0",
+    "@aws-sdk/client-s3": "^3.1179.0",
+    "@fastify/cookie": "^11",
+    "@fastify/formbody": "^8",
+    "@prometheus-io/client": "0.16.1",
+    "fastify": "^5",
+    "firebase-admin": "^14.5.1",
+    "ioredis": "^5",
+    "pg": "^8",
+    "pino": "^10.4.0",
+    "quickjs-emscripten": "0.32.0",
+    "tom-select": "2.7.0",
+    "tsx": "^4",
+    "web-push": "^4.0.0",
+    "zod": "4.0.17",
+    "esbuild": "0.28.2"
+  },
+  "devDependencies": {
+    "@codemirror/autocomplete": "^6.20.4",
+    "@codemirror/commands": "^6.11.2",
+    "@codemirror/lang-json": "^6.0.2",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/lint": "^6.9.8",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.2",
+    "@lezer/highlight": "^1.2.5",
+    "@types/node": "^22",
+    "@types/pg": "^8",
+    "@types/web-push": "^3.6.4",
+    "typescript": "~5.9.2"
+  }
+}

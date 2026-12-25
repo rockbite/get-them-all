@@ -1,0 +1,7 @@
+[
+  { "sideOffset": 2.75, "offsetX": 0, "offsetZ": 0 },
+  { "sideOffset": 3.25, "offsetX": 1, "offsetZ": 0 },
+  { "sideOffset": 2.75, "offsetX": 0, "offsetZ": 0 },
+  { "sideOffset": 3.75, "offsetX": 2, "offsetZ": 1 },
+  { "sideOffset": 3.25, "offsetX": 0, "offsetZ": 0 }
+]

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f6ef"><link rel="icon" href="/icon.png">
+<title>Get Them Out · Live pulse</title><link rel="stylesheet" href="/style.css">
+</head>
+<body><main>
+<header><img src="/icon.png" width="46" height="46" alt=""><div><b>Get Them Out</b><span>Production analytics</span></div>
+<div id="status" role="status" class="status">Connecting</div></header>
+<div class="heading"><div><h1>Live pulse<span>.</span></h1><div class="cadence"><i></i> Refreshes every 10s</div></div>
+<aside class="habibi" aria-labelledby="habibi-title">
+<canvas id="nasser" width="24" height="24" aria-hidden="true"></canvas>
+<div><h2 id="habibi-title">Habibi Couner</h2><dl>
+<div><dt>Premium packs sold</dt><dd id="habibi-sold">—</dd></div>
+<div><dt>Potential reach</dt><dd id="habibi-reach">—</dd></div>
+</dl><details><summary>Since launch · <span id="habibi-status">Loading…</span></summary>
+<p>Paid Nasser packs since Dec 3, 2026, excluding refunds. Potential players are counted once across SA, AE, QA, KW, BH and OM on mobile v0.1.15+. They played with three stations open on level 3 or reached level 4. Store price availability and prior starter offers can reduce actual reach. The game does not record offer views. Updates every 5 min.</p></details></div>
+</aside></div>
+<section class="cards" aria-label="Live metrics">
+<article class="card traffic">
+<div class="kicker"><h2>Active players</h2><span>Last 5 min</span></div>
+<div class="metric"><strong id="active">—</strong><span class="delta"></span></div>
+<div id="geo" class="geo" aria-label="Active players by country"></div>
+<h3 id="version-heading">Players by version</h3>
+<ul id="versions" aria-labelledby="version-heading"><li>Loading…</li></ul>
+<canvas id="park" role="img" aria-label="Waiting for the live crowd"></canvas>
+</article>
+<article class="card money">
+<div class="kicker"><h2>Revenue</h2><span>Last 15 min</span></div>
+<div class="metric"><strong id="total">—</strong><span class="delta"></span></div>
+<div class="split"><div><span>Rewarded</span><b id="rewarded">—</b></div><div><span>Interstitials</span><b id="interstitial">—</b></div><div><span>In-app sales</span><b id="purchases">—</b></div></div>
+<div class="sales"><div class="sales-head"><h3>Latest purchases</h3><span>Last 24h</span></div><ul id="sales"><li>Loading…</li></ul></div>
+</article></section>
+<section class="chart"><div class="chart-head"><div><h2>Player activity</h2><p>Five-minute active count, sampled every minute</p></div><div class="peak">Peak <b id="peak">—</b></div></div>
+<div id="plot" role="img" aria-label="Waiting for player history"></div>
+<div class="axis"><span>29 min ago</span><span>15 min ago</span><span>Now</span></div></section>
+<footer><span id="stamp">Waiting for ClickHouse</span><span>USD · Banner revenue excluded<span id="unpriced"></span></span></footer>
+</main><script type="module" src="/app.js"></script></body></html>

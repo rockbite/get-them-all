@@ -1,0 +1,340 @@
+{
+  "id": "pandemic-evacuation-managers",
+  "version": 3,
+  "requiresCatalog": 8,
+  "schemaVersion": 1,
+  "format": "get-them-out.lte-reward-pack",
+  "stages": [
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "20"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "hazmat",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "gems",
+          "amount": "2"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "30"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "box",
+          "box": "small",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "40"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "gems",
+          "amount": "3"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "50"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "hazmat",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "60"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "police",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "75"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "gems",
+          "amount": "4"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "85"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "gems",
+          "amount": "6"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "110"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "130"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "event-manager-level",
+          "managerId": "triage-captain"
+        },
+        {
+          "kind": "manager-cards",
+          "managerId": "hazmat",
+          "count": 1
+        },
+        {
+          "kind": "box",
+          "box": "big",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "ranks": [
+    {
+      "from": 1,
+      "to": 1,
+      "items": [
+        {
+          "kind": "event-manager-level",
+          "managerId": "triage-captain"
+        },
+        {
+          "kind": "manager-cards",
+          "managerId": "hazmat",
+          "count": 2
+        },
+        {
+          "kind": "gems",
+          "amount": "50"
+        },
+        {
+          "kind": "box",
+          "box": "big",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "from": 2,
+      "to": 2,
+      "items": [
+        {
+          "kind": "event-manager-level",
+          "managerId": "triage-captain"
+        },
+        {
+          "kind": "manager-cards",
+          "managerId": "hazmat",
+          "count": 2
+        },
+        {
+          "kind": "gems",
+          "amount": "30"
+        },
+        {
+          "kind": "box",
+          "box": "small",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "from": 3,
+      "to": 3,
+      "items": [
+        {
+          "kind": "event-manager-level",
+          "managerId": "triage-captain"
+        },
+        {
+          "kind": "manager-cards",
+          "managerId": "hazmat",
+          "count": 1
+        },
+        {
+          "kind": "gems",
+          "amount": "20"
+        },
+        {
+          "kind": "box",
+          "box": "small",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "hazmat",
+          "count": 1
+        },
+        {
+          "kind": "gems",
+          "amount": "20"
+        },
+        {
+          "kind": "box",
+          "box": "small",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "from": 7,
+      "to": 10,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "hazmat",
+          "count": 1
+        },
+        {
+          "kind": "gems",
+          "amount": "10"
+        }
+      ]
+    },
+    {
+      "from": 11,
+      "to": 20,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "police",
+          "count": 1
+        },
+        {
+          "kind": "gems",
+          "amount": "10"
+        }
+      ]
+    },
+    {
+      "from": 21,
+      "to": 50,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "police",
+          "count": 1
+        },
+        {
+          "kind": "cash",
+          "amount": "100"
+        }
+      ]
+    },
+    {
+      "from": 51,
+      "to": 100,
+      "items": [
+        {
+          "kind": "gems",
+          "amount": "5"
+        },
+        {
+          "kind": "cash",
+          "amount": "75"
+        }
+      ]
+    },
+    {
+      "from": 101,
+      "to": 150,
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "75"
+        }
+      ]
+    },
+    {
+      "from": 151,
+      "to": 200,
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "50"
+        }
+      ]
+    }
+  ]
+}

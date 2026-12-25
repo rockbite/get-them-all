@@ -1,0 +1,63 @@
+.data-edit details, .data-action {
+  border-top: 1px solid var(--line-strong);
+  padding: 14px 0;
+}
+.data-edit summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.data-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 14px;
+  padding: 16px 0 4px;
+}
+.data-fields label, .data-submit label {
+  display: grid;
+  gap: 6px;
+  align-content: end;
+  min-width: 0;
+}
+.data-fields input, .data-fields select {
+  width: 100%;
+  font-family: var(--mono);
+}
+.data-submit {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+.data-submit label { flex: 1 1 230px; }
+.data-action, .data-table { overflow-wrap: anywhere; }
+.data-table { overflow-x: auto; }
+.data-table td { font-family: var(--mono); white-space: normal; }
+.data-table td:last-child { color: var(--success-text); }
+.copy-preview { table-layout: fixed; min-width: 680px; }
+.copy-preview th { white-space: normal; }
+.copy-preview td.replaced { background: rgba(230, 150, 22, .15); font-weight: 600; }
+.copy-preview tr:nth-child(-n+2) td { font-weight: 700; }
+
+.account-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.account-actions section {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+}
+.account-actions .data-submit { margin-top: auto; padding-top: 12px; }
+section.account-delete { border-color: var(--danger-line); background: var(--danger-bg); }
+.account-delete h2, .account-delete .data-table td:last-child { color: var(--danger-text); }
+.delete-check { display: grid; gap: 14px; padding: 20px 0; }
+.delete-check input[name="exactId"] {
+  display: block;
+  width: min(100%, 360px);
+  margin-top: 6px;
+  font-family: var(--mono);
+}

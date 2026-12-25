@@ -1,0 +1,9 @@
+[
+  null,
+  {"recruit": "1.3e1", "motor": "1.8e1", "group": "8e1", "pace": ["8e3", "1.8e4"]},
+  {"recruit": "1.3e1", "motor": "1.8e1", "group": "3e2", "pace": ["3.5e4", "2e6", "4.1e6"]},
+  {"recruit": "1.3e1", "motor": "6e1", "group": "4e2", "pace": ["2.2e5", "9e8", "9e11", "9e12"]},
+  {"recruit": "1.3e1", "motor": "5e2", "group": "4e2", "pace": ["2e5", "1e7", "9.5e9", "4.75e11"]},
+  {"recruit": "1.3e1", "motor": "6e2", "group": "1e5", "pace": ["5e6", "1.2e9", "8.5e11", "4.55e14"]},
+  {"recruit": "1.3e1", "motor": "6e1", "group": "1e3", "pace": ["2e5", "2.4e7", "9.5e12", "1.14e15"]}
+]

@@ -1,0 +1,722 @@
+{
+  "app": "vfx-editor",
+  "kind": "particle-effect",
+  "version": 1,
+  "targetProfile": "pixi-ui-2d",
+  "id": "combo",
+  "name": "Combo",
+  "timeline": {
+    "frameRate": 60,
+    "duration": 2,
+    "loop": {
+      "enabled": false,
+      "start": 0,
+      "end": 2
+    },
+    "groups": []
+  },
+  "emitters": [
+    {
+      "id": "combo-ring",
+      "name": "Combo Ring",
+      "mode": "billboard",
+      "enabled": true,
+      "maxParticles": 1,
+      "duration": 0.12,
+      "loop": false,
+      "modules": {
+        "velocity": false,
+        "velocityOverLifetime": false,
+        "limitVelocityOverLifetime": false,
+        "inheritVelocity": false,
+        "color": true,
+        "size": true,
+        "rotation": false,
+        "lifetimeByEmitterSpeed": false,
+        "forceOverLifetime": false,
+        "colorBySpeed": false,
+        "sizeBySpeed": false,
+        "rotationBySpeed": false,
+        "externalForces": false,
+        "noise": false,
+        "collision": false,
+        "triggers": false,
+        "subEmitters": false,
+        "textureSheetAnimation": true,
+        "lights": false,
+        "trails": false,
+        "customData": false
+      },
+      "spawn": {
+        "shape": "point",
+        "rate": 0,
+        "rateValue": {
+          "mode": "constant",
+          "value": 0
+        },
+        "bursts": [
+          {
+            "time": 0,
+            "count": 1,
+            "cycles": 1,
+            "interval": 0,
+            "probability": 1
+          }
+        ],
+        "simulationSpace": "world"
+      },
+      "initializeParticle": {
+        "lifetime": {
+          "mode": "constant",
+          "value": 0.5
+        },
+        "size": {
+          "mode": "constant",
+          "value": 1.3
+        },
+        "rotation": {
+          "mode": "constant",
+          "value": 0
+        },
+        "angularVelocity": {
+          "mode": "constant",
+          "value": 0
+        },
+        "velocity": {
+          "mode": "shapeDirection",
+          "speed": {
+            "mode": "constant",
+            "value": 0
+          }
+        },
+        "color": {
+          "mode": "constant",
+          "color": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "color": {
+        "gradient": {
+          "mode": "blend",
+          "colorStops": [
+            {
+              "position": 0,
+              "color": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": 1,
+              "color": [
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "alphaStops": [
+            {
+              "position": 0.0,
+              "alpha": 1.0
+            },
+            {
+              "position": 0.14285714285714285,
+              "alpha": 0.9796
+            },
+            {
+              "position": 0.2857142857142857,
+              "alpha": 0.9184
+            },
+            {
+              "position": 0.42857142857142855,
+              "alpha": 0.8163
+            },
+            {
+              "position": 0.5714285714285714,
+              "alpha": 0.6735
+            },
+            {
+              "position": 0.7142857142857143,
+              "alpha": 0.4898
+            },
+            {
+              "position": 0.8571428571428571,
+              "alpha": 0.2653
+            },
+            {
+              "position": 1.0,
+              "alpha": 0.0
+            }
+          ]
+        }
+      },
+      "render": {
+        "texture": "ring-weights.png",
+        "blend": "alpha",
+        "depthInk": false,
+        "sortMode": "none"
+      },
+      "billboard": {
+        "shape": "square",
+        "sizeValue": {
+          "mode": "curve",
+          "curve": [
+            {
+              "x": 0.0,
+              "y": 0.230769
+            },
+            {
+              "x": 0.0625,
+              "y": 0.366173
+            },
+            {
+              "x": 0.125,
+              "y": 0.484675
+            },
+            {
+              "x": 0.1875,
+              "y": 0.587402
+            },
+            {
+              "x": 0.25,
+              "y": 0.675481
+            },
+            {
+              "x": 0.3125,
+              "y": 0.750038
+            },
+            {
+              "x": 0.375,
+              "y": 0.8122
+            },
+            {
+              "x": 0.4375,
+              "y": 0.863093
+            },
+            {
+              "x": 0.5,
+              "y": 0.903846
+            },
+            {
+              "x": 0.5625,
+              "y": 0.935584
+            },
+            {
+              "x": 0.625,
+              "y": 0.959435
+            },
+            {
+              "x": 0.6875,
+              "y": 0.976525
+            },
+            {
+              "x": 0.75,
+              "y": 0.987981
+            },
+            {
+              "x": 0.8125,
+              "y": 0.994929
+            },
+            {
+              "x": 0.875,
+              "y": 0.998498
+            },
+            {
+              "x": 0.9375,
+              "y": 0.999812
+            },
+            {
+              "x": 1.0,
+              "y": 1.0
+            }
+          ]
+        },
+        "separateAxes": false,
+        "sizeValueY": {
+          "mode": "curve",
+          "curve": [
+            {
+              "x": 0.0,
+              "y": 0.230769
+            },
+            {
+              "x": 0.0625,
+              "y": 0.366173
+            },
+            {
+              "x": 0.125,
+              "y": 0.484675
+            },
+            {
+              "x": 0.1875,
+              "y": 0.587402
+            },
+            {
+              "x": 0.25,
+              "y": 0.675481
+            },
+            {
+              "x": 0.3125,
+              "y": 0.750038
+            },
+            {
+              "x": 0.375,
+              "y": 0.8122
+            },
+            {
+              "x": 0.4375,
+              "y": 0.863093
+            },
+            {
+              "x": 0.5,
+              "y": 0.903846
+            },
+            {
+              "x": 0.5625,
+              "y": 0.935584
+            },
+            {
+              "x": 0.625,
+              "y": 0.959435
+            },
+            {
+              "x": 0.6875,
+              "y": 0.976525
+            },
+            {
+              "x": 0.75,
+              "y": 0.987981
+            },
+            {
+              "x": 0.8125,
+              "y": 0.994929
+            },
+            {
+              "x": 0.875,
+              "y": 0.998498
+            },
+            {
+              "x": 0.9375,
+              "y": 0.999812
+            },
+            {
+              "x": 1.0,
+              "y": 1.0
+            }
+          ]
+        }
+      },
+      "advanced": {
+        "textureSheetAnimation": {
+          "tiles": [
+            8,
+            4
+          ],
+          "endFrame": 31,
+          "frameOverTime": {
+            "mode": "curve",
+            "curve": [
+              {
+                "x": 0.0,
+                "y": 5.114778
+              },
+              {
+                "x": 0.041666666666666664,
+                "y": 8.205944
+              },
+              {
+                "x": 0.08333333333333333,
+                "y": 10.574093
+              },
+              {
+                "x": 0.125,
+                "y": 12.533449
+              },
+              {
+                "x": 0.16666666666666666,
+                "y": 14.228692
+              },
+              {
+                "x": 0.20833333333333334,
+                "y": 15.737348
+              },
+              {
+                "x": 0.25,
+                "y": 17.104624
+              },
+              {
+                "x": 0.2916666666666667,
+                "y": 18.357953
+              },
+              {
+                "x": 0.3333333333333333,
+                "y": 19.513964
+              },
+              {
+                "x": 0.375,
+                "y": 20.582188
+              },
+              {
+                "x": 0.4166666666666667,
+                "y": 21.567248
+              },
+              {
+                "x": 0.4583333333333333,
+                "y": 22.470327
+              },
+              {
+                "x": 0.5,
+                "y": 23.290301
+              },
+              {
+                "x": 0.5416666666666666,
+                "y": 24.024762
+              },
+              {
+                "x": 0.5833333333333334,
+                "y": 24.670995
+              },
+              {
+                "x": 0.625,
+                "y": 25.226946
+              },
+              {
+                "x": 0.6666666666666666,
+                "y": 25.692094
+              },
+              {
+                "x": 0.7083333333333334,
+                "y": 26.068149
+              },
+              {
+                "x": 0.75,
+                "y": 26.359471
+              },
+              {
+                "x": 0.7916666666666666,
+                "y": 26.573162
+              },
+              {
+                "x": 0.8333333333333334,
+                "y": 26.718847
+              },
+              {
+                "x": 0.875,
+                "y": 26.808204
+              },
+              {
+                "x": 0.9166666666666666,
+                "y": 26.854387
+              },
+              {
+                "x": 0.9583333333333334,
+                "y": 26.871453
+              },
+              {
+                "x": 1.0,
+                "y": 26.873894
+              }
+            ]
+          },
+          "cycles": 1
+        }
+      }
+    },
+    {
+      "id": "sparks",
+      "name": "Sparks",
+      "mode": "billboard",
+      "enabled": true,
+      "maxParticles": 14,
+      "duration": 0.12,
+      "loop": false,
+      "modules": {
+        "velocity": true,
+        "velocityOverLifetime": false,
+        "limitVelocityOverLifetime": false,
+        "inheritVelocity": false,
+        "color": true,
+        "size": true,
+        "rotation": false,
+        "lifetimeByEmitterSpeed": false,
+        "forceOverLifetime": false,
+        "colorBySpeed": false,
+        "sizeBySpeed": false,
+        "rotationBySpeed": false,
+        "externalForces": false,
+        "noise": false,
+        "collision": false,
+        "triggers": false,
+        "subEmitters": false,
+        "textureSheetAnimation": false,
+        "lights": false,
+        "trails": false,
+        "customData": false
+      },
+      "spawn": {
+        "shape": "circle",
+        "rate": 0,
+        "rateValue": {
+          "mode": "constant",
+          "value": 0
+        },
+        "bursts": [
+          {
+            "time": 0,
+            "count": 14,
+            "cycles": 1,
+            "interval": 0,
+            "probability": 1
+          }
+        ],
+        "simulationSpace": "world",
+        "rotation": [
+          -90,
+          0,
+          0
+        ],
+        "arc": 360,
+        "sphericalDirectionAmount": 1,
+        "radius": 0.3,
+        "radiusValue": {
+          "mode": "constant",
+          "value": 0.3
+        },
+        "radiusThickness": 0.6666666666666666
+      },
+      "initializeParticle": {
+        "lifetime": {
+          "mode": "random",
+          "min": 0.32,
+          "max": 0.62,
+          "value": 0.47
+        },
+        "size": {
+          "mode": "constant",
+          "value": 1
+        },
+        "rotation": {
+          "mode": "constant",
+          "value": 0
+        },
+        "angularVelocity": {
+          "mode": "constant",
+          "value": 0
+        },
+        "velocity": {
+          "mode": "shapeDirection",
+          "speed": {
+            "mode": "random",
+            "min": 7.0,
+            "max": 14.0,
+            "value": 10.5
+          }
+        },
+        "color": {
+          "mode": "constant",
+          "color": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "startSizeSeparateAxes": true,
+        "size3D": {
+          "x": {
+            "mode": "constant",
+            "value": 0.03
+          },
+          "y": {
+            "mode": "random",
+            "min": 0.385,
+            "max": 0.77,
+            "value": 0.5775
+          },
+          "z": {
+            "mode": "constant",
+            "value": 1
+          }
+        }
+      },
+      "color": {
+        "gradient": {
+          "mode": "blend",
+          "colorStops": [
+            {
+              "position": 0,
+              "color": [
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "position": 1,
+              "color": [
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "alphaStops": [
+            {
+              "position": 0,
+              "alpha": 1
+            },
+            {
+              "position": 0.65,
+              "alpha": 1
+            },
+            {
+              "position": 1,
+              "alpha": 0
+            }
+          ]
+        }
+      },
+      "render": {
+        "texture": "stroke.png",
+        "blend": "alpha",
+        "depthInk": false,
+        "sortMode": "none",
+        "alignAxis": "spawnDirection"
+      },
+      "billboard": {
+        "shape": "square",
+        "sizeValue": {
+          "mode": "constant",
+          "value": 1
+        },
+        "separateAxes": true,
+        "sizeValueY": {
+          "mode": "curve",
+          "curve": [
+            {
+              "x": 0.0,
+              "y": 1.0
+            },
+            {
+              "x": 0.125,
+              "y": 0.723883
+            },
+            {
+              "x": 0.25,
+              "y": 0.524007
+            },
+            {
+              "x": 0.375,
+              "y": 0.37932
+            },
+            {
+              "x": 0.5,
+              "y": 0.274583
+            },
+            {
+              "x": 0.625,
+              "y": 0.198766
+            },
+            {
+              "x": 0.75,
+              "y": 0.143884
+            },
+            {
+              "x": 0.875,
+              "y": 0.104155
+            },
+            {
+              "x": 1.0,
+              "y": 0.08
+            }
+          ]
+        }
+      },
+      "forces": {
+        "gravityValue": {
+          "mode": "constant",
+          "value": 0
+        },
+        "dragValue": {
+          "mode": "curve",
+          "curve": [
+            {
+              "x": 0.0,
+              "y": 2.75
+            },
+            {
+              "x": 0.0625,
+              "y": 2.607695
+            },
+            {
+              "x": 0.125,
+              "y": 2.476263
+            },
+            {
+              "x": 0.1875,
+              "y": 2.354715
+            },
+            {
+              "x": 0.25,
+              "y": 2.242161
+            },
+            {
+              "x": 0.3125,
+              "y": 2.137802
+            },
+            {
+              "x": 0.375,
+              "y": 2.040915
+            },
+            {
+              "x": 0.4375,
+              "y": 1.950849
+            },
+            {
+              "x": 0.5,
+              "y": 1.867018
+            },
+            {
+              "x": 0.5625,
+              "y": 1.788892
+            },
+            {
+              "x": 0.625,
+              "y": 1.71599
+            },
+            {
+              "x": 0.6875,
+              "y": 1.647879
+            },
+            {
+              "x": 0.75,
+              "y": 1.584166
+            },
+            {
+              "x": 0.8125,
+              "y": 1.524494
+            },
+            {
+              "x": 0.875,
+              "y": 1.46854
+            },
+            {
+              "x": 0.9375,
+              "y": 1.41601
+            },
+            {
+              "x": 1.0,
+              "y": 1.366637
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

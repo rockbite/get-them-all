@@ -1,0 +1,96 @@
+{
+  "format": "get-them-out.lte-skin",
+  "schemaVersion": 1,
+  "id": "flash-freeze",
+  "version": 1,
+  "requiresCatalog": 1,
+  "name": "Flash Freeze",
+  "description": "The whole city iced over in a minute. Keep the gate turning and get everybody somewhere warm.",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "000e9bafac9d5ace809ba43a89cdf54734952f6c0bc44ba58becfd8bfa7c4ac2",
+      "bytes": 46260
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "bb868bc47e4e22d997753c4fa0f9a49d3bf38a744938e04170db8fe3e5b5ed10",
+      "bytes": 7326
+    }
+  },
+  "scene": {
+    "wallColor": "#f1f1f6",
+    "floorColor": "#dfe6f4"
+  },
+  "venues": [
+    {
+      "stations": 5,
+      "layoutId": "ferry-terminal",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Ferry Captain"
+      }
+    },
+    "support": [
+      {
+        "art": "police",
+        "name": "Transit Chief"
+      },
+      {
+        "art": "dispatcher",
+        "name": "Rail Dispatcher"
+      },
+      {
+        "art": "explorer",
+        "name": "Ranger"
+      },
+      {
+        "art": "hazmat",
+        "name": "Hazmat Officer"
+      },
+      {
+        "art": "construction",
+        "name": "Ground Chief"
+      }
+    ],
+    "globals": [
+      {
+        "art": "nurse",
+        "name": "Field Medic"
+      },
+      {
+        "art": "firefighter",
+        "name": "Fire Chief"
+      }
+    ],
+    "collectors": []
+  },
+  "eventClass": "none"
+}

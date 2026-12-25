@@ -1,0 +1,61 @@
+*{box-sizing:border-box}
+:root{font-family:"DM Sans","Avenir Next",system-ui,sans-serif;color:#282137;background:#f8f6ef;font-synthesis:none}
+body{margin:0}main{max-width:1080px;margin:0 auto;padding:28px 36px 24px}
+header,.heading,.kicker,.chart-head,footer,.metric,.axis{display:flex;align-items:center;justify-content:space-between}
+header{gap:12px;padding:0 0 20px;border-bottom:1px solid #d8d4c9}
+header img{border-radius:13px;box-shadow:0 2px 0 #372d3d22}
+header b,header span{display:block}header b{font-size:16px;letter-spacing:-.04em}header span,.cadence,footer,.chart p{font-size:12px;color:#675f70}
+.status{margin-left:auto;background:#e9e5dc;border:1px solid #cfc8bd;padding:6px 12px;border-radius:24px;font-size:12px;font-weight:750}
+.status::before,.cadence i{display:inline-block;content:"";width:7px;height:7px;border-radius:50%;margin-right:7px;background:#958e83}
+.status.live{background:#ddf5cd;color:#255a39;border-color:#afd99e}.status.live:before{background:#39945a;animation:pulse 2.4s infinite}.status.off{background:#ffebc0;color:#703d12}
+.heading{align-items:baseline;margin:24px 0 18px}h1,h2,p{margin:0}h1{font-size:clamp(52px,7vw,84px);line-height:1;letter-spacing:-.075em;font-weight:850}h1 span{color:#8a58df}
+.cadence{font-weight:600}.cadence i{background:#9782b1;width:6px;height:6px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{position:relative;isolation:isolate;overflow:hidden;min-height:312px;border:1.5px solid #403347;border-radius:22px;box-shadow:0 4px #403347;padding:23px 25px}
+.traffic{background:#d5bdff}.money{background:#ffe19a}
+.kicker,.metric{position:relative;z-index:2}.kicker h2,.chart h2{font-size:21px;letter-spacing:-.048em}.kicker>span{font-size:11px;font-weight:700;letter-spacing:.02em;border:1px solid #30223840;padding:5px 9px;border-radius:100px;background:#ffffff32}
+.metric{justify-content:flex-start;gap:10px;margin-top:4px;white-space:nowrap}.metric strong{display:inline-block;line-height:1.14;font-size:clamp(62px,7.4vw,95px);letter-spacing:-.083em;font-weight:800;font-variant-numeric:tabular-nums;transform-origin:left bottom}
+.delta{position:absolute;left:0;top:100%;color:#38235d;background:#ffffffb8;border-radius:20px;padding:2px 8px;font-weight:800;font-size:13px;opacity:0;pointer-events:none}
+#park{position:absolute;bottom:0;left:0;width:100%;height:114px;image-rendering:pixelated}
+
+
+.split{display:grid;grid-template-columns:1fr 1fr 1fr;margin:8px 0 0;padding:6px 0 10px}
+.split div{padding-left:12px}.split div:first-child{padding-left:0}.split div+div{border-left:1px solid #99774444}.split span,.split b{display:block}.split span{font-size:11px;color:#6d5230;font-weight:650}.split b{font-variant-numeric:tabular-nums;font-size:18px;letter-spacing:-.045em}
+.chart{background:#fffdf8;border:1px solid #d7d0c5;border-radius:22px;margin-top:21px;padding:21px 24px 15px}
+.chart p{margin-top:3px}.peak{background:#efe6ff;color:#5e4188;font-size:12px;font-weight:650;padding:6px 11px;border-radius:14px}.peak b{margin-left:4px}
+#plot{height:118px;margin-top:13px}#plot svg{width:100%;height:100%;display:block}.axis{margin:4px 0 0 28px;font-size:10px;color:#766f7d;font-weight:600}footer{gap:12px;flex-wrap:wrap;margin:15px 3px}
+@keyframes pulse{50%{box-shadow:0 0 0 4px #80bc672e}}
+@media(max-width:760px){main{padding:20px}.card{min-height:300px;padding:17px}.split{padding-left:5px;padding-right:5px}.split div{padding-left:7px}}
+@media(max-width:600px){main{padding:15px}.cards{grid-template-columns:1fr;gap:15px}.card{min-height:280px}.heading{margin:18px 0 15px}.chart{padding:17px 14px}.metric strong{font-size:66px}#park{height:102px}.cadence{font-size:10px}header{padding-bottom:14px}.chart h2{font-size:19px}footer{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important}}
+
+.geo{display:flex;flex-wrap:wrap;gap:5px;margin-top:13px;position:relative;z-index:1;max-height:56px;overflow:auto;align-content:flex-start}
+.geo span{display:flex;align-items:center;gap:5px;padding:3px 8px;border-radius:8px;background:#eadbff;color:#443459;font-size:12px;font-weight:700}
+.geo img{width:17px;height:13px;object-fit:contain}
+.card.traffic{padding-bottom:114px}
+#version-heading{margin:14px 0 4px;font-size:13px}
+#versions{list-style:none;margin:0;padding:0;font-size:12px;color:#443459}
+#versions li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:3px 0;border-top:1px solid #44345928}
+#versions li span{overflow-wrap:anywhere}
+#versions b{white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.card.traffic{padding-bottom:102px}}
+.money{display:flex;flex-direction:column;padding-bottom:0}
+.sales{margin:0 -25px;padding:10px 25px 12px;background:#ffebba;border-top:1px solid #84603444;flex:1}
+.sales-head,.sales li{display:flex;align-items:baseline;gap:8px}
+.sales-head{justify-content:space-between;margin-bottom:4px}.sales h3{margin:0;font-size:13px}.sales-head span,.sales time{color:#745d40;font-size:11px}
+.sales ul{list-style:none;margin:0;padding:0}.sales li{font-size:12px;min-height:20px}.sales li span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sales b{font-variant-numeric:tabular-nums}
+.sales time{min-width:62px;text-align:right}
+@media(max-width:760px){.money{padding-bottom:0}.sales{margin:0 -17px;padding-inline:17px}}
+
+.heading{align-items:center;gap:16px;flex-wrap:wrap}
+.heading .cadence{margin-top:6px}
+.habibi{display:flex;align-items:flex-start;gap:12px;width:286px;max-width:100%;padding:12px 15px;background:#e8f2e8;border:1px solid #9ab9a5;border-radius:14px;color:#233e34}
+.habibi canvas{flex:none;width:48px;height:48px;image-rendering:pixelated;background:#cbdfce;border-radius:8px}
+.habibi>div{min-width:0;flex:1}
+.habibi h2{margin:0 0 5px;font-size:16px;letter-spacing:-.035em}
+.habibi dl,.habibi dd{margin:0}
+.habibi dl>div{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-size:12px}
+.habibi dd{font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}
+.habibi details{margin-top:6px;color:#475e50;font-size:10px}
+.habibi summary{cursor:pointer}
+.habibi details p{margin-top:6px;font-size:12px;line-height:1.45}
+@media(max-width:600px){.habibi{width:100%}}

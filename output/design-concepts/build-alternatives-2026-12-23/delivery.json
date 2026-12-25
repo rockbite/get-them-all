@@ -1,0 +1,23 @@
+{
+  "created": "2026-12-23",
+  "generator": "Built-in image_gen",
+  "promptSet": "prompts.json",
+  "proposedScope": "24 chapters × 25 quests = 600 story quests; economy and chapter arcs to be designed after selection",
+  "concepts": [
+    {
+      "title": "The City Beneath the Sand",
+      "savedPath": "/Users/haykkirakosyan/StudioProjects/get-them-out/output/design-concepts/build-alternatives-2026-12-23/01-city-beneath-the-sand.png",
+      "generatedSource": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-abf0dd17-e7b8-49a0-947e-7c5bf8101ec7.png"
+    },
+    {
+      "title": "The Last Seed",
+      "savedPath": "/Users/haykkirakosyan/StudioProjects/get-them-out/output/design-concepts/build-alternatives-2026-12-23/02-the-last-seed.png",
+      "generatedSource": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-dcf53013-5861-415c-9c7a-15644cb86846.png"
+    },
+    {
+      "title": "The World Factory",
+      "savedPath": "/Users/haykkirakosyan/StudioProjects/get-them-out/output/design-concepts/build-alternatives-2026-12-23/03-the-world-factory.png",
+      "generatedSource": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-180e6f8c-c17d-48d4-9bb8-01a84ad5ad5a.png"
+    }
+  ]
+}

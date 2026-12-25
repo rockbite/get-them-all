@@ -1,0 +1,17 @@
+apply plugin: 'com.android.library'
+
+android {
+    namespace = "com.rockbite.mobile.helpshift"
+    compileSdk = rootProject.ext.compileSdkVersion
+    defaultConfig { minSdkVersion rootProject.ext.minSdkVersion }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
+    }
+}
+
+dependencies {
+    implementation project(':capacitor-android')
+    implementation "androidx.appcompat:appcompat:${rootProject.ext.androidxAppCompatVersion}"
+    api 'com.helpshift:helpshift-sdkx:10.6.0'
+}

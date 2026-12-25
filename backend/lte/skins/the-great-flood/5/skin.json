@@ -1,0 +1,854 @@
+{
+  "id": "the-great-flood",
+  "version": 5,
+  "requiresCatalog": 20,
+  "schemaVersion": 1,
+  "format": "get-them-out.lte-skin",
+  "name": "The Great Flood",
+  "description": "The streets are under water. Keep the gates turning and get everyone to higher ground.",
+  "translations": {
+    "es": {
+      "name": "La gran inundación",
+      "description": "Las calles están bajo el agua. Mantén los tornos en marcha y lleva a todos a un lugar elevado.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductora de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista de cercanías",
+        "ferry-captain": "Capitana de ferri",
+        "ground-crew": "Ingeniero ferroviario",
+        "surgeon": "Piloto de rescate",
+        "pilot": "Piloto regional",
+        "army-officer": "Comandante de vuelo",
+        "bellhop": "Capitán de dirigible",
+        "dispatcher": "Operador ferroviario",
+        "police": "Jefa de transporte",
+        "construction": "Jefe de tierra",
+        "firefighter": "Jefa de bomberos",
+        "hazmat": "Especialista en riesgos",
+        "candidate": "Controlador aéreo",
+        "explorer": "Guardabosques",
+        "inspector": "Topógrafa",
+        "beekeeper": "Jefa de rescate",
+        "nurse": "Sanitario",
+        "marine": "Infante de marina",
+        "mayor": "Alcalde",
+        "admiral": "Almirante"
+      },
+      "messages": {
+        "Pump out the water": "Bombear el agua",
+        "Drain the quay and stop swimmers from drowning.": "Drena el muelle para que nadie se ahogue.",
+        "SOS!": "SOS!"
+      }
+    },
+    "hy": {
+      "name": "Մեծ ջրհեղեղը",
+      "description": "Փողոցները ջրի տակ են։ Շարունակ պտտիր անցադարպասները և բոլորին հասցրու բարձրադիր վայր։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Գնացքի մեքենավար",
+        "ferry-captain": "Լաստանավի նավապետ",
+        "ground-crew": "Երկաթուղային ինժեներ",
+        "surgeon": "Փրկարար օդաչու",
+        "pilot": "Տեղական չվերթի օդաչու",
+        "army-officer": "Օդանավի հրամանատար",
+        "bellhop": "Դիրիժաբլի հրամանատար",
+        "dispatcher": "Երկաթուղու կարգավար",
+        "police": "Տրանսպորտի պետ",
+        "construction": "Ցամաքային ծառայության պետ",
+        "firefighter": "Հրշեջ խմբի պետ",
+        "hazmat": "Վտանգավոր նյութերի մասնագետ",
+        "candidate": "Օդային երթևեկության կարգավար",
+        "explorer": "Անտառապահ",
+        "inspector": "Տեղագրող",
+        "beekeeper": "Փրկարար խմբի պետ",
+        "nurse": "Դաշտային բժիշկ",
+        "marine": "Ծովային հետևակային",
+        "mayor": "Քաղաքապետ",
+        "admiral": "Ծովակալ"
+      },
+      "messages": {
+        "Pump out the water": "Պոմպով հեռացնել ջուրը",
+        "Drain the quay and stop swimmers from drowning.": "Ցամաքեցրու նավամատույցը, որ լողացողները չխեղդվեն։",
+        "SOS!": "SOS!"
+      }
+    },
+    "ar": {
+      "name": "الفيضان الكبير",
+      "description": "غمرت المياه الشوارع. أبقِ البوابات تدور وساعد الجميع على الوصول إلى أرض مرتفعة.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائقة الحافلة",
+        "medic": "الطبيب",
+        "transit-vest": "سائق القطار المحلي",
+        "ferry-captain": "قبطانة العبّارة",
+        "ground-crew": "مهندس السكك",
+        "surgeon": "طيار الإنقاذ",
+        "pilot": "طيار الرحلات المحلية",
+        "army-officer": "قائد الطائرة",
+        "bellhop": "قبطان المنطاد",
+        "dispatcher": "منسق القطارات",
+        "police": "رئيسة النقل",
+        "construction": "رئيس الطاقم الأرضي",
+        "firefighter": "رئيسة الإطفاء",
+        "hazmat": "أخصائي المواد الخطرة",
+        "candidate": "المراقب الجوي",
+        "explorer": "حارس المحمية",
+        "inspector": "المسّاحة",
+        "beekeeper": "رئيسة الإنقاذ",
+        "nurse": "المسعف الميداني",
+        "marine": "جندي البحرية",
+        "mayor": "العمدة",
+        "admiral": "الأدميرال"
+      },
+      "messages": {
+        "Pump out the water": "ضخّ المياه",
+        "Drain the quay and stop swimmers from drowning.": "اسحب المياه من الرصيف لتحمي السباحين من الغرق.",
+        "SOS!": "SOS!"
+      }
+    },
+    "de": {
+      "name": "Die große Flut",
+      "description": "Die Straßen stehen unter Wasser. Halte die Drehkreuze in Bewegung und bring alle auf höheres Gelände.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Triebfahrzeugführer",
+        "ferry-captain": "Fährkapitänin",
+        "ground-crew": "Bahningenieur",
+        "surgeon": "Rettungspilot",
+        "pilot": "Regionalpilot",
+        "army-officer": "Flugkapitän",
+        "bellhop": "Luftschiffkapitän",
+        "dispatcher": "Fahrdienstleiter",
+        "police": "Verkehrschefin",
+        "construction": "Bodencrew-Chef",
+        "firefighter": "Feuerwehrchefin",
+        "hazmat": "Gefahrgutexperte",
+        "candidate": "Fluglotse",
+        "explorer": "Ranger",
+        "inspector": "Vermesserin",
+        "beekeeper": "Rettungsleiterin",
+        "nurse": "Feldsanitäter",
+        "marine": "Marinesoldat",
+        "mayor": "Bürgermeister",
+        "admiral": "Admiral"
+      },
+      "messages": {
+        "Pump out the water": "Wasser abpumpen",
+        "Drain the quay and stop swimmers from drowning.": "Pumpe den Kai trocken und rette die Schwimmer vor dem Ertrinken.",
+        "SOS!": "SOS!"
+      }
+    },
+    "fr": {
+      "name": "La grande crue",
+      "description": "Les rues sont sous les eaux. Fais tourner les portillons et conduis tout le monde sur les hauteurs.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "ferry-captain": "Capitaine de ferry",
+        "ground-crew": "Ingénieur ferroviaire",
+        "surgeon": "Pilote de secours",
+        "pilot": "Pilote régional",
+        "army-officer": "Commandant de bord",
+        "bellhop": "Capitaine de dirigeable",
+        "dispatcher": "Régulateur ferroviaire",
+        "police": "Cheffe des transports",
+        "construction": "Chef de piste",
+        "firefighter": "Cheffe des pompiers",
+        "hazmat": "Spécialiste des risques",
+        "candidate": "Contrôleur aérien",
+        "explorer": "Garde forestier",
+        "inspector": "Géomètre",
+        "beekeeper": "Cheffe des secours",
+        "nurse": "Secouriste",
+        "marine": "Fusilier marin",
+        "mayor": "Maire",
+        "admiral": "Amiral"
+      },
+      "messages": {
+        "Pump out the water": "Pomper l’eau",
+        "Drain the quay and stop swimmers from drowning.": "Assèche le quai pour éviter les noyades.",
+        "SOS!": "SOS!"
+      }
+    },
+    "it": {
+      "name": "La grande alluvione",
+      "description": "Le strade sono allagate. Tieni in movimento i tornelli e porta tutti al sicuro su un’altura.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista regionale",
+        "ferry-captain": "Capitana del traghetto",
+        "ground-crew": "Ingegnere ferroviario",
+        "surgeon": "Pilota di soccorso",
+        "pilot": "Pilota regionale",
+        "army-officer": "Comandante di linea",
+        "bellhop": "Capitano del dirigibile",
+        "dispatcher": "Capomovimento",
+        "police": "Capo trasporti",
+        "construction": "Caposquadra di terra",
+        "firefighter": "Caposquadra dei pompieri",
+        "hazmat": "Specialista NBCR",
+        "candidate": "Controllore di volo",
+        "explorer": "Guardaparco",
+        "inspector": "Topografa",
+        "beekeeper": "Capo dei soccorsi",
+        "nurse": "Soccorritore",
+        "marine": "Fante di marina",
+        "mayor": "Sindaco",
+        "admiral": "Ammiraglio"
+      },
+      "messages": {
+        "Pump out the water": "Pompa via l’acqua",
+        "Drain the quay and stop swimmers from drowning.": "Prosciuga la banchina per evitare che i nuotatori anneghino.",
+        "SOS!": "SOS!"
+      }
+    },
+    "ja": {
+      "name": "大洪水",
+      "description": "街の道路が水にのまれた。回転ゲートを動かして、みんなを高台へ避難させよう。",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "ferry-captain": "フェリー船長",
+        "ground-crew": "鉄道技師",
+        "surgeon": "救助ヘリ操縦士",
+        "pilot": "近距離便パイロット",
+        "army-officer": "旅客機の機長",
+        "bellhop": "飛行船の船長",
+        "dispatcher": "鉄道指令員",
+        "police": "交通局長",
+        "construction": "地上班長",
+        "firefighter": "消防署長",
+        "hazmat": "危険物処理員",
+        "candidate": "航空管制官",
+        "explorer": "レンジャー",
+        "inspector": "測量士",
+        "beekeeper": "救助隊長",
+        "nurse": "救護隊員",
+        "marine": "海兵隊員",
+        "mayor": "市長",
+        "admiral": "提督"
+      },
+      "messages": {
+        "Pump out the water": "ポンプで排水",
+        "Drain the quay and stop swimmers from drowning.": "岸壁から水を抜いて、泳いでいる人を溺れないようにしよう。",
+        "SOS!": "SOS!"
+      }
+    },
+    "ko": {
+      "name": "대홍수",
+      "description": "거리가 물에 잠기고 있어요. 회전문을 계속 돌려 모두를 안전한 곳으로 대피시키세요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "의무병",
+        "transit-vest": "열차 기관사",
+        "ferry-captain": "페리 선장",
+        "ground-crew": "철도 기술자",
+        "surgeon": "구조 헬기 조종사",
+        "pilot": "지역 항공 조종사",
+        "army-officer": "여객기 기장",
+        "bellhop": "비행선 선장",
+        "dispatcher": "열차 관제사",
+        "police": "교통 책임자",
+        "construction": "지상반장",
+        "firefighter": "소방서장",
+        "hazmat": "위험물 담당관",
+        "candidate": "항공 관제사",
+        "explorer": "산림 경비원",
+        "inspector": "측량사",
+        "beekeeper": "구조대장",
+        "nurse": "현장 의무관",
+        "marine": "해병",
+        "mayor": "시장",
+        "admiral": "제독"
+      },
+      "messages": {
+        "Pump out the water": "물 퍼내기",
+        "Drain the quay and stop swimmers from drowning.": "부두의 물을 빼서 사람들이 물에 빠지지 않게 하세요.",
+        "SOS!": "SOS!"
+      }
+    },
+    "pl": {
+      "name": "Wielka powódź",
+      "description": "Ulice są pod wodą. Obracaj bramki i pomóż wszystkim dotrzeć na wyżej położony teren.",
+      "cast": {
+        "rail-conductor": "Motorniczy metra",
+        "transit-driver": "Kierowczyni autobusu",
+        "medic": "Ratownik medyczny",
+        "transit-vest": "Maszynista kolei lokalnej",
+        "ferry-captain": "Kapitanka promu",
+        "ground-crew": "Inżynier kolei",
+        "surgeon": "Pilot ratunkowy",
+        "pilot": "Pilot regionalny",
+        "army-officer": "Kapitan samolotu",
+        "bellhop": "Kapitan sterowca",
+        "dispatcher": "Dyżurny ruchu",
+        "police": "Szefowa transportu",
+        "construction": "Szef obsługi naziemnej",
+        "firefighter": "Komendantka straży",
+        "hazmat": "Specjalista ds. skażeń",
+        "candidate": "Kontroler lotów",
+        "explorer": "Strażnik parku",
+        "inspector": "Geodetka",
+        "beekeeper": "Szefowa ratowników",
+        "nurse": "Ratownik polowy",
+        "marine": "Piechur morski",
+        "mayor": "Burmistrz",
+        "admiral": "Admirał"
+      },
+      "messages": {
+        "Pump out the water": "Wypompuj wodę",
+        "Drain the quay and stop swimmers from drowning.": "Osusz nabrzeże, żeby pływający nie utonęli.",
+        "SOS!": "SOS!"
+      }
+    },
+    "pt-BR": {
+      "name": "A grande enchente",
+      "description": "As ruas estão debaixo d’água. Continue girando as catracas e leve todo mundo para um lugar mais alto.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "ferry-captain": "Capitã da balsa",
+        "ground-crew": "Engenheiro ferroviário",
+        "surgeon": "Piloto de resgate",
+        "pilot": "Piloto regional",
+        "army-officer": "Comandante de voo",
+        "bellhop": "Capitão do dirigível",
+        "dispatcher": "Controlador ferroviário",
+        "police": "Chefe de transportes",
+        "construction": "Chefe de solo",
+        "firefighter": "Chefe dos bombeiros",
+        "hazmat": "Técnico Hazmat",
+        "candidate": "Controlador de voo",
+        "explorer": "Guarda-florestal",
+        "inspector": "Topógrafa",
+        "beekeeper": "Chefe de resgate",
+        "nurse": "Socorrista de campo",
+        "marine": "Fuzileiro naval",
+        "mayor": "Prefeito",
+        "admiral": "Almirante"
+      },
+      "messages": {
+        "Pump out the water": "Bombear a água",
+        "Drain the quay and stop swimmers from drowning.": "Drene o cais para impedir que os nadadores se afoguem.",
+        "SOS!": "SOS!"
+      }
+    },
+    "ru": {
+      "name": "Великое наводнение",
+      "description": "Улицы затоплены. Вращай турникеты и помоги всем добраться до возвышенности.",
+      "cast": {
+        "rail-conductor": "Машинист метро",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист электрички",
+        "ferry-captain": "Капитан парома",
+        "ground-crew": "Путевой инженер",
+        "surgeon": "Пилот-спасатель",
+        "pilot": "Пилот местных линий",
+        "army-officer": "Командир авиалайнера",
+        "bellhop": "Капитан дирижабля",
+        "dispatcher": "Диспетчер поездов",
+        "police": "Начальник транспорта",
+        "construction": "Начальник перрона",
+        "firefighter": "Начальник пожарных",
+        "hazmat": "Специалист химзащиты",
+        "candidate": "Авиадиспетчер",
+        "explorer": "Егерь",
+        "inspector": "Геодезист",
+        "beekeeper": "Начальник спасателей",
+        "nurse": "Полевой медик",
+        "marine": "Морпех",
+        "mayor": "Мэр",
+        "admiral": "Адмирал"
+      },
+      "messages": {
+        "Pump out the water": "Откачать воду",
+        "Drain the quay and stop swimmers from drowning.": "Осуши причал, чтобы пловцы не утонули.",
+        "SOS!": "SOS!"
+      }
+    },
+    "tr": {
+      "name": "Büyük Sel",
+      "description": "Sokaklar sular altında. Turnikeleri döndürmeye devam et ve herkesi yüksek bir yere ulaştır.",
+      "cast": {
+        "rail-conductor": "Makinist",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık Görevlisi",
+        "transit-vest": "Banliyö Makinisti",
+        "ferry-captain": "Vapur Kaptanı",
+        "ground-crew": "Demiryolu Mühendisi",
+        "surgeon": "Kurtarma Pilotu",
+        "pilot": "Bölgesel Hat Pilotu",
+        "army-officer": "Kaptan Pilot",
+        "bellhop": "Zeplin Kaptanı",
+        "dispatcher": "Tren Hareket Memuru",
+        "police": "Ulaşım Şefi",
+        "construction": "Yer Hizmetleri Şefi",
+        "firefighter": "İtfaiye Şefi",
+        "hazmat": "Tehlikeli Madde Uzmanı",
+        "candidate": "Hava Trafik Kontrolörü",
+        "explorer": "Korucu",
+        "inspector": "Haritacı",
+        "beekeeper": "Kurtarma Şefi",
+        "nurse": "Saha Sağlıkçısı",
+        "marine": "Deniz Piyadesi",
+        "mayor": "Belediye Başkanı",
+        "admiral": "Amiral"
+      },
+      "messages": {
+        "Pump out the water": "Suyu pompala",
+        "Drain the quay and stop swimmers from drowning.": "Rıhtımdaki suyu boşalt ve yüzücüleri boğulmaktan kurtar.",
+        "SOS!": "SOS!"
+      }
+    },
+    "uk": {
+      "name": "Велика повінь",
+      "description": "Вулиці затоплено. Обертай турнікети й допоможи всім дістатися височини.",
+      "cast": {
+        "rail-conductor": "Машиніст",
+        "transit-driver": "Водійка автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст електрички",
+        "ferry-captain": "Капітанка порома",
+        "ground-crew": "Залізничний інженер",
+        "surgeon": "Пілот-рятувальник",
+        "pilot": "Пілот місцевих рейсів",
+        "army-officer": "Командир літака",
+        "bellhop": "Капітан дирижабля",
+        "dispatcher": "Залізничний диспетчер",
+        "police": "Керівниця перевезень",
+        "construction": "Начальник наземної служби",
+        "firefighter": "Очільниця пожежної частини",
+        "hazmat": "Фахівець із хімзахисту",
+        "candidate": "Авіадиспетчер",
+        "explorer": "Лісничий",
+        "inspector": "Геодезистка",
+        "beekeeper": "Керівниця рятувальників",
+        "nurse": "Санітар",
+        "marine": "Морпіх",
+        "mayor": "Міський голова",
+        "admiral": "Адмірал"
+      },
+      "messages": {
+        "Pump out the water": "Відкачати воду",
+        "Drain the quay and stop swimmers from drowning.": "Осуши причал, щоб плавці не потонули.",
+        "SOS!": "SOS!"
+      }
+    },
+    "zh": {
+      "name": "大洪水",
+      "description": "洪水淹没了道路。让转门转起来，带大家撤到高处。",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "ferry-captain": "渡轮船长",
+        "ground-crew": "铁路工程师",
+        "surgeon": "救援飞行员",
+        "pilot": "通勤机飞行员",
+        "army-officer": "客机机长",
+        "bellhop": "飞艇艇长",
+        "dispatcher": "铁路调度员",
+        "police": "交通主管",
+        "construction": "地勤主管",
+        "firefighter": "消防队长",
+        "hazmat": "危化品专员",
+        "candidate": "空管员",
+        "explorer": "护林员",
+        "inspector": "测绘员",
+        "beekeeper": "救援队长",
+        "nurse": "战地医护员",
+        "marine": "海军陆战队员",
+        "mayor": "市长",
+        "admiral": "舰队司令"
+      },
+      "messages": {
+        "Pump out the water": "抽水",
+        "Drain the quay and stop swimmers from drowning.": "排干码头积水，防止人们溺水。",
+        "SOS!": "SOS!"
+      }
+    }
+  },
+  "eventClass": "the-great-flood",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "9c548843edd63199b48b29683b27e373cbe3690a5455e7315b024e041fa306cd",
+      "bytes": 61248
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "923e5529e486b654038647ee8d661de6ce41ae9251091260bc3958ba7beb9e88",
+      "bytes": 15966
+    },
+    "behavior": {
+      "file": "behavior.mjs",
+      "sha256": "62fc0457fb828b4fe138975bb52cbe53b032301a605e2694d3a00c18865cf7df",
+      "bytes": 4960
+    },
+    "action-art": {
+      "file": "action-art.webp",
+      "sha256": "e935933b798a3473f1acc4de09f04fa0df60352c238040f88d5442623a38eaa1",
+      "bytes": 26406
+    },
+    "action-icon": {
+      "file": "action-icon.webp",
+      "sha256": "8d5f78f4acdb41b6ddb45ef1e12c742710169c0f348f2ea352b9771a318e772e",
+      "bytes": 14324
+    },
+    "quay": {
+      "file": "quay.glb",
+      "sha256": "5b190a940b1e1fff91455878fb881e317e27df0e85773282489f2be0c3365797",
+      "bytes": 143712
+    }
+  },
+  "scene": {
+    "wallColor": "#f2e8d5",
+    "floorColor": "#bfdfdc",
+    "doorColor": "#efa743",
+    "humanColor": "#43565e",
+    "sleepingHumanColor": "#dab388"
+  },
+  "venues": [
+    {
+      "stations": 5,
+      "layoutId": "ferry-terminal",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "presentation": {
+        "id": "flood-harbor",
+        "layout": {
+          "slots": [
+            {
+              "depth": 4.65,
+              "side": 4.4,
+              "yaw": 90
+            },
+            {
+              "depth": 5.6,
+              "side": -4.4,
+              "yaw": -90
+            },
+            {
+              "depth": 10,
+              "side": 6.5,
+              "yaw": 90
+            },
+            {
+              "depth": 11.7,
+              "side": -6.5,
+              "yaw": -90
+            },
+            {
+              "depth": 15.5,
+              "side": 6.65,
+              "yaw": 90
+            }
+          ],
+          "stations": {
+            "a": {
+              "slot": 0,
+              "type": "ferry",
+              "model": "rescue-boat",
+              "paint": "#ed6046"
+            },
+            "b": {
+              "slot": 1,
+              "type": "ferry",
+              "model": "rescue-boat",
+              "paint": "#e9a426"
+            },
+            "c": {
+              "slot": 2,
+              "type": "ferry",
+              "model": "rescue-boat",
+              "paint": "#287be0"
+            },
+            "d": {
+              "slot": 3,
+              "type": "ferry",
+              "model": "rescue-boat",
+              "paint": "#259781"
+            },
+            "e": {
+              "slot": 4,
+              "type": "ferry",
+              "model": "rescue-boat",
+              "paint": "#895cb0"
+            }
+          },
+          "openingView": {
+            "focusDepth": 5.2,
+            "zoom": 0.58,
+            "yaw": -9.65
+          },
+          "terrain": {
+            "water": "#80c3c2",
+            "shore": [
+              {
+                "depth": -46,
+                "left": -150,
+                "right": 150
+              },
+              {
+                "depth": -3,
+                "left": -100,
+                "right": 100
+              },
+              {
+                "depth": -1,
+                "left": -23,
+                "right": 23
+              },
+              {
+                "depth": -0.78,
+                "left": -14.8,
+                "right": 14.8
+              },
+              {
+                "depth": 1.95,
+                "left": -14.8,
+                "right": 14.8
+              },
+              {
+                "depth": 2.3,
+                "left": -14.8,
+                "right": 14.8
+              },
+              {
+                "depth": 2.6,
+                "left": -3.1,
+                "right": 3.1
+              },
+              {
+                "depth": 7.375,
+                "left": -3.1,
+                "right": 3.1
+              },
+              {
+                "depth": 7.5,
+                "left": -3.2,
+                "right": 3.2
+              },
+              {
+                "depth": 7.625,
+                "left": -5.3,
+                "right": 5.3
+              },
+              {
+                "depth": 7.75,
+                "left": -5.4,
+                "right": 5.4
+              },
+              {
+                "depth": 30.625,
+                "left": -5.4,
+                "right": 5.4
+              },
+              {
+                "depth": 30.75,
+                "left": -5.55,
+                "right": 5.55
+              },
+              {
+                "depth": 30.875,
+                "left": -21.6,
+                "right": 21.6
+              },
+              {
+                "depth": 31,
+                "left": -21.75,
+                "right": 21.75
+              },
+              {
+                "depth": 62.75,
+                "left": -21.75,
+                "right": 21.75
+              },
+              {
+                "depth": 63,
+                "left": -21.57,
+                "right": 21.57
+              },
+              {
+                "depth": 63.125,
+                "left": 0,
+                "right": 0
+              }
+            ],
+            "props": [],
+            "paving": "#f1e5d6",
+            "terraced": {
+              "dryApron": 2.6,
+              "transition": 0.5,
+              "bridgeHalfWidth": 1.32,
+              "treadBevel": 0.12,
+              "squareStart": 25,
+              "squareFlare": 0,
+              "endRetreat": 0.48,
+              "canalHeight": -0.55,
+              "freeboard": 0.435,
+              "profile": [
+                [
+                  0,
+                  -0.36
+                ],
+                [
+                  0.12,
+                  -0.332
+                ],
+                [
+                  0.16,
+                  -0.189
+                ],
+                [
+                  0.62,
+                  -0.16
+                ],
+                [
+                  0.66,
+                  -0.03
+                ],
+                [
+                  1,
+                  -0.006
+                ]
+              ],
+              "midRise": 0.5
+            }
+          }
+        }
+      }
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Ferry Captain"
+      },
+      "train": {
+        "art": "ground-crew",
+        "name": "Rail Engineer"
+      },
+      "helipad": {
+        "art": "surgeon",
+        "name": "Rescue Pilot"
+      },
+      "twin-prop": {
+        "art": "pilot",
+        "name": "Commuter Pilot"
+      },
+      "jumbo": {
+        "art": "army-officer",
+        "name": "Airline Captain"
+      },
+      "zeppelin": {
+        "art": "bellhop",
+        "name": "Airship Captain"
+      }
+    },
+    "support": [
+      {
+        "art": "dispatcher",
+        "name": "Rail Dispatcher"
+      },
+      {
+        "art": "police",
+        "name": "Transit Chief"
+      },
+      {
+        "art": "construction",
+        "name": "Ground Chief"
+      },
+      {
+        "art": "firefighter",
+        "name": "Fire Chief"
+      },
+      {
+        "art": "hazmat",
+        "name": "Hazmat Officer"
+      },
+      {
+        "art": "candidate",
+        "name": "Air Controller"
+      },
+      {
+        "art": "explorer",
+        "name": "Ranger"
+      },
+      {
+        "art": "inspector",
+        "name": "Surveyor"
+      },
+      {
+        "art": "beekeeper",
+        "name": "Rescue Chief"
+      },
+      {
+        "art": "nurse",
+        "name": "Field Medic"
+      }
+    ],
+    "globals": [
+      {
+        "art": "admiral",
+        "name": "Admiral"
+      },
+      {
+        "art": "mayor",
+        "name": "Mayor"
+      }
+    ],
+    "collectors": [
+      {
+        "art": "marine",
+        "name": "Marine"
+      }
+    ]
+  },
+  "behaviorConfig": {
+    "riseAt": 120,
+    "pumpAt": 180,
+    "peakAt": 300,
+    "drainSeconds": 3,
+    "riskPerSecond": 0.0008,
+    "gemPrice": "19"
+  }
+}

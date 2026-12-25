@@ -1,0 +1,369 @@
+{
+  "date": "2026-12-23",
+  "browser": "159.0.8154.113",
+  "levels": [
+    {
+      "id": 1,
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "mode": "pointer input"
+    },
+    {
+      "id": 2,
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "mode": "stored solution through real simulation",
+      "drawCalls": 6
+    },
+    {
+      "id": 3,
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "mode": "stored solution through real simulation",
+      "drawCalls": 6
+    },
+    {
+      "id": 4,
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "mode": "stored solution through real simulation",
+      "drawCalls": 6
+    },
+    {
+      "id": 5,
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "mode": "stored solution through real simulation",
+      "drawCalls": 6
+    },
+    {
+      "id": 6,
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "mode": "stored solution through real simulation",
+      "drawCalls": 6
+    },
+    {
+      "id": 7,
+      "rescued": 16,
+      "lost": 0,
+      "total": 16,
+      "mode": "stored solution through real simulation",
+      "drawCalls": 6
+    },
+    {
+      "id": 8,
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "mode": "stored solution through real simulation",
+      "drawCalls": 6
+    },
+    {
+      "id": 9,
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "mode": "stored solution through real simulation",
+      "drawCalls": 6
+    },
+    {
+      "id": 10,
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "mode": "stored solution through real simulation",
+      "drawCalls": 6
+    }
+  ],
+  "completion": {
+    "active": false,
+    "screen": "result",
+    "level": 10,
+    "rescued": 12,
+    "lost": 0,
+    "total": 12,
+    "moves": 20,
+    "angles": [
+      1.734723475976807e-18,
+      3.141592653589793,
+      -7.853981633974483,
+      -1.5707963267948966,
+      6.283185307179586,
+      -3.141592653589793
+    ],
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      }
+    ],
+    "gems": "1.2400000000000002e2",
+    "labels": [
+      "Get Them Out",
+      "Get Them Out",
+      "124",
+      "124",
+      "Rescue",
+      "Rescue",
+      "10/10 levels completed",
+      "10/10 levels completed",
+      "1",
+      "1",
+      "Replay",
+      "Replay",
+      "2",
+      "2",
+      "Replay",
+      "Replay",
+      "3",
+      "3",
+      "Replay",
+      "Replay",
+      "4",
+      "4",
+      "Replay",
+      "Replay",
+      "5",
+      "5",
+      "Replay",
+      "Replay",
+      "6",
+      "6",
+      "Replay",
+      "Replay",
+      "7",
+      "7",
+      "Replay",
+      "Replay",
+      "8",
+      "8",
+      "Replay",
+      "Replay",
+      "9",
+      "9",
+      "Replay",
+      "Replay",
+      "10",
+      "10",
+      "Replay",
+      "Replay",
+      "Build",
+      "Build",
+      "Rescue",
+      "Rescue"
+    ],
+    "stats": {
+      "calls": 4378,
+      "frameCalls": 1,
+      "drawCalls": 0,
+      "triangles": 0,
+      "points": 0,
+      "lines": 0,
+      "timestamp": 0,
+      "walkers": 0
+    },
+    "buffer": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "rewardAfterAllLevels": "1.2400000000000002e2",
+  "loss": {
+    "level": 1,
+    "rescued": 4,
+    "lost": 8,
+    "screen": "result",
+    "method": "real pointer input"
+  },
+  "reset": {
+    "active": false,
+    "screen": "playing",
+    "level": 1,
+    "rescued": 0,
+    "lost": 0,
+    "total": 12,
+    "moves": 0,
+    "angles": [
+      0,
+      0
+    ],
+    "levels": [
+      {
+        "id": 1,
+        "status": "available"
+      },
+      {
+        "id": 2,
+        "status": "locked"
+      },
+      {
+        "id": 3,
+        "status": "locked"
+      },
+      {
+        "id": 4,
+        "status": "locked"
+      },
+      {
+        "id": 5,
+        "status": "locked"
+      },
+      {
+        "id": 6,
+        "status": "locked"
+      },
+      {
+        "id": 7,
+        "status": "locked"
+      },
+      {
+        "id": 8,
+        "status": "locked"
+      },
+      {
+        "id": 9,
+        "status": "locked"
+      },
+      {
+        "id": 10,
+        "status": "locked"
+      }
+    ],
+    "gems": "0",
+    "labels": [
+      "Get Them Out",
+      "Get Them Out",
+      "0",
+      "0",
+      "Rescue",
+      "Rescue",
+      "0/10 levels completed",
+      "0/10 levels completed",
+      "1",
+      "1",
+      "Play",
+      "Play",
+      "2",
+      "2",
+      "Locked",
+      "Locked",
+      "3",
+      "3",
+      "Locked",
+      "Locked",
+      "4",
+      "4",
+      "Locked",
+      "Locked",
+      "5",
+      "5",
+      "Locked",
+      "Locked",
+      "6",
+      "6",
+      "Locked",
+      "Locked",
+      "7",
+      "7",
+      "Locked",
+      "Locked",
+      "8",
+      "8",
+      "Locked",
+      "Locked",
+      "9",
+      "9",
+      "Locked",
+      "Locked",
+      "10",
+      "10",
+      "Locked",
+      "Locked",
+      "Build",
+      "Build",
+      "Rescue",
+      "Rescue"
+    ],
+    "stats": {
+      "calls": 2991,
+      "frameCalls": 1,
+      "drawCalls": 0,
+      "triangles": 0,
+      "points": 0,
+      "lines": 0,
+      "timestamp": 0,
+      "walkers": 0
+    },
+    "buffer": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "checks": {
+    "lockedLevelRejected": true,
+    "buildEmpty": true,
+    "introFirstTwoVisits": true,
+    "manualDrag": true,
+    "replayReset": true,
+    "exitResumeAndReturn": true,
+    "freeRetry": true,
+    "persistenceAfterReload": true,
+    "completedReplayPaysNoDuplicate": true,
+    "settingsPersist": true,
+    "arabicLayout": true,
+    "profileNamePersists": true,
+    "touchNavigation320x568": true,
+    "desktopPortraitFrame1200x900": true,
+    "debugHelpAndFps": true,
+    "debugReset": true,
+    "productionHomeBuildIntroPlayExit": true,
+    "productionDebugAbsent": true
+  },
+  "pageErrors": [],
+  "productionPageErrors": [],
+  "externalHttpRequests": [],
+  "productionExternalHttpRequests": []
+}

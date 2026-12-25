@@ -1,0 +1,352 @@
+{
+  "format": "get-them-out.lte-skin",
+  "schemaVersion": 1,
+  "id": "dinosaur-breakout",
+  "version": 1,
+  "requiresCatalog": 7,
+  "name": "Dinosaur Breakout",
+  "description": "A dinosaur smashed the park fence. Help the Ranger get the visitors to the last ferry.",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "a4f71920eb10be120e2269c12dc1c480aefc3cb3279c2c89eb4ff70b0aef03df",
+      "bytes": 54776
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "a5f9f91e58815324a693b2d4b5a8438a72acc4e579ae76f798312a39121f3661",
+      "bytes": 17184
+    }
+  },
+  "scene": {
+    "wallColor": "#f3e4c9",
+    "floorColor": "#e5dfb9",
+    "doorColor": "#e8a246",
+    "humanColor": "#60654a"
+  },
+  "venues": [
+    {
+      "stations": 5,
+      "layoutId": "ferry-terminal",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Ferry Captain"
+      }
+    },
+    "support": [
+      {
+        "art": "dispatcher",
+        "name": "Rail Dispatcher"
+      },
+      {
+        "art": "police",
+        "name": "Transit Chief"
+      },
+      {
+        "art": "inspector",
+        "name": "Surveyor"
+      },
+      {
+        "art": "construction",
+        "name": "Ground Chief"
+      },
+      {
+        "art": "nurse",
+        "name": "Field Medic"
+      }
+    ],
+    "globals": [
+      {
+        "art": "explorer",
+        "name": "Ranger"
+      },
+      {
+        "art": "beekeeper",
+        "name": "Rescue Chief"
+      }
+    ],
+    "collectors": []
+  },
+  "eventClass": "none",
+  "translations": {
+    "es": {
+      "name": "Fuga de dinosaurios",
+      "description": "Un dinosaurio ha destrozado la valla del parque. Ayuda al guardabosques a llevar a los visitantes hasta el último ferri.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductora de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista de cercanías",
+        "ferry-captain": "Capitana de ferri",
+        "dispatcher": "Operador ferroviario",
+        "police": "Jefa de transporte",
+        "inspector": "Topógrafa",
+        "construction": "Jefe de tierra",
+        "nurse": "Sanitario",
+        "explorer": "Guardabosques",
+        "beekeeper": "Jefa de rescate"
+      }
+    },
+    "hy": {
+      "name": "Դինոզավրերի փախուստ",
+      "description": "Դինոզավրը կոտրել է այգու ցանկապատը։ Օգնիր անտառապահին այցելուներին հասցնել վերջին լաստանավին։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Գնացքի մեքենավար",
+        "ferry-captain": "Լաստանավի նավապետ",
+        "dispatcher": "Երկաթուղու կարգավար",
+        "police": "Տրանսպորտի պետ",
+        "inspector": "Տեղագրող",
+        "construction": "Ցամաքային ծառայության պետ",
+        "nurse": "Դաշտային բժիշկ",
+        "explorer": "Անտառապահ",
+        "beekeeper": "Փրկարար խմբի պետ"
+      }
+    },
+    "ar": {
+      "name": "هروب الديناصورات",
+      "description": "حطّم ديناصور سياج المنتزه. ساعد حارس المنتزه على إيصال الزوار إلى العبّارة الأخيرة.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائقة الحافلة",
+        "medic": "الطبيب",
+        "transit-vest": "سائق القطار المحلي",
+        "ferry-captain": "قبطانة العبّارة",
+        "dispatcher": "منسق القطارات",
+        "police": "رئيسة النقل",
+        "inspector": "المسّاحة",
+        "construction": "رئيس الطاقم الأرضي",
+        "nurse": "المسعف الميداني",
+        "explorer": "حارس المحمية",
+        "beekeeper": "رئيسة الإنقاذ"
+      }
+    },
+    "de": {
+      "name": "Dino-Ausbruch",
+      "description": "Ein Dino hat den Parkzaun durchbrochen. Hilf dem Ranger, die Besucher zur letzten Fähre zu bringen.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Triebfahrzeugführer",
+        "ferry-captain": "Fährkapitänin",
+        "dispatcher": "Fahrdienstleiter",
+        "police": "Verkehrschefin",
+        "inspector": "Vermesserin",
+        "construction": "Bodencrew-Chef",
+        "nurse": "Feldsanitäter",
+        "explorer": "Ranger",
+        "beekeeper": "Rettungsleiterin"
+      }
+    },
+    "fr": {
+      "name": "Dinosaures en cavale",
+      "description": "Un dinosaure a défoncé la clôture du parc. Aide le garde forestier à conduire les visiteurs jusqu’au dernier ferry.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "ferry-captain": "Capitaine de ferry",
+        "dispatcher": "Régulateur ferroviaire",
+        "police": "Cheffe des transports",
+        "inspector": "Géomètre",
+        "construction": "Chef de piste",
+        "nurse": "Secouriste",
+        "explorer": "Garde forestier",
+        "beekeeper": "Cheffe des secours"
+      }
+    },
+    "it": {
+      "name": "Dinosauri in fuga",
+      "description": "Un dinosauro ha sfondato la recinzione del parco. Aiuta il ranger a portare i visitatori fino all’ultimo traghetto.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista regionale",
+        "ferry-captain": "Capitana del traghetto",
+        "dispatcher": "Capomovimento",
+        "police": "Capo trasporti",
+        "inspector": "Topografa",
+        "construction": "Caposquadra di terra",
+        "nurse": "Soccorritore",
+        "explorer": "Guardaparco",
+        "beekeeper": "Capo dei soccorsi"
+      }
+    },
+    "ja": {
+      "name": "恐竜大脱走",
+      "description": "恐竜が柵をこえた！レンジャーと力を合わせて、みんなを最終のフェリーまで連れていこう。",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "ferry-captain": "フェリー船長",
+        "dispatcher": "鉄道指令員",
+        "police": "交通局長",
+        "inspector": "測量士",
+        "construction": "地上班長",
+        "nurse": "救護隊員",
+        "explorer": "レンジャー",
+        "beekeeper": "救助隊長"
+      }
+    },
+    "ko": {
+      "name": "공룡 탈출",
+      "description": "공룡이 공원 울타리 밖으로 나왔어요! 공원 관리원을 도와 방문객들을 마지막 여객선까지 안내하세요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "의무병",
+        "transit-vest": "열차 기관사",
+        "ferry-captain": "페리 선장",
+        "dispatcher": "열차 관제사",
+        "police": "교통 책임자",
+        "inspector": "측량사",
+        "construction": "지상반장",
+        "nurse": "현장 의무관",
+        "explorer": "산림 경비원",
+        "beekeeper": "구조대장"
+      }
+    },
+    "pl": {
+      "name": "Ucieczka dinozaurów",
+      "description": "Dinozaur staranował ogrodzenie parku. Pomóż strażnikowi doprowadzić zwiedzających na ostatni prom.",
+      "cast": {
+        "rail-conductor": "Motorniczy metra",
+        "transit-driver": "Kierowczyni autobusu",
+        "medic": "Ratownik medyczny",
+        "transit-vest": "Maszynista kolei lokalnej",
+        "ferry-captain": "Kapitanka promu",
+        "dispatcher": "Dyżurny ruchu",
+        "police": "Szefowa transportu",
+        "inspector": "Geodetka",
+        "construction": "Szef obsługi naziemnej",
+        "nurse": "Ratownik polowy",
+        "explorer": "Strażnik parku",
+        "beekeeper": "Szefowa ratowników"
+      }
+    },
+    "pt-BR": {
+      "name": "Fuga dos dinossauros",
+      "description": "Um dinossauro derrubou a cerca do parque. Ajude o guarda florestal a levar os visitantes até a última balsa.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "ferry-captain": "Capitã da balsa",
+        "dispatcher": "Controlador ferroviário",
+        "police": "Chefe de transportes",
+        "inspector": "Topógrafa",
+        "construction": "Chefe de solo",
+        "nurse": "Socorrista de campo",
+        "explorer": "Guarda-florestal",
+        "beekeeper": "Chefe de resgate"
+      }
+    },
+    "ru": {
+      "name": "Побег динозавров",
+      "description": "Динозавр проломил ограду парка. Помоги рейнджеру довести посетителей до последнего парома.",
+      "cast": {
+        "rail-conductor": "Машинист метро",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист электрички",
+        "ferry-captain": "Капитан парома",
+        "dispatcher": "Диспетчер поездов",
+        "police": "Начальник транспорта",
+        "inspector": "Геодезист",
+        "construction": "Начальник перрона",
+        "nurse": "Полевой медик",
+        "explorer": "Егерь",
+        "beekeeper": "Начальник спасателей"
+      }
+    },
+    "tr": {
+      "name": "Dinozorlar Firarda",
+      "description": "Bir dinozor parkın çitini parçaladı. Park görevlisinin ziyaretçileri son feribota yetiştirmesine yardım et.",
+      "cast": {
+        "rail-conductor": "Makinist",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık Görevlisi",
+        "transit-vest": "Banliyö Makinisti",
+        "ferry-captain": "Vapur Kaptanı",
+        "dispatcher": "Tren Hareket Memuru",
+        "police": "Ulaşım Şefi",
+        "inspector": "Haritacı",
+        "construction": "Yer Hizmetleri Şefi",
+        "nurse": "Saha Sağlıkçısı",
+        "explorer": "Korucu",
+        "beekeeper": "Kurtarma Şefi"
+      }
+    },
+    "uk": {
+      "name": "Втеча динозаврів",
+      "description": "Динозавр проломив огорожу парку. Допоможи рейнджеру довести відвідувачів до останнього порома.",
+      "cast": {
+        "rail-conductor": "Машиніст",
+        "transit-driver": "Водійка автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст електрички",
+        "ferry-captain": "Капітанка порома",
+        "dispatcher": "Залізничний диспетчер",
+        "police": "Керівниця перевезень",
+        "inspector": "Геодезистка",
+        "construction": "Начальник наземної служби",
+        "nurse": "Санітар",
+        "explorer": "Лісничий",
+        "beekeeper": "Керівниця рятувальників"
+      }
+    },
+    "zh": {
+      "name": "恐龙出逃",
+      "description": "一只恐龙逃出了围栏！和护林员一起把游客送上最后一班渡轮。",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "ferry-captain": "渡轮船长",
+        "dispatcher": "铁路调度员",
+        "police": "交通主管",
+        "inspector": "测绘员",
+        "construction": "地勤主管",
+        "nurse": "战地医护员",
+        "explorer": "护林员",
+        "beekeeper": "救援队长"
+      }
+    }
+  }
+}

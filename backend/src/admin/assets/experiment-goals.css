@@ -1,0 +1,524 @@
+
+/* Tabs between views of one record. */
+.page-head:has(+ .tabs) {
+  margin-bottom: 0;
+  border-bottom: 0;
+  padding-bottom: 14px;
+}
+.tabs {
+  display: flex;
+  gap: 22px;
+  margin: 0 0 20px;
+  border-bottom: 1px solid var(--line);
+}
+.tabs a {
+  padding: 0 1px 9px;
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 500;
+  transition: color 120ms var(--ease), border-color 120ms var(--ease);
+}
+.tabs a:hover {
+  color: var(--text);
+  text-decoration: none;
+}
+.tabs a[aria-current='page'] {
+  color: var(--text-strong);
+  border-bottom-color: var(--accent-text);
+}
+
+/* Experiment groups keep one colour everywhere. The baseline is a neutral ink;
+   variants follow a fixed categorical order validated for colour vision deficiency
+   and 3:1 contrast against the panel surface. */
+.g0 { --c: #a19d98; }
+.g1 { --c: #338ced; }
+.g2 { --c: #e76624; }
+.g3 { --c: #00a888; }
+.g4 { --c: #d28e05; }
+.g5 { --c: #e24d8b; }
+.g6 { --c: #0aac23; }
+.g7 { --c: #9887ef; }
+.swatch {
+  display: inline-block;
+  flex: none;
+  width: 8px;
+  height: 8px;
+  margin-right: 7px;
+  border-radius: 2px;
+  background: var(--c);
+  vertical-align: 0.05em;
+}
+.swatch.line {
+  width: 16px;
+  height: 0;
+  border-radius: 0;
+  background: none;
+  border-top: 2px solid var(--c);
+  vertical-align: 0.3em;
+}
+.swatch.line.g0 {
+  border-top-style: dashed;
+}
+
+/* Goal picker: segmented settings, family switches, chips and level tokens.
+   Each control is a real radio, checkbox or text field underneath. */
+.goal-setup > .lede {
+  max-width: 70ch;
+}
+.picker-settings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 40px;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+.setting {
+  display: grid;
+  gap: 7px;
+  align-content: start;
+  max-width: 34rem;
+}
+.setting-title,
+.token-title {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+.setting small,
+.token-field small {
+  font-size: 12px;
+  color: var(--text-faint);
+}
+.segmented {
+  display: inline-flex;
+  justify-self: start;
+  gap: 2px;
+  padding: 2px;
+  background: var(--field);
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+}
+.segmented label,
+.chip,
+.switch {
+  position: relative;
+  display: inline-flex;
+  max-width: none;
+  margin: 0;
+}
+.segmented input,
+.chip input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.segmented span {
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text-muted);
+  white-space: nowrap;
+  transition: background 120ms var(--ease), color 120ms var(--ease);
+}
+.segmented label:hover span {
+  color: var(--text);
+  background: var(--hover);
+}
+.segmented input:checked + span {
+  color: var(--text-strong);
+  background: var(--active);
+  box-shadow: inset 0 0 0 1px var(--line-strong), 0 1px 2px rgb(0 0 0 / 0.35);
+}
+.segmented input:focus-visible + span,
+.chip input:focus-visible + span,
+.switch input:focus-visible + span {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.goal-families {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 12px;
+}
+.goal-family {
+  padding: 12px 14px 14px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  transition: border-color 150ms var(--ease);
+}
+.goal-family:has(input:checked),
+.goal-family.funnels:has(.token) {
+  border-color: var(--line-strong);
+}
+.goal-family header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.goal-family h3 {
+  font-size: 13px;
+}
+.family-count {
+  margin-left: auto;
+  font-size: 11.5px;
+  color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+}
+.goal-family.funnels {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 20px;
+}
+@media (max-width: 900px) {
+  .goal-family.funnels {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.goal-family.funnels header {
+  grid-column: 1 / -1;
+}
+
+.switch {
+  cursor: pointer;
+}
+.switch input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.switch span {
+  position: relative;
+  width: 28px;
+  height: 16px;
+  border-radius: 8px;
+  background: var(--line-strong);
+  transition: background 150ms var(--ease);
+}
+.switch span::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--text-muted);
+  transition: transform 150ms var(--ease), background 150ms var(--ease);
+}
+.switch:hover span {
+  background: var(--border-input);
+}
+.switch input:checked + span {
+  background: var(--accent);
+}
+.switch input:checked + span::after {
+  transform: translateX(12px);
+  background: var(--on-accent);
+}
+.switch input:indeterminate + span {
+  background: var(--accent-line);
+}
+.switch input:indeterminate + span::after {
+  transform: translateX(6px);
+  background: var(--accent-text);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.chip span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 28px;
+  padding: 0 11px 0 9px;
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 12.5px;
+  font-weight: 500;
+  white-space: nowrap;
+  user-select: none;
+  transition: background 120ms var(--ease), border-color 120ms var(--ease), color 120ms var(--ease);
+}
+/* A ring that fills when the goal is on, so chips keep their width. */
+.chip span::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-input);
+  transition: background 120ms var(--ease), border-color 120ms var(--ease), box-shadow 120ms var(--ease);
+}
+.chip:hover span {
+  color: var(--text);
+  border-color: var(--border-input);
+}
+.chip input:checked + span {
+  color: var(--text-strong);
+  background: var(--accent-subtle);
+  border-color: var(--accent-line);
+}
+.chip input:checked + span::before {
+  border-color: var(--accent-text);
+  background: var(--accent-text);
+  box-shadow: inset 0 0 0 2px var(--accent-subtle);
+}
+.chip:active span {
+  transform: scale(0.97);
+}
+
+.token-field {
+  display: grid;
+  gap: 7px;
+  align-content: start;
+}
+.token-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  min-height: 36px;
+  padding: 5px 6px;
+  background: var(--field);
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: border-color 120ms var(--ease), box-shadow 120ms var(--ease);
+}
+.token-box:hover {
+  border-color: var(--text-faint);
+}
+.token-box:focus-within {
+  border-color: var(--focus);
+  box-shadow: 0 0 0 3px var(--accent-subtle);
+}
+.token-field.invalid .token-box {
+  border-color: var(--danger-text);
+}
+.token-field.invalid small {
+  color: var(--danger-text);
+}
+.token {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  height: 24px;
+  padding: 0 2px 0 9px;
+  border-radius: 12px;
+  background: var(--accent-subtle);
+  border: 1px solid var(--accent-line);
+  color: var(--text-strong);
+  font-size: 12.5px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.token button {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1;
+  box-shadow: none;
+}
+.token button:hover {
+  background: var(--accent-line);
+  color: var(--text-strong);
+}
+.token-add {
+  height: 24px;
+  padding: 0 10px;
+  border: 1px dashed var(--border-input);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 12.5px;
+}
+.token-add::before {
+  content: '+';
+  margin-right: 2px;
+  font-size: 14px;
+  line-height: 1;
+}
+.token-add[aria-expanded='true']::before {
+  content: none;
+}
+.token-add:hover {
+  border-color: var(--text-faint);
+  background: var(--hover);
+  color: var(--text);
+}
+.token-add[aria-expanded='true'] {
+  border-style: solid;
+  border-color: var(--accent-line);
+  background: var(--accent-subtle);
+  color: var(--text-strong);
+}
+
+/* Level grid: one row per itinerary city, one cell per level. */
+.level-picker {
+  display: grid;
+  gap: 8px;
+  margin-top: 2px;
+  padding: 8px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.35);
+}
+.level-picker[hidden] {
+  display: none;
+}
+.level-picker input[type='search'] {
+  height: 30px;
+}
+.level-list {
+  display: grid;
+  align-content: start;
+  gap: 1px;
+  max-height: 272px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 2px;
+}
+.city-row {
+  display: grid;
+  grid-template-columns: 116px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  padding: 3px 4px;
+  border-radius: 6px;
+}
+.city-row[hidden] {
+  display: none;
+}
+.city-row:hover {
+  background: var(--surface-2);
+}
+.city-name {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  min-width: 0;
+  font-size: 12.5px;
+  color: var(--text);
+  white-space: nowrap;
+}
+.city-name small {
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.level-cells {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(28px, 1fr));
+  gap: 3px;
+}
+button.level-cell {
+  height: 26px;
+  min-width: 0;
+  padding: 0;
+  border-radius: 5px;
+  border-color: var(--line);
+  background: var(--field);
+  color: var(--text-muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+button.level-cell:hover {
+  border-color: var(--border-input);
+  background: var(--hover);
+  color: var(--text);
+}
+button.level-cell[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+button.level-cell[aria-pressed='true']:hover {
+  background: var(--accent-hover);
+}
+button.level-cell:disabled {
+  opacity: 0.3;
+}
+
+.picker-foot {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: 18px;
+  padding: 14px 0 2px;
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+.picker-summary {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+.picker-summary.none {
+  color: var(--text-faint);
+}
+.picker-summary.over {
+  color: var(--danger-text);
+}
+.picker-note {
+  margin: 0;
+  font-size: 12px;
+  color: var(--warning-text);
+}
+.picker-foot button {
+  margin-left: auto;
+}
+details.goal-editor > summary .hint {
+  margin: 0 0 0 10px;
+  font-weight: 400;
+}
+.goal-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0;
+  margin: 0 0 12px;
+  list-style: none;
+}
+.goal-list li {
+  padding: 3px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}

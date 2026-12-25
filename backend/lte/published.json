@@ -1,0 +1,3676 @@
+{
+  "format": "get-them-out.lte-published",
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "file": "balances/tpb-b1/1/balance.json",
+      "bytes": 462453,
+      "sha256": "e6828db7dd9884189c726b8c3b40e19a77f8a2d6b53a4e7230523be52cc02012",
+      "kind": "balance",
+      "id": "tpb-b1",
+      "version": 1,
+      "publishedAt": "2026-11-29T09:37:26.395Z"
+    },
+    {
+      "file": "balances/tpb-b2/1/balance.json",
+      "bytes": 234395,
+      "sha256": "883764a03ac0339af9186229089c5dc38fcda992e3b277e792bbab98ac1d03c3",
+      "kind": "balance",
+      "id": "tpb-b2",
+      "version": 1,
+      "publishedAt": "2026-11-29T09:37:26.615Z"
+    },
+    {
+      "file": "balances/tpb-b3/1/balance.json",
+      "bytes": 302359,
+      "sha256": "4a94845b9ac9f5597b0069badc245124d46898d2edbf5c00cae64b5b46a9b78b",
+      "kind": "balance",
+      "id": "tpb-b3",
+      "version": 1,
+      "publishedAt": "2026-11-29T09:37:26.836Z"
+    },
+    {
+      "file": "balances/tpb-b4/1/balance.json",
+      "bytes": 303459,
+      "sha256": "72091c1a081fee0e8fc2346eb2e09d2b11b791197a8a97214d7359788f9eeb82",
+      "kind": "balance",
+      "id": "tpb-b4",
+      "version": 1,
+      "publishedAt": "2026-11-29T09:37:27.062Z"
+    },
+    {
+      "file": "skins/flash-freeze/1/skin.json",
+      "bytes": 1945,
+      "sha256": "637037773a97e24f72aca2665787580b26e3c912aca5a5db151835f014c02b12",
+      "kind": "skin",
+      "id": "flash-freeze",
+      "version": 1,
+      "publishedAt": "2026-11-29T09:37:27.523Z",
+      "assets": {
+        "header": {
+          "file": "skins/flash-freeze/1/header.webp",
+          "bytes": 46260,
+          "sha256": "000e9bafac9d5ace809ba43a89cdf54734952f6c0bc44ba58becfd8bfa7c4ac2"
+        },
+        "icon": {
+          "file": "skins/flash-freeze/1/icon.webp",
+          "bytes": 7326,
+          "sha256": "bb868bc47e4e22d997753c4fa0f9a49d3bf38a744938e04170db8fe3e5b5ed10"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/main-managers-a/1/pack.json",
+      "bytes": 4251,
+      "sha256": "0cc5624c279907218eceb60fcdd0675e2306616a94962c287c6c1aa00fcad95a",
+      "kind": "reward-pack",
+      "id": "main-managers-a",
+      "version": 1,
+      "publishedAt": "2026-11-29T09:37:27.749Z"
+    },
+    {
+      "file": "reward-packs/gems-and-boxes-a/1/pack.json",
+      "bytes": 3400,
+      "sha256": "9e4e35fe8672a62008e6fce2746570f293c66be93614498f91b337d50872ad20",
+      "kind": "reward-pack",
+      "id": "gems-and-boxes-a",
+      "version": 1,
+      "publishedAt": "2026-11-29T09:37:27.966Z"
+    },
+    {
+      "file": "balances/tpb-b2/2/balance.json",
+      "bytes": 235564,
+      "sha256": "10ddb34c107fd7bc2414bc298995a151c47a4d246e0baaf2ea368ca0ced08da8",
+      "kind": "balance",
+      "id": "tpb-b2",
+      "version": 2,
+      "publishedAt": "2026-11-29T12:47:07.613Z"
+    },
+    {
+      "file": "skins/godzilla-evacuation/8/skin.json",
+      "bytes": 3463,
+      "sha256": "e5a6a99a2a12290aa04f145bfefd25b9e646158ef2b5becefbfbbb2107486c1b",
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 8,
+      "publishedAt": "2026-11-29T13:25:33.950Z",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/8/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/8/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/8/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/8/behavior.mjs",
+          "bytes": 34551,
+          "sha256": "c6a2b1a1a1df5ab9cfbb97beff8371f89fb284ced713f2b3ceae5adfe98accc9"
+        }
+      }
+    },
+    {
+      "file": "skins/godzilla-evacuation/9/skin.json",
+      "bytes": 3463,
+      "sha256": "5913ed94cc7cfe0ae5619bbef929b9b6d3e68b4bf52eee938a1f4a78a0e80ae0",
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 9,
+      "publishedAt": "2026-11-29T13:33:26.892Z",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/9/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/9/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/9/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/9/behavior.mjs",
+          "bytes": 34666,
+          "sha256": "36c3d56d1337be69aa8e0e109cf4283c4763b531fbdc0cc05c39696d5485cd8d"
+        }
+      }
+    },
+    {
+      "file": "skins/godzilla-evacuation/10/skin.json",
+      "bytes": 3464,
+      "sha256": "8c3732396634e762282700331888dedde14c87c7ecfe2384eaaefc3db36b2f24",
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 10,
+      "publishedAt": "2026-11-29T13:36:33.584Z",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/10/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/10/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/10/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/10/behavior.mjs",
+          "bytes": 35747,
+          "sha256": "29125628bc6070a3006fa2f03f454dd73b49b7f5555ec81aa639907d3908896f"
+        }
+      }
+    },
+    {
+      "file": "skins/godzilla-evacuation/11/skin.json",
+      "bytes": 3464,
+      "sha256": "e1c5d62a30b4b691a6c5e04dac0b46b87021eb99c7fba00846d32fcbe0400c9c",
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 11,
+      "publishedAt": "2026-11-29T13:37:12.363Z",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/11/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/11/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/11/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/11/behavior.mjs",
+          "bytes": 35785,
+          "sha256": "2c4d15b40a245e670d068f02a3f0caf383467233063335df8ba3012740fae0da"
+        }
+      }
+    },
+    {
+      "file": "skins/godzilla-evacuation/12/skin.json",
+      "bytes": 3464,
+      "sha256": "8afc30f2d52c93254a6203cc45165d4fd5ee16cecdd0770bd16d95265a97063e",
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 12,
+      "publishedAt": "2026-11-29T13:50:02.225Z",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/12/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/12/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/12/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/12/behavior.mjs",
+          "bytes": 37908,
+          "sha256": "6b24b3ccb278203e44801718e26bc1b24a9241a6316ed07b21a7dc285f8869a5"
+        }
+      }
+    },
+    {
+      "file": "skins/godzilla-evacuation/13/skin.json",
+      "bytes": 3464,
+      "sha256": "7e6609588d12deb6db9fef9379daf425792cd23c7efc0c89d6296aef38e2c1d6",
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 13,
+      "publishedAt": "2026-11-29T14:38:46.661Z",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/13/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/13/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/13/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/13/behavior.mjs",
+          "bytes": 43509,
+          "sha256": "a669be93ad8cab70cfdf0567937352a0d6ab9d35bc39ee4118fbb9d7aa97a5af"
+        }
+      }
+    },
+    {
+      "file": "skins/godzilla-evacuation/14/skin.json",
+      "bytes": 3629,
+      "sha256": "89a7ab5fde0fc94f2c81d8144647f14366b28c868c3d284d05f7083bc45cd0c8",
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 14,
+      "publishedAt": "2026-11-29T14:47:04.968Z",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/14/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/14/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/14/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/14/behavior.mjs",
+          "bytes": 43615,
+          "sha256": "e90cba5d9712022eb4e079788899ed12beb09ed5554197e013ff53fe6ee208bd"
+        },
+        "action-art": {
+          "file": "skins/godzilla-evacuation/14/action-art.webp",
+          "bytes": 32046,
+          "sha256": "9d5dbcd80911b676476953435d541890357e630dce7287bc7fe6c4f2c6ea4803"
+        }
+      }
+    },
+    {
+      "file": "skins/godzilla-evacuation/15/skin.json",
+      "bytes": 3629,
+      "sha256": "f89b7f39cf944b3fe394a10ce4f990f3e14517a8ba0802a2e93adc0ae9435d52",
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 15,
+      "publishedAt": "2026-11-29T14:51:22.017Z",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/15/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/15/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/15/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/15/behavior.mjs",
+          "bytes": 43615,
+          "sha256": "e90cba5d9712022eb4e079788899ed12beb09ed5554197e013ff53fe6ee208bd"
+        },
+        "action-art": {
+          "file": "skins/godzilla-evacuation/15/action-art.webp",
+          "bytes": 32544,
+          "sha256": "ecddbd4eb46434b471b5ef5fbc177a8eacca2bde48962cb0718551bf3114ff3b"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/flash-freeze-managers/1/pack.json",
+      "bytes": 4169,
+      "sha256": "1574290ea6999ac039ad974cb63380cf66e392b132d3386dc5a68cd3670e164e",
+      "kind": "reward-pack",
+      "id": "flash-freeze-managers",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:25.158Z"
+    },
+    {
+      "file": "skins/flash-freeze/2/skin.json",
+      "bytes": 12656,
+      "sha256": "c149dae6c981a09c25ca3d4bc5d7503b725a973a96c3e930650c4ef380b84d1e",
+      "kind": "skin",
+      "id": "flash-freeze",
+      "version": 2,
+      "publishedAt": "2026-11-29T18:51:25.414Z",
+      "assets": {
+        "header": {
+          "file": "skins/flash-freeze/2/header.webp",
+          "bytes": 46260,
+          "sha256": "000e9bafac9d5ace809ba43a89cdf54734952f6c0bc44ba58becfd8bfa7c4ac2"
+        },
+        "icon": {
+          "file": "skins/flash-freeze/2/icon.webp",
+          "bytes": 15110,
+          "sha256": "d2279ff39b1ec6672ea100b43292db839f8b84b563ff181495ec5d4cf8f62887"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/moonfall-managers/1/pack.json",
+      "bytes": 4570,
+      "sha256": "c036e521b0f3aa347773cea2d59ddf68f9e52062bb3c835e0a5f001357a85670",
+      "kind": "reward-pack",
+      "id": "moonfall-managers",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:25.671Z"
+    },
+    {
+      "file": "skins/moonfall/1/skin.json",
+      "bytes": 8371,
+      "sha256": "72686a62d2d756b1c331e37358b65bc6a338c0f069287705fcae001f45ca7a8f",
+      "kind": "skin",
+      "id": "moonfall",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:25.928Z",
+      "assets": {
+        "header": {
+          "file": "skins/moonfall/1/header.webp",
+          "bytes": 35854,
+          "sha256": "ea0b7dceb6f0f1fd1eda84228625e641e5898c8525807cc3ca594ce7a2472bdd"
+        },
+        "icon": {
+          "file": "skins/moonfall/1/icon.webp",
+          "bytes": 7720,
+          "sha256": "89f7f462901a7146e8cc334e372b795d757fd2d57cf3fa5ba3b39ec3574ad942"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/the-great-flood-managers/1/pack.json",
+      "bytes": 4751,
+      "sha256": "6b2e8695cd9203c06e32d358d0bde503b61c19c09de71a5c3859bec09f04c772",
+      "kind": "reward-pack",
+      "id": "the-great-flood-managers",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:26.193Z"
+    },
+    {
+      "file": "skins/the-great-flood/1/skin.json",
+      "bytes": 20118,
+      "sha256": "15d6de231ea849dfb52988397e86da0d8c0437a610b09067604aac84f0f1037d",
+      "kind": "skin",
+      "id": "the-great-flood",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:26.461Z",
+      "assets": {
+        "header": {
+          "file": "skins/the-great-flood/1/header.webp",
+          "bytes": 61248,
+          "sha256": "9c548843edd63199b48b29683b27e373cbe3690a5455e7315b024e041fa306cd"
+        },
+        "icon": {
+          "file": "skins/the-great-flood/1/icon.webp",
+          "bytes": 15966,
+          "sha256": "923e5529e486b654038647ee8d661de6ce41ae9251091260bc3958ba7beb9e88"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/dinosaur-breakout-managers/1/pack.json",
+      "bytes": 4212,
+      "sha256": "f259fe3414afded1d0eb513edf70e1cf5a473f6d5dedbf57a8103761c0e3d159",
+      "kind": "reward-pack",
+      "id": "dinosaur-breakout-managers",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:26.722Z"
+    },
+    {
+      "file": "skins/dinosaur-breakout/1/skin.json",
+      "bytes": 12662,
+      "sha256": "330a5444b61f7749b85a223e18ca9aa902f0fa6e6cbdc839772f50e32efdb7b7",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:26.979Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/1/header.webp",
+          "bytes": 54776,
+          "sha256": "a4f71920eb10be120e2269c12dc1c480aefc3cb3279c2c89eb4ff70b0aef03df"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/1/icon.webp",
+          "bytes": 17184,
+          "sha256": "a5f9f91e58815324a693b2d4b5a8438a72acc4e579ae76f798312a39121f3661"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/alien-pickup-managers/1/pack.json",
+      "bytes": 4412,
+      "sha256": "968c1426774f971b26cd0b3bcb22e96e227499e916f87e8f972297787c41afb9",
+      "kind": "reward-pack",
+      "id": "alien-pickup-managers",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:27.243Z"
+    },
+    {
+      "file": "skins/alien-pickup/1/skin.json",
+      "bytes": 8557,
+      "sha256": "c511846091f10dc80d6336d45523778e24e57508a2def74eb0c45da843c0ce02",
+      "kind": "skin",
+      "id": "alien-pickup",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:27.508Z",
+      "assets": {
+        "header": {
+          "file": "skins/alien-pickup/1/header.webp",
+          "bytes": 35460,
+          "sha256": "7848297c27d25c38fdd12d04753ae7453a83fc0aaaa8f9851c1fe8cadb9e93e5"
+        },
+        "icon": {
+          "file": "skins/alien-pickup/1/icon.webp",
+          "bytes": 6430,
+          "sha256": "63a12d3e33a0c89cacfd8f123d066df8818cc5fe86f6fdb7c7669242723a5fc7"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/volcano-evacuation-managers/1/pack.json",
+      "bytes": 4517,
+      "sha256": "a7960b187b99d70c5f6fe9dff467fbbffb156fd0be505423304a7d06f32e97a2",
+      "kind": "reward-pack",
+      "id": "volcano-evacuation-managers",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:27.767Z"
+    },
+    {
+      "file": "skins/volcano-evacuation/1/skin.json",
+      "bytes": 20016,
+      "sha256": "f895eb8d0467b32fccc736363092c86f52d09bd99abc2d5bc8a87e93ebfac31c",
+      "kind": "skin",
+      "id": "volcano-evacuation",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:28.028Z",
+      "assets": {
+        "header": {
+          "file": "skins/volcano-evacuation/1/header.webp",
+          "bytes": 44724,
+          "sha256": "39c635b4c2b5fb9952e086f36f411bb0e4a604d3c4cdb1557696e79612aae2b0"
+        },
+        "icon": {
+          "file": "skins/volcano-evacuation/1/icon.webp",
+          "bytes": 9618,
+          "sha256": "4e53111730c2729906c2752edfb7155cf79469b1945c684927f97b35cea3944b"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/pandemic-evacuation-managers/1/pack.json",
+      "bytes": 3911,
+      "sha256": "85c6f564c1b55a6705ef663d4ad1bd81148fa0fa92dac6f39edc5b386db2cf29",
+      "kind": "reward-pack",
+      "id": "pandemic-evacuation-managers",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:28.293Z"
+    },
+    {
+      "file": "skins/pandemic-evacuation/1/skin.json",
+      "bytes": 13250,
+      "sha256": "bcb9a4b7294a0ef9a0c616a42351fdf96aabfd5e6bc10e4a49ff08641cbce365",
+      "kind": "skin",
+      "id": "pandemic-evacuation",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:28.568Z",
+      "assets": {
+        "header": {
+          "file": "skins/pandemic-evacuation/1/header.webp",
+          "bytes": 43202,
+          "sha256": "422d882e9af479fa98f877d6b5d0ed8aa09a59e0b5c6ce89277d49c2ef5dc8e9"
+        },
+        "icon": {
+          "file": "skins/pandemic-evacuation/1/icon.webp",
+          "bytes": 7472,
+          "sha256": "d8e59c12418682d11c48b5e037d366c386f577ea1d8ec94980cb9817aa27f00d"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/robot-uprising-managers/1/pack.json",
+      "bytes": 4620,
+      "sha256": "ab850c8b2219a39775c4323834ee314052a02e3c0389980d5c674a3233135d21",
+      "kind": "reward-pack",
+      "id": "robot-uprising-managers",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:28.831Z"
+    },
+    {
+      "file": "skins/robot-uprising/1/skin.json",
+      "bytes": 8487,
+      "sha256": "701683298060503d50618e489527f93e1ab95517f5d3ff0f82d7145ddba619a4",
+      "kind": "skin",
+      "id": "robot-uprising",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:51:29.098Z",
+      "assets": {
+        "header": {
+          "file": "skins/robot-uprising/1/header.webp",
+          "bytes": 55974,
+          "sha256": "ee2116066329319f97a3505127ea1bdbb9240423bc9b2e9a98e01d071a530f31"
+        },
+        "icon": {
+          "file": "skins/robot-uprising/1/icon.webp",
+          "bytes": 9690,
+          "sha256": "7c67dd2224b6139c05cebdf4f04cc5c2ff101322ef3985513ede7e9f4bdffe33"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/zombie-outbreak-managers/1/pack.json",
+      "bytes": 4579,
+      "sha256": "dbd418a2608679e1da1f8d1e6c812345e82c16b670523c54bc1001a55d443eb2",
+      "kind": "reward-pack",
+      "id": "zombie-outbreak-managers",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:57:39.378Z"
+    },
+    {
+      "file": "skins/zombie-outbreak/1/skin.json",
+      "bytes": 8933,
+      "sha256": "5b7ce8bab85a3ae91d6c59fee2e1284304d4191618dfd9c6f2aab7975749bb37",
+      "kind": "skin",
+      "id": "zombie-outbreak",
+      "version": 1,
+      "publishedAt": "2026-11-29T18:57:39.647Z",
+      "assets": {
+        "header": {
+          "file": "skins/zombie-outbreak/1/header.webp",
+          "bytes": 37298,
+          "sha256": "7901aa75d9d20190e05e3f5a45acccd1d986adb1fd91b4e6e4a612caeef43868"
+        },
+        "icon": {
+          "file": "skins/zombie-outbreak/1/icon.webp",
+          "bytes": 8128,
+          "sha256": "638502d05a3b778eb37ce87313618717b4e7224283313e31dd8f2db865520ae7"
+        }
+      }
+    },
+    {
+      "file": "balances/tpb-architect/1/balance.json",
+      "bytes": 302730,
+      "sha256": "4ac9a54edaf4c0afcfacd9e103db90fca002b1e86d8043d5cf57e0cd343835c4",
+      "kind": "balance",
+      "id": "tpb-architect",
+      "version": 1,
+      "publishedAt": "2026-11-29T19:21:12.774Z"
+    },
+    {
+      "file": "balances/tpb-b1/2/balance.json",
+      "bytes": 462865,
+      "sha256": "f8507cb64d80b6c4bf7296a52377d677c79ab6861110ec48836db0789aff931c",
+      "kind": "balance",
+      "id": "tpb-b1",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:13.034Z"
+    },
+    {
+      "file": "balances/tpb-b3/2/balance.json",
+      "bytes": 306366,
+      "sha256": "f52c9aa15438f5b304183bbb81d7b1c0ac89efc975184bccf0143a9d4f998469",
+      "kind": "balance",
+      "id": "tpb-b3",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:13.308Z"
+    },
+    {
+      "file": "balances/tpb-b4/2/balance.json",
+      "bytes": 310454,
+      "sha256": "28d878f2d446f5b38aa103517b9c3f9239f61e34d29a526ce9f7241c5304fee1",
+      "kind": "balance",
+      "id": "tpb-b4",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:13.566Z"
+    },
+    {
+      "file": "balances/tpb-double-trouble/1/balance.json",
+      "bytes": 252967,
+      "sha256": "bb4355ce03cab9dff55b1cb082a3ebd99c0fc20b21a90acabc42bfe7cab91e94",
+      "kind": "balance",
+      "id": "tpb-double-trouble",
+      "version": 1,
+      "publishedAt": "2026-11-29T19:21:13.843Z"
+    },
+    {
+      "file": "balances/tpb-genericparty/1/balance.json",
+      "bytes": 228572,
+      "sha256": "5fc1b3a228e0c708132f7c8ec65ee41691bfa2efa254417c7133a4b01fbd2a90",
+      "kind": "balance",
+      "id": "tpb-genericparty",
+      "version": 1,
+      "publishedAt": "2026-11-29T19:21:14.096Z"
+    },
+    {
+      "file": "balances/tpb-ladder/1/balance.json",
+      "bytes": 245196,
+      "sha256": "a106b72ec575a2e0d089b506356892062354f9690abf03e6cf3b1f948d207528",
+      "kind": "balance",
+      "id": "tpb-ladder",
+      "version": 1,
+      "publishedAt": "2026-11-29T19:21:14.333Z"
+    },
+    {
+      "file": "balances/tpb-mini-firesale/1/balance.json",
+      "bytes": 252534,
+      "sha256": "8d1251f5d6f97bffe82b14ca76f25cd6b7ec5697b3dce55701a2413e1207ca0a",
+      "kind": "balance",
+      "id": "tpb-mini-firesale",
+      "version": 1,
+      "publishedAt": "2026-11-29T19:21:14.560Z"
+    },
+    {
+      "file": "balances/tpb-mini-leftbehind/1/balance.json",
+      "bytes": 215574,
+      "sha256": "359ba7689de08479c7963f50a37f088429fddbf7724098a08a838ae6b59df656",
+      "kind": "balance",
+      "id": "tpb-mini-leftbehind",
+      "version": 1,
+      "publishedAt": "2026-11-29T19:21:14.781Z"
+    },
+    {
+      "file": "balances/tpb-mini-wrestling/1/balance.json",
+      "bytes": 333541,
+      "sha256": "33f0df29992e20a64d7c99e07d5ee612c6bd71184a82aaaaa7554861b6a6b60e",
+      "kind": "balance",
+      "id": "tpb-mini-wrestling",
+      "version": 1,
+      "publishedAt": "2026-11-29T19:21:15.457Z"
+    },
+    {
+      "file": "balances/tpb-triplets/1/balance.json",
+      "bytes": 331431,
+      "sha256": "2b0f77786d7b45a8a773bee149c097ae28c5dbcbb206a5af1c47d9c3b04b6634",
+      "kind": "balance",
+      "id": "tpb-triplets",
+      "version": 1,
+      "publishedAt": "2026-11-29T19:21:15.686Z"
+    },
+    {
+      "file": "balances/tpb-venturecapital/1/balance.json",
+      "bytes": 313102,
+      "sha256": "a5d9c0112b7e330c90f3dc9857abc692d99e3d34057073247ceb369e2723d592",
+      "kind": "balance",
+      "id": "tpb-venturecapital",
+      "version": 1,
+      "publishedAt": "2026-11-29T19:21:15.916Z"
+    },
+    {
+      "file": "balances/tpb-wobble/1/balance.json",
+      "bytes": 258898,
+      "sha256": "d8df26a5281f8b8fcfb80ebfffdaa9048338968be001061ed11267f9c1d9a0b6",
+      "kind": "balance",
+      "id": "tpb-wobble",
+      "version": 1,
+      "publishedAt": "2026-11-29T19:21:16.157Z"
+    },
+    {
+      "file": "reward-packs/dinosaur-breakout-managers/2/pack.json",
+      "bytes": 4505,
+      "sha256": "8017faa96be26ec5024d5b2ab28ee06c6bd89d3d00326f9a2eb6380167e73378",
+      "kind": "reward-pack",
+      "id": "dinosaur-breakout-managers",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:16.377Z"
+    },
+    {
+      "file": "reward-packs/main-managers-a/2/pack.json",
+      "bytes": 4837,
+      "sha256": "7f77a505d446d3bf71ca02edd138332a7527e4bd0671ef1960e0a4533f68dfcf",
+      "kind": "reward-pack",
+      "id": "main-managers-a",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:16.590Z"
+    },
+    {
+      "file": "reward-packs/pandemic-evacuation-managers/2/pack.json",
+      "bytes": 4707,
+      "sha256": "baa7acf51015bc7b717c8e1f22e847ee5914f956fc241fd2f59376854a537bf7",
+      "kind": "reward-pack",
+      "id": "pandemic-evacuation-managers",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:16.797Z"
+    },
+    {
+      "file": "reward-packs/robot-uprising-managers/2/pack.json",
+      "bytes": 4398,
+      "sha256": "a3c8d12cfb07ecca1aeef4c313c971b20be8abf55cb7f34cb712ac4a28d61d87",
+      "kind": "reward-pack",
+      "id": "robot-uprising-managers",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:17.013Z"
+    },
+    {
+      "file": "reward-packs/the-great-flood-managers/2/pack.json",
+      "bytes": 4455,
+      "sha256": "114f1e821f3df57b408173f997ec31f662e8974373ffe20988ae82db9913913a",
+      "kind": "reward-pack",
+      "id": "the-great-flood-managers",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:17.253Z"
+    },
+    {
+      "file": "reward-packs/volcano-evacuation-managers/2/pack.json",
+      "bytes": 4147,
+      "sha256": "116e0e77cc776788d98d33fde99274b661fde9d68e4422f7c5bc16c702c05f19",
+      "kind": "reward-pack",
+      "id": "volcano-evacuation-managers",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:17.504Z"
+    },
+    {
+      "file": "reward-packs/zombie-outbreak-managers/2/pack.json",
+      "bytes": 4357,
+      "sha256": "04bc2ba4bd758d687ba459f3e0058bbeee260ee82ca21237948d20b7b440eaea",
+      "kind": "reward-pack",
+      "id": "zombie-outbreak-managers",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:17.747Z"
+    },
+    {
+      "file": "skins/alien-pickup/2/skin.json",
+      "bytes": 9866,
+      "sha256": "5daa62ee0d1e78b7fe3747957c73982e73c6587c873a34ad5dbfa289fd2ac004",
+      "kind": "skin",
+      "id": "alien-pickup",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:17.983Z",
+      "assets": {
+        "header": {
+          "file": "skins/alien-pickup/2/header.webp",
+          "bytes": 35460,
+          "sha256": "7848297c27d25c38fdd12d04753ae7453a83fc0aaaa8f9851c1fe8cadb9e93e5"
+        },
+        "icon": {
+          "file": "skins/alien-pickup/2/icon.webp",
+          "bytes": 6430,
+          "sha256": "63a12d3e33a0c89cacfd8f123d066df8818cc5fe86f6fdb7c7669242723a5fc7"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/2/skin.json",
+      "bytes": 11269,
+      "sha256": "e4437a7e103cf0efdad4454ad83aac0debeb4396706becf545b36ded9dc84955",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:18.213Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/2/header.webp",
+          "bytes": 54776,
+          "sha256": "a4f71920eb10be120e2269c12dc1c480aefc3cb3279c2c89eb4ff70b0aef03df"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/2/icon.webp",
+          "bytes": 17184,
+          "sha256": "a5f9f91e58815324a693b2d4b5a8438a72acc4e579ae76f798312a39121f3661"
+        }
+      }
+    },
+    {
+      "file": "skins/pandemic-evacuation/2/skin.json",
+      "bytes": 20658,
+      "sha256": "4d46f2722001b4eebc01847c5f9834950cf72807d661175d9f212b69a35f8253",
+      "kind": "skin",
+      "id": "pandemic-evacuation",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:18.461Z",
+      "assets": {
+        "header": {
+          "file": "skins/pandemic-evacuation/2/header.webp",
+          "bytes": 43202,
+          "sha256": "422d882e9af479fa98f877d6b5d0ed8aa09a59e0b5c6ce89277d49c2ef5dc8e9"
+        },
+        "icon": {
+          "file": "skins/pandemic-evacuation/2/icon.webp",
+          "bytes": 7472,
+          "sha256": "d8e59c12418682d11c48b5e037d366c386f577ea1d8ec94980cb9817aa27f00d"
+        }
+      }
+    },
+    {
+      "file": "skins/robot-uprising/2/skin.json",
+      "bytes": 13773,
+      "sha256": "6bb6dff8c993a5359b02f1983c9de6f91370d974e1fe710165751079d500e5c0",
+      "kind": "skin",
+      "id": "robot-uprising",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:18.692Z",
+      "assets": {
+        "header": {
+          "file": "skins/robot-uprising/2/header.webp",
+          "bytes": 55974,
+          "sha256": "ee2116066329319f97a3505127ea1bdbb9240423bc9b2e9a98e01d071a530f31"
+        },
+        "icon": {
+          "file": "skins/robot-uprising/2/icon.webp",
+          "bytes": 9690,
+          "sha256": "7c67dd2224b6139c05cebdf4f04cc5c2ff101322ef3985513ede7e9f4bdffe33"
+        }
+      }
+    },
+    {
+      "file": "skins/the-great-flood/2/skin.json",
+      "bytes": 15190,
+      "sha256": "2e9d1c8d68283002780879ceb98d888f7983ed767c37ea278245ea9d9f81713f",
+      "kind": "skin",
+      "id": "the-great-flood",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:18.928Z",
+      "assets": {
+        "header": {
+          "file": "skins/the-great-flood/2/header.webp",
+          "bytes": 61248,
+          "sha256": "9c548843edd63199b48b29683b27e373cbe3690a5455e7315b024e041fa306cd"
+        },
+        "icon": {
+          "file": "skins/the-great-flood/2/icon.webp",
+          "bytes": 15966,
+          "sha256": "923e5529e486b654038647ee8d661de6ce41ae9251091260bc3958ba7beb9e88"
+        }
+      }
+    },
+    {
+      "file": "skins/volcano-evacuation/2/skin.json",
+      "bytes": 10216,
+      "sha256": "3863ba54e3df61070a9b9b4b23dc7b803029c3f7315a69176cad2ddaf20b28ec",
+      "kind": "skin",
+      "id": "volcano-evacuation",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:19.147Z",
+      "assets": {
+        "header": {
+          "file": "skins/volcano-evacuation/2/header.webp",
+          "bytes": 44724,
+          "sha256": "39c635b4c2b5fb9952e086f36f411bb0e4a604d3c4cdb1557696e79612aae2b0"
+        },
+        "icon": {
+          "file": "skins/volcano-evacuation/2/icon.webp",
+          "bytes": 9618,
+          "sha256": "4e53111730c2729906c2752edfb7155cf79469b1945c684927f97b35cea3944b"
+        }
+      }
+    },
+    {
+      "file": "skins/zombie-outbreak/2/skin.json",
+      "bytes": 10162,
+      "sha256": "e29dd99706ff12b0d39f5c69f07eff5edc7f6299bc40da602af87044201188e2",
+      "kind": "skin",
+      "id": "zombie-outbreak",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:19.365Z",
+      "assets": {
+        "header": {
+          "file": "skins/zombie-outbreak/2/header.webp",
+          "bytes": 37298,
+          "sha256": "7901aa75d9d20190e05e3f5a45acccd1d986adb1fd91b4e6e4a612caeef43868"
+        },
+        "icon": {
+          "file": "skins/zombie-outbreak/2/icon.webp",
+          "bytes": 8128,
+          "sha256": "638502d05a3b778eb37ce87313618717b4e7224283313e31dd8f2db865520ae7"
+        }
+      }
+    },
+    {
+      "file": "balances/tpb-mini-sebbach/1/balance.json",
+      "bytes": 202360,
+      "sha256": "2688f0c28d42e126469c662d967bf0ec1e38ce204b511436fa3166432bbf0140",
+      "kind": "balance",
+      "id": "tpb-mini-sebbach",
+      "version": 1,
+      "publishedAt": "2026-11-29T19:21:52.396Z"
+    },
+    {
+      "file": "balances/tpb-mini-sebbach/2/balance.json",
+      "bytes": 202295,
+      "sha256": "7c982e9ced09f8f13f03675c0025cb66bf39d1e6deb711ae7ee8f682cdacf26e",
+      "kind": "balance",
+      "id": "tpb-mini-sebbach",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:21:52.573Z"
+    },
+    {
+      "file": "reward-packs/flash-freeze-managers/2/pack.json",
+      "bytes": 4908,
+      "sha256": "0012bf408f2584c7f869b5fc46d2edadd13ee6cd44ffa7cf10675eccb7106f04",
+      "kind": "reward-pack",
+      "id": "flash-freeze-managers",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:40:56.454Z"
+    },
+    {
+      "file": "reward-packs/zombie-outbreak-managers/3/pack.json",
+      "bytes": 5126,
+      "sha256": "76fa0169eabdbc767a78b432055054eafa37d892bda7474015ad6089a7cf6b80",
+      "kind": "reward-pack",
+      "id": "zombie-outbreak-managers",
+      "version": 3,
+      "publishedAt": "2026-11-29T19:40:56.625Z"
+    },
+    {
+      "file": "reward-packs/the-great-flood-managers/3/pack.json",
+      "bytes": 5212,
+      "sha256": "6c959d075898f527b198c3fdf980cb53cd880f59206bb7bdbd0a12061cb99e59",
+      "kind": "reward-pack",
+      "id": "the-great-flood-managers",
+      "version": 3,
+      "publishedAt": "2026-11-29T19:40:56.806Z"
+    },
+    {
+      "file": "reward-packs/dinosaur-breakout-managers/3/pack.json",
+      "bytes": 5263,
+      "sha256": "305ef55cabf86268df33b2f7ce56bde747684fe100f6c885d97459812f78a9ae",
+      "kind": "reward-pack",
+      "id": "dinosaur-breakout-managers",
+      "version": 3,
+      "publishedAt": "2026-11-29T19:40:56.984Z"
+    },
+    {
+      "file": "reward-packs/alien-pickup-managers/2/pack.json",
+      "bytes": 5155,
+      "sha256": "8834f45526a46d69f7426ebbae8fff242b138b9593811785b19f372f5c50fc82",
+      "kind": "reward-pack",
+      "id": "alien-pickup-managers",
+      "version": 2,
+      "publishedAt": "2026-11-29T19:40:57.166Z"
+    },
+    {
+      "file": "reward-packs/volcano-evacuation-managers/3/pack.json",
+      "bytes": 4821,
+      "sha256": "0beeaba03c761dae71f2011ecb85f7e3b9b8948eadfbd9cad199a30411b5b4eb",
+      "kind": "reward-pack",
+      "id": "volcano-evacuation-managers",
+      "version": 3,
+      "publishedAt": "2026-11-29T19:40:57.344Z"
+    },
+    {
+      "file": "reward-packs/pandemic-evacuation-managers/3/pack.json",
+      "bytes": 5459,
+      "sha256": "a3b2525764a3f45d84df9ea7acd7532283ceb629e75e8019fcd60c6394d9ce40",
+      "kind": "reward-pack",
+      "id": "pandemic-evacuation-managers",
+      "version": 3,
+      "publishedAt": "2026-11-29T19:40:57.511Z"
+    },
+    {
+      "file": "reward-packs/robot-uprising-managers/3/pack.json",
+      "bytes": 5172,
+      "sha256": "679b9cd88499aed3a1b4047c8c10a89532b0855a6d01ea734d7e3a6ed8865f5a",
+      "kind": "reward-pack",
+      "id": "robot-uprising-managers",
+      "version": 3,
+      "publishedAt": "2026-11-29T19:40:57.681Z"
+    },
+    {
+      "file": "reward-packs/main-managers-a/3/pack.json",
+      "bytes": 5585,
+      "sha256": "b95885b6e2daa021aee4b35a41841506ce9d833647d8bb5c60fbc1a0ba359ca2",
+      "kind": "reward-pack",
+      "id": "main-managers-a",
+      "version": 3,
+      "publishedAt": "2026-11-29T19:40:57.851Z"
+    },
+    {
+      "file": "skins/godzilla-evacuation/16/skin.json",
+      "bytes": 23261,
+      "sha256": "0d5f4b23a2facc26499a9c3ed80db5a8f879e4dcc6c5202a10593373f9a5dd2f",
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 16,
+      "publishedAt": "2026-12-01T12:33:13.796Z",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/16/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/16/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/16/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/16/behavior.mjs",
+          "bytes": 43615,
+          "sha256": "e90cba5d9712022eb4e079788899ed12beb09ed5554197e013ff53fe6ee208bd"
+        },
+        "action-art": {
+          "file": "skins/godzilla-evacuation/16/action-art.webp",
+          "bytes": 32544,
+          "sha256": "ecddbd4eb46434b471b5ef5fbc177a8eacca2bde48962cb0718551bf3114ff3b"
+        }
+      }
+    },
+    {
+      "file": "skins/flash-freeze/3/skin.json",
+      "bytes": 12693,
+      "sha256": "94b24bf9bf790399a62ce337410f42e26d64c550e49c0a737e059ac86e2d038f",
+      "kind": "skin",
+      "id": "flash-freeze",
+      "version": 3,
+      "publishedAt": "2026-12-01T12:33:14.060Z",
+      "assets": {
+        "header": {
+          "file": "skins/flash-freeze/3/header.webp",
+          "bytes": 46260,
+          "sha256": "000e9bafac9d5ace809ba43a89cdf54734952f6c0bc44ba58becfd8bfa7c4ac2"
+        },
+        "icon": {
+          "file": "skins/flash-freeze/3/icon.webp",
+          "bytes": 15110,
+          "sha256": "d2279ff39b1ec6672ea100b43292db839f8b84b563ff181495ec5d4cf8f62887"
+        }
+      }
+    },
+    {
+      "file": "skins/moonfall/2/skin.json",
+      "bytes": 8408,
+      "sha256": "53f8bbc21cc04fe20bfbea3c4b281d4a952a72b4ddcb416153b1126f167ba90f",
+      "kind": "skin",
+      "id": "moonfall",
+      "version": 2,
+      "publishedAt": "2026-12-01T12:33:14.322Z",
+      "assets": {
+        "header": {
+          "file": "skins/moonfall/2/header.webp",
+          "bytes": 35854,
+          "sha256": "ea0b7dceb6f0f1fd1eda84228625e641e5898c8525807cc3ca594ce7a2472bdd"
+        },
+        "icon": {
+          "file": "skins/moonfall/2/icon.webp",
+          "bytes": 7720,
+          "sha256": "89f7f462901a7146e8cc334e372b795d757fd2d57cf3fa5ba3b39ec3574ad942"
+        }
+      }
+    },
+    {
+      "file": "skins/the-great-flood/3/skin.json",
+      "bytes": 15227,
+      "sha256": "ef288b4a860a6536a50208ac42a01746a1b41f0211552c2dceaf7fc9711e809a",
+      "kind": "skin",
+      "id": "the-great-flood",
+      "version": 3,
+      "publishedAt": "2026-12-01T12:33:14.599Z",
+      "assets": {
+        "header": {
+          "file": "skins/the-great-flood/3/header.webp",
+          "bytes": 61248,
+          "sha256": "9c548843edd63199b48b29683b27e373cbe3690a5455e7315b024e041fa306cd"
+        },
+        "icon": {
+          "file": "skins/the-great-flood/3/icon.webp",
+          "bytes": 15966,
+          "sha256": "923e5529e486b654038647ee8d661de6ce41ae9251091260bc3958ba7beb9e88"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/3/skin.json",
+      "bytes": 11306,
+      "sha256": "a535a21b66b6b18fd269f1b8c7098c9b1240f298a94c804827abef2b188e9c00",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 3,
+      "publishedAt": "2026-12-01T12:33:14.866Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/3/header.webp",
+          "bytes": 54776,
+          "sha256": "a4f71920eb10be120e2269c12dc1c480aefc3cb3279c2c89eb4ff70b0aef03df"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/3/icon.webp",
+          "bytes": 17184,
+          "sha256": "a5f9f91e58815324a693b2d4b5a8438a72acc4e579ae76f798312a39121f3661"
+        }
+      }
+    },
+    {
+      "file": "skins/alien-pickup/3/skin.json",
+      "bytes": 9903,
+      "sha256": "6f205927f6dbeecf07b712f0f902a0b6d1a5d849eb15f31b401484e5b7eafa1c",
+      "kind": "skin",
+      "id": "alien-pickup",
+      "version": 3,
+      "publishedAt": "2026-12-01T12:33:15.130Z",
+      "assets": {
+        "header": {
+          "file": "skins/alien-pickup/3/header.webp",
+          "bytes": 35460,
+          "sha256": "7848297c27d25c38fdd12d04753ae7453a83fc0aaaa8f9851c1fe8cadb9e93e5"
+        },
+        "icon": {
+          "file": "skins/alien-pickup/3/icon.webp",
+          "bytes": 6430,
+          "sha256": "63a12d3e33a0c89cacfd8f123d066df8818cc5fe86f6fdb7c7669242723a5fc7"
+        }
+      }
+    },
+    {
+      "file": "skins/volcano-evacuation/3/skin.json",
+      "bytes": 10253,
+      "sha256": "5447d3fd9d34da420dd1c1177ae1be7efacfe815a3a4fcb225fa5d7237b05644",
+      "kind": "skin",
+      "id": "volcano-evacuation",
+      "version": 3,
+      "publishedAt": "2026-12-01T12:33:15.397Z",
+      "assets": {
+        "header": {
+          "file": "skins/volcano-evacuation/3/header.webp",
+          "bytes": 44724,
+          "sha256": "39c635b4c2b5fb9952e086f36f411bb0e4a604d3c4cdb1557696e79612aae2b0"
+        },
+        "icon": {
+          "file": "skins/volcano-evacuation/3/icon.webp",
+          "bytes": 9618,
+          "sha256": "4e53111730c2729906c2752edfb7155cf79469b1945c684927f97b35cea3944b"
+        }
+      }
+    },
+    {
+      "file": "skins/pandemic-evacuation/3/skin.json",
+      "bytes": 20695,
+      "sha256": "1c33cc92afd99ce257ba194fe9186ee2f1133287811641d4ee221c3e09047703",
+      "kind": "skin",
+      "id": "pandemic-evacuation",
+      "version": 3,
+      "publishedAt": "2026-12-01T12:33:15.668Z",
+      "assets": {
+        "header": {
+          "file": "skins/pandemic-evacuation/3/header.webp",
+          "bytes": 43202,
+          "sha256": "422d882e9af479fa98f877d6b5d0ed8aa09a59e0b5c6ce89277d49c2ef5dc8e9"
+        },
+        "icon": {
+          "file": "skins/pandemic-evacuation/3/icon.webp",
+          "bytes": 7472,
+          "sha256": "d8e59c12418682d11c48b5e037d366c386f577ea1d8ec94980cb9817aa27f00d"
+        }
+      }
+    },
+    {
+      "file": "skins/robot-uprising/3/skin.json",
+      "bytes": 13810,
+      "sha256": "7e9d6cf1ed3da2c98cc0bd9aaae9cfba6ee6c395892625e156e7429bc8717609",
+      "kind": "skin",
+      "id": "robot-uprising",
+      "version": 3,
+      "publishedAt": "2026-12-01T12:33:15.933Z",
+      "assets": {
+        "header": {
+          "file": "skins/robot-uprising/3/header.webp",
+          "bytes": 55974,
+          "sha256": "ee2116066329319f97a3505127ea1bdbb9240423bc9b2e9a98e01d071a530f31"
+        },
+        "icon": {
+          "file": "skins/robot-uprising/3/icon.webp",
+          "bytes": 9690,
+          "sha256": "7c67dd2224b6139c05cebdf4f04cc5c2ff101322ef3985513ede7e9f4bdffe33"
+        }
+      }
+    },
+    {
+      "file": "skins/zombie-outbreak/3/skin.json",
+      "bytes": 10199,
+      "sha256": "855ef7d8734c88e42e1e318540f993b2e549dcab752f14d6f834fd269b3e4d87",
+      "kind": "skin",
+      "id": "zombie-outbreak",
+      "version": 3,
+      "publishedAt": "2026-12-01T12:33:16.194Z",
+      "assets": {
+        "header": {
+          "file": "skins/zombie-outbreak/3/header.webp",
+          "bytes": 37298,
+          "sha256": "7901aa75d9d20190e05e3f5a45acccd1d986adb1fd91b4e6e4a612caeef43868"
+        },
+        "icon": {
+          "file": "skins/zombie-outbreak/3/icon.webp",
+          "bytes": 8128,
+          "sha256": "638502d05a3b778eb37ce87313618717b4e7224283313e31dd8f2db865520ae7"
+        }
+      }
+    },
+    {
+      "file": "skins/godzilla-evacuation/17/skin.json",
+      "bytes": 23261,
+      "sha256": "b670deeac7408e50b04c563deca0bc5da29c2eef5e2b39517c82bb4c5886234b",
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 17,
+      "publishedAt": "2026-12-01T12:49:41.567Z",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/17/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/17/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/17/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/17/behavior.mjs",
+          "bytes": 43615,
+          "sha256": "e90cba5d9712022eb4e079788899ed12beb09ed5554197e013ff53fe6ee208bd"
+        },
+        "action-art": {
+          "file": "skins/godzilla-evacuation/17/action-art.webp",
+          "bytes": 32544,
+          "sha256": "ecddbd4eb46434b471b5ef5fbc177a8eacca2bde48962cb0718551bf3114ff3b"
+        }
+      }
+    },
+    {
+      "file": "skins/godzilla-evacuation/18/skin.json",
+      "bytes": 23261,
+      "sha256": "88e58555fef8101fe577dee206cda1eb07ff98b058ca2bdd8093483225d6236d",
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 18,
+      "publishedAt": "2026-12-01T12:52:41.874Z",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/18/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/18/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/18/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/18/behavior.mjs",
+          "bytes": 43967,
+          "sha256": "0b4d5117e17b0140424e2f2d7e7c6ac75b977d9bfa6a72484f899f239cce2739"
+        },
+        "action-art": {
+          "file": "skins/godzilla-evacuation/18/action-art.webp",
+          "bytes": 32544,
+          "sha256": "ecddbd4eb46434b471b5ef5fbc177a8eacca2bde48962cb0718551bf3114ff3b"
+        }
+      }
+    },
+    {
+      "file": "skins/godzilla-evacuation/19/skin.json",
+      "bytes": 23261,
+      "sha256": "6e47200c73a49d1b66aa9cdad73a6832950f03c62ff9e528d496f2644373282c",
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 19,
+      "publishedAt": "2026-12-01T13:09:34.693Z",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/19/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/19/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/19/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/19/behavior.mjs",
+          "bytes": 45349,
+          "sha256": "e61422037fe0d5a50d46613faf62d668be33fc7836b2c4a48bfd42a9956eea2f"
+        },
+        "action-art": {
+          "file": "skins/godzilla-evacuation/19/action-art.webp",
+          "bytes": 32544,
+          "sha256": "ecddbd4eb46434b471b5ef5fbc177a8eacca2bde48962cb0718551bf3114ff3b"
+        }
+      }
+    },
+    {
+      "file": "skins/godzilla-evacuation/20/skin.json",
+      "bytes": 23262,
+      "sha256": "bbe0011cc5294f8b76bff84c813c0e0f9bc2497fc9d9427168dfb72ec53f5bb8",
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 20,
+      "publishedAt": "2026-12-01T13:23:39.677Z",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/20/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/20/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/20/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/20/behavior.mjs",
+          "bytes": 45632,
+          "sha256": "db0a82059cde8d50fe6d8126b29360b94cb3ecf36fc0f9c04fe0fdd687ba4d56"
+        },
+        "action-art": {
+          "file": "skins/godzilla-evacuation/20/action-art.webp",
+          "bytes": 32544,
+          "sha256": "ecddbd4eb46434b471b5ef5fbc177a8eacca2bde48962cb0718551bf3114ff3b"
+        }
+      }
+    },
+    {
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 22,
+      "publishedAt": "2026-12-01T15:51:12.073Z",
+      "file": "skins/godzilla-evacuation/22/skin.json",
+      "bytes": 4852,
+      "sha256": "a514844e100c828128ec7d2d2dcabec582fa3c6373e831b48d31a1841efbac53",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/22/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/22/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/22/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/22/behavior.mjs",
+          "bytes": 43615,
+          "sha256": "e90cba5d9712022eb4e079788899ed12beb09ed5554197e013ff53fe6ee208bd"
+        },
+        "action-art": {
+          "file": "skins/godzilla-evacuation/22/action-art.webp",
+          "bytes": 32544,
+          "sha256": "ecddbd4eb46434b471b5ef5fbc177a8eacca2bde48962cb0718551bf3114ff3b"
+        }
+      }
+    },
+    {
+      "kind": "skin",
+      "id": "godzilla-evacuation",
+      "version": 23,
+      "publishedAt": "2026-12-01T16:01:13.041Z",
+      "file": "skins/godzilla-evacuation/23/skin.json",
+      "bytes": 23870,
+      "sha256": "f7b7b27589f7f0ae1fe51c26a4f3170779ade5615b07863c8ab460c5ee229559",
+      "assets": {
+        "header": {
+          "file": "skins/godzilla-evacuation/23/header.webp",
+          "bytes": 33580,
+          "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220"
+        },
+        "icon": {
+          "file": "skins/godzilla-evacuation/23/icon.webp",
+          "bytes": 6840,
+          "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab"
+        },
+        "monster": {
+          "file": "skins/godzilla-evacuation/23/monster.glb",
+          "bytes": 316092,
+          "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7"
+        },
+        "behavior": {
+          "file": "skins/godzilla-evacuation/23/behavior.mjs",
+          "bytes": 45632,
+          "sha256": "db0a82059cde8d50fe6d8126b29360b94cb3ecf36fc0f9c04fe0fdd687ba4d56"
+        },
+        "action-art": {
+          "file": "skins/godzilla-evacuation/23/action-art.webp",
+          "bytes": 32544,
+          "sha256": "ecddbd4eb46434b471b5ef5fbc177a8eacca2bde48962cb0718551bf3114ff3b"
+        }
+      }
+    },
+    {
+      "file": "skins/zombie-outbreak/4/skin.json",
+      "bytes": 9633,
+      "sha256": "691a785525eb82fa1312c281a19da4d1a27ee82ca5a1395b988bf493262b2047",
+      "kind": "skin",
+      "id": "zombie-outbreak",
+      "version": 4,
+      "publishedAt": "2026-12-03T10:24:49.583Z",
+      "assets": {
+        "header": {
+          "file": "skins/zombie-outbreak/4/header.webp",
+          "bytes": 37298,
+          "sha256": "7901aa75d9d20190e05e3f5a45acccd1d986adb1fd91b4e6e4a612caeef43868"
+        },
+        "icon": {
+          "file": "skins/zombie-outbreak/4/icon.webp",
+          "bytes": 8128,
+          "sha256": "638502d05a3b778eb37ce87313618717b4e7224283313e31dd8f2db865520ae7"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/zombie-outbreak-managers/4/pack.json",
+      "bytes": 5891,
+      "sha256": "43defc1345fae619e743def795341684b30b3412684b6a144f0af7a7c4f72adf",
+      "kind": "reward-pack",
+      "id": "zombie-outbreak-managers",
+      "version": 4,
+      "publishedAt": "2026-12-03T10:24:50.203Z"
+    },
+    {
+      "file": "balances/idle-outpost-b3/1/balance.json",
+      "bytes": 217267,
+      "sha256": "7a5253eb3875c9740f06309fe37c8a23221f6ccfffcad21b45a5cee71294277d",
+      "kind": "balance",
+      "id": "idle-outpost-b3",
+      "version": 1,
+      "publishedAt": "2026-12-03T10:25:18.372Z"
+    },
+    {
+      "file": "balances/idle-outpost-b3/2/balance.json",
+      "bytes": 219693,
+      "sha256": "ac949dc9124f31dec6181f35073c1121002054749e31c02ed9b3faa7be7a4aa9",
+      "kind": "balance",
+      "id": "idle-outpost-b3",
+      "version": 2,
+      "publishedAt": "2026-12-03T10:43:09.695Z"
+    },
+    {
+      "file": "reward-packs/zombie-outbreak-managers/5/pack.json",
+      "bytes": 6714,
+      "sha256": "c3848dfe7d1ce8a847bdc424fedb619616cfc80d3457db4e08b648900569747e",
+      "kind": "reward-pack",
+      "id": "zombie-outbreak-managers",
+      "version": 5,
+      "publishedAt": "2026-12-03T10:43:09.988Z"
+    },
+    {
+      "file": "skins/zombie-outbreak/5/skin.json",
+      "bytes": 12592,
+      "sha256": "bff8ddaea8b288cb6eecf51e9207860e36a7ea80fb976be641dfd6c852e6e0db",
+      "kind": "skin",
+      "id": "zombie-outbreak",
+      "version": 5,
+      "publishedAt": "2026-12-03T12:24:53.552Z",
+      "assets": {
+        "header": {
+          "file": "skins/zombie-outbreak/5/header.webp",
+          "bytes": 37298,
+          "sha256": "7901aa75d9d20190e05e3f5a45acccd1d986adb1fd91b4e6e4a612caeef43868"
+        },
+        "icon": {
+          "file": "skins/zombie-outbreak/5/icon.webp",
+          "bytes": 8128,
+          "sha256": "638502d05a3b778eb37ce87313618717b4e7224283313e31dd8f2db865520ae7"
+        },
+        "behavior": {
+          "file": "skins/zombie-outbreak/5/behavior.mjs",
+          "bytes": 3734,
+          "sha256": "45c3439446a7794bb525510449dcdc959877165080fdb5fa7550b87fa29cc8d4"
+        }
+      }
+    },
+    {
+      "file": "skins/zombie-outbreak/6/skin.json",
+      "bytes": 12623,
+      "sha256": "d53e4d0e36bceb429c6b4fbcfe2343e24d3f3bd5680c42848aa667949352fde3",
+      "kind": "skin",
+      "id": "zombie-outbreak",
+      "version": 6,
+      "publishedAt": "2026-12-03T18:24:32.036Z",
+      "assets": {
+        "header": {
+          "file": "skins/zombie-outbreak/6/header.webp",
+          "bytes": 37298,
+          "sha256": "7901aa75d9d20190e05e3f5a45acccd1d986adb1fd91b4e6e4a612caeef43868"
+        },
+        "icon": {
+          "file": "skins/zombie-outbreak/6/icon.webp",
+          "bytes": 8128,
+          "sha256": "638502d05a3b778eb37ce87313618717b4e7224283313e31dd8f2db865520ae7"
+        },
+        "behavior": {
+          "file": "skins/zombie-outbreak/6/behavior.mjs",
+          "bytes": 4373,
+          "sha256": "3ddd3e4062a261594a841f6dadfb0bb9be2cb8fdf8e98ba61f7c9dfb028de1a7"
+        }
+      }
+    },
+    {
+      "file": "skins/zombie-outbreak/7/skin.json",
+      "bytes": 12623,
+      "sha256": "a52b344c1cd535037c8d3f7d30e1f36ad416816ba44470c519c9ae3172f5e908",
+      "kind": "skin",
+      "id": "zombie-outbreak",
+      "version": 7,
+      "publishedAt": "2026-12-04T07:42:34.489Z",
+      "assets": {
+        "header": {
+          "file": "skins/zombie-outbreak/7/header.webp",
+          "bytes": 37298,
+          "sha256": "7901aa75d9d20190e05e3f5a45acccd1d986adb1fd91b4e6e4a612caeef43868"
+        },
+        "icon": {
+          "file": "skins/zombie-outbreak/7/icon.webp",
+          "bytes": 8128,
+          "sha256": "638502d05a3b778eb37ce87313618717b4e7224283313e31dd8f2db865520ae7"
+        },
+        "behavior": {
+          "file": "skins/zombie-outbreak/7/behavior.mjs",
+          "bytes": 4373,
+          "sha256": "3ddd3e4062a261594a841f6dadfb0bb9be2cb8fdf8e98ba61f7c9dfb028de1a7"
+        }
+      }
+    },
+    {
+      "file": "skins/zombie-outbreak/8/skin.json",
+      "bytes": 12598,
+      "sha256": "a480302bee0b1f3aace9d328158c9d4fc7929ebfbfa5d56d5e072810ab11575b",
+      "kind": "skin",
+      "id": "zombie-outbreak",
+      "version": 8,
+      "publishedAt": "2026-12-04T10:29:26.933Z",
+      "assets": {
+        "header": {
+          "file": "skins/zombie-outbreak/8/header.webp",
+          "bytes": 37298,
+          "sha256": "7901aa75d9d20190e05e3f5a45acccd1d986adb1fd91b4e6e4a612caeef43868"
+        },
+        "icon": {
+          "file": "skins/zombie-outbreak/8/icon.webp",
+          "bytes": 8128,
+          "sha256": "638502d05a3b778eb37ce87313618717b4e7224283313e31dd8f2db865520ae7"
+        },
+        "behavior": {
+          "file": "skins/zombie-outbreak/8/behavior.mjs",
+          "bytes": 4399,
+          "sha256": "1cbe25068c1f07fba64d03c9e714d98135ed22f3016d62f52c57fc38f9a672be"
+        }
+      }
+    },
+    {
+      "file": "skins/zombie-outbreak/9/skin.json",
+      "bytes": 15281,
+      "sha256": "ad23100f0aa0fc55b8fce4c239be3c7dbdd4ee93c366a01c35ac1c2348b97cb4",
+      "kind": "skin",
+      "id": "zombie-outbreak",
+      "version": 9,
+      "publishedAt": "2026-12-04T10:33:38.310Z",
+      "assets": {
+        "header": {
+          "file": "skins/zombie-outbreak/9/header.webp",
+          "bytes": 37298,
+          "sha256": "7901aa75d9d20190e05e3f5a45acccd1d986adb1fd91b4e6e4a612caeef43868"
+        },
+        "icon": {
+          "file": "skins/zombie-outbreak/9/icon.webp",
+          "bytes": 8128,
+          "sha256": "638502d05a3b778eb37ce87313618717b4e7224283313e31dd8f2db865520ae7"
+        },
+        "behavior": {
+          "file": "skins/zombie-outbreak/9/behavior.mjs",
+          "bytes": 4442,
+          "sha256": "653fb440c61f177d2cba6dcf859b9093fbad1153023e18543c4b9b59dd353ddd"
+        }
+      }
+    },
+    {
+      "file": "skins/zombie-outbreak/10/skin.json",
+      "bytes": 15316,
+      "sha256": "33c58e3e3c3abc475dc8872a41f2bb57551cf90b2e1e26b81ebb850b0d5bbca4",
+      "kind": "skin",
+      "id": "zombie-outbreak",
+      "version": 10,
+      "publishedAt": "2026-12-04T11:48:28.387Z",
+      "assets": {
+        "header": {
+          "file": "skins/zombie-outbreak/10/header.webp",
+          "bytes": 37298,
+          "sha256": "7901aa75d9d20190e05e3f5a45acccd1d986adb1fd91b4e6e4a612caeef43868"
+        },
+        "icon": {
+          "file": "skins/zombie-outbreak/10/icon.webp",
+          "bytes": 8128,
+          "sha256": "638502d05a3b778eb37ce87313618717b4e7224283313e31dd8f2db865520ae7"
+        },
+        "behavior": {
+          "file": "skins/zombie-outbreak/10/behavior.mjs",
+          "bytes": 5861,
+          "sha256": "4636529a0ffbf0e36641c965139dfa787ec20fbbc37f7bddffa6e919ffe17e94"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/the-great-flood-managers/4/pack.json",
+      "bytes": 6543,
+      "sha256": "6ba728944be7360249b7132db33d281057502e996028bf629bb20d00361fb263",
+      "kind": "reward-pack",
+      "id": "the-great-flood-managers",
+      "version": 4,
+      "publishedAt": "2026-12-08T09:54:46.591Z"
+    },
+    {
+      "file": "skins/the-great-flood/4/skin.json",
+      "bytes": 24754,
+      "sha256": "31e3bbe4b13d26bdc68eb707037753aed8efbd354ba57eeb47972442e628ed35",
+      "kind": "skin",
+      "id": "the-great-flood",
+      "version": 4,
+      "publishedAt": "2026-12-08T13:32:18.123Z",
+      "assets": {
+        "header": {
+          "file": "skins/the-great-flood/4/header.webp",
+          "bytes": 61248,
+          "sha256": "9c548843edd63199b48b29683b27e373cbe3690a5455e7315b024e041fa306cd"
+        },
+        "icon": {
+          "file": "skins/the-great-flood/4/icon.webp",
+          "bytes": 15966,
+          "sha256": "923e5529e486b654038647ee8d661de6ce41ae9251091260bc3958ba7beb9e88"
+        },
+        "behavior": {
+          "file": "skins/the-great-flood/4/behavior.mjs",
+          "bytes": 4960,
+          "sha256": "62fc0457fb828b4fe138975bb52cbe53b032301a605e2694d3a00c18865cf7df"
+        },
+        "action-art": {
+          "file": "skins/the-great-flood/4/action-art.webp",
+          "bytes": 26406,
+          "sha256": "e935933b798a3473f1acc4de09f04fa0df60352c238040f88d5442623a38eaa1"
+        },
+        "action-icon": {
+          "file": "skins/the-great-flood/4/action-icon.webp",
+          "bytes": 14324,
+          "sha256": "8d5f78f4acdb41b6ddb45ef1e12c742710169c0f348f2ea352b9771a318e772e"
+        },
+        "quay": {
+          "file": "skins/the-great-flood/4/quay.glb",
+          "bytes": 145440,
+          "sha256": "db3ea0c529e611b06b5f59b5c291f7bfba17e4db392985a0baa08d2f92ec30ab"
+        }
+      }
+    },
+    {
+      "file": "skins/the-great-flood/5/skin.json",
+      "bytes": 28902,
+      "sha256": "17cab5ea46c36a660036b5c500c28bbe845ab9a34d9a5c1b86a190b06eb73ba0",
+      "kind": "skin",
+      "id": "the-great-flood",
+      "version": 5,
+      "publishedAt": "2026-12-08T13:55:28.433Z",
+      "assets": {
+        "header": {
+          "file": "skins/the-great-flood/5/header.webp",
+          "bytes": 61248,
+          "sha256": "9c548843edd63199b48b29683b27e373cbe3690a5455e7315b024e041fa306cd"
+        },
+        "icon": {
+          "file": "skins/the-great-flood/5/icon.webp",
+          "bytes": 15966,
+          "sha256": "923e5529e486b654038647ee8d661de6ce41ae9251091260bc3958ba7beb9e88"
+        },
+        "behavior": {
+          "file": "skins/the-great-flood/5/behavior.mjs",
+          "bytes": 4960,
+          "sha256": "62fc0457fb828b4fe138975bb52cbe53b032301a605e2694d3a00c18865cf7df"
+        },
+        "action-art": {
+          "file": "skins/the-great-flood/5/action-art.webp",
+          "bytes": 26406,
+          "sha256": "e935933b798a3473f1acc4de09f04fa0df60352c238040f88d5442623a38eaa1"
+        },
+        "action-icon": {
+          "file": "skins/the-great-flood/5/action-icon.webp",
+          "bytes": 14324,
+          "sha256": "8d5f78f4acdb41b6ddb45ef1e12c742710169c0f348f2ea352b9771a318e772e"
+        },
+        "quay": {
+          "file": "skins/the-great-flood/5/quay.glb",
+          "bytes": 143712,
+          "sha256": "5b190a940b1e1fff91455878fb881e317e27df0e85773282489f2be0c3365797"
+        }
+      }
+    },
+    {
+      "file": "skins/the-great-flood/6/skin.json",
+      "bytes": 28932,
+      "sha256": "4b1621ab73f71a81d93986070f7b2b87d2d0ae64760cc877d25cf9827c409d7f",
+      "kind": "skin",
+      "id": "the-great-flood",
+      "version": 6,
+      "publishedAt": "2026-12-08T14:13:38.600Z",
+      "assets": {
+        "header": {
+          "file": "skins/the-great-flood/6/header.webp",
+          "bytes": 61248,
+          "sha256": "9c548843edd63199b48b29683b27e373cbe3690a5455e7315b024e041fa306cd"
+        },
+        "icon": {
+          "file": "skins/the-great-flood/6/icon.webp",
+          "bytes": 15966,
+          "sha256": "923e5529e486b654038647ee8d661de6ce41ae9251091260bc3958ba7beb9e88"
+        },
+        "behavior": {
+          "file": "skins/the-great-flood/6/behavior.mjs",
+          "bytes": 5163,
+          "sha256": "9c29772afe57f4a1f32f6862ab389b59d085eec5ff31308e12d4cfe367055527"
+        },
+        "action-art": {
+          "file": "skins/the-great-flood/6/action-art.webp",
+          "bytes": 26406,
+          "sha256": "e935933b798a3473f1acc4de09f04fa0df60352c238040f88d5442623a38eaa1"
+        },
+        "action-icon": {
+          "file": "skins/the-great-flood/6/action-icon.webp",
+          "bytes": 14324,
+          "sha256": "8d5f78f4acdb41b6ddb45ef1e12c742710169c0f348f2ea352b9771a318e772e"
+        },
+        "quay": {
+          "file": "skins/the-great-flood/6/quay.glb",
+          "bytes": 143712,
+          "sha256": "5b190a940b1e1fff91455878fb881e317e27df0e85773282489f2be0c3365797"
+        }
+      }
+    },
+    {
+      "file": "skins/the-great-flood/7/skin.json",
+      "bytes": 35477,
+      "sha256": "c0e74a0d44155c3719515357aaa638210e26ee75d6053fba701d3ec69a40990d",
+      "kind": "skin",
+      "id": "the-great-flood",
+      "version": 7,
+      "publishedAt": "2026-12-08T14:19:59.056Z",
+      "assets": {
+        "header": {
+          "file": "skins/the-great-flood/7/header.webp",
+          "bytes": 61248,
+          "sha256": "9c548843edd63199b48b29683b27e373cbe3690a5455e7315b024e041fa306cd"
+        },
+        "icon": {
+          "file": "skins/the-great-flood/7/icon.webp",
+          "bytes": 15966,
+          "sha256": "923e5529e486b654038647ee8d661de6ce41ae9251091260bc3958ba7beb9e88"
+        },
+        "behavior": {
+          "file": "skins/the-great-flood/7/behavior.mjs",
+          "bytes": 5163,
+          "sha256": "9c29772afe57f4a1f32f6862ab389b59d085eec5ff31308e12d4cfe367055527"
+        },
+        "action-art": {
+          "file": "skins/the-great-flood/7/action-art.webp",
+          "bytes": 26406,
+          "sha256": "e935933b798a3473f1acc4de09f04fa0df60352c238040f88d5442623a38eaa1"
+        },
+        "action-icon": {
+          "file": "skins/the-great-flood/7/action-icon.webp",
+          "bytes": 14324,
+          "sha256": "8d5f78f4acdb41b6ddb45ef1e12c742710169c0f348f2ea352b9771a318e772e"
+        },
+        "quay": {
+          "file": "skins/the-great-flood/7/quay.glb",
+          "bytes": 143712,
+          "sha256": "5b190a940b1e1fff91455878fb881e317e27df0e85773282489f2be0c3365797"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/dinosaur-breakout-managers/4/pack.json",
+      "bytes": 6485,
+      "sha256": "411cb10fde5aa2eab329fd0a2b96dd9afdc49167749e637790dfea2d3b0606c0",
+      "kind": "reward-pack",
+      "id": "dinosaur-breakout-managers",
+      "version": 4,
+      "publishedAt": "2026-12-11T12:55:14.444Z"
+    },
+    {
+      "file": "skins/dinosaur-breakout/25/skin.json",
+      "bytes": 12808,
+      "sha256": "66a66f7b6bfeef442e0e0c8f8444218b4eace94afb38360c9562ca9c99830aba",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 25,
+      "publishedAt": "2026-12-11T12:55:14.853Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/25/header.webp",
+          "bytes": 54776,
+          "sha256": "a4f71920eb10be120e2269c12dc1c480aefc3cb3279c2c89eb4ff70b0aef03df"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/25/icon.webp",
+          "bytes": 17184,
+          "sha256": "a5f9f91e58815324a693b2d4b5a8438a72acc4e579ae76f798312a39121f3661"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/4/skin.json",
+      "bytes": 16919,
+      "sha256": "0bcc5bf7e75bacecdb47e99285b4090ebfeaa2841dd66561c01151375089f855",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 4,
+      "publishedAt": "2026-12-10T08:17:22.606Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/4/header.webp",
+          "bytes": 54776,
+          "sha256": "a4f71920eb10be120e2269c12dc1c480aefc3cb3279c2c89eb4ff70b0aef03df"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/4/icon.webp",
+          "bytes": 17184,
+          "sha256": "a5f9f91e58815324a693b2d4b5a8438a72acc4e579ae76f798312a39121f3661"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/4/behavior.mjs",
+          "bytes": 16710,
+          "sha256": "8652324dbfe8ce9b8e136d2ccd3170504e6f83c22ad7b7b9587accbfee745997"
+        },
+        "trex": {
+          "file": "skins/dinosaur-breakout/4/trex.glb",
+          "bytes": 1047868,
+          "sha256": "74f19777f3def8723dbf041f51ddb0eab3d56235e4eca08890f7a87a3ce93043"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/4/cage.glb",
+          "bytes": 62232,
+          "sha256": "070cc672a86bac5cc1470ae0d59253e8a20fba377337b88143c839eba98dab68"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/5/skin.json",
+      "bytes": 16920,
+      "sha256": "7b61d28486a717d22238e1bc2765fb32a2ddd036b6aa25fc4b0de3dcee185cb7",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 5,
+      "publishedAt": "2026-12-10T08:32:18.655Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/5/header.webp",
+          "bytes": 54776,
+          "sha256": "a4f71920eb10be120e2269c12dc1c480aefc3cb3279c2c89eb4ff70b0aef03df"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/5/icon.webp",
+          "bytes": 17184,
+          "sha256": "a5f9f91e58815324a693b2d4b5a8438a72acc4e579ae76f798312a39121f3661"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/5/behavior.mjs",
+          "bytes": 19151,
+          "sha256": "eac2babed58ffaab7f3474b4148287d049178bd1249cd8c75e4a92ccffb388b1"
+        },
+        "trex": {
+          "file": "skins/dinosaur-breakout/5/trex.glb",
+          "bytes": 1047868,
+          "sha256": "74f19777f3def8723dbf041f51ddb0eab3d56235e4eca08890f7a87a3ce93043"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/5/cage.glb",
+          "bytes": 167800,
+          "sha256": "020c618fdca2f48918f07c075370917bf8bf9d05275d32251185125217ea44c1"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/6/skin.json",
+      "bytes": 16935,
+      "sha256": "0a13cc58229900a7f220c4da7b981aebff53c75cc3ed4183d5b07e5851833955",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 6,
+      "publishedAt": "2026-12-10T08:47:15.702Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/6/header.webp",
+          "bytes": 82946,
+          "sha256": "b62b32209cf9f80e78481fe4db6271a9fd3720cd2e95a98852483788329844a3"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/6/icon.webp",
+          "bytes": 22308,
+          "sha256": "3c5230819936b2c94d2dbb62f7e90d542b2f782cbfada0f89c9bc2db8e54425a"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/6/behavior.mjs",
+          "bytes": 20044,
+          "sha256": "47714c2287a7172cfbb8257efe6f7eeb6d9b45da8e04eec175f7811306564dcc"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/6/cage.glb",
+          "bytes": 167800,
+          "sha256": "020c618fdca2f48918f07c075370917bf8bf9d05275d32251185125217ea44c1"
+        },
+        "velociraptor": {
+          "file": "skins/dinosaur-breakout/6/velociraptor.glb",
+          "bytes": 835940,
+          "sha256": "b917f0b7c19f0ca0f294f72f90605011aa3cd300ac014243d9d2e8df662026f9"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/7/skin.json",
+      "bytes": 16935,
+      "sha256": "b35d3f2a1bffb3c5b8b919c32d1a7f31f56960a5ae54d172fb7ce95ba328fe5e",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 7,
+      "publishedAt": "2026-12-10T08:53:36.320Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/7/header.webp",
+          "bytes": 82946,
+          "sha256": "b62b32209cf9f80e78481fe4db6271a9fd3720cd2e95a98852483788329844a3"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/7/icon.webp",
+          "bytes": 22308,
+          "sha256": "3c5230819936b2c94d2dbb62f7e90d542b2f782cbfada0f89c9bc2db8e54425a"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/7/behavior.mjs",
+          "bytes": 19748,
+          "sha256": "53e8ebf84174c97c64a6ee8cfa02170d7d935056211ede024213863ff2b169d0"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/7/cage.glb",
+          "bytes": 167836,
+          "sha256": "5169c4dda98143d4cea7a288f30fb627d3a2eade21af2dd7e48d9adb5c0cf75f"
+        },
+        "velociraptor": {
+          "file": "skins/dinosaur-breakout/7/velociraptor.glb",
+          "bytes": 835940,
+          "sha256": "b917f0b7c19f0ca0f294f72f90605011aa3cd300ac014243d9d2e8df662026f9"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/8/skin.json",
+      "bytes": 16931,
+      "sha256": "99a97108ed5f50b6b92553218782b1f198f992bbad41ab849ad1a5f431c280af",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 8,
+      "publishedAt": "2026-12-10T11:24:11.595Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/8/header.webp",
+          "bytes": 47560,
+          "sha256": "0d2e172e6b2dfddfddf4fdadf51ff6a685b1cc5d2910bbc852b78945f74ad708"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/8/icon.webp",
+          "bytes": 4480,
+          "sha256": "8c9c082ae2134e357f251f5a84bc937be0ceca30a76d4d6227fb71734d890fba"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/8/behavior.mjs",
+          "bytes": 20272,
+          "sha256": "d4e01cf70f27d3b70d87755266a6276af27b787f6d129b8906a76c0cb4590f8d"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/8/cage.glb",
+          "bytes": 167896,
+          "sha256": "7a2383c01e28383d7a627c8cd508138609d1f8a3f77bf5c2289dd81bd168c96a"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/8/allosaurus.glb",
+          "bytes": 1045592,
+          "sha256": "daf68bd577caa794e800cb8d959a4ffb3f8949b252aa3ec09fba86374f54e268"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/9/skin.json",
+      "bytes": 18385,
+      "sha256": "2688706544f45cde0fa2ecf7971f0ebabffb3dab0916904862469e62bc5592fa",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 9,
+      "publishedAt": "2026-12-10T11:46:14.693Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/9/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/9/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/9/behavior.mjs",
+          "bytes": 32744,
+          "sha256": "bfbbd84175eb2c963371aad272944ea0696e7af2453559bd5108fa08f5434335"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/9/cage.glb",
+          "bytes": 167884,
+          "sha256": "fa5964c8de064e98f2d9264ede2f070d907d8a9fbf59cd2bc5ee4168ed6b2eda"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/9/allosaurus.glb",
+          "bytes": 1069740,
+          "sha256": "4437b57509179444038d2636a26616a02467d17cceb4f77fae7d55937df49e54"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/9/ranger-vehicles.glb",
+          "bytes": 644412,
+          "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/10/skin.json",
+      "bytes": 18386,
+      "sha256": "3d723fc6de34fe65219a720b02ba71fbbedccd24bb67a423f4c8f91f7f599e7a",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 10,
+      "publishedAt": "2026-12-10T12:20:22.908Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/10/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/10/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/10/behavior.mjs",
+          "bytes": 35282,
+          "sha256": "2263295e1ace08c0f807f421a25b5bae35597e59586a1fa64adc60a9484698a7"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/10/cage.glb",
+          "bytes": 167884,
+          "sha256": "fa5964c8de064e98f2d9264ede2f070d907d8a9fbf59cd2bc5ee4168ed6b2eda"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/10/allosaurus.glb",
+          "bytes": 1069740,
+          "sha256": "4437b57509179444038d2636a26616a02467d17cceb4f77fae7d55937df49e54"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/10/ranger-vehicles.glb",
+          "bytes": 644412,
+          "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/11/skin.json",
+      "bytes": 18386,
+      "sha256": "b557066266b9ea38723eb2b2bb6de65081839059f77a1358ed5f3354857d9337",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 11,
+      "publishedAt": "2026-12-10T12:33:37.213Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/11/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/11/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/11/behavior.mjs",
+          "bytes": 46210,
+          "sha256": "a46b0953239bcbb4ed32044896de64293a5d69e0552224adf2121b6d648bf555"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/11/cage.glb",
+          "bytes": 167884,
+          "sha256": "fa5964c8de064e98f2d9264ede2f070d907d8a9fbf59cd2bc5ee4168ed6b2eda"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/11/allosaurus.glb",
+          "bytes": 1084624,
+          "sha256": "39c3925e5cc33ca936d4576aa67a300cf6f4b994d1902d7b626223864f19610e"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/11/ranger-vehicles.glb",
+          "bytes": 644412,
+          "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/12/skin.json",
+      "bytes": 18386,
+      "sha256": "e047f2bdaf1d2a74b0ba476bcf0b616dbf6d771f3125d5fec4784db68b80e22f",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 12,
+      "publishedAt": "2026-12-10T12:48:14.439Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/12/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/12/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/12/behavior.mjs",
+          "bytes": 58334,
+          "sha256": "301eb838655ce84df000b36b9233293fd1b91506e40a1e8fd58d26aeaca0ba0f"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/12/cage.glb",
+          "bytes": 167884,
+          "sha256": "fa5964c8de064e98f2d9264ede2f070d907d8a9fbf59cd2bc5ee4168ed6b2eda"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/12/allosaurus.glb",
+          "bytes": 1084624,
+          "sha256": "39c3925e5cc33ca936d4576aa67a300cf6f4b994d1902d7b626223864f19610e"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/12/ranger-vehicles.glb",
+          "bytes": 644412,
+          "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/13/skin.json",
+      "bytes": 18386,
+      "sha256": "9938aad422859b8c195232a6c16c943148d70da40aae0919366c6dc20d0e0ddd",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 13,
+      "publishedAt": "2026-12-10T12:55:20.500Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/13/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/13/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/13/behavior.mjs",
+          "bytes": 58109,
+          "sha256": "468c7d3ffe8ffe747f570aa8549eb36a3ba1bdafa150b28841c2a654d0a0acac"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/13/cage.glb",
+          "bytes": 167884,
+          "sha256": "fa5964c8de064e98f2d9264ede2f070d907d8a9fbf59cd2bc5ee4168ed6b2eda"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/13/allosaurus.glb",
+          "bytes": 1084624,
+          "sha256": "39c3925e5cc33ca936d4576aa67a300cf6f4b994d1902d7b626223864f19610e"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/13/ranger-vehicles.glb",
+          "bytes": 644412,
+          "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/14/skin.json",
+      "bytes": 18386,
+      "sha256": "e1acfdb4424458551c85366c21e6ba3fc290ac5995fd870741049dd1071ea192",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 14,
+      "publishedAt": "2026-12-10T12:59:07.116Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/14/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/14/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/14/behavior.mjs",
+          "bytes": 58608,
+          "sha256": "da347bebede83135460be94f4f8d8a2049ad106ad04b00794e72c224d1628ef6"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/14/cage.glb",
+          "bytes": 167884,
+          "sha256": "fa5964c8de064e98f2d9264ede2f070d907d8a9fbf59cd2bc5ee4168ed6b2eda"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/14/allosaurus.glb",
+          "bytes": 1084624,
+          "sha256": "39c3925e5cc33ca936d4576aa67a300cf6f4b994d1902d7b626223864f19610e"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/14/ranger-vehicles.glb",
+          "bytes": 644412,
+          "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/15/skin.json",
+      "bytes": 18386,
+      "sha256": "461080c98be4fe346ed4b8ae3acbfaff8f953782d65becd1e0a42f4e9ad8800a",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 15,
+      "publishedAt": "2026-12-10T13:01:48.805Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/15/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/15/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/15/behavior.mjs",
+          "bytes": 46210,
+          "sha256": "a46b0953239bcbb4ed32044896de64293a5d69e0552224adf2121b6d648bf555"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/15/cage.glb",
+          "bytes": 167884,
+          "sha256": "fa5964c8de064e98f2d9264ede2f070d907d8a9fbf59cd2bc5ee4168ed6b2eda"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/15/allosaurus.glb",
+          "bytes": 1084624,
+          "sha256": "39c3925e5cc33ca936d4576aa67a300cf6f4b994d1902d7b626223864f19610e"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/15/ranger-vehicles.glb",
+          "bytes": 644412,
+          "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/16/skin.json",
+      "bytes": 18361,
+      "sha256": "5622e13efab90d8bee037db0fba77dc3dc78410b9631f331568a444f36dc138e",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 16,
+      "publishedAt": "2026-12-10T13:23:27.538Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/16/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/16/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/16/behavior.mjs",
+          "bytes": 75031,
+          "sha256": "6c8e3f40e5b946d5b54dda4a556b90d84f47a1bb7f357023e723582685368b0e"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/16/cage.glb",
+          "bytes": 167884,
+          "sha256": "fa5964c8de064e98f2d9264ede2f070d907d8a9fbf59cd2bc5ee4168ed6b2eda"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/16/allosaurus.glb",
+          "bytes": 1084624,
+          "sha256": "39c3925e5cc33ca936d4576aa67a300cf6f4b994d1902d7b626223864f19610e"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/16/ranger-vehicles.glb",
+          "bytes": 644412,
+          "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/17/skin.json",
+      "bytes": 18361,
+      "sha256": "943ee25d6ef941c614eb53803d09cd47bd7a8ceb5ec45f0b71b0e779ef050d04",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 17,
+      "publishedAt": "2026-12-10T13:35:38.136Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/17/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/17/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/17/behavior.mjs",
+          "bytes": 75937,
+          "sha256": "0a7cebd0325a836ec4d6b4426f8b0a8f9f87e8175569bab426ef89c40fce30eb"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/17/cage.glb",
+          "bytes": 167884,
+          "sha256": "fa5964c8de064e98f2d9264ede2f070d907d8a9fbf59cd2bc5ee4168ed6b2eda"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/17/allosaurus.glb",
+          "bytes": 1084624,
+          "sha256": "39c3925e5cc33ca936d4576aa67a300cf6f4b994d1902d7b626223864f19610e"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/17/ranger-vehicles.glb",
+          "bytes": 644412,
+          "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/18/skin.json",
+      "bytes": 18355,
+      "sha256": "44dbed7718367bd7bc7d985acaf1738e1bd5f07619c09802ab7b06dad650be52",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 18,
+      "publishedAt": "2026-12-10T13:55:16.123Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/18/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/18/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/18/behavior.mjs",
+          "bytes": 72552,
+          "sha256": "aec49a93bedb5fd69b85c9002987b63e56a078747408af826b30881d3c5b4e62"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/18/cage.glb",
+          "bytes": 167884,
+          "sha256": "fa5964c8de064e98f2d9264ede2f070d907d8a9fbf59cd2bc5ee4168ed6b2eda"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/18/allosaurus.glb",
+          "bytes": 1084624,
+          "sha256": "39c3925e5cc33ca936d4576aa67a300cf6f4b994d1902d7b626223864f19610e"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/18/ranger-vehicles.glb",
+          "bytes": 644412,
+          "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/19/skin.json",
+      "bytes": 18366,
+      "sha256": "45927d1fa85aeb3f8ec74e6edfbaed805a681bc5603bb117442f42de5f01bdf9",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 19,
+      "publishedAt": "2026-12-10T14:19:01.060Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/19/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/19/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/19/behavior.mjs",
+          "bytes": 72552,
+          "sha256": "aec49a93bedb5fd69b85c9002987b63e56a078747408af826b30881d3c5b4e62"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/19/cage.glb",
+          "bytes": 167884,
+          "sha256": "fa5964c8de064e98f2d9264ede2f070d907d8a9fbf59cd2bc5ee4168ed6b2eda"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/19/allosaurus.glb",
+          "bytes": 1084624,
+          "sha256": "39c3925e5cc33ca936d4576aa67a300cf6f4b994d1902d7b626223864f19610e"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/19/ranger-vehicles.glb",
+          "bytes": 644412,
+          "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/20/skin.json",
+      "bytes": 18366,
+      "sha256": "6402d7beab53c905fcb273b8b2df367bbccd14100f46dee604ef69ad83ce22e2",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 20,
+      "publishedAt": "2026-12-10T14:27:21.471Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/20/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/20/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/20/behavior.mjs",
+          "bytes": 72775,
+          "sha256": "8c7b6eb492baea15760ee9d95a1c4149633d49d762468686e060e7c799ac95c2"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/20/cage.glb",
+          "bytes": 167884,
+          "sha256": "fa5964c8de064e98f2d9264ede2f070d907d8a9fbf59cd2bc5ee4168ed6b2eda"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/20/allosaurus.glb",
+          "bytes": 1084624,
+          "sha256": "39c3925e5cc33ca936d4576aa67a300cf6f4b994d1902d7b626223864f19610e"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/20/ranger-vehicles.glb",
+          "bytes": 644412,
+          "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/21/skin.json",
+      "bytes": 18366,
+      "sha256": "591e50dcacee6a77e61ad4847443a0a9a7ba1024666d9b6e86c7e2754c52f25a",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 21,
+      "publishedAt": "2026-12-10T14:45:15.696Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/21/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/21/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/21/behavior.mjs",
+          "bytes": 72775,
+          "sha256": "0b874364e17c21bda7244ee622d599647f6b5c3fab53e73969710926a6bbd5a0"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/21/cage.glb",
+          "bytes": 167884,
+          "sha256": "fa5964c8de064e98f2d9264ede2f070d907d8a9fbf59cd2bc5ee4168ed6b2eda"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/21/allosaurus.glb",
+          "bytes": 1084624,
+          "sha256": "39c3925e5cc33ca936d4576aa67a300cf6f4b994d1902d7b626223864f19610e"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/21/ranger-vehicles.glb",
+          "bytes": 644412,
+          "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/22/skin.json",
+      "bytes": 18365,
+      "sha256": "b6100267f2d6894dbb1c3a27506bbb1eab87eecdcbcb50246b664dfa2df9a34a",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 22,
+      "publishedAt": "2026-12-11T10:51:22.786Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/22/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/22/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/22/behavior.mjs",
+          "bytes": 73422,
+          "sha256": "3c4cba01ab9b72f4378276fbc560330aad339acd3a4608a28c1275123d03d12b"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/22/cage.glb",
+          "bytes": 55152,
+          "sha256": "7cb9cfba207d379b0c034b02270f848753f1f50a4d3b69914c10cd555a2704db"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/22/allosaurus.glb",
+          "bytes": 1084624,
+          "sha256": "39c3925e5cc33ca936d4576aa67a300cf6f4b994d1902d7b626223864f19610e"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/22/ranger-vehicles.glb",
+          "bytes": 644412,
+          "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/23/skin.json",
+      "bytes": 18365,
+      "sha256": "948fee6d37317832d96f9928f326b531cf8184e10952e0a816c4fec25ad28338",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 23,
+      "publishedAt": "2026-12-11T11:55:14.920Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/23/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/23/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/23/behavior.mjs",
+          "bytes": 81192,
+          "sha256": "1b78495dcf7b1e6d1c39c7e3b2b78b3f03f77af9e4c9e9ea3b10535a5d56a1fa"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/23/cage.glb",
+          "bytes": 55152,
+          "sha256": "7cb9cfba207d379b0c034b02270f848753f1f50a4d3b69914c10cd555a2704db"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/23/allosaurus.glb",
+          "bytes": 1274092,
+          "sha256": "8bab79b919cb0b1c4f848a5b97dc0650bd5a0bb228f35dfa0d2f9b4910d2a572"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/23/ranger-vehicles.glb",
+          "bytes": 221752,
+          "sha256": "c6f836d708237d825bf1b363656863c56f3d3380d79e65241dde0148d802ee2d"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/24/skin.json",
+      "bytes": 18364,
+      "sha256": "ddd5db3842886b3ec3a9a03cec78536f93ef029a2e7c5385e54c26e5ff4b752a",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 24,
+      "publishedAt": "2026-12-11T13:47:01.003Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/24/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/24/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/24/behavior.mjs",
+          "bytes": 80441,
+          "sha256": "b1e38656a825f9fb981dbfcf3a8db98dc3b813d0442a5a928dee4cbe6e9bead6"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/24/cage.glb",
+          "bytes": 55152,
+          "sha256": "7cb9cfba207d379b0c034b02270f848753f1f50a4d3b69914c10cd555a2704db"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/24/allosaurus.glb",
+          "bytes": 599912,
+          "sha256": "2635e12dfeada54efa18df7c05f031ee544d22f103f93afc30924e8d0802240b"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/24/ranger-vehicles.glb",
+          "bytes": 221752,
+          "sha256": "c6f836d708237d825bf1b363656863c56f3d3380d79e65241dde0148d802ee2d"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/26/skin.json",
+      "bytes": 21229,
+      "sha256": "354b95a9448a437de73b6dc337bcb3a6fd44b2c3015cde55701244844324c56d",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 26,
+      "publishedAt": "2026-12-11T13:55:57.587Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/26/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/26/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/26/behavior.mjs",
+          "bytes": 92934,
+          "sha256": "bcc612f3a73fc6dad46825f0e6aa903899656b7a4611aa0fc0a21881c7d8efa4"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/26/cage.glb",
+          "bytes": 55152,
+          "sha256": "7cb9cfba207d379b0c034b02270f848753f1f50a4d3b69914c10cd555a2704db"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/26/allosaurus.glb",
+          "bytes": 599912,
+          "sha256": "2635e12dfeada54efa18df7c05f031ee544d22f103f93afc30924e8d0802240b"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/26/ranger-vehicles.glb",
+          "bytes": 324140,
+          "sha256": "1b5fc0f89ce04dc2ad6bba555b7555e190de7c08d6d94dc9a25dfeaed1d20827"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/27/skin.json",
+      "bytes": 21229,
+      "sha256": "2bc960c3630ac798ce5cc645aeeedd39dd3e574640182e513c9cb0de37825b0b",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 27,
+      "publishedAt": "2026-12-11T14:04:04.206Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/27/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/27/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/27/behavior.mjs",
+          "bytes": 89945,
+          "sha256": "151715e7e5309452ce3364fe60e19e8f054d56052ff9139747a69ccade6dadaa"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/27/cage.glb",
+          "bytes": 55152,
+          "sha256": "7cb9cfba207d379b0c034b02270f848753f1f50a4d3b69914c10cd555a2704db"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/27/allosaurus.glb",
+          "bytes": 599912,
+          "sha256": "2635e12dfeada54efa18df7c05f031ee544d22f103f93afc30924e8d0802240b"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/27/ranger-vehicles.glb",
+          "bytes": 324140,
+          "sha256": "1b5fc0f89ce04dc2ad6bba555b7555e190de7c08d6d94dc9a25dfeaed1d20827"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/28/skin.json",
+      "bytes": 21396,
+      "sha256": "d25ad8961513268a10ccf16325be65ba07710420a7dd434233e2ed0a2bf21e13",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 28,
+      "publishedAt": "2026-12-11T14:10:10.861Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/28/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/28/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/28/behavior.mjs",
+          "bytes": 89973,
+          "sha256": "7bb6639860a627077f4dda7eb3d863799e926b42f4b51e02a3447d9310fc239c"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/28/cage.glb",
+          "bytes": 55152,
+          "sha256": "7cb9cfba207d379b0c034b02270f848753f1f50a4d3b69914c10cd555a2704db"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/28/allosaurus.glb",
+          "bytes": 599912,
+          "sha256": "2635e12dfeada54efa18df7c05f031ee544d22f103f93afc30924e8d0802240b"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/28/ranger-vehicles.glb",
+          "bytes": 324140,
+          "sha256": "1b5fc0f89ce04dc2ad6bba555b7555e190de7c08d6d94dc9a25dfeaed1d20827"
+        },
+        "action-icon": {
+          "file": "skins/dinosaur-breakout/28/action-icon.webp",
+          "bytes": 18332,
+          "sha256": "5ecb96f76b68d502d2ffe524f91283592ffd5c316a7aeb2536210d4f55ffc8c2"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/29/skin.json",
+      "bytes": 21408,
+      "sha256": "23b23c6d497d665c6017028fd5c623a77acdbbd0962687bb62159e74d8beca7b",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 29,
+      "publishedAt": "2026-12-11T14:22:25.912Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/29/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/29/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/29/behavior.mjs",
+          "bytes": 94098,
+          "sha256": "f4bd87fc65b4756491169a21579f427a56ecdc7cc87938b6c8b0d210e945f010"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/29/cage.glb",
+          "bytes": 55152,
+          "sha256": "7cb9cfba207d379b0c034b02270f848753f1f50a4d3b69914c10cd555a2704db"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/29/allosaurus.glb",
+          "bytes": 599912,
+          "sha256": "2635e12dfeada54efa18df7c05f031ee544d22f103f93afc30924e8d0802240b"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/29/ranger-vehicles.glb",
+          "bytes": 324140,
+          "sha256": "1b5fc0f89ce04dc2ad6bba555b7555e190de7c08d6d94dc9a25dfeaed1d20827"
+        },
+        "action-icon": {
+          "file": "skins/dinosaur-breakout/29/action-icon.webp",
+          "bytes": 18332,
+          "sha256": "5ecb96f76b68d502d2ffe524f91283592ffd5c316a7aeb2536210d4f55ffc8c2"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/30/skin.json",
+      "bytes": 21408,
+      "sha256": "c85adc7f92a5b5af3d6a12b90f6419abfcd5938c9b96376dc117d501eefeaaec",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 30,
+      "publishedAt": "2026-12-11T15:26:44.378Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/30/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/30/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/30/behavior.mjs",
+          "bytes": 93722,
+          "sha256": "9d60164016e91ce05dc31f958393007408890121d78fa52886ec53ce4a4c6de0"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/30/cage.glb",
+          "bytes": 55152,
+          "sha256": "7cb9cfba207d379b0c034b02270f848753f1f50a4d3b69914c10cd555a2704db"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/30/allosaurus.glb",
+          "bytes": 599912,
+          "sha256": "2635e12dfeada54efa18df7c05f031ee544d22f103f93afc30924e8d0802240b"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/30/ranger-vehicles.glb",
+          "bytes": 324140,
+          "sha256": "1b5fc0f89ce04dc2ad6bba555b7555e190de7c08d6d94dc9a25dfeaed1d20827"
+        },
+        "action-icon": {
+          "file": "skins/dinosaur-breakout/30/action-icon.webp",
+          "bytes": 18332,
+          "sha256": "5ecb96f76b68d502d2ffe524f91283592ffd5c316a7aeb2536210d4f55ffc8c2"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/31/skin.json",
+      "bytes": 21601,
+      "sha256": "bfb9ba9af0e11ff4c1f87a39497c2ba8193f60327d56e2ab6210bb25b9fb577b",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 31,
+      "publishedAt": "2026-12-11T15:34:02.691Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/31/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/31/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/31/behavior.mjs",
+          "bytes": 93155,
+          "sha256": "8f7b003616c51bbf15dca337156cecdd8eab0b33813112cc877a7ba07a873ddf"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/31/cage.glb",
+          "bytes": 55152,
+          "sha256": "7cb9cfba207d379b0c034b02270f848753f1f50a4d3b69914c10cd555a2704db"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/31/allosaurus.glb",
+          "bytes": 599912,
+          "sha256": "2635e12dfeada54efa18df7c05f031ee544d22f103f93afc30924e8d0802240b"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/31/ranger-vehicles.glb",
+          "bytes": 324140,
+          "sha256": "1b5fc0f89ce04dc2ad6bba555b7555e190de7c08d6d94dc9a25dfeaed1d20827"
+        },
+        "action-icon": {
+          "file": "skins/dinosaur-breakout/31/action-icon.webp",
+          "bytes": 18332,
+          "sha256": "5ecb96f76b68d502d2ffe524f91283592ffd5c316a7aeb2536210d4f55ffc8c2"
+        },
+        "loss-glyphs": {
+          "file": "skins/dinosaur-breakout/31/loss-glyphs.glb",
+          "bytes": 73836,
+          "sha256": "ce6d34dca379290e829b2d8eea0afd880ed707f2c4d32a08b6629543a09baf00"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/32/skin.json",
+      "bytes": 21601,
+      "sha256": "ae4e5c495c7a03e34bd3eb3cc3f6ed3477870bab0587a82abc8c31fd02333121",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 32,
+      "publishedAt": "2026-12-11T16:01:06.146Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/32/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/32/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/32/behavior.mjs",
+          "bytes": 95609,
+          "sha256": "f5cf5d5baaa233967ae8fbf2db910b6a397274aa1490ee89ac8209178485c245"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/32/cage.glb",
+          "bytes": 55152,
+          "sha256": "7cb9cfba207d379b0c034b02270f848753f1f50a4d3b69914c10cd555a2704db"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/32/allosaurus.glb",
+          "bytes": 599912,
+          "sha256": "2635e12dfeada54efa18df7c05f031ee544d22f103f93afc30924e8d0802240b"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/32/ranger-vehicles.glb",
+          "bytes": 324140,
+          "sha256": "1b5fc0f89ce04dc2ad6bba555b7555e190de7c08d6d94dc9a25dfeaed1d20827"
+        },
+        "action-icon": {
+          "file": "skins/dinosaur-breakout/32/action-icon.webp",
+          "bytes": 18332,
+          "sha256": "5ecb96f76b68d502d2ffe524f91283592ffd5c316a7aeb2536210d4f55ffc8c2"
+        },
+        "loss-glyphs": {
+          "file": "skins/dinosaur-breakout/32/loss-glyphs.glb",
+          "bytes": 73836,
+          "sha256": "ce6d34dca379290e829b2d8eea0afd880ed707f2c4d32a08b6629543a09baf00"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/33/skin.json",
+      "bytes": 21601,
+      "sha256": "ec7874618e2055671f59a3131cc465fbc35ad12560ee4e30b90a2552673cdfd7",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 33,
+      "publishedAt": "2026-12-11T16:16:12.049Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/33/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/33/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/33/behavior.mjs",
+          "bytes": 99243,
+          "sha256": "6d60ee778f17b9ac755f32169984f67b652f4c3654206e2a162c0e032244354b"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/33/cage.glb",
+          "bytes": 55152,
+          "sha256": "7cb9cfba207d379b0c034b02270f848753f1f50a4d3b69914c10cd555a2704db"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/33/allosaurus.glb",
+          "bytes": 599912,
+          "sha256": "2635e12dfeada54efa18df7c05f031ee544d22f103f93afc30924e8d0802240b"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/33/ranger-vehicles.glb",
+          "bytes": 324140,
+          "sha256": "1b5fc0f89ce04dc2ad6bba555b7555e190de7c08d6d94dc9a25dfeaed1d20827"
+        },
+        "action-icon": {
+          "file": "skins/dinosaur-breakout/33/action-icon.webp",
+          "bytes": 18332,
+          "sha256": "5ecb96f76b68d502d2ffe524f91283592ffd5c316a7aeb2536210d4f55ffc8c2"
+        },
+        "loss-glyphs": {
+          "file": "skins/dinosaur-breakout/33/loss-glyphs.glb",
+          "bytes": 73836,
+          "sha256": "ce6d34dca379290e829b2d8eea0afd880ed707f2c4d32a08b6629543a09baf00"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/34/skin.json",
+      "bytes": 21601,
+      "sha256": "1a017b87c6168809eae87ec4679d70bcfcae411251f3cd1d00c2bab0c1f30590",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 34,
+      "publishedAt": "2026-12-11T16:17:07.518Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/34/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/34/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/34/behavior.mjs",
+          "bytes": 99264,
+          "sha256": "56cf14efe824b49d51509a346d63f9edc69e1266bfa5104b685f13bcb17d4c7a"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/34/cage.glb",
+          "bytes": 55152,
+          "sha256": "7cb9cfba207d379b0c034b02270f848753f1f50a4d3b69914c10cd555a2704db"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/34/allosaurus.glb",
+          "bytes": 599912,
+          "sha256": "2635e12dfeada54efa18df7c05f031ee544d22f103f93afc30924e8d0802240b"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/34/ranger-vehicles.glb",
+          "bytes": 324140,
+          "sha256": "1b5fc0f89ce04dc2ad6bba555b7555e190de7c08d6d94dc9a25dfeaed1d20827"
+        },
+        "action-icon": {
+          "file": "skins/dinosaur-breakout/34/action-icon.webp",
+          "bytes": 18332,
+          "sha256": "5ecb96f76b68d502d2ffe524f91283592ffd5c316a7aeb2536210d4f55ffc8c2"
+        },
+        "loss-glyphs": {
+          "file": "skins/dinosaur-breakout/34/loss-glyphs.glb",
+          "bytes": 73836,
+          "sha256": "ce6d34dca379290e829b2d8eea0afd880ed707f2c4d32a08b6629543a09baf00"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/35/skin.json",
+      "bytes": 21766,
+      "sha256": "fa62ef3e83380a06ad3c2ebb25f8607863cdc5a6a7059af4a73bbdeebc96fb2e",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 35,
+      "publishedAt": "2026-12-11T16:27:18.505Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/35/header.webp",
+          "bytes": 48376,
+          "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/35/icon.webp",
+          "bytes": 4308,
+          "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/35/behavior.mjs",
+          "bytes": 99239,
+          "sha256": "f695699284c2d0a9ca226a6fde3c32c256bdc51ee0b3fd239f5bc5dc99da1450"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/35/cage.glb",
+          "bytes": 55152,
+          "sha256": "7cb9cfba207d379b0c034b02270f848753f1f50a4d3b69914c10cd555a2704db"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/35/allosaurus.glb",
+          "bytes": 599912,
+          "sha256": "2635e12dfeada54efa18df7c05f031ee544d22f103f93afc30924e8d0802240b"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/35/ranger-vehicles.glb",
+          "bytes": 324140,
+          "sha256": "1b5fc0f89ce04dc2ad6bba555b7555e190de7c08d6d94dc9a25dfeaed1d20827"
+        },
+        "action-icon": {
+          "file": "skins/dinosaur-breakout/35/action-icon.webp",
+          "bytes": 18332,
+          "sha256": "5ecb96f76b68d502d2ffe524f91283592ffd5c316a7aeb2536210d4f55ffc8c2"
+        },
+        "loss-glyphs": {
+          "file": "skins/dinosaur-breakout/35/loss-glyphs.glb",
+          "bytes": 73836,
+          "sha256": "ce6d34dca379290e829b2d8eea0afd880ed707f2c4d32a08b6629543a09baf00"
+        },
+        "action-art": {
+          "file": "skins/dinosaur-breakout/35/action-art.webp",
+          "bytes": 41538,
+          "sha256": "2c0ce0140ff57c5e1832048d60c4a11b829a4703ff6b3e912cf5cc0f2c2b6059"
+        }
+      }
+    },
+    {
+      "file": "skins/dinosaur-breakout/36/skin.json",
+      "bytes": 21766,
+      "sha256": "063671bbdc21c1671abe08195c84797f5cffa52d6fd414a39253567f40cecabf",
+      "kind": "skin",
+      "id": "dinosaur-breakout",
+      "version": 36,
+      "publishedAt": "2026-12-11T16:32:12.418Z",
+      "assets": {
+        "header": {
+          "file": "skins/dinosaur-breakout/36/header.webp",
+          "bytes": 64486,
+          "sha256": "24be9f62940d99855db8de2bf372cfe055eeeb84960dc2ad0462fc2382fdef60"
+        },
+        "icon": {
+          "file": "skins/dinosaur-breakout/36/icon.webp",
+          "bytes": 9760,
+          "sha256": "748a3b567553e22a47fb1e1872aa639c4ed53d2acdedc02dd40fae9c08719736"
+        },
+        "behavior": {
+          "file": "skins/dinosaur-breakout/36/behavior.mjs",
+          "bytes": 99239,
+          "sha256": "f695699284c2d0a9ca226a6fde3c32c256bdc51ee0b3fd239f5bc5dc99da1450"
+        },
+        "cage": {
+          "file": "skins/dinosaur-breakout/36/cage.glb",
+          "bytes": 55152,
+          "sha256": "7cb9cfba207d379b0c034b02270f848753f1f50a4d3b69914c10cd555a2704db"
+        },
+        "allosaurus": {
+          "file": "skins/dinosaur-breakout/36/allosaurus.glb",
+          "bytes": 599912,
+          "sha256": "2635e12dfeada54efa18df7c05f031ee544d22f103f93afc30924e8d0802240b"
+        },
+        "ranger-vehicles": {
+          "file": "skins/dinosaur-breakout/36/ranger-vehicles.glb",
+          "bytes": 324140,
+          "sha256": "1b5fc0f89ce04dc2ad6bba555b7555e190de7c08d6d94dc9a25dfeaed1d20827"
+        },
+        "action-icon": {
+          "file": "skins/dinosaur-breakout/36/action-icon.webp",
+          "bytes": 18332,
+          "sha256": "5ecb96f76b68d502d2ffe524f91283592ffd5c316a7aeb2536210d4f55ffc8c2"
+        },
+        "loss-glyphs": {
+          "file": "skins/dinosaur-breakout/36/loss-glyphs.glb",
+          "bytes": 73836,
+          "sha256": "ce6d34dca379290e829b2d8eea0afd880ed707f2c4d32a08b6629543a09baf00"
+        },
+        "action-art": {
+          "file": "skins/dinosaur-breakout/36/action-art.webp",
+          "bytes": 41538,
+          "sha256": "2c0ce0140ff57c5e1832048d60c4a11b829a4703ff6b3e912cf5cc0f2c2b6059"
+        }
+      }
+    },
+    {
+      "file": "skins/alien-pickup/4/skin.json",
+      "bytes": 16468,
+      "sha256": "56200f032e4736f35ba160c18cde0c6467aafb976d5316c39fc0008d68add25f",
+      "kind": "skin",
+      "id": "alien-pickup",
+      "version": 4,
+      "publishedAt": "2026-12-12T15:01:54.262Z",
+      "assets": {
+        "header": {
+          "file": "skins/alien-pickup/4/header.webp",
+          "bytes": 35460,
+          "sha256": "7848297c27d25c38fdd12d04753ae7453a83fc0aaaa8f9851c1fe8cadb9e93e5"
+        },
+        "icon": {
+          "file": "skins/alien-pickup/4/icon.webp",
+          "bytes": 6430,
+          "sha256": "63a12d3e33a0c89cacfd8f123d066df8818cc5fe86f6fdb7c7669242723a5fc7"
+        },
+        "behavior": {
+          "file": "skins/alien-pickup/4/behavior.mjs",
+          "bytes": 27286,
+          "sha256": "f5307aa0959f234cdbb501ea2265bbe80beb78844454598c096e3d54391d34df"
+        },
+        "action-icon": {
+          "file": "skins/alien-pickup/4/action-icon.webp",
+          "bytes": 6530,
+          "sha256": "ffc39ed148507d548edf7d0ae307b095e2ee64c4fc14530934c2a6748811e0cd"
+        },
+        "action-art": {
+          "file": "skins/alien-pickup/4/action-art.webp",
+          "bytes": 32602,
+          "sha256": "a0dc27ac8f7f23e325f39c2fa65f82b7f642575b390227bf211a9a61cbf7ca09"
+        }
+      }
+    },
+    {
+      "file": "skins/alien-pickup/5/skin.json",
+      "bytes": 20109,
+      "sha256": "37d15b2d22f6cf3c52280f46527fb1e9f1670ad7356546ebfe0479b97491b072",
+      "kind": "skin",
+      "id": "alien-pickup",
+      "version": 5,
+      "publishedAt": "2026-12-12T15:51:46.862Z",
+      "assets": {
+        "header": {
+          "file": "skins/alien-pickup/5/header.webp",
+          "bytes": 35460,
+          "sha256": "7848297c27d25c38fdd12d04753ae7453a83fc0aaaa8f9851c1fe8cadb9e93e5"
+        },
+        "icon": {
+          "file": "skins/alien-pickup/5/icon.webp",
+          "bytes": 6430,
+          "sha256": "63a12d3e33a0c89cacfd8f123d066df8818cc5fe86f6fdb7c7669242723a5fc7"
+        },
+        "behavior": {
+          "file": "skins/alien-pickup/5/behavior.mjs",
+          "bytes": 91982,
+          "sha256": "6c9b66d4e61ea182700e53fe4f009cf31b31a4544a82aeec7ea9d5a2ad64b3cc"
+        },
+        "action-icon": {
+          "file": "skins/alien-pickup/5/action-icon.webp",
+          "bytes": 6530,
+          "sha256": "ffc39ed148507d548edf7d0ae307b095e2ee64c4fc14530934c2a6748811e0cd"
+        },
+        "action-art": {
+          "file": "skins/alien-pickup/5/action-art.webp",
+          "bytes": 32602,
+          "sha256": "a0dc27ac8f7f23e325f39c2fa65f82b7f642575b390227bf211a9a61cbf7ca09"
+        }
+      }
+    },
+    {
+      "file": "skins/alien-pickup/6/skin.json",
+      "bytes": 20197,
+      "sha256": "5d9feb9e273673a5e9cb4f0d27f4359422443777c99d0ba7c9bffe2ca6a6d018",
+      "kind": "skin",
+      "id": "alien-pickup",
+      "version": 6,
+      "publishedAt": "2026-12-12T16:14:38.416Z",
+      "assets": {
+        "header": {
+          "file": "skins/alien-pickup/6/header.webp",
+          "bytes": 35460,
+          "sha256": "7848297c27d25c38fdd12d04753ae7453a83fc0aaaa8f9851c1fe8cadb9e93e5"
+        },
+        "icon": {
+          "file": "skins/alien-pickup/6/icon.webp",
+          "bytes": 6430,
+          "sha256": "63a12d3e33a0c89cacfd8f123d066df8818cc5fe86f6fdb7c7669242723a5fc7"
+        },
+        "behavior": {
+          "file": "skins/alien-pickup/6/behavior.mjs",
+          "bytes": 91982,
+          "sha256": "6c9b66d4e61ea182700e53fe4f009cf31b31a4544a82aeec7ea9d5a2ad64b3cc"
+        },
+        "action-icon": {
+          "file": "skins/alien-pickup/6/action-icon.webp",
+          "bytes": 6530,
+          "sha256": "ffc39ed148507d548edf7d0ae307b095e2ee64c4fc14530934c2a6748811e0cd"
+        },
+        "action-art": {
+          "file": "skins/alien-pickup/6/action-art.webp",
+          "bytes": 32602,
+          "sha256": "a0dc27ac8f7f23e325f39c2fa65f82b7f642575b390227bf211a9a61cbf7ca09"
+        }
+      }
+    },
+    {
+      "file": "skins/alien-pickup/7/skin.json",
+      "bytes": 20102,
+      "sha256": "ae0269a63a9493b465a9b8e0b0d4e084d72e597b57a363ce4e64facd73ca3343",
+      "kind": "skin",
+      "id": "alien-pickup",
+      "version": 7,
+      "publishedAt": "2026-12-12T16:49:25.043Z",
+      "assets": {
+        "header": {
+          "file": "skins/alien-pickup/7/header.webp",
+          "bytes": 35460,
+          "sha256": "7848297c27d25c38fdd12d04753ae7453a83fc0aaaa8f9851c1fe8cadb9e93e5"
+        },
+        "icon": {
+          "file": "skins/alien-pickup/7/icon.webp",
+          "bytes": 6430,
+          "sha256": "63a12d3e33a0c89cacfd8f123d066df8818cc5fe86f6fdb7c7669242723a5fc7"
+        },
+        "behavior": {
+          "file": "skins/alien-pickup/7/behavior.mjs",
+          "bytes": 93622,
+          "sha256": "3ccc7c4a1d244fbda83acf093b8e0b12d5efc30e5f611199ce3fde214e10ce6e"
+        },
+        "action-icon": {
+          "file": "skins/alien-pickup/7/action-icon.webp",
+          "bytes": 6530,
+          "sha256": "ffc39ed148507d548edf7d0ae307b095e2ee64c4fc14530934c2a6748811e0cd"
+        },
+        "action-art": {
+          "file": "skins/alien-pickup/7/action-art.webp",
+          "bytes": 32602,
+          "sha256": "a0dc27ac8f7f23e325f39c2fa65f82b7f642575b390227bf211a9a61cbf7ca09"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/alien-pickup-managers/3/pack.json",
+      "bytes": 6468,
+      "sha256": "96a435dac5f951c36f22ebc99f23e14bf4363fdaf29c66f55a6d1c49b852d169",
+      "kind": "reward-pack",
+      "id": "alien-pickup-managers",
+      "version": 3,
+      "publishedAt": "2026-12-12T17:10:06.054Z"
+    },
+    {
+      "file": "skins/alien-pickup/8/skin.json",
+      "bytes": 9907,
+      "sha256": "38e7b6876b21d934f971db27c01da36efed18a017e71baadce72666d3cea39ce",
+      "kind": "skin",
+      "id": "alien-pickup",
+      "version": 8,
+      "publishedAt": "2026-12-12T17:10:06.534Z",
+      "assets": {
+        "header": {
+          "file": "skins/alien-pickup/8/header.webp",
+          "bytes": 35460,
+          "sha256": "7848297c27d25c38fdd12d04753ae7453a83fc0aaaa8f9851c1fe8cadb9e93e5"
+        },
+        "icon": {
+          "file": "skins/alien-pickup/8/icon.webp",
+          "bytes": 6430,
+          "sha256": "63a12d3e33a0c89cacfd8f123d066df8818cc5fe86f6fdb7c7669242723a5fc7"
+        }
+      }
+    },
+    {
+      "file": "skins/alien-pickup/9/skin.json",
+      "bytes": 20136,
+      "sha256": "3f986e687c7c356773cb2293177366f7a19e5b2d95dff9932c16f9cbbe4b0ddb",
+      "kind": "skin",
+      "id": "alien-pickup",
+      "version": 9,
+      "publishedAt": "2026-12-12T17:10:07.044Z",
+      "assets": {
+        "header": {
+          "file": "skins/alien-pickup/9/header.webp",
+          "bytes": 35460,
+          "sha256": "7848297c27d25c38fdd12d04753ae7453a83fc0aaaa8f9851c1fe8cadb9e93e5"
+        },
+        "icon": {
+          "file": "skins/alien-pickup/9/icon.webp",
+          "bytes": 6430,
+          "sha256": "63a12d3e33a0c89cacfd8f123d066df8818cc5fe86f6fdb7c7669242723a5fc7"
+        },
+        "behavior": {
+          "file": "skins/alien-pickup/9/behavior.mjs",
+          "bytes": 93622,
+          "sha256": "3ccc7c4a1d244fbda83acf093b8e0b12d5efc30e5f611199ce3fde214e10ce6e"
+        },
+        "action-icon": {
+          "file": "skins/alien-pickup/9/action-icon.webp",
+          "bytes": 6530,
+          "sha256": "ffc39ed148507d548edf7d0ae307b095e2ee64c4fc14530934c2a6748811e0cd"
+        },
+        "action-art": {
+          "file": "skins/alien-pickup/9/action-art.webp",
+          "bytes": 32602,
+          "sha256": "a0dc27ac8f7f23e325f39c2fa65f82b7f642575b390227bf211a9a61cbf7ca09"
+        }
+      }
+    },
+    {
+      "file": "skins/volcano-evacuation/4/skin.json",
+      "bytes": 21587,
+      "sha256": "bbde76b92d8a2d23858f6da4897a01d2e63f049307770dd158e8c45710186b2f",
+      "kind": "skin",
+      "id": "volcano-evacuation",
+      "version": 4,
+      "publishedAt": "2026-12-17T11:25:30.484Z",
+      "assets": {
+        "header": {
+          "file": "skins/volcano-evacuation/4/header.webp",
+          "bytes": 78448,
+          "sha256": "3a04bed00e09f708793c01bde073cad5c96c3aa3155bec3c8ea2bdca0472afce"
+        },
+        "icon": {
+          "file": "skins/volcano-evacuation/4/icon.webp",
+          "bytes": 18040,
+          "sha256": "01edb02ecb8009b0765647e928098736fa3ebd275e8707cbf22e9a2d0f388cf9"
+        },
+        "action-art": {
+          "file": "skins/volcano-evacuation/4/action-art.webp",
+          "bytes": 55196,
+          "sha256": "cacf2f38687f702198d99ef5ee9cc3d1dc6445675c1440e61777067d31272031"
+        },
+        "action-icon": {
+          "file": "skins/volcano-evacuation/4/action-icon.webp",
+          "bytes": 16722,
+          "sha256": "69b79d9d51d513aecdbf28bbb5ade528441a78cf17a1a442f395dee918154cec"
+        },
+        "behavior": {
+          "file": "skins/volcano-evacuation/4/behavior.mjs",
+          "bytes": 145572,
+          "sha256": "2b7a33b248949ba842f8349b8ff29faa19386f3e7a76e85ef6b7ee8502cee311"
+        },
+        "monster": {
+          "file": "skins/volcano-evacuation/4/monster.glb",
+          "bytes": 65980,
+          "sha256": "0448d27e3c7046b32b176f859a310172c2101d54996747ebb18a4f8770ca80ea"
+        },
+        "bridge": {
+          "file": "skins/volcano-evacuation/4/bridge.glb",
+          "bytes": 15816,
+          "sha256": "c49fbb7c17313e06edb427703f0865a1ebc849ea0fbb2f5ca15fcd6fd0acf1de"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/volcano-evacuation-managers/4/pack.json",
+      "bytes": 6196,
+      "sha256": "9d22f8470bc4594ff2e9568c65ac9519d3652241a1db6f9724362e39f66fcd43",
+      "kind": "reward-pack",
+      "id": "volcano-evacuation-managers",
+      "version": 4,
+      "publishedAt": "2026-12-17T11:25:30.853Z"
+    },
+    {
+      "file": "skins/volcano-evacuation/5/skin.json",
+      "bytes": 10254,
+      "sha256": "8fd191d9089fd798b87c01fd773ab0e12fdf7e35830ab489ceab342a029c05bc",
+      "kind": "skin",
+      "id": "volcano-evacuation",
+      "version": 5,
+      "publishedAt": "2026-12-17T12:04:02.143Z",
+      "assets": {
+        "header": {
+          "file": "skins/volcano-evacuation/5/header.webp",
+          "bytes": 54808,
+          "sha256": "14a9c5587fe91cb44f4d9229453dcb200141e58b99787ede660cf98f8b9a5dea"
+        },
+        "icon": {
+          "file": "skins/volcano-evacuation/5/icon.webp",
+          "bytes": 11210,
+          "sha256": "6c004d8781447c548c74a9d338b4bf374ff664335a6967d058b5ca4ac254702b"
+        }
+      }
+    },
+    {
+      "file": "skins/volcano-evacuation/6/skin.json",
+      "bytes": 21587,
+      "sha256": "88783a43480278ccf52d60179f1df0f579fd184b6ad16441ead6b2e70919c4f8",
+      "kind": "skin",
+      "id": "volcano-evacuation",
+      "version": 6,
+      "publishedAt": "2026-12-17T12:04:02.575Z",
+      "assets": {
+        "header": {
+          "file": "skins/volcano-evacuation/6/header.webp",
+          "bytes": 54808,
+          "sha256": "14a9c5587fe91cb44f4d9229453dcb200141e58b99787ede660cf98f8b9a5dea"
+        },
+        "icon": {
+          "file": "skins/volcano-evacuation/6/icon.webp",
+          "bytes": 11210,
+          "sha256": "6c004d8781447c548c74a9d338b4bf374ff664335a6967d058b5ca4ac254702b"
+        },
+        "action-art": {
+          "file": "skins/volcano-evacuation/6/action-art.webp",
+          "bytes": 44476,
+          "sha256": "7fe0c891ad672426de363548b2f11d3879f7423943e109c23195303ff7927ceb"
+        },
+        "action-icon": {
+          "file": "skins/volcano-evacuation/6/action-icon.webp",
+          "bytes": 16722,
+          "sha256": "69b79d9d51d513aecdbf28bbb5ade528441a78cf17a1a442f395dee918154cec"
+        },
+        "behavior": {
+          "file": "skins/volcano-evacuation/6/behavior.mjs",
+          "bytes": 145572,
+          "sha256": "2b7a33b248949ba842f8349b8ff29faa19386f3e7a76e85ef6b7ee8502cee311"
+        },
+        "monster": {
+          "file": "skins/volcano-evacuation/6/monster.glb",
+          "bytes": 65980,
+          "sha256": "0448d27e3c7046b32b176f859a310172c2101d54996747ebb18a4f8770ca80ea"
+        },
+        "bridge": {
+          "file": "skins/volcano-evacuation/6/bridge.glb",
+          "bytes": 15816,
+          "sha256": "c49fbb7c17313e06edb427703f0865a1ebc849ea0fbb2f5ca15fcd6fd0acf1de"
+        }
+      }
+    },
+    {
+      "file": "skins/pandemic-evacuation/4/skin.json",
+      "bytes": 17621,
+      "sha256": "5232d104b96ee9c04e298e20423c2a6507a98707d70ab71d4eee58326bccb9cc",
+      "kind": "skin",
+      "id": "pandemic-evacuation",
+      "version": 4,
+      "publishedAt": "2026-12-20T14:15:50.617Z",
+      "assets": {
+        "header": {
+          "file": "skins/pandemic-evacuation/4/header.webp",
+          "bytes": 43202,
+          "sha256": "422d882e9af479fa98f877d6b5d0ed8aa09a59e0b5c6ce89277d49c2ef5dc8e9"
+        },
+        "icon": {
+          "file": "skins/pandemic-evacuation/4/icon.webp",
+          "bytes": 7472,
+          "sha256": "d8e59c12418682d11c48b5e037d366c386f577ea1d8ec94980cb9817aa27f00d"
+        },
+        "action-art": {
+          "file": "skins/pandemic-evacuation/4/action-art.webp",
+          "bytes": 50846,
+          "sha256": "6364687e2d4fe551c50588a5a8b489018e7db65a1590579dc65be219f614511e"
+        },
+        "action-icon": {
+          "file": "skins/pandemic-evacuation/4/action-icon.webp",
+          "bytes": 16722,
+          "sha256": "69b79d9d51d513aecdbf28bbb5ade528441a78cf17a1a442f395dee918154cec"
+        },
+        "behavior": {
+          "file": "skins/pandemic-evacuation/4/behavior.mjs",
+          "bytes": 18667,
+          "sha256": "37c41929f9d46a33f441e2ba112c30153d71c3e3a422e0c82b3b9bca0d873f3e"
+        },
+        "medical": {
+          "file": "skins/pandemic-evacuation/4/medical.glb",
+          "bytes": 312632,
+          "sha256": "05225cceca0de330690c9f3840594c4b848eb4a63860aff169d6e26b120b6c1b"
+        }
+      }
+    },
+    {
+      "file": "reward-packs/pandemic-evacuation-managers/4/pack.json",
+      "bytes": 6522,
+      "sha256": "19c91a4e9bbf96f52d745cb7d7039366f10fe8cffeaf9e356acd4ed2517ec662",
+      "kind": "reward-pack",
+      "id": "pandemic-evacuation-managers",
+      "version": 4,
+      "publishedAt": "2026-12-20T14:15:50.994Z"
+    },
+    {
+      "file": "skins/pandemic-evacuation/5/skin.json",
+      "bytes": 9738,
+      "sha256": "cb5bb69688e241133cf2416a6c7403dcdb3c92e425b2cdff9d59b1063ad066d0",
+      "kind": "skin",
+      "id": "pandemic-evacuation",
+      "version": 5,
+      "publishedAt": "2026-12-20T14:17:45.685Z",
+      "assets": {
+        "header": {
+          "file": "skins/pandemic-evacuation/5/header.webp",
+          "bytes": 43202,
+          "sha256": "422d882e9af479fa98f877d6b5d0ed8aa09a59e0b5c6ce89277d49c2ef5dc8e9"
+        },
+        "icon": {
+          "file": "skins/pandemic-evacuation/5/icon.webp",
+          "bytes": 7472,
+          "sha256": "d8e59c12418682d11c48b5e037d366c386f577ea1d8ec94980cb9817aa27f00d"
+        }
+      }
+    }
+  ]
+}

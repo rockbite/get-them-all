@@ -1,0 +1,3014 @@
+{
+  "packs": {
+    "main-managers-a@3": {
+      "ranks": [
+        {
+          "to": 1,
+          "from": 1,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "kaiju-tracker"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 12,
+              "managerId": "marine"
+            },
+            {
+              "kind": "gems",
+              "amount": "100"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 2,
+          "from": 2,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "kaiju-tracker"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 10,
+              "managerId": "marine"
+            },
+            {
+              "kind": "gems",
+              "amount": "60"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 3,
+          "from": 3,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "kaiju-tracker"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 8,
+              "managerId": "marine"
+            },
+            {
+              "kind": "gems",
+              "amount": "40"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "to": 6,
+          "from": 4,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 8,
+              "managerId": "marine"
+            },
+            {
+              "kind": "gems",
+              "amount": "40"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "to": 10,
+          "from": 7,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 6,
+              "managerId": "marine"
+            },
+            {
+              "kind": "gems",
+              "amount": "25"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 20,
+          "from": 11,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 4,
+              "managerId": "marine"
+            },
+            {
+              "kind": "gems",
+              "amount": "15"
+            }
+          ]
+        },
+        {
+          "to": 50,
+          "from": 21,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 3,
+              "managerId": "marine"
+            },
+            {
+              "kind": "cash",
+              "amount": "300"
+            }
+          ]
+        },
+        {
+          "to": 100,
+          "from": 51,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "marine"
+            },
+            {
+              "kind": "cash",
+              "amount": "150"
+            }
+          ]
+        },
+        {
+          "to": 150,
+          "from": 101,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "marine"
+            },
+            {
+              "kind": "cash",
+              "amount": "75"
+            }
+          ]
+        },
+        {
+          "to": 200,
+          "from": 151,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "50"
+            }
+          ]
+        }
+      ],
+      "sha256": "b95885b6e2daa021aee4b35a41841506ce9d833647d8bb5c60fbc1a0ba359ca2",
+      "stages": [
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "50"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "marine"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "marine"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "75"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "marine"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "75"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "marine"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "10"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "100"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "marine"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "200"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "marine"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "kaiju-tracker"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 6,
+              "managerId": "marine"
+            },
+            {
+              "kind": "gems",
+              "amount": "25"
+            }
+          ]
+        }
+      ]
+    },
+    "alien-pickup-managers@2": {
+      "ranks": [
+        {
+          "to": 1,
+          "from": 1,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "ufo-spotter"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "inspector"
+            },
+            {
+              "kind": "gems",
+              "amount": "40"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 2,
+          "from": 2,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "ufo-spotter"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "inspector"
+            },
+            {
+              "kind": "gems",
+              "amount": "25"
+            }
+          ]
+        },
+        {
+          "to": 3,
+          "from": 3,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "ufo-spotter"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "inspector"
+            },
+            {
+              "kind": "gems",
+              "amount": "20"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 6,
+          "from": 4,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "inspector"
+            },
+            {
+              "kind": "gems",
+              "amount": "20"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 10,
+          "from": 7,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "inspector"
+            },
+            {
+              "kind": "gems",
+              "amount": "15"
+            }
+          ]
+        },
+        {
+          "to": 20,
+          "from": 11,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "candidate"
+            },
+            {
+              "kind": "gems",
+              "amount": "10"
+            }
+          ]
+        },
+        {
+          "to": 50,
+          "from": 21,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "candidate"
+            },
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "to": 100,
+          "from": 51,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "100"
+            }
+          ]
+        },
+        {
+          "to": 150,
+          "from": 101,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "65"
+            }
+          ]
+        },
+        {
+          "to": 200,
+          "from": 151,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "40"
+            }
+          ]
+        }
+      ],
+      "sha256": "8834f45526a46d69f7426ebbae8fff242b138b9593811785b19f372f5c50fc82",
+      "stages": [
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "40"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "inspector"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "3"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "60"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "candidate"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "80"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "inspector"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "100"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "140"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "candidate"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "180"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "10"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "ufo-spotter"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "inspector"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    "flash-freeze-managers@2": {
+      "ranks": [
+        {
+          "to": 1,
+          "from": 1,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "frost-medic"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "nurse"
+            },
+            {
+              "kind": "gems",
+              "amount": "40"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 2,
+          "from": 2,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "frost-medic"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "nurse"
+            },
+            {
+              "kind": "gems",
+              "amount": "25"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 3,
+          "from": 3,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "frost-medic"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "nurse"
+            },
+            {
+              "kind": "gems",
+              "amount": "20"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 6,
+          "from": 4,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "nurse"
+            },
+            {
+              "kind": "gems",
+              "amount": "20"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 10,
+          "from": 7,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "nurse"
+            },
+            {
+              "kind": "gems",
+              "amount": "15"
+            }
+          ]
+        },
+        {
+          "to": 20,
+          "from": 11,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "dispatcher"
+            },
+            {
+              "kind": "gems",
+              "amount": "10"
+            }
+          ]
+        },
+        {
+          "to": 50,
+          "from": 21,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "dispatcher"
+            },
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "to": 100,
+          "from": 51,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "100"
+            }
+          ]
+        },
+        {
+          "to": 150,
+          "from": 101,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "75"
+            }
+          ]
+        },
+        {
+          "to": 200,
+          "from": 151,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "50"
+            }
+          ]
+        }
+      ],
+      "sha256": "0012bf408f2584c7f869b5fc46d2edadd13ee6cd44ffa7cf10675eccb7106f04",
+      "stages": [
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "50"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "nurse"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            },
+            {
+              "kind": "cash",
+              "amount": "100"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "dispatcher"
+            },
+            {
+              "kind": "cash",
+              "amount": "100"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "nurse"
+            },
+            {
+              "kind": "cash",
+              "amount": "100"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "10"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            },
+            {
+              "kind": "cash",
+              "amount": "100"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "dispatcher"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "frost-medic"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "nurse"
+            },
+            {
+              "kind": "cash",
+              "amount": "150"
+            },
+            {
+              "kind": "gems",
+              "amount": "10"
+            }
+          ]
+        }
+      ]
+    },
+    "robot-uprising-managers@3": {
+      "ranks": [
+        {
+          "to": 1,
+          "from": 1,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "dispatch-automaton"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "construction"
+            },
+            {
+              "kind": "gems",
+              "amount": "30"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 2,
+          "from": 2,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "dispatch-automaton"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "construction"
+            },
+            {
+              "kind": "gems",
+              "amount": "25"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 3,
+          "from": 3,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "dispatch-automaton"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "construction"
+            },
+            {
+              "kind": "gems",
+              "amount": "15"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 6,
+          "from": 4,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "construction"
+            },
+            {
+              "kind": "gems",
+              "amount": "15"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 10,
+          "from": 7,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "construction"
+            },
+            {
+              "kind": "gems",
+              "amount": "10"
+            }
+          ]
+        },
+        {
+          "to": 20,
+          "from": 11,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "dispatcher"
+            },
+            {
+              "kind": "gems",
+              "amount": "8"
+            }
+          ]
+        },
+        {
+          "to": 50,
+          "from": 21,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "dispatcher"
+            },
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "to": 100,
+          "from": 51,
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            },
+            {
+              "kind": "cash",
+              "amount": "50"
+            }
+          ]
+        },
+        {
+          "to": 150,
+          "from": 101,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "50"
+            }
+          ]
+        },
+        {
+          "to": 200,
+          "from": 151,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "25"
+            }
+          ]
+        }
+      ],
+      "sha256": "679b9cd88499aed3a1b4047c8c10a89532b0855a6d01ea734d7e3a6ed8865f5a",
+      "stages": [
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "50"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "construction"
+            },
+            {
+              "kind": "gems",
+              "amount": "3"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            },
+            {
+              "kind": "cash",
+              "amount": "70"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "dispatcher"
+            },
+            {
+              "kind": "cash",
+              "amount": "90"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "construction"
+            },
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "110"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "dispatcher"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "130"
+            },
+            {
+              "kind": "gems",
+              "amount": "8"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "150"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "dispatch-automaton"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "construction"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    "the-great-flood-managers@3": {
+      "ranks": [
+        {
+          "to": 1,
+          "from": 1,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "deepwater-diver"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "admiral"
+            },
+            {
+              "kind": "gems",
+              "amount": "50"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 2,
+          "from": 2,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "deepwater-diver"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "admiral"
+            },
+            {
+              "kind": "gems",
+              "amount": "35"
+            }
+          ]
+        },
+        {
+          "to": 3,
+          "from": 3,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "deepwater-diver"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "admiral"
+            },
+            {
+              "kind": "gems",
+              "amount": "25"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 6,
+          "from": 4,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "admiral"
+            },
+            {
+              "kind": "gems",
+              "amount": "25"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 10,
+          "from": 7,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "admiral"
+            },
+            {
+              "kind": "gems",
+              "amount": "15"
+            }
+          ]
+        },
+        {
+          "to": 20,
+          "from": 11,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "candidate"
+            },
+            {
+              "kind": "gems",
+              "amount": "10"
+            }
+          ]
+        },
+        {
+          "to": 50,
+          "from": 21,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "candidate"
+            },
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "to": 100,
+          "from": 51,
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            },
+            {
+              "kind": "cash",
+              "amount": "50"
+            }
+          ]
+        },
+        {
+          "to": 150,
+          "from": 101,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "50"
+            }
+          ]
+        },
+        {
+          "to": 200,
+          "from": 151,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "25"
+            }
+          ]
+        }
+      ],
+      "sha256": "6c959d075898f527b198c3fdf980cb53cd880f59206bb7bdbd0a12061cb99e59",
+      "stages": [
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "40"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "admiral"
+            },
+            {
+              "kind": "gems",
+              "amount": "3"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "candidate"
+            },
+            {
+              "kind": "cash",
+              "amount": "60"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            },
+            {
+              "kind": "cash",
+              "amount": "80"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "admiral"
+            },
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "candidate"
+            },
+            {
+              "kind": "cash",
+              "amount": "100"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            },
+            {
+              "kind": "gems",
+              "amount": "7"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "candidate"
+            },
+            {
+              "kind": "cash",
+              "amount": "120"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "10"
+            },
+            {
+              "kind": "cash",
+              "amount": "200"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "deepwater-diver"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "admiral"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    "zombie-outbreak-managers@5": {
+      "ranks": [
+        {
+          "to": 1,
+          "from": 1,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "barricade-marshal"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "firefighter"
+            },
+            {
+              "kind": "gems",
+              "amount": "40"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 2,
+          "from": 2,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "barricade-marshal"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "firefighter"
+            },
+            {
+              "kind": "gems",
+              "amount": "25"
+            }
+          ]
+        },
+        {
+          "to": 3,
+          "from": 3,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "barricade-marshal"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "firefighter"
+            },
+            {
+              "kind": "gems",
+              "amount": "15"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 6,
+          "from": 4,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "firefighter"
+            },
+            {
+              "kind": "gems",
+              "amount": "15"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 10,
+          "from": 7,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "firefighter"
+            },
+            {
+              "kind": "gems",
+              "amount": "10"
+            }
+          ]
+        },
+        {
+          "to": 20,
+          "from": 11,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "police"
+            },
+            {
+              "kind": "gems",
+              "amount": "8"
+            }
+          ]
+        },
+        {
+          "to": 50,
+          "from": 21,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "police"
+            },
+            {
+              "kind": "gems",
+              "amount": "6"
+            }
+          ]
+        },
+        {
+          "to": 100,
+          "from": 51,
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            },
+            {
+              "kind": "cash",
+              "amount": "60"
+            }
+          ]
+        },
+        {
+          "to": 150,
+          "from": 101,
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "3"
+            },
+            {
+              "kind": "cash",
+              "amount": "40"
+            }
+          ]
+        },
+        {
+          "to": 200,
+          "from": 151,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "25"
+            }
+          ]
+        }
+      ],
+      "sha256": "c3848dfe7d1ce8a847bdc424fedb619616cfc80d3457db4e08b648900569747e",
+      "stages": [
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "15"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "25"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "firefighter"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "3"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "25"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "35"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "police"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "35"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "45"
+            }
+          ]
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "firefighter"
+            }
+          ]
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "100"
+            }
+          ]
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "police"
+            }
+          ]
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "50"
+            }
+          ]
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "70"
+            }
+          ]
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "10"
+            }
+          ]
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "200"
+            }
+          ]
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": []
+        },
+        {
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "barricade-marshal"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "firefighter"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    "dinosaur-breakout-managers@3": {
+      "ranks": [
+        {
+          "to": 1,
+          "from": 1,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "raptor-wrangler"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "explorer"
+            },
+            {
+              "kind": "gems",
+              "amount": "40"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 2,
+          "from": 2,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "raptor-wrangler"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "explorer"
+            },
+            {
+              "kind": "gems",
+              "amount": "25"
+            }
+          ]
+        },
+        {
+          "to": 3,
+          "from": 3,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "raptor-wrangler"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "explorer"
+            },
+            {
+              "kind": "gems",
+              "amount": "20"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 6,
+          "from": 4,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "explorer"
+            },
+            {
+              "kind": "gems",
+              "amount": "20"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 10,
+          "from": 7,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "explorer"
+            },
+            {
+              "kind": "gems",
+              "amount": "15"
+            }
+          ]
+        },
+        {
+          "to": 20,
+          "from": 11,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "dispatcher"
+            },
+            {
+              "kind": "gems",
+              "amount": "10"
+            }
+          ]
+        },
+        {
+          "to": 50,
+          "from": 21,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "dispatcher"
+            },
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "to": 100,
+          "from": 51,
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            },
+            {
+              "kind": "cash",
+              "amount": "75"
+            }
+          ]
+        },
+        {
+          "to": 150,
+          "from": 101,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "75"
+            }
+          ]
+        },
+        {
+          "to": 200,
+          "from": 151,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "50"
+            }
+          ]
+        }
+      ],
+      "sha256": "305ef55cabf86268df33b2f7ce56bde747684fe100f6c885d97459812f78a9ae",
+      "stages": [
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "50"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "explorer"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "3"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "60"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "dispatcher"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "80"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "explorer"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "100"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "140"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "dispatcher"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "170"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "7"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "raptor-wrangler"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "explorer"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    "volcano-evacuation-managers@3": {
+      "ranks": [
+        {
+          "to": 1,
+          "from": 1,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "blasting-engineer"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "beekeeper"
+            },
+            {
+              "kind": "gems",
+              "amount": "30"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 2,
+          "from": 2,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "blasting-engineer"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "beekeeper"
+            },
+            {
+              "kind": "gems",
+              "amount": "18"
+            }
+          ]
+        },
+        {
+          "to": 3,
+          "from": 3,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "blasting-engineer"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "beekeeper"
+            },
+            {
+              "kind": "gems",
+              "amount": "15"
+            }
+          ]
+        },
+        {
+          "to": 6,
+          "from": 4,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "beekeeper"
+            },
+            {
+              "kind": "gems",
+              "amount": "15"
+            }
+          ]
+        },
+        {
+          "to": 10,
+          "from": 7,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "beekeeper"
+            },
+            {
+              "kind": "gems",
+              "amount": "8"
+            }
+          ]
+        },
+        {
+          "to": 20,
+          "from": 11,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "candidate"
+            },
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "to": 50,
+          "from": 21,
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            },
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "to": 100,
+          "from": 51,
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "to": 150,
+          "from": 101,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "40"
+            }
+          ]
+        },
+        {
+          "to": 200,
+          "from": 151,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "20"
+            }
+          ]
+        }
+      ],
+      "sha256": "0beeaba03c761dae71f2011ecb85f7e3b9b8948eadfbd9cad199a30411b5b4eb",
+      "stages": [
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "40"
+            },
+            {
+              "kind": "gems",
+              "amount": "3"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "beekeeper"
+            },
+            {
+              "kind": "cash",
+              "amount": "50"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "candidate"
+            },
+            {
+              "kind": "cash",
+              "amount": "60"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "beekeeper"
+            },
+            {
+              "kind": "cash",
+              "amount": "70"
+            },
+            {
+              "kind": "gems",
+              "amount": "5"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            },
+            {
+              "kind": "cash",
+              "amount": "80"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "7"
+            },
+            {
+              "kind": "cash",
+              "amount": "90"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "candidate"
+            },
+            {
+              "kind": "cash",
+              "amount": "100"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "blasting-engineer"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "beekeeper"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            },
+            {
+              "kind": "cash",
+              "amount": "110"
+            }
+          ]
+        }
+      ]
+    },
+    "pandemic-evacuation-managers@3": {
+      "ranks": [
+        {
+          "to": 1,
+          "from": 1,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "triage-captain"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "hazmat"
+            },
+            {
+              "kind": "gems",
+              "amount": "50"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 2,
+          "from": 2,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "triage-captain"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 2,
+              "managerId": "hazmat"
+            },
+            {
+              "kind": "gems",
+              "amount": "30"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 3,
+          "from": 3,
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "triage-captain"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "hazmat"
+            },
+            {
+              "kind": "gems",
+              "amount": "20"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 6,
+          "from": 4,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "hazmat"
+            },
+            {
+              "kind": "gems",
+              "amount": "20"
+            },
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "to": 10,
+          "from": 7,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "hazmat"
+            },
+            {
+              "kind": "gems",
+              "amount": "10"
+            }
+          ]
+        },
+        {
+          "to": 20,
+          "from": 11,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "police"
+            },
+            {
+              "kind": "gems",
+              "amount": "10"
+            }
+          ]
+        },
+        {
+          "to": 50,
+          "from": 21,
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "police"
+            },
+            {
+              "kind": "cash",
+              "amount": "100"
+            }
+          ]
+        },
+        {
+          "to": 100,
+          "from": 51,
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "5"
+            },
+            {
+              "kind": "cash",
+              "amount": "75"
+            }
+          ]
+        },
+        {
+          "to": 150,
+          "from": 101,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "75"
+            }
+          ]
+        },
+        {
+          "to": 200,
+          "from": 151,
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "50"
+            }
+          ]
+        }
+      ],
+      "sha256": "a3b2525764a3f45d84df9ea7acd7532283ceb629e75e8019fcd60c6394d9ce40",
+      "stages": [
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "20"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "hazmat"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "2"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "30"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "box": "small",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "40"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "3"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "50"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "hazmat"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "60"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "police"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "75"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "4"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "85"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "gems",
+              "amount": "6"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "110"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "cash",
+              "amount": "130"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "kind": "event-manager-level",
+              "managerId": "triage-captain"
+            },
+            {
+              "kind": "manager-cards",
+              "count": 1,
+              "managerId": "hazmat"
+            },
+            {
+              "box": "big",
+              "kind": "box",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "checkedAt": "2026-12-07T18:18:50.536112+00:00",
+  "occurrences": [
+    {
+      "id": "occ-0019",
+      "pack": "flash-freeze-managers@2",
+      "skin": "flash-freeze@2",
+      "state": "finalized",
+      "endsAt": "2026-12-02T18:55:00+00:00",
+      "balance": "tpb-b2@2",
+      "startsAt": "2026-11-29T18:55:00+00:00",
+      "minClientVersion": "0.1.3"
+    },
+    {
+      "id": "occ-0029",
+      "pack": "main-managers-a@3",
+      "skin": "godzilla-evacuation@23",
+      "state": "finalized",
+      "endsAt": "2026-12-05T18:55:00+00:00",
+      "balance": "tpb-genericparty@1",
+      "startsAt": "2026-12-02T18:55:00+00:00",
+      "minClientVersion": "0.1.3"
+    },
+    {
+      "id": "occ-0031",
+      "pack": "zombie-outbreak-managers@5",
+      "skin": "zombie-outbreak@10",
+      "state": "active",
+      "endsAt": "2026-12-08T18:55:00+00:00",
+      "balance": "idle-outpost-b3@2",
+      "startsAt": "2026-12-05T18:55:00+00:00",
+      "minClientVersion": "0.1.17"
+    },
+    {
+      "id": "occ-0021",
+      "pack": "the-great-flood-managers@3",
+      "skin": "the-great-flood@2",
+      "state": "scheduled",
+      "endsAt": "2026-12-11T18:55:00+00:00",
+      "balance": "tpb-wobble@1",
+      "startsAt": "2026-12-08T18:55:00+00:00",
+      "minClientVersion": "0.1.3"
+    },
+    {
+      "id": "occ-0022",
+      "pack": "dinosaur-breakout-managers@3",
+      "skin": "dinosaur-breakout@2",
+      "state": "scheduled",
+      "endsAt": "2026-12-14T18:55:00+00:00",
+      "balance": "tpb-double-trouble@1",
+      "startsAt": "2026-12-11T18:55:00+00:00",
+      "minClientVersion": "0.1.3"
+    },
+    {
+      "id": "occ-0023",
+      "pack": "alien-pickup-managers@2",
+      "skin": "alien-pickup@2",
+      "state": "scheduled",
+      "endsAt": "2026-12-17T18:55:00+00:00",
+      "balance": "tpb-genericparty@1",
+      "startsAt": "2026-12-14T18:55:00+00:00",
+      "minClientVersion": "0.1.3"
+    },
+    {
+      "id": "occ-0024",
+      "pack": "volcano-evacuation-managers@3",
+      "skin": "volcano-evacuation@2",
+      "state": "scheduled",
+      "endsAt": "2026-12-20T18:55:00+00:00",
+      "balance": "tpb-mini-firesale@1",
+      "startsAt": "2026-12-17T18:55:00+00:00",
+      "minClientVersion": "0.1.3"
+    },
+    {
+      "id": "occ-0025",
+      "pack": "pandemic-evacuation-managers@3",
+      "skin": "pandemic-evacuation@2",
+      "state": "scheduled",
+      "endsAt": "2026-12-23T18:55:00+00:00",
+      "balance": "tpb-b1@2",
+      "startsAt": "2026-12-20T18:55:00+00:00",
+      "minClientVersion": "0.1.3"
+    },
+    {
+      "id": "occ-0026",
+      "pack": "robot-uprising-managers@3",
+      "skin": "robot-uprising@2",
+      "state": "scheduled",
+      "endsAt": "2026-12-26T18:55:00+00:00",
+      "balance": "tpb-ladder@1",
+      "startsAt": "2026-12-23T18:55:00+00:00",
+      "minClientVersion": "0.1.3"
+    }
+  ],
+  "weeklySeries": 0,
+  "source": "https://get-them-out-api-production.up.railway.app/admin"
+}

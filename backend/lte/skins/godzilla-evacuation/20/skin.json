@@ -1,0 +1,639 @@
+{
+  "format": "get-them-out.lte-skin",
+  "schemaVersion": 1,
+  "id": "godzilla-evacuation",
+  "version": 20,
+  "requiresCatalog": 10,
+  "name": "Monster Evacuation",
+  "description": "Something enormous is wading in from the bay. Get everybody through before it reaches the terminal.",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "20cc2c041b2241ca80105ca3d86f530814308c62e784af3b1eacbd75cff11220",
+      "bytes": 33580
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "4a52eeb38e414c27f32ad0f4449798b1d5778cb28e93f40eb5b7ebb32827faab",
+      "bytes": 6840
+    },
+    "monster": {
+      "file": "monster.glb",
+      "sha256": "a2979b2c2e99b4f77439c59cd5ca3a67b9ce2953155f1e2466af7d0f772bf4f7",
+      "bytes": 316092
+    },
+    "behavior": {
+      "file": "behavior.mjs",
+      "sha256": "db0a82059cde8d50fe6d8126b29360b94cb3ecf36fc0f9c04fe0fdd687ba4d56",
+      "bytes": 45632
+    },
+    "action-art": {
+      "file": "action-art.webp",
+      "sha256": "ecddbd4eb46434b471b5ef5fbc177a8eacca2bde48962cb0718551bf3114ff3b",
+      "bytes": 32544
+    }
+  },
+  "scene": {
+    "wallColor": "#ebf3f4",
+    "doorColor": "#91bad9",
+    "humanColor": "#686c6e",
+    "floorColor": "#ebeef0",
+    "sleepingHumanColor": "#a61927"
+  },
+  "venues": [
+    {
+      "stations": 5,
+      "layoutId": "ferry-terminal",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ]
+    },
+    {
+      "stations": 10,
+      "layoutId": "international-airport",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Ferry Captain"
+      },
+      "train": {
+        "art": "ground-crew",
+        "name": "Rail Engineer"
+      },
+      "helipad": {
+        "art": "surgeon",
+        "name": "Rescue Pilot"
+      },
+      "twin-prop": {
+        "art": "pilot",
+        "name": "Commuter Pilot"
+      },
+      "jumbo": {
+        "art": "army-officer",
+        "name": "Airline Captain"
+      },
+      "zeppelin": {
+        "art": "bellhop",
+        "name": "Airship Captain"
+      }
+    },
+    "support": [
+      {
+        "art": "dispatcher",
+        "name": "Rail Dispatcher"
+      },
+      {
+        "art": "police",
+        "name": "Transit Chief"
+      },
+      {
+        "art": "construction",
+        "name": "Ground Chief"
+      },
+      {
+        "art": "firefighter",
+        "name": "Fire Chief"
+      },
+      {
+        "art": "hazmat",
+        "name": "Hazmat Officer"
+      },
+      {
+        "art": "candidate",
+        "name": "Air Controller"
+      },
+      {
+        "art": "explorer",
+        "name": "Ranger"
+      },
+      {
+        "art": "inspector",
+        "name": "Surveyor"
+      },
+      {
+        "art": "beekeeper",
+        "name": "Rescue Chief"
+      },
+      {
+        "art": "nurse",
+        "name": "Field Medic"
+      }
+    ],
+    "globals": [
+      {
+        "art": "marine",
+        "name": "Marine"
+      },
+      {
+        "art": "mayor",
+        "name": "Mayor"
+      }
+    ],
+    "collectors": [
+      {
+        "art": "admiral",
+        "name": "Admiral"
+      }
+    ]
+  },
+  "eventClass": "godzilla-evacuation",
+  "translations": {
+    "es": {
+      "name": "Evacuación por el monstruo",
+      "description": "Algo enorme se acerca a través de la bahía. Evacúa a todo el mundo antes de que llegue a la terminal.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductora de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista de cercanías",
+        "ferry-captain": "Capitana de ferri",
+        "ground-crew": "Ingeniero ferroviario",
+        "surgeon": "Piloto de rescate",
+        "pilot": "Piloto regional",
+        "army-officer": "Comandante de vuelo",
+        "bellhop": "Capitán de dirigible",
+        "dispatcher": "Operador ferroviario",
+        "police": "Jefa de transporte",
+        "construction": "Jefe de tierra",
+        "firefighter": "Jefa de bomberos",
+        "hazmat": "Especialista en riesgos",
+        "candidate": "Controlador aéreo",
+        "explorer": "Guardabosques",
+        "inspector": "Topógrafa",
+        "beekeeper": "Jefa de rescate",
+        "nurse": "Sanitario",
+        "marine": "Infante de marina",
+        "mayor": "Alcalde",
+        "admiral": "Almirante"
+      },
+      "messages": {
+        "Call in a strike": "Pedir un ataque aéreo",
+        "Drive the monster out of the city.": "Expulsa al monstruo de la ciudad."
+      }
+    },
+    "hy": {
+      "name": "Տարհանում հրեշի հարձակումից",
+      "description": "Ծովածոցից մի հսկայական արարած է մոտենում։ Տարհանիր բոլորին, մինչև այն հասնի կայարան։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Գնացքի մեքենավար",
+        "ferry-captain": "Լաստանավի նավապետ",
+        "ground-crew": "Երկաթուղային ինժեներ",
+        "surgeon": "Փրկարար օդաչու",
+        "pilot": "Տեղական չվերթի օդաչու",
+        "army-officer": "Օդանավի հրամանատար",
+        "bellhop": "Դիրիժաբլի հրամանատար",
+        "dispatcher": "Երկաթուղու կարգավար",
+        "police": "Տրանսպորտի պետ",
+        "construction": "Ցամաքային ծառայության պետ",
+        "firefighter": "Հրշեջ խմբի պետ",
+        "hazmat": "Վտանգավոր նյութերի մասնագետ",
+        "candidate": "Օդային երթևեկության կարգավար",
+        "explorer": "Անտառապահ",
+        "inspector": "Տեղագրող",
+        "beekeeper": "Փրկարար խմբի պետ",
+        "nurse": "Դաշտային բժիշկ",
+        "marine": "Ծովային հետևակային",
+        "mayor": "Քաղաքապետ",
+        "admiral": "Ծովակալ"
+      },
+      "messages": {
+        "Call in a strike": "Օդային հարված կանչել",
+        "Drive the monster out of the city.": "Հրեշին դուրս քշիր քաղաքից։"
+      }
+    },
+    "ar": {
+      "name": "الإخلاء من الوحش",
+      "description": "شيء هائل يقترب عبر الخليج. أجلِ الجميع قبل أن يصل إلى المحطة.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائقة الحافلة",
+        "medic": "الطبيب",
+        "transit-vest": "سائق القطار المحلي",
+        "ferry-captain": "قبطانة العبّارة",
+        "ground-crew": "مهندس السكك",
+        "surgeon": "طيار الإنقاذ",
+        "pilot": "طيار الرحلات المحلية",
+        "army-officer": "قائد الطائرة",
+        "bellhop": "قبطان المنطاد",
+        "dispatcher": "منسق القطارات",
+        "police": "رئيسة النقل",
+        "construction": "رئيس الطاقم الأرضي",
+        "firefighter": "رئيسة الإطفاء",
+        "hazmat": "أخصائي المواد الخطرة",
+        "candidate": "المراقب الجوي",
+        "explorer": "حارس المحمية",
+        "inspector": "المسّاحة",
+        "beekeeper": "رئيسة الإنقاذ",
+        "nurse": "المسعف الميداني",
+        "marine": "جندي البحرية",
+        "mayor": "العمدة",
+        "admiral": "الأدميرال"
+      },
+      "messages": {
+        "Call in a strike": "اطلب ضربة جوية",
+        "Drive the monster out of the city.": "اطرد الوحش من المدينة."
+      }
+    },
+    "de": {
+      "name": "Monster-Evakuierung",
+      "description": "Etwas Riesiges watet durch die Bucht auf dich zu. Bring alle in Sicherheit, bevor es das Terminal erreicht.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Triebfahrzeugführer",
+        "ferry-captain": "Fährkapitänin",
+        "ground-crew": "Bahningenieur",
+        "surgeon": "Rettungspilot",
+        "pilot": "Regionalpilot",
+        "army-officer": "Flugkapitän",
+        "bellhop": "Luftschiffkapitän",
+        "dispatcher": "Fahrdienstleiter",
+        "police": "Verkehrschefin",
+        "construction": "Bodencrew-Chef",
+        "firefighter": "Feuerwehrchefin",
+        "hazmat": "Gefahrgutexperte",
+        "candidate": "Fluglotse",
+        "explorer": "Ranger",
+        "inspector": "Vermesserin",
+        "beekeeper": "Rettungsleiterin",
+        "nurse": "Feldsanitäter",
+        "marine": "Marinesoldat",
+        "mayor": "Bürgermeister",
+        "admiral": "Admiral"
+      },
+      "messages": {
+        "Call in a strike": "Luftangriff anfordern",
+        "Drive the monster out of the city.": "Vertreibe das Monster aus der Stadt."
+      }
+    },
+    "fr": {
+      "name": "Alerte au monstre",
+      "description": "Une créature gigantesque s’avance dans la baie. Évacuez tout le monde avant qu’elle n’atteigne le terminal.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "ferry-captain": "Capitaine de ferry",
+        "ground-crew": "Ingénieur ferroviaire",
+        "surgeon": "Pilote de secours",
+        "pilot": "Pilote régional",
+        "army-officer": "Commandant de bord",
+        "bellhop": "Capitaine de dirigeable",
+        "dispatcher": "Régulateur ferroviaire",
+        "police": "Cheffe des transports",
+        "construction": "Chef de piste",
+        "firefighter": "Cheffe des pompiers",
+        "hazmat": "Spécialiste des risques",
+        "candidate": "Contrôleur aérien",
+        "explorer": "Garde forestier",
+        "inspector": "Géomètre",
+        "beekeeper": "Cheffe des secours",
+        "nurse": "Secouriste",
+        "marine": "Fusilier marin",
+        "mayor": "Maire",
+        "admiral": "Amiral"
+      },
+      "messages": {
+        "Call in a strike": "Demander une frappe aérienne",
+        "Drive the monster out of the city.": "Chassez le monstre de la ville."
+      }
+    },
+    "it": {
+      "name": "Emergenza mostro",
+      "description": "Qualcosa di enorme si avvicina dalla baia. Porta tutti in salvo prima che raggiunga il terminal.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista regionale",
+        "ferry-captain": "Capitana del traghetto",
+        "ground-crew": "Ingegnere ferroviario",
+        "surgeon": "Pilota di soccorso",
+        "pilot": "Pilota regionale",
+        "army-officer": "Comandante di linea",
+        "bellhop": "Capitano del dirigibile",
+        "dispatcher": "Capomovimento",
+        "police": "Capo trasporti",
+        "construction": "Caposquadra di terra",
+        "firefighter": "Caposquadra dei pompieri",
+        "hazmat": "Specialista NBCR",
+        "candidate": "Controllore di volo",
+        "explorer": "Guardaparco",
+        "inspector": "Topografa",
+        "beekeeper": "Capo dei soccorsi",
+        "nurse": "Soccorritore",
+        "marine": "Fante di marina",
+        "mayor": "Sindaco",
+        "admiral": "Ammiraglio"
+      },
+      "messages": {
+        "Call in a strike": "Richiedi un attacco aereo",
+        "Drive the monster out of the city.": "Scaccia il mostro dalla città."
+      }
+    },
+    "ja": {
+      "name": "怪獣からの避難",
+      "description": "湾の向こうから巨大な影が近づいています。ターミナルにたどり着く前に、全員を避難させましょう。",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "ferry-captain": "フェリー船長",
+        "ground-crew": "鉄道技師",
+        "surgeon": "救助ヘリ操縦士",
+        "pilot": "近距離便パイロット",
+        "army-officer": "旅客機の機長",
+        "bellhop": "飛行船の船長",
+        "dispatcher": "鉄道指令員",
+        "police": "交通局長",
+        "construction": "地上班長",
+        "firefighter": "消防署長",
+        "hazmat": "危険物処理員",
+        "candidate": "航空管制官",
+        "explorer": "レンジャー",
+        "inspector": "測量士",
+        "beekeeper": "救助隊長",
+        "nurse": "救護隊員",
+        "marine": "海兵隊員",
+        "mayor": "市長",
+        "admiral": "提督"
+      },
+      "messages": {
+        "Call in a strike": "空爆を要請",
+        "Drive the monster out of the city.": "怪獣を街から追い払いましょう。"
+      }
+    },
+    "ko": {
+      "name": "괴수 대피 작전",
+      "description": "거대한 무언가가 바다를 건너 다가와요. 터미널에 닿기 전에 모두 대피시키세요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "의무병",
+        "transit-vest": "열차 기관사",
+        "ferry-captain": "페리 선장",
+        "ground-crew": "철도 기술자",
+        "surgeon": "구조 헬기 조종사",
+        "pilot": "지역 항공 조종사",
+        "army-officer": "여객기 기장",
+        "bellhop": "비행선 선장",
+        "dispatcher": "열차 관제사",
+        "police": "교통 책임자",
+        "construction": "지상반장",
+        "firefighter": "소방서장",
+        "hazmat": "위험물 담당관",
+        "candidate": "항공 관제사",
+        "explorer": "산림 경비원",
+        "inspector": "측량사",
+        "beekeeper": "구조대장",
+        "nurse": "현장 의무관",
+        "marine": "해병",
+        "mayor": "시장",
+        "admiral": "제독"
+      },
+      "messages": {
+        "Call in a strike": "공습 요청",
+        "Drive the monster out of the city.": "괴수를 도시 밖으로 몰아내세요."
+      }
+    },
+    "pl": {
+      "name": "Atak potwora",
+      "description": "Coś olbrzymiego wynurza się z zatoki. Przepuść wszystkich przez bramę, zanim dotrze do terminalu.",
+      "cast": {
+        "rail-conductor": "Motorniczy metra",
+        "transit-driver": "Kierowczyni autobusu",
+        "medic": "Ratownik medyczny",
+        "transit-vest": "Maszynista kolei lokalnej",
+        "ferry-captain": "Kapitanka promu",
+        "ground-crew": "Inżynier kolei",
+        "surgeon": "Pilot ratunkowy",
+        "pilot": "Pilot regionalny",
+        "army-officer": "Kapitan samolotu",
+        "bellhop": "Kapitan sterowca",
+        "dispatcher": "Dyżurny ruchu",
+        "police": "Szefowa transportu",
+        "construction": "Szef obsługi naziemnej",
+        "firefighter": "Komendantka straży",
+        "hazmat": "Specjalista ds. skażeń",
+        "candidate": "Kontroler lotów",
+        "explorer": "Strażnik parku",
+        "inspector": "Geodetka",
+        "beekeeper": "Szefowa ratowników",
+        "nurse": "Ratownik polowy",
+        "marine": "Piechur morski",
+        "mayor": "Burmistrz",
+        "admiral": "Admirał"
+      },
+      "messages": {
+        "Call in a strike": "Wezwij nalot",
+        "Drive the monster out of the city.": "Wypędź potwora z miasta."
+      }
+    },
+    "pt-BR": {
+      "name": "Evacuação: monstro à vista",
+      "description": "Algo enorme vem atravessando a baía. Tire todo mundo daqui antes que chegue ao terminal.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "ferry-captain": "Capitã da balsa",
+        "ground-crew": "Engenheiro ferroviário",
+        "surgeon": "Piloto de resgate",
+        "pilot": "Piloto regional",
+        "army-officer": "Comandante de voo",
+        "bellhop": "Capitão do dirigível",
+        "dispatcher": "Controlador ferroviário",
+        "police": "Chefe de transportes",
+        "construction": "Chefe de solo",
+        "firefighter": "Chefe dos bombeiros",
+        "hazmat": "Técnico Hazmat",
+        "candidate": "Controlador de voo",
+        "explorer": "Guarda-florestal",
+        "inspector": "Topógrafa",
+        "beekeeper": "Chefe de resgate",
+        "nurse": "Socorrista de campo",
+        "marine": "Fuzileiro naval",
+        "mayor": "Prefeito",
+        "admiral": "Almirante"
+      },
+      "messages": {
+        "Call in a strike": "Pedir ataque aéreo",
+        "Drive the monster out of the city.": "Expulse o monstro da cidade."
+      }
+    },
+    "ru": {
+      "name": "Монстр! Эвакуация!",
+      "description": "Через залив движется что-то огромное. Эвакуируйте всех, пока оно не добралось до терминала.",
+      "cast": {
+        "rail-conductor": "Машинист метро",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист электрички",
+        "ferry-captain": "Капитан парома",
+        "ground-crew": "Путевой инженер",
+        "surgeon": "Пилот-спасатель",
+        "pilot": "Пилот местных линий",
+        "army-officer": "Командир авиалайнера",
+        "bellhop": "Капитан дирижабля",
+        "dispatcher": "Диспетчер поездов",
+        "police": "Начальник транспорта",
+        "construction": "Начальник перрона",
+        "firefighter": "Начальник пожарных",
+        "hazmat": "Специалист химзащиты",
+        "candidate": "Авиадиспетчер",
+        "explorer": "Егерь",
+        "inspector": "Геодезист",
+        "beekeeper": "Начальник спасателей",
+        "nurse": "Полевой медик",
+        "marine": "Морпех",
+        "mayor": "Мэр",
+        "admiral": "Адмирал"
+      },
+      "messages": {
+        "Call in a strike": "Вызвать авиаудар",
+        "Drive the monster out of the city.": "Прогоните монстра из города."
+      }
+    },
+    "tr": {
+      "name": "Canavar Tahliyesi",
+      "description": "Körfezden dev bir yaratık yaklaşıyor. Terminale varmadan herkesi tahliye et.",
+      "cast": {
+        "rail-conductor": "Makinist",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık Görevlisi",
+        "transit-vest": "Banliyö Makinisti",
+        "ferry-captain": "Vapur Kaptanı",
+        "ground-crew": "Demiryolu Mühendisi",
+        "surgeon": "Kurtarma Pilotu",
+        "pilot": "Bölgesel Hat Pilotu",
+        "army-officer": "Kaptan Pilot",
+        "bellhop": "Zeplin Kaptanı",
+        "dispatcher": "Tren Hareket Memuru",
+        "police": "Ulaşım Şefi",
+        "construction": "Yer Hizmetleri Şefi",
+        "firefighter": "İtfaiye Şefi",
+        "hazmat": "Tehlikeli Madde Uzmanı",
+        "candidate": "Hava Trafik Kontrolörü",
+        "explorer": "Korucu",
+        "inspector": "Haritacı",
+        "beekeeper": "Kurtarma Şefi",
+        "nurse": "Saha Sağlıkçısı",
+        "marine": "Deniz Piyadesi",
+        "mayor": "Belediye Başkanı",
+        "admiral": "Amiral"
+      },
+      "messages": {
+        "Call in a strike": "Hava desteği çağır",
+        "Drive the monster out of the city.": "Canavarı şehirden çıkar."
+      }
+    },
+    "uk": {
+      "name": "Евакуація від чудовиська",
+      "description": "Через затоку наближається щось велетенське. Евакуюйте всіх, поки воно не дісталося термінала.",
+      "cast": {
+        "rail-conductor": "Машиніст",
+        "transit-driver": "Водійка автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст електрички",
+        "ferry-captain": "Капітанка порома",
+        "ground-crew": "Залізничний інженер",
+        "surgeon": "Пілот-рятувальник",
+        "pilot": "Пілот місцевих рейсів",
+        "army-officer": "Командир літака",
+        "bellhop": "Капітан дирижабля",
+        "dispatcher": "Залізничний диспетчер",
+        "police": "Керівниця перевезень",
+        "construction": "Начальник наземної служби",
+        "firefighter": "Очільниця пожежної частини",
+        "hazmat": "Фахівець із хімзахисту",
+        "candidate": "Авіадиспетчер",
+        "explorer": "Лісничий",
+        "inspector": "Геодезистка",
+        "beekeeper": "Керівниця рятувальників",
+        "nurse": "Санітар",
+        "marine": "Морпіх",
+        "mayor": "Міський голова",
+        "admiral": "Адмірал"
+      },
+      "messages": {
+        "Call in a strike": "Викликати авіаудар",
+        "Drive the monster out of the city.": "Проженіть чудовисько з міста."
+      }
+    },
+    "zh": {
+      "name": "巨兽来袭：紧急疏散",
+      "description": "海湾里，一个庞然大物正涉水而来。赶在它抵达枢纽前，让所有人安全通过！",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "ferry-captain": "渡轮船长",
+        "ground-crew": "铁路工程师",
+        "surgeon": "救援飞行员",
+        "pilot": "通勤机飞行员",
+        "army-officer": "客机机长",
+        "bellhop": "飞艇艇长",
+        "dispatcher": "铁路调度员",
+        "police": "交通主管",
+        "construction": "地勤主管",
+        "firefighter": "消防队长",
+        "hazmat": "危化品专员",
+        "candidate": "空管员",
+        "explorer": "护林员",
+        "inspector": "测绘员",
+        "beekeeper": "救援队长",
+        "nurse": "战地医护员",
+        "marine": "海军陆战队员",
+        "mayor": "市长",
+        "admiral": "舰队司令"
+      },
+      "messages": {
+        "Call in a strike": "呼叫空袭",
+        "Drive the monster out of the city.": "把巨兽赶出城市。"
+      }
+    }
+  }
+}

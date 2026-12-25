@@ -1,0 +1,295 @@
+{
+  "cellSize": 96,
+  "width": 3120,
+  "top": 1,
+  "height": 89,
+  "strips": [
+    {
+      "x": 0,
+      "left": 8,
+      "width": 76
+    },
+    {
+      "x": 76,
+      "left": 13,
+      "width": 68
+    },
+    {
+      "x": 144,
+      "left": 15,
+      "width": 64
+    },
+    {
+      "x": 208,
+      "left": 18,
+      "width": 60
+    },
+    {
+      "x": 268,
+      "left": 11,
+      "width": 71
+    },
+    {
+      "x": 339,
+      "left": 9,
+      "width": 75
+    },
+    {
+      "x": 414,
+      "left": 9,
+      "width": 74
+    },
+    {
+      "x": 488,
+      "left": 18,
+      "width": 58
+    },
+    {
+      "x": 546,
+      "left": 16,
+      "width": 61
+    },
+    {
+      "x": 607,
+      "left": 9,
+      "width": 77
+    },
+    {
+      "x": 684,
+      "left": 11,
+      "width": 71
+    },
+    {
+      "x": 755,
+      "left": 12,
+      "width": 69
+    },
+    {
+      "x": 824,
+      "left": 14,
+      "width": 67
+    },
+    {
+      "x": 891,
+      "left": 16,
+      "width": 64
+    },
+    {
+      "x": 955,
+      "left": 16,
+      "width": 65
+    },
+    {
+      "x": 1020,
+      "left": 14,
+      "width": 66
+    },
+    {
+      "x": 1086,
+      "left": 9,
+      "width": 74
+    },
+    {
+      "x": 1160,
+      "left": 10,
+      "width": 73
+    },
+    {
+      "x": 1233,
+      "left": 10,
+      "width": 73
+    },
+    {
+      "x": 1306,
+      "left": 13,
+      "width": 69
+    },
+    {
+      "x": 1375,
+      "left": 9,
+      "width": 74
+    },
+    {
+      "x": 1449,
+      "left": 12,
+      "width": 69
+    },
+    {
+      "x": 1518,
+      "left": 17,
+      "width": 60
+    },
+    {
+      "x": 1578,
+      "left": 15,
+      "width": 63
+    },
+    {
+      "x": 1641,
+      "left": 16,
+      "width": 64
+    },
+    {
+      "x": 1705,
+      "left": 15,
+      "width": 64
+    },
+    {
+      "x": 1769,
+      "left": 9,
+      "width": 74
+    },
+    {
+      "x": 1843,
+      "left": 17,
+      "width": 60
+    },
+    {
+      "x": 1903,
+      "left": 14,
+      "width": 65
+    },
+    {
+      "x": 1968,
+      "left": 15,
+      "width": 64
+    },
+    {
+      "x": 2032,
+      "left": 18,
+      "width": 58
+    },
+    {
+      "x": 2090,
+      "left": 16,
+      "width": 61
+    },
+    {
+      "x": 2151,
+      "left": 18,
+      "width": 59
+    },
+    {
+      "x": 2210,
+      "left": 11,
+      "width": 70
+    },
+    {
+      "x": 2280,
+      "left": 16,
+      "width": 65
+    },
+    {
+      "x": 2345,
+      "left": 9,
+      "width": 74
+    },
+    {
+      "x": 2419,
+      "left": 8,
+      "width": 76
+    },
+    {
+      "x": 2495,
+      "left": 8,
+      "width": 76
+    },
+    {
+      "x": 2571,
+      "left": 16,
+      "width": 61
+    },
+    {
+      "x": 2632,
+      "left": 13,
+      "width": 71
+    },
+    {
+      "x": 2703,
+      "left": 16,
+      "width": 63
+    },
+    {
+      "x": 2766,
+      "left": 13,
+      "width": 67
+    },
+    {
+      "x": 2833,
+      "left": 8,
+      "width": 76
+    },
+    {
+      "x": 2909,
+      "left": 12,
+      "width": 68
+    },
+    {
+      "x": 2977,
+      "left": 11,
+      "width": 70
+    },
+    {
+      "x": 3047,
+      "left": 10,
+      "width": 73
+    }
+  ],
+  "fps": 12,
+  "frameCount": 36,
+  "span": 1.55,
+  "centerY": 0.5,
+  "outline": {
+    "whiteRadius": 2.0625,
+    "outerRadius": 4.5,
+    "distanceRange": 6
+  },
+  "managers": [
+    "admiral",
+    "army-officer",
+    "astronaut",
+    "barricade-marshal",
+    "beekeeper",
+    "bellhop",
+    "blasting-engineer",
+    "bolt-mechanic",
+    "candidate",
+    "chef",
+    "construction",
+    "deepwater-diver",
+    "dispatch-automaton",
+    "dispatcher",
+    "echo-radio",
+    "executive",
+    "explorer",
+    "ferry-captain",
+    "firefighter",
+    "frost-medic",
+    "ground-crew",
+    "hazmat",
+    "inmate",
+    "inspector",
+    "jet-test-pilot",
+    "kaiju-tracker",
+    "marine",
+    "mayor",
+    "medic",
+    "nasser",
+    "nova-researcher",
+    "nurse",
+    "orion-agent",
+    "pilot",
+    "pip-alien",
+    "police",
+    "rail-conductor",
+    "raptor-wrangler",
+    "scout-witness",
+    "skipper-sheriff",
+    "smiling-president",
+    "surgeon",
+    "transit-driver",
+    "transit-vest",
+    "triage-captain",
+    "ufo-spotter"
+  ]
+}

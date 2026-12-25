@@ -1,0 +1,22 @@
+export default {
+  "Also boosts walkers already worth {base}× from other managers.": "También aumenta el valor de las personas de valor ×{base} de otros gerentes.",
+  "Campaign ability · Lv. {level}": "Habilidad de campaña · Nv. {level}",
+  "At max level, prizes upgrade your lowest-level owned event exclusive. If none can upgrade, you get {amount} cash.": "Al nivel máximo, el premio mejora tu personaje exclusivo de evento de menor nivel. Si ninguno puede mejorar, recibes {amount} en efectivo.",
+  "Zombie Outbreak": "Brote zombi",
+  "Frost Medic": "Médica polar",
+  "Patient Zero": "Paciente cero",
+  "Deepwater Diver": "Buzo de aguas profundas",
+  "Raptor Wrangler": "Domadora de raptores",
+  "UFO Spotter": "Vigía de ovnis",
+  "Blasting Engineer": "Ingeniera de voladuras",
+  "Triage Captain": "Capitana de triaje",
+  "Dispatch Automaton": "Autómata de salidas",
+  "Kaiju Tracker": "Rastreadora de kaijus",
+  "For every 10 walkers through the door, earn {bonus} of the highest walker value in that group as bonus rings.": "Por cada 10 personas que pasen por la puerta, ganas anillos extra por el {bonus} del valor de la persona más valiosa del grupo.",
+  "At each station, walkers on every fourth trip are worth {multiple}× as much.": "En cada estación, las personas de cada cuarto viaje valen {multiple} veces lo habitual.",
+  "Station upgrades to level 25 and above cost {bonus} fewer rings.": "Las mejoras de estación a partir del nivel 25 cuestan un {bonus} menos de anillos.",
+  "After you upgrade a station, its next 10 walkers are worth {multiple}× as much.": "Al mejorar una estación, sus siguientes 10 personas valen {multiple} veces lo habitual.",
+  "If the queue cannot fill half the seats in one wheel turn, trips take {bonus} less time and their walkers are worth {valueBonus} more.": "Si la cola no llena la mitad de las plazas de una vuelta, los viajes duran un {bonus} menos y sus ocupantes valen un {valueBonus} más.",
+  "Earn this manager in {event} by reaching the final milestone or finishing in the top 3. Do both for an extra level.": "Consigue este gerente en «{event}» al alcanzar el último hito o quedar entre los 3 primeros. Logra ambas cosas para ganar otro nivel.",
+  "Unlock or upgrade {name} by one level.": "Desbloquea a {name} o sube su nivel en uno."
+} as const;

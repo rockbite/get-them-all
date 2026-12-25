@@ -1,0 +1,14 @@
+.git
+.idea
+**/node_modules
+**/.env
+**/.env.*
+monitoring
+.local-lte
+dist
+dist-sourcemaps
+android
+ios
+docs
+coverage
+*.log

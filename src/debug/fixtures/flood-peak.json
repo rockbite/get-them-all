@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "occurrenceId": "occ-981016",
+  "playerId": "p-aaaaaaaaaaaaaaaa",
+  "lifecycle": "joined",
+  "endsAtMs": 172800000,
+  "paidThroughMs": 0,
+  "content": {
+    "skin": {
+      "id": "the-great-flood",
+      "version": 4,
+      "sha256": "31e3bbe4b13d26bdc68eb707037753aed8efbd354ba57eeb47972442e628ed35",
+      "bytes": 24754
+    },
+    "balance": {
+      "id": "tpb-wobble",
+      "version": 1,
+      "sha256": "d8df26a5281f8b8fcfb80ebfffdaa9048338968be001061ed11267f9c1d9a0b6",
+      "bytes": 258898
+    },
+    "rewardPack": {
+      "id": "the-great-flood-managers",
+      "version": 3,
+      "sha256": "6c959d075898f527b198c3fdf980cb53cd880f59206bb7bdbd0a12061cb99e59",
+      "bytes": 5212
+    }
+  },
+  "economy": {
+    "version": 1,
+    "doorPassages": "0",
+    "balloon": {
+      "wait": 120,
+      "checkouts": {}
+    },
+    "offers": {
+      "activations": {}
+    },
+    "wheel": {
+      "gear": 4,
+      "flywheel": 4,
+      "motor": 7,
+      "size": 6,
+      "blade": 1
+    },
+    "restingLoads": [
+      0,
+      151,
+      625,
+      0,
+      1041,
+      1250,
+      0
+    ],
+    "fullManualLoads": true,
+    "runner": {
+      "version": 4,
+      "savedAtMs": 0,
+      "balanceId": "tpb-wobble",
+      "cash": "593737438640209920000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "softCurrency": "2052",
+      "hardCurrency": "0",
+      "lifetimeCashEarned": "0",
+      "adBoostEnabled": false,
+      "timeScale": 1,
+      "paused": false,
+      "businesses": [
+        {
+          "id": "mi-WB_business01",
+          "level": 1600,
+          "cardLevel": 1,
+          "automated": true,
+          "running": true,
+          "cycleElapsedSeconds": 0
+        },
+        {
+          "id": "mi-WB_business02",
+          "level": 1600,
+          "cardLevel": 1,
+          "automated": false,
+          "running": false,
+          "cycleElapsedSeconds": 0
+        },
+        {
+          "id": "mi-WB_business03",
+          "level": 1600,
+          "cardLevel": 1,
+          "automated": false,
+          "running": false,
+          "cycleElapsedSeconds": 0
+        },
+        {
+          "id": "mi-WB_business04",
+          "level": 1600,
+          "cardLevel": 1,
+          "automated": true,
+          "running": true,
+          "cycleElapsedSeconds": 0
+        },
+        {
+          "id": "mi-WB_business05",
+          "level": 2150,
+          "cardLevel": 1,
+          "automated": false,
+          "running": false,
+          "cycleElapsedSeconds": 0
+        },
+        {
+          "id": "mi-WB_business06",
+          "level": 1600,
+          "cardLevel": 1,
+          "automated": false,
+          "running": false,
+          "cycleElapsedSeconds": 0
+        },
+        {
+          "id": "mi-WB_business07",
+          "level": 2150,
+          "cardLevel": 1,
+          "automated": true,
+          "running": true,
+          "cycleElapsedSeconds": 0
+        }
+      ],
+      "characters": [
+        {
+          "id": "mi-WB_upgradeable_global01",
+          "owned": true,
+          "level": 1
+        },
+        {
+          "id": "mi-WB_upgradeable_global02",
+          "owned": true,
+          "level": 1
+        },
+        {
+          "id": "mi-WB_upgradeable_gen01_worker01",
+          "owned": true,
+          "level": 1
+        },
+        {
+          "id": "mi-WB_upgradeable_gen01_worker02",
+          "owned": true,
+          "level": 1
+        },
+        {
+          "id": "mi-WB_upgradeable_gen02_worker01",
+          "owned": true,
+          "level": 1
+        },
+        {
+          "id": "mi-WB_upgradeable_gen02_worker02",
+          "owned": true,
+          "level": 1
+        },
+        {
+          "id": "mi-WB_upgradeable_gen03_worker01",
+          "owned": false,
+          "level": 0
+        },
+        {
+          "id": "mi-WB_upgradeable_gen03_worker02",
+          "owned": true,
+          "level": 1
+        },
+        {
+          "id": "mi-WB_upgradeable_gen04_worker01",
+          "owned": false,
+          "level": 0
+        },
+        {
+          "id": "mi-WB_upgradeable_gen04_worker02",
+          "owned": true,
+          "level": 5
+        },
+        {
+          "id": "mi-WB_upgradeable_gen05_worker01",
+          "owned": false,
+          "level": 0
+        },
+        {
+          "id": "mi-WB_upgradeable_gen05_worker02",
+          "owned": false,
+          "level": 0
+        },
+        {
+          "id": "mi-WB_upgradeable_gen06_worker01",
+          "owned": false,
+          "level": 0
+        },
+        {
+          "id": "mi-WB_upgradeable_gen06_worker02",
+          "owned": false,
+          "level": 0
+        },
+        {
+          "id": "mi-WB_upgradeable_gen07_worker01",
+          "owned": false,
+          "level": 0
+        },
+        {
+          "id": "mi-WB_upgradeable_gen07_worker02",
+          "owned": true,
+          "level": 9
+        }
+      ],
+      "goals": {
+        "version": 1,
+        "lanes": {
+          "easy": {
+            "completed": 0,
+            "active": {
+              "goalId": "mi-WB_goal_automate_mi-WB_business01_T1G1",
+              "progress": "1",
+              "target": "1"
+            }
+          },
+          "medium": {
+            "completed": 0,
+            "active": {
+              "goalId": "mi-WB_goal_collectcards_35_T2G1",
+              "progress": "35",
+              "target": "35"
+            }
+          },
+          "hard": {
+            "completed": 0,
+            "active": {
+              "goalId": "mi-WB_goal_characterupgrades_1_T3G1",
+              "progress": "1",
+              "target": "1"
+            }
+          }
+        }
+      },
+      "crates": {
+        "version": 1,
+        "pendingCrateIds": [],
+        "timedCrateSecondsRemaining": 0
+      },
+      "cardInventory": {
+        "version": 1,
+        "cards": [
+          {
+            "id": "mi-WB_business01",
+            "count": "114"
+          },
+          {
+            "id": "mi-WB_business02",
+            "count": "73"
+          },
+          {
+            "id": "mi-WB_business03",
+            "count": "38"
+          },
+          {
+            "id": "mi-WB_business04",
+            "count": "22"
+          },
+          {
+            "id": "mi-WB_business05",
+            "count": "27"
+          },
+          {
+            "id": "mi-WB_business07",
+            "count": "7"
+          },
+          {
+            "id": "mi-WB_upgradeable_gen01_worker01",
+            "count": "67"
+          },
+          {
+            "id": "mi-WB_upgradeable_gen01_worker02",
+            "count": "69"
+          },
+          {
+            "id": "mi-WB_upgradeable_gen02_worker01",
+            "count": "81"
+          },
+          {
+            "id": "mi-WB_upgradeable_gen02_worker02",
+            "count": "74"
+          },
+          {
+            "id": "mi-WB_upgradeable_gen03_worker02",
+            "count": "64"
+          }
+        ]
+      },
+      "cardShop": {
+        "version": 1,
+        "secondsRemaining": 7199.907,
+        "offers": [
+          {
+            "assetId": "mi-WB_upgradeable_gen01_worker02",
+            "numberPurchased": 0
+          },
+          {
+            "assetId": "mi-WB_upgradeable_gen01_worker01",
+            "numberPurchased": 0
+          },
+          {
+            "assetId": "mi-WB_upgradeable_gen02_worker01",
+            "numberPurchased": 0
+          }
+        ]
+      },
+      "trades": {
+        "version": 1,
+        "currentTradeId": null,
+        "secondsUntilNextOffer": 59.907000000000004,
+        "completedTradeIds": []
+      }
+    },
+    "transit": {
+      "version": 1,
+      "nextSeq": 4,
+      "pots": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1406250000000000000000000000000000000000000000000",
+          "1"
+        ],
+        [
+          "770048000000000000000000000000000000000000000000000000",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "759983921459468697600000000000000000000000000000000000000000000000000",
+          "1"
+        ],
+        [
+          "615093750000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "1"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "batches": [
+        [
+          [
+            1,
+            120,
+            "245760000000000000000000000000000000000000000"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            2,
+            833,
+            "30080000000000000000000000000000000000000000000000000000000000"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            3,
+            1458,
+            "15199678429189373952000000000000000000000000000000000000000000000000000000000000000000000000"
+          ]
+        ]
+      ]
+    },
+    "adBoostSecondsLeft": 0,
+    "blueCashAdSecondsLeft": 0
+  },
+  "score": {
+    "accepted": "0",
+    "acceptedAtMs": 0
+  }
+}

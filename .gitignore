@@ -1,0 +1,47 @@
+node_modules/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+
+/ref/
+/nixiefx/game/
+
+android/app/google-services.json
+*.keystore
+*.jks
+*.mobileprovision
+*.p8
+*.pem
+native-plugins/*/android/build/
+native-plugins/*/android/.gradle/
+android/.safedk/
+dist-sourcemaps/
+/youtube/output/
+/youtube/mcplay/get-them-out.zip
+
+/.local-lte/
+/.local-mutations/
+
+__pycache__/
+
+# Local CI credentials and signing material (including .env).
+/app/keys/
+
+# CI-generated receipts and signed outputs.
+/release-artifacts/
+/build-allocation.json
+/build-service-record.json
+
+# Local validation builds and native outputs.
+.qa-dist/
+android/.gradle/
+android/build/
+android/app/build/
+ios/App/App/public/
+android/app/src/main/assets/public/

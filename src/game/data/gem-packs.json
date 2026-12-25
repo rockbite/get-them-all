@@ -1,0 +1,8 @@
+[
+  {"amount": "100", "listPriceUsd": 1.99},
+  {"amount": "255", "listPriceUsd": 4.99},
+  {"amount": "520", "listPriceUsd": 9.99},
+  {"amount": "1100", "listPriceUsd": 19.99},
+  {"amount": "2700", "listPriceUsd": 49.99},
+  {"amount": "5500", "listPriceUsd": 99.99}
+]

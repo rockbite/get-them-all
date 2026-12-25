@@ -1,0 +1,418 @@
+
+/* Remote config */
+.config-list {
+  list-style: none;
+  margin: 0 -18px -16px;
+  padding: 0;
+}
+.config-row {
+  display: grid;
+  grid-template-columns: minmax(14rem, 1fr) minmax(18rem, 1.6fr) auto;
+  gap: 16px;
+  align-items: start;
+  padding: 12px 18px;
+  border-top: 1px solid var(--line);
+}
+.config-key {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.config-name {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.config-key b {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-strong);
+  overflow-wrap: anywhere;
+}
+.config-description {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-muted);
+  max-width: 60ch;
+}
+.config-description.missing {
+  color: var(--text-faint);
+  font-style: italic;
+}
+.config-actions {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  min-height: 32px;
+}
+.config-edit {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.config-edit > .json-field {
+  flex: 1;
+}
+.optional {
+  font-weight: 400;
+  color: var(--text-faint);
+}
+
+/* JSON values: an inline compact value plus an Edit button that opens the CodeMirror dialog. */
+.json-field {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  min-width: 0;
+  font-weight: 400;
+}
+.json-field input {
+  flex: 1;
+  text-overflow: ellipsis;
+}
+.json-field [data-json-edit] {
+  flex: none;
+}
+.json-field [data-json-edit][hidden] {
+  display: none;
+}
+dialog {
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-panel);
+  box-shadow: 0 24px 80px #000a;
+  padding: 0;
+}
+dialog::backdrop {
+  background: #0009;
+  backdrop-filter: blur(2px);
+}
+button.icon-only {
+  width: 32px;
+  padding: 0;
+}
+.json-head {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.json-head h2 {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 0 0 4px;
+  font-size: 15px;
+}
+.json-head h2 code {
+  font-size: 14px;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--text-strong);
+}
+.json-head .hint {
+  margin: 0;
+  max-width: 80ch;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+.details-dialog {
+  width: min(40rem, 94vw);
+}
+.details-dialog form {
+  padding: 18px 20px;
+}
+.details-dialog label {
+  max-width: none;
+}
+.json-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  width: min(1180px, 95vw);
+  height: min(860px, 90vh);
+  padding: 18px 20px 14px;
+}
+.json-body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);
+  gap: 14px;
+}
+.json-body.no-schema {
+  grid-template-columns: minmax(0, 1fr);
+}
+.json-editor-host {
+  min-height: 0;
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.json-editor-host:focus-within {
+  border-color: var(--focus);
+  box-shadow: 0 0 0 3px var(--accent-subtle);
+}
+.json-fields {
+  min-height: 0;
+  overflow: auto;
+  padding: 10px 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.json-fields h3 {
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+.json-fields ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.json-fields ul ul {
+  margin: 6px 0 2px;
+  padding-left: 10px;
+  border-left: 1px solid var(--line-strong);
+}
+.json-fields li {
+  padding: 5px 0;
+}
+.json-fields li p {
+  margin: 2px 0 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--text-muted);
+}
+.json-fields small {
+  display: block;
+  margin-top: 2px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-faint);
+}
+.json-field-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: baseline;
+}
+button.json-field-name {
+  height: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  color: var(--accent-text);
+}
+button.json-field-name:hover {
+  background: none;
+  text-decoration: underline;
+}
+.json-type {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--warning-text);
+}
+.json-req {
+  font-size: 10.5px;
+  color: var(--danger-text);
+}
+.json-foot {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+.json-foot .actions {
+  display: flex;
+  gap: 8px;
+}
+.json-status {
+  margin: 0;
+  min-width: 0;
+  font-size: 12.5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.json-status.ok {
+  color: var(--success-text);
+}
+.json-status.bad {
+  color: var(--danger-text);
+}
+
+.config-delete summary {
+  font-size: 12px;
+  color: var(--text-faint);
+}
+.config-delete summary::before {
+  display: none;
+}
+.config-delete[open] > summary {
+  margin-bottom: 6px;
+}
+.config-locked {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  font-size: 12.5px;
+}
+.add-panel > summary {
+  color: var(--accent-text);
+}
+
+/* Experiments */
+.override {
+  display: grid;
+  grid-template-columns: minmax(12rem, 1fr) minmax(12rem, 1fr) auto;
+  gap: 0 12px;
+  align-items: end;
+}
+.override label {
+  max-width: none;
+}
+.override > button {
+  margin-bottom: 14px;
+}
+.override > label {
+  margin-bottom: 4px;
+}
+.override-description {
+  grid-column: 1 / -1;
+  margin: 0 0 12px;
+}
+.override-description:empty {
+  margin-bottom: 10px;
+}
+[data-arm] .actions {
+  align-items: end;
+}
+[data-arm] .actions label {
+  flex: 1 1 12rem;
+}
+[data-arm] .actions button {
+  margin-bottom: 14px;
+}
+[data-changes]:not(:empty) {
+  margin-bottom: 4px;
+}
+[data-add-change] {
+  margin-bottom: 10px;
+}
+
+.issue {
+  color: var(--warning-text);
+  white-space: pre-line;
+}
+.table-note {
+  margin: 12px 0 0;
+}
+section > table + .table-note {
+  margin-top: 28px;
+}
+.checks-result {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.checks-result .checks {
+  margin: 0;
+}
+
+/* Responsive: desktop first; small screens stack without breaking. */
+@media (max-width: 1180px) {
+  .calendar-event {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .event-prizes {
+    grid-column: 1 / -1;
+  }
+  .detail-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 860px) {
+  body.app {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+  .sidebar {
+    position: static;
+    height: auto;
+    flex-direction: row;
+    align-items: center;
+    overflow-x: auto;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .brand-name {
+    display: none;
+  }
+  .sidebar nav {
+    display: flex;
+  }
+  .sign-out {
+    margin: 0 0 0 auto;
+  }
+  .sign-out span,
+  .sidebar nav span {
+    display: none;
+  }
+  body.app > main {
+    padding: 18px 16px 40px;
+  }
+  .page-head {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+  .calendar-event,
+  .briefing-facts,
+  .config-row,
+  .override {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .reward-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .json-body {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(16rem, 1fr) auto;
+  }
+  .json-fields {
+    max-height: 12rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Shared helpers */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.muted {
+  color: var(--text-faint);
+}

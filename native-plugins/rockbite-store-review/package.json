@@ -1,0 +1,24 @@
+{
+  "name": "@rockbite/capacitor-store-review",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Get Them Out’s native in-app review: Google Play In-App Review on Android, StoreKit requestReview on iOS. The TypeScript side lives in app/src/platform/store-review.",
+  "license": "UNLICENSED",
+  "files": [
+    "android/src/main/",
+    "android/build.gradle",
+    "ios/Sources",
+    "Package.swift"
+  ],
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    },
+    "android": {
+      "src": "android"
+    }
+  },
+  "peerDependencies": {
+    "@capacitor/core": "8.4.0"
+  }
+}

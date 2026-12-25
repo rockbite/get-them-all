@@ -1,0 +1,39 @@
+{
+  "scope": "Rendering-independent ParkSimulation verification; not a device FPS benchmark",
+  "setup": "Seven operational attractions, population initially12,400 simulated seconds of warmup, then increased to the tested population. Gate remained closed during full-lap probes.",
+  "physicalArrivalCriterion": "Every visitor is in gateQueue, has completed its waypoint path, and has reached its individually reserved queue slot. No teleportation or reward shortcuts were used.",
+  "probes": [
+    {
+      "population": 124,
+      "interactions": 868,
+      "physicallyArrived": 124,
+      "allPhysicallyArrived": true,
+      "simulatedSecondsAfterGrowth": 1223.75,
+      "happiness": 4836,
+      "happinessVerifiedBy": "Persistent regression test in tests/game/parkSimulation.test.ts",
+      "closedGateAdditionalHappiness": 0,
+      "manualGateContinuation": "Regression verifies more than20 completed loops and additional real attraction interactions after300 simulated seconds with repeated manual turns."
+    },
+    {
+      "population": 500,
+      "interactions": 3500,
+      "physicallyArrived": 500,
+      "allPhysicallyArrived": true,
+      "simulatedSecondsAfterGrowth": 4907.5,
+      "incompleteVisitors": 0
+    },
+    {
+      "population": 1000,
+      "interactions": 7000,
+      "physicallyArrived": 1000,
+      "allPhysicallyArrived": true,
+      "simulatedSecondsAfterGrowth": 9815.25,
+      "incompleteVisitors": 0
+    }
+  ],
+  "focusedTests": {
+    "passed": 17,
+    "failed": 0,
+    "log": "park-simulation-final.log"
+  }
+}

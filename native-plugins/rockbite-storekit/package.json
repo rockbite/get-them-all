@@ -1,0 +1,15 @@
+{
+  "name": "@rockbite/capacitor-storekit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StoreKit 2 consumable purchases for Get Them Out. Transactions are finished only after server validation.",
+  "files": [
+    "ios/Sources",
+    "Package.swift"
+  ],
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    }
+  }
+}

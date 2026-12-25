@@ -1,0 +1,367 @@
+
+/* Forms */
+label {
+  display: grid;
+  gap: 6px;
+  max-width: 30rem;
+  margin: 0 0 14px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+input:not([type='checkbox']):not([type='radio']),
+select,
+textarea {
+  width: 100%;
+  min-width: 0;
+  height: 32px;
+  padding: 0 10px;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text);
+  background: var(--field);
+  border: 1px solid var(--border-input);
+  border-radius: var(--radius);
+  transition: border-color 120ms var(--ease), box-shadow 120ms var(--ease);
+}
+/* Native select arrows ignore padding, so draw the chevron from two gradients.
+   The admin CSP blocks data: images, which rules out an SVG background. */
+select {
+  appearance: none;
+  padding-right: 32px;
+  background-image: linear-gradient(45deg, transparent 50%, var(--text-muted) 50%),
+    linear-gradient(135deg, var(--text-muted) 50%, transparent 50%);
+  background-position: calc(100% - 17px) 53%, calc(100% - 12px) 53%;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+select:hover {
+  background-image: linear-gradient(45deg, transparent 50%, var(--text) 50%),
+    linear-gradient(135deg, var(--text) 50%, transparent 50%);
+}
+select option {
+  background: var(--surface);
+  color: var(--text);
+}
+textarea {
+  height: auto;
+  min-height: 72px;
+  padding: 8px 10px;
+  line-height: 1.5;
+  resize: vertical;
+}
+input:hover,
+select:hover,
+textarea:hover {
+  border-color: var(--text-faint);
+}
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--focus);
+  box-shadow: 0 0 0 3px var(--accent-subtle);
+}
+input:user-invalid,
+select:user-invalid {
+  border-color: var(--danger-text);
+}
+::placeholder {
+  color: var(--text-faint);
+}
+input[type='checkbox'],
+input[type='radio'] {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+label > small,
+label > [data-utc] {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 400;
+  color: var(--text-faint);
+  min-height: 1.5em;
+}
+.option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 400;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  align-items: start;
+  gap: 0 16px;
+}
+.form-grid label,
+label.wide {
+  max-width: none;
+  align-content: start;
+}
+.form-actions,
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.form-actions {
+  padding-top: 4px;
+}
+.actions form {
+  display: contents;
+}
+fieldset {
+  margin: 0 0 12px;
+  padding: 12px 14px 4px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface-2);
+  min-width: 0;
+}
+legend {
+  padding: 0 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+[role='alert']:empty,
+[data-error]:empty {
+  display: none;
+}
+[data-error] {
+  color: var(--danger-text);
+  font-size: 13px;
+}
+
+/* Buttons. Bare buttons are secondary; one primary action per view. */
+button,
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line-strong);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 120ms var(--ease), border-color 120ms var(--ease), color 120ms var(--ease),
+    transform 80ms var(--ease);
+}
+button:hover,
+.btn:hover {
+  background: var(--active);
+  border-color: var(--border-input);
+  text-decoration: none;
+}
+button:active,
+.btn:active {
+  transform: scale(0.98);
+}
+button.primary,
+.btn.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+button.primary:hover,
+.btn.primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+button.danger,
+.btn.danger {
+  background: transparent;
+  border-color: var(--danger-line);
+  color: var(--danger-text);
+}
+button.danger:hover,
+.btn.danger:hover {
+  background: var(--danger-bg);
+  border-color: var(--danger-text);
+}
+button.danger-solid {
+  background: var(--danger-solid);
+  border-color: var(--danger-solid);
+  color: #fff;
+}
+button.danger-solid:hover {
+  background: #c43a34;
+}
+button.ghost,
+.btn.ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--text-muted);
+}
+button.ghost:hover,
+.btn.ghost:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+button.small,
+.btn.small {
+  height: 26px;
+  padding: 0 9px;
+  font-size: 12px;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Disclosure */
+summary {
+  display: block;
+  cursor: pointer;
+  list-style: none;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  user-select: none;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary::before {
+  content: '';
+  display: inline-block;
+  vertical-align: 0.15em;
+  width: 6px;
+  height: 6px;
+  margin: 0 10px 0 1px;
+  border-right: 1.5px solid var(--text-faint);
+  border-bottom: 1.5px solid var(--text-faint);
+  transform: rotate(-45deg);
+  transition: transform 150ms var(--ease);
+}
+details[open] > summary::before {
+  transform: rotate(45deg) translate(-1px, -1px);
+}
+summary:hover::before {
+  border-color: var(--text);
+}
+details[open] > summary {
+  margin-bottom: 12px;
+}
+body.app > main > details {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  padding: 12px 18px;
+  margin: 0 0 16px;
+}
+details details[open] > summary {
+  margin-bottom: 8px;
+}
+
+/* Status badges always pair colour with a word. */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 20px;
+  padding: 0 8px;
+  border-radius: 10px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface-2);
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 500;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.badge::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.badge.live {
+  background: var(--success-bg);
+  border-color: var(--success-line);
+  color: var(--success-text);
+}
+.badge.live::before {
+  box-shadow: 0 0 0 0 currentColor;
+  animation: live 2.4s var(--ease) infinite;
+}
+.badge.scheduled {
+  background: var(--info-bg);
+  border-color: var(--info-line);
+  color: var(--info-text);
+}
+.badge.draft {
+  border-style: dashed;
+}
+.badge.muted {
+  color: var(--text-faint);
+  background: transparent;
+}
+.badge.warn {
+  background: var(--warning-bg);
+  border-color: var(--warning-line);
+  color: var(--warning-text);
+}
+.badge.failed {
+  background: var(--danger-bg);
+  border-color: var(--danger-line);
+  color: var(--danger-text);
+}
+.badge.plain::before {
+  display: none;
+}
+@keyframes live {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in oklab, currentColor 55%, transparent);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 5px transparent;
+  }
+}
+
+/* Callouts */
+.callout {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px;
+  margin: 0 0 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--text);
+}
+.callout.warn {
+  background: var(--warning-bg);
+  border-color: var(--warning-line);
+}
+.callout.danger {
+  background: var(--danger-bg);
+  border-color: var(--danger-line);
+}
+.callout p {
+  margin: 0;
+}

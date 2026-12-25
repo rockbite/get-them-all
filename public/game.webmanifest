@@ -1,0 +1,5 @@
+{
+  "id": "/", "name": "Get Them Out", "short_name": "Get Them Out",
+  "start_url": "/", "display": "standalone",
+  "icons": [{ "src": "/game-icon.png", "sizes": "192x192", "type": "image/png" }]
+}

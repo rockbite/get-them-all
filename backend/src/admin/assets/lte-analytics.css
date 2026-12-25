@@ -1,0 +1,227 @@
+/* LTE Analytics: stacked rows on one event axis with a drilldown on the right.
+   The admin Content-Security-Policy blocks inline styles, so sizes come from SVG attributes. */
+.lte-filters, .lte-report {
+  --rv: #7c9cf5; --iap: #f0a35e; --join: #7c9cf5; --best: #6fd3a0; --worst: #ff8f85;
+  --band: rgb(255 255 255 / 3.5%);
+  /* Bars stay neutral; only the selected event is drawn in colour. */
+  --idle: #4a4743; --idle-rv: #6e6a64; --idle-hover: #5d5a55; --idle-rv-hover: #827d77; font-variant-numeric: tabular-nums;
+}
+.lte-filters [hidden], .lte-report [hidden], .lte-hidden { display: none; }
+
+/* Header filters */
+.page-head:has(.lte-filters) { align-items: center; flex-wrap: wrap; padding-bottom: 12px; margin-bottom: 14px; }
+.page-head:has(.lte-filters) .page-actions { flex: 1 1 auto; justify-content: flex-end; }
+.lte-filters, .lte-modes, .lte-hours, .lte-key, .lte-readout, .lte-filter { display: flex; align-items: center; gap: 8px; }
+.lte-filters { flex-wrap: wrap; justify-content: flex-end; margin: 0; }
+.lte-filter {
+  gap: 4px; min-height: 32px; padding-left: 10px; box-sizing: border-box;
+  border: 1px solid var(--line); border-radius: 8px; background: var(--surface);
+}
+.lte-filter > label { margin: 0; font-size: 12.5px; color: var(--text-muted); }
+.lte-filter > select { min-width: 110px; border: 0; background: transparent; }
+.lte-filter .ts-wrapper { min-width: 96px; max-width: 260px; }
+.lte-filter .ts-control {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px; min-height: 30px; padding: 3px 26px 3px 4px;
+  border: 0; background: transparent; box-shadow: none; color: var(--text); font: inherit; font-size: 13px;
+}
+.lte-filter .ts-control::after {
+  content: ''; position: absolute; right: 11px; top: 40%; width: 5px; height: 5px;
+  border: solid var(--text-muted); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg);
+}
+.lte-filter .ts-control input { width: 3ch; min-width: 3ch; padding: 0; color: var(--text); font: inherit; height: auto; }
+.lte-filter .ts-control input::placeholder { color: var(--text); }
+.lte-filter .ts-wrapper.multi .ts-control > .item { margin: 0; padding: 0 2px 0 6px; color: var(--text-strong); background: var(--active); border-radius: 4px; }
+.lte-filter:has(.focus) { border-color: var(--focus); }
+.lte-filter .ts-dropdown {
+  min-width: 200px; margin-top: 6px; overflow: hidden; color: var(--text);
+  background: var(--surface); border: 1px solid var(--line-strong); border-radius: 8px; box-shadow: 0 8px 20px #0005;
+}
+.lte-filter .ts-dropdown .option { padding: 7px 10px; }
+.lte-filter .ts-dropdown .active { background: var(--active); color: var(--text-strong); }
+.lte-modes { min-height: 32px; box-sizing: border-box; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 2px; gap: 2px; }
+.lte-modes label { position: relative; padding: 4px 10px; margin: 0; cursor: pointer; border-radius: 6px; font-size: 12.5px; color: var(--text-muted); }
+.lte-modes input { position: absolute; opacity: 0; }
+.lte-modes label:has(:focus-visible) { outline: 2px solid var(--focus); }
+.lte-modes label:has(:checked) { background: var(--active); color: var(--text-strong); }
+.lte-hours { margin: 0; font-size: 12.5px; color: var(--text-muted); }
+.lte-hours input[type=number] { width: 64px; height: 32px; }
+.lte-live { font-size: 12.5px; font-weight: 500; }
+.lte-warning { display: block; color: var(--warning-text); font-size: 12px; max-width: 100%; }
+
+/* Board */
+.lte-dashboard { container-type: inline-size; }
+.lte-board {
+  display: grid; grid-template-columns: minmax(0,1fr) minmax(240px,280px); grid-template-areas: "caption ." "chart side";
+  gap: 0 16px;
+}
+/* The drilldown takes the chart's height and scrolls on its own. */
+.lte-side { grid-area: side; position: relative; min-height: 360px; }
+.lte-caption { grid-area: caption; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px; min-height: 26px; margin-bottom: 4px; }
+.lte-key { display: flex; gap: 14px; color: var(--text-faint); font-size: 11.5px; }
+.lte-key span::before, .lte-dot { display: inline-block; content: ''; width: 7px; height: 7px; margin-right: 6px; border-radius: 50%; background: var(--rv); }
+.lte-key span+span::before, .lte-dot-iap { background: var(--iap); }
+.lte-navigation { display: flex; gap: 4px; align-items: center; }
+.lte-navigation small { color: var(--text-faint); font-size: 11.5px; }
+.lte-navigation button { height: 26px; padding: 0 8px; border: 0; color: var(--text-muted); background: transparent; }
+.lte-chart {
+  grid-area: chart; min-width: 0;
+  /* Rows share the window height so the whole board fits without scrolling the page. */
+  --gutter: 164px; --cell: clamp(96px, (100vh - 250px) / 4, 150px); overflow-x: auto; scrollbar-width: thin;
+  scroll-snap-type: x proximity; scroll-padding-inline-start: var(--gutter);
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-panel);
+}
+.lte-row { display: flex; width: max-content; min-width: 100%; }
+.lte-row.lte-ticks { border-top: 1px solid var(--line); }
+.lte-participation, .lte-rv { --bar: var(--rv); }
+.lte-arpu, .lte-iap { --bar: var(--iap); }
+.lte-plot { display: flex; }
+.lte-label { position: sticky; left: 0; z-index: 2; flex: none; display: flex; width: var(--gutter); box-sizing: border-box; padding: 14px 12px 8px 16px; background: var(--surface); }
+.lte-label-body { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-width: 0; }
+.lte-label h2 { margin: 0; font-size: 12.5px; font-weight: 600; color: var(--text); }
+.lte-chips { display: flex; flex-wrap: wrap; gap: 2px; margin-left: -6px; }
+.lte-chips label { position: relative; margin: 0; padding: 1px 6px; border-radius: 5px; cursor: pointer; font-size: 11.5px; line-height: 18px; color: var(--text-faint); }
+.lte-chips input { position: absolute; opacity: 0; pointer-events: none; }
+.lte-chips label:hover { color: var(--text-muted); }
+.lte-chips label:has(:checked) { background: var(--hover); color: var(--text-strong); }
+.lte-chips label:has(:focus-visible) { outline: 2px solid var(--focus); }
+.lte-cell { flex: none; width: var(--column-width, 80px); min-height: var(--cell); scroll-snap-align: start; }
+.lte-ticks .lte-cell { min-height: 0; }
+.lte-cell.lte-selected { background: var(--band); }
+.lte-bar { position: relative; display: block; width: 100%; height: 100%; padding: 0; border: 0; border-radius: 0; background: transparent; white-space: nowrap; }
+/* Bar heights are percentages of this box; the value rides on top of each bar. */
+.lte-barbox { position: absolute; inset: 24px 8px 0; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; }
+.lte-bar:focus-visible { outline-offset: -2px; }
+.lte-bar strong { font-size: 11px; line-height: 14px; font-weight: 500; color: var(--text-faint); }
+.lte-bar svg { display: block; flex: none; box-sizing: content-box; width: min(100%, 36px); fill: var(--idle); }
+.lte-rv-fill { fill: var(--idle-rv); }
+.lte-bar:hover svg { fill: var(--idle-hover); }
+.lte-bar:hover .lte-rv-fill { fill: var(--idle-rv-hover); }
+.lte-bar:hover strong { color: var(--text-muted); }
+.lte-selected .lte-bar svg { fill: var(--bar); }
+.lte-selected .lte-bar .lte-rv-fill { fill: var(--rv); }
+.lte-selected .lte-bar strong { color: var(--text-strong); }
+/* With a bar open in the drilldown, its column-mates step back so the open bar stands out. */
+.lte-has-focus .lte-selected .lte-bar:not(.lte-focused) svg { fill: var(--idle-hover); }
+.lte-has-focus .lte-selected .lte-bar:not(.lte-focused) .lte-rv-fill { fill: var(--idle-rv-hover); }
+.lte-has-focus .lte-selected .lte-bar:not(.lte-focused) strong { color: var(--text-faint); }
+.lte-bar.lte-focused svg { outline: 2px solid var(--text-strong); outline-offset: 2px; }
+.lte-bar[data-rank=best] strong { color: var(--best); }
+.lte-bar[data-rank=worst] strong { color: var(--worst); }
+.lte-bar[data-rank=best] svg { border-top: 2px solid var(--best); }
+.lte-bar[data-rank=worst] svg { border-top: 2px solid var(--worst); }
+.lte-tick { display: flex; flex-direction: column; align-items: center; gap: 1px; width: 100%; height: 100%; padding: 8px 4px 10px; border: 0; border-radius: 0; background: transparent; white-space: normal; }
+.lte-tick:hover strong { color: var(--text); }
+.lte-tick strong { font-size: 11.5px; line-height: 14px; font-weight: 500; color: var(--text-faint); text-align: center; text-wrap: balance; overflow-wrap: anywhere; }
+.lte-tick span { font-size: 10.5px; color: var(--text-faint); opacity: .8; }
+.lte-tick b { color: var(--success-text); font-size: 10px; font-weight: 500; }
+.lte-selected .lte-tick strong { color: var(--text-strong); }
+
+/* Drilldown */
+.lte-drill {
+  position: absolute; inset: 0; overflow-y: auto; scrollbar-width: thin; box-sizing: border-box; margin: 0;
+  display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-panel); padding: 14px 14px 12px;
+}
+.lte-drill > * { flex-shrink: 0; }
+.lte-drill-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.lte-eyebrow { font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--text-faint); }
+.lte-drill-head h2 { margin: 2px 0 0; font-size: 15px; line-height: 1.3; font-weight: 600; }
+.lte-period { margin-top: 1px; font-size: 11.5px; color: var(--text-faint); }
+.lte-period b { color: var(--success-text); font-weight: 500; }
+.lte-step { display: flex; gap: 0; margin: -4px -6px 0 0; }
+.lte-step button { width: 26px; height: 26px; padding: 0; border: 0; color: var(--text-muted); background: transparent; }
+.lte-step button:hover:not(:disabled) { background: var(--hover); color: var(--text-strong); }
+.lte-kpis { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px 12px; margin: 14px 0 0; }
+.lte-kpis > div { min-width: 0; }
+.lte-kpis dt { overflow: hidden; font-size: 11px; line-height: 1.3; color: var(--text-faint); white-space: nowrap; text-overflow: ellipsis; }
+.lte-kpis dd { margin: 1px 0 0; font-size: 15px; line-height: 1.25; font-weight: 600; color: var(--text-strong); }
+.lte-kpis small { display: block; min-height: 14px; font-size: 10.5px; line-height: 14px; color: var(--text-faint); }
+.lte-kpis .lte-up { color: var(--success-text); }
+.lte-kpis .lte-down { color: var(--warning-text); }
+.lte-note { margin: 8px 0 0; font-size: 10.5px; line-height: 1.35; color: var(--text-faint); }
+.lte-group { margin: 14px 0 6px; font-size: 11px; font-weight: 500; color: var(--text-muted); display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.lte-group small { white-space: nowrap; font-weight: 400; font-size: 10.5px; color: var(--text-faint); }
+.lte-split { display: block; width: 100%; height: 5px; border-radius: 3px; fill: var(--rv); }
+.lte-iap-fill { fill: var(--iap); }
+.lte-split-legend { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 8px; margin-top: 6px; font-size: 10.5px; color: var(--text-muted); }
+.lte-reach { display: block; width: 100%; height: 48px; overflow: visible; }
+.lte-reach polygon { fill: var(--join); opacity: .16; }
+.lte-reach polyline { fill: none; stroke: var(--join); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+.lte-reach-axis { display: flex; justify-content: space-between; margin-top: 3px; font-size: 10px; color: var(--text-faint); }
+.lte-milestones { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 6px; margin: 8px 0 0; }
+.lte-milestones dt { font-size: 10.5px; color: var(--text-faint); }
+.lte-milestones dd { margin: 0; font-size: 12.5px; font-weight: 600; color: var(--text); }
+[data-focus]:not(:empty) { margin-top: 12px; }
+.lte-back { align-self: flex-start; height: auto; margin: 0 0 10px -6px; padding: 2px 6px; border: 0; background: transparent; color: var(--text-muted); font-size: 11.5px; }
+.lte-back:hover { background: var(--hover); color: var(--text-strong); }
+.lte-focus { display: flex; flex-direction: column; }
+.lte-focus-label { font-size: 11px; color: var(--text-faint); }
+.lte-focus-value { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
+.lte-focus-value strong { font-size: 22px; line-height: 1.25; font-weight: 600; color: var(--text-strong); }
+.lte-focus-value span { font-size: 11px; font-weight: 500; }
+.lte-focus-value .lte-best { color: var(--best); }
+.lte-focus-value .lte-worst { color: var(--worst); }
+.lte-focus small:not(.lte-focus-label) { font-size: 11px; color: var(--text-faint); }
+.lte-focus .lte-up { color: var(--success-text); }
+.lte-focus .lte-down { color: var(--warning-text); }
+.lte-focus p { margin: 8px 0 0; font-size: 11px; line-height: 1.4; color: var(--text-muted); }
+[data-focus] .empty { font-size: 11px; color: var(--text-faint); }
+.lte-drill-foot { display: flex; flex-direction: column; gap: 2px; margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); }
+.lte-drill-foot a { font-size: 12px; }
+.lte-drill-foot small { font-size: 10.5px; color: var(--text-faint); }
+.lte-drill .lte-warning { margin-top: 6px; }
+.lte-breakdown { display: grid; grid-template-columns: 46% 1fr 50px; gap: 6px; align-items: center; margin: 6px 0; font-size: 11.5px; }
+.lte-breakdown span, .lte-breakdown small { display: block; overflow-wrap: anywhere; }
+.lte-breakdown small { color: var(--text-faint); font-size: 10.5px; }
+.lte-breakdown progress { appearance: none; width: 100%; height: 5px; background: var(--active); border: 0; border-radius: 3px; overflow: hidden; }
+.lte-breakdown progress::-webkit-progress-bar { background: var(--active); }
+.lte-breakdown progress::-webkit-progress-value { background: var(--join); }
+.lte-breakdown progress::-moz-progress-bar { background: var(--join); }
+.lte-breakdown strong { text-align: right; font-weight: 500; }
+
+/* Cross-event stage comparison, collapsed under the board */
+.lte-compare { margin-top: 16px; }
+.lte-compare > summary { cursor: pointer; font-size: 13px; color: var(--text-muted); margin-bottom: 10px; }
+.lte-stages { margin-top: 16px; }
+.lte-mode-label { color: var(--text-muted); font-size: 12px; }
+.lte-stage-scroll { overflow-x: auto; }
+.lte-stage-scroll svg { display: block; min-width: 650px; width: 100%; cursor: crosshair; }
+.lte-stage-scroll svg:focus-visible { outline-offset: -2px; }
+.lte-stage-scroll text { fill: var(--text-muted); font-size: 12px; }
+.lte-stage-scroll line { stroke: var(--line-strong); }
+.lte-stage-scroll polyline { stroke-width: 2.5; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.lte-stage-scroll .lte-guide { stroke: var(--text-muted); stroke-dasharray: 3 3; }
+.lte-stage-scroll .lte-highlight { stroke-width: 4; }
+.lte-stage-scroll:has(.lte-highlight:not(.lte-hidden)) polyline:not(.lte-highlight) { opacity: .25; }
+.lte-readout { margin: 12px 0 6px; justify-content: space-between; }
+.lte-lines { display: grid; gap: 4px 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%,360px),1fr)); }
+.lte-lines button { width: 100%; font-size: 12px; padding: 6px; height: auto; text-align: left; gap: 8px; justify-content: flex-start; background: transparent; border-color: var(--line); line-height: 1.4; white-space: normal; }
+.lte-lines button:hover { background: var(--hover); }
+.lte-lines button[aria-pressed=false] { opacity: .5; }
+.lte-lines svg { flex: none; }
+.lte-lines small { margin-left: auto; white-space: nowrap; }
+.lte-lines b { text-align: right; min-width: 48px; }
+/* Narrower boards: each row's title and metric tabs sit in a strip above its bars,
+   so the bars get the full width and the rows stay short. */
+@container (max-width: 1000px) {
+  .lte-board { grid-template-columns: minmax(0,1fr) 240px; gap: 0 12px; }
+  .lte-chart { --gutter: 0px; --cell: clamp(80px, (100vh - 290px) / 4, 130px); }
+  .lte-row:not(.lte-ticks) { flex-direction: column; }
+  .lte-label { position: static; width: auto; padding: 10px 12px 0 14px; background: none; }
+  .lte-label-body {
+    position: sticky; left: 14px; flex: none; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 2px 12px;
+    width: max-content; max-width: calc(var(--view, 100%) - 28px);
+  }
+  .lte-chips { margin-left: 0; }
+  .lte-ticks .lte-label { display: none; }
+  .lte-drill { padding: 12px 12px 10px; }
+  .lte-kpis { gap: 8px 10px; }
+  .lte-kpis dd { font-size: 14px; }
+}
+@container (max-width: 620px) {
+  .lte-board { grid-template-columns: minmax(0,1fr); grid-template-areas: "caption" "chart" "side"; }
+  .lte-side { min-height: 0; margin-top: 16px; }
+  .lte-drill { position: static; }
+}
+@media (max-width: 640px) {
+  .lte-breakdown { grid-template-columns: 43% auto 58px; gap: 6px; }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@rockbite/capacitor-play-billing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Google Play Billing (one-time products) for Get Them Out. Purchases are consumed or acknowledged only after server validation.",
+  "files": [
+    "android/src/main/",
+    "android/build.gradle"
+  ],
+  "capacitor": {
+    "android": {
+      "src": "android"
+    }
+  }
+}

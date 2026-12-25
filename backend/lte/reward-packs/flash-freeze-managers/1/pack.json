@@ -1,0 +1,257 @@
+{
+  "format": "get-them-out.lte-reward-pack",
+  "schemaVersion": 1,
+  "id": "flash-freeze-managers",
+  "version": 1,
+  "requiresCatalog": 1,
+  "stages": [
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "50"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "nurse",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "gems",
+          "amount": "5"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "box",
+          "box": "small",
+          "count": 1
+        },
+        {
+          "kind": "cash",
+          "amount": "100"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "dispatcher",
+          "count": 1
+        },
+        {
+          "kind": "cash",
+          "amount": "100"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "nurse",
+          "count": 1
+        },
+        {
+          "kind": "cash",
+          "amount": "100"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "gems",
+          "amount": "10"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "box",
+          "box": "big",
+          "count": 1
+        },
+        {
+          "kind": "cash",
+          "amount": "100"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "dispatcher",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "nurse",
+          "count": 1
+        },
+        {
+          "kind": "cash",
+          "amount": "150"
+        },
+        {
+          "kind": "gems",
+          "amount": "10"
+        }
+      ]
+    }
+  ],
+  "ranks": [
+    {
+      "from": 1,
+      "to": 1,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "nurse",
+          "count": 2
+        },
+        {
+          "kind": "gems",
+          "amount": "40"
+        },
+        {
+          "kind": "box",
+          "box": "big",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "from": 2,
+      "to": 2,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "nurse",
+          "count": 2
+        },
+        {
+          "kind": "gems",
+          "amount": "25"
+        },
+        {
+          "kind": "box",
+          "box": "small",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "from": 3,
+      "to": 6,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "nurse",
+          "count": 1
+        },
+        {
+          "kind": "gems",
+          "amount": "20"
+        },
+        {
+          "kind": "box",
+          "box": "small",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "from": 7,
+      "to": 10,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "nurse",
+          "count": 1
+        },
+        {
+          "kind": "gems",
+          "amount": "15"
+        }
+      ]
+    },
+    {
+      "from": 11,
+      "to": 20,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "dispatcher",
+          "count": 2
+        },
+        {
+          "kind": "gems",
+          "amount": "10"
+        }
+      ]
+    },
+    {
+      "from": 21,
+      "to": 50,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "dispatcher",
+          "count": 1
+        },
+        {
+          "kind": "gems",
+          "amount": "5"
+        }
+      ]
+    },
+    {
+      "from": 51,
+      "to": 100,
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "100"
+        }
+      ]
+    },
+    {
+      "from": 101,
+      "to": 150,
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "75"
+        }
+      ]
+    },
+    {
+      "from": 151,
+      "to": 200,
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "50"
+        }
+      ]
+    }
+  ]
+}

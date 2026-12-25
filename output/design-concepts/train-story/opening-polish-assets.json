@@ -1,0 +1,46 @@
+{
+  "mode": "built-in ImageGen",
+  "assets": [
+    {
+      "key": "train-engine-broken",
+      "reference": "/Users/haykkirakosyan/StudioProjects/get-them-out/assets/raw/train/train-engine.png",
+      "prompt": "Use case: precise-object-edit. Asset: transparent game sprite, broken-before-repair state of this EXACT locomotive. Preserve the reference orthographic camera, silhouette, screen position, scale, ivory-and-orange soft matte clay materials and the same three dark wheels. Make it unmistakably broken but charming: the orange boiler side service panel is missing, revealing a dark recessed compartment with two loose gears and copper pipes; the ivory cab roof has a visible crack and one corner lifted; the chimney orange rim is bent and tilted; one cream boiler band is loose. Light soot around the missing panel and minor chipped orange paint. No steam, no lights, no radio, no people, no repair tools, no debris outside the locomotive. Keep coupler and wheelbase intact and identically positioned so fixed and broken sprites can be registered. Soft upper-left studio lighting. Fully transparent background, no floor, no extra shadows or colored halo around the silhouette. One whole locomotive only.",
+      "source": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-6a18fcc3-a841-440d-85e6-30269a340c32.png",
+      "output": "assets/raw/train/train-engine-broken.png"
+    },
+    {
+      "key": "train-coach-empty",
+      "reference": "/Users/haykkirakosyan/StudioProjects/get-them-out/assets/raw/train/train-coach.png",
+      "prompt": "Use case: precise-object-edit. Remove ALL THREE charcoal passengers from this exact passenger carriage and reconstruct the empty ivory seats/interior behind them. Keep every carriage detail, bench partitions, orange side panels, wheels, couplers, camera angle, silhouette, proportions, framing and lighting unchanged. The carriage must be completely empty: no figures, heads, people, bags, shadows shaped like people, or objects in any seat. Keep clean matte ivory/orange clay style. Transparent background with clean soft alpha edges, no floor or glow around the outside. One carriage only. This is an exact empty version of the reference asset, used for visible character boarding.",
+      "source": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-60cab78d-bd33-4bed-906d-ed5fd7d20027.png",
+      "output": "assets/raw/train/train-coach-empty.png"
+    },
+    {
+      "key": "train-person-seated",
+      "reference": "/Users/haykkirakosyan/StudioProjects/get-them-out/assets/raw/train/train-person.png",
+      "prompt": "Use case: identity-preserve. Create the SAME identical faceless charcoal clay character from this reference in a SEATED pose, isolated on transparency. Keep the large smooth spherical featureless head, matte charcoal color, compact rounded torso and short rounded limbs exactly same style/proportions. Three-quarter elevated view facing diagonally lower-left, matching a passenger sitting in an isometric open train carriage. Knees bent forward, short feet forward and low, hands resting on thighs. Full body fully visible. No chair, bench, carriage, clothes, face, accessories, platform or background. Clean transparent alpha; no external glow. One character centered with a small transparent margin.",
+      "source": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-81f38cf4-b518-4171-9ea3-8c20e4cbfee5.png",
+      "output": "assets/raw/train/train-person-seated.png"
+    },
+    {
+      "key": "train-engine-panel",
+      "reference": "/Users/haykkirakosyan/StudioProjects/get-them-out/assets/raw/train/train-engine-broken.png",
+      "prompt": "Use case: background-extraction. Create ONLY one replacement service panel for the exposed orange boiler compartment on the right side of this exact reference locomotive. Isolated single piece, no engine. A thick warm-orange curved metal/clay boiler access panel, softly rounded trapezoidal rectangular outline in the SAME elevated isometric three-quarter perspective as the exposed opening, curving across the side of the barrel. Four small ivory round bolt heads near its corners. Smooth new orange paint, light upper-left, subtle edge bevel and shading. The piece should match the outline and orientation of the two exposed gear/pipe openings combined; the cream band will be added separately by animation. No text, labels, objects, floor, drop shadow or illustrated background. Transparent background with clean alpha. High-quality matte clay 3D game sprite.",
+      "source": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-a78e0e93-acdc-45ec-bc6c-bb1b94a51703.png",
+      "output": "assets/raw/train/train-engine-panel.png"
+    },
+    {
+      "key": "train-radio-module",
+      "reference": "/Users/haykkirakosyan/StudioProjects/get-them-out/assets/raw/train/train-engine.png",
+      "prompt": "Use case: stylized-concept. Create a production TRANSPARENT game sprite: a premium little railway communications unit that mounts neatly on the roof of this reference locomotive. Match EXACT same soft matte ivory and warm orange clay 3D style, upper-left lighting, elevated three-quarter camera. A broad LOW-profile rounded ivory housing, orange inset front panel, dark inset speaker grille on the left, one large ivory tuning knob on the right, and a narrow dark glass signal-meter inset across the top of the front panel. Two small warm amber indicator lenses. Integrated ivory mounting feet. It should look like thoughtfully designed train equipment, not a tiny portable transistor radio. NO antenna (animated separately), NO handle, no screen letters/numbers/text, no soundwaves, no train or people. One isolated unit, fully visible, transparent background with clean alpha and no external glow. Large readable shapes, refined bevels, subtle ambient occlusion.",
+      "source": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-c7615d6b-1564-4b8b-b21c-88cc4d98a867.png",
+      "output": "assets/raw/train/train-radio-module.png"
+    },
+    {
+      "key": "train-steam",
+      "prompt": "Use case: stylized-concept. Asset type: one transparent white steam puff for a premium soft-clay 3D mobile train game particle. A single small organic cloud of steam made of 3–4 rounded billowing lobes, denser creamy white center with extremely soft wispy transparent edges. Subtle cool light gray self-shading inside the lower curls so it stays legible on a plain warm ivory game background. Airy and delicate, not solid cotton or a plastic blob, not a glowing orb, not a whole smoke plume. Fully visible centered isolated puff; no train, no objects, no ground, no rectangle, no text. True transparent alpha background.",
+      "source": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-0eeebd8c-6c34-4dc1-84c8-3d8d4e49fb18.png",
+      "output": "assets/raw/train/train-steam.png"
+    }
+  ]
+}

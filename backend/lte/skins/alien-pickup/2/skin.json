@@ -1,0 +1,279 @@
+{
+  "id": "alien-pickup",
+  "version": 2,
+  "requiresCatalog": 7,
+  "schemaVersion": 1,
+  "format": "get-them-out.lte-skin",
+  "name": "Alien Pickup",
+  "description": "A flying saucer hovers over the terminal. Get everyone through the gate before the beam finds them.",
+  "translations": {
+    "es": {
+      "name": "Abducción alienígena",
+      "description": "Un platillo volante sobrevuela la terminal. Haz que todos crucen la puerta antes de que los alcance el rayo.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductora de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista de cercanías",
+        "ferry-captain": "Capitana de ferri",
+        "inspector": "Topógrafa",
+        "astronaut": "Astronauta",
+        "pilot": "Piloto regional"
+      }
+    },
+    "de": {
+      "name": "Besuch aus dem All",
+      "description": "Eine fliegende Untertasse schwebt über dem Terminal. Bring alle durchs Tor, bevor der Strahl sie erfasst.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Triebfahrzeugführer",
+        "ferry-captain": "Fährkapitänin",
+        "inspector": "Vermesserin",
+        "astronaut": "Astronaut",
+        "pilot": "Regionalpilot"
+      }
+    },
+    "fr": {
+      "name": "Enlèvement extraterrestre",
+      "description": "Une soucoupe volante survole le terminal. Fais passer tout le monde avant que le rayon ne les attrape.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "ferry-captain": "Capitaine de ferry",
+        "inspector": "Géomètre",
+        "astronaut": "Astronaute",
+        "pilot": "Pilote régional"
+      }
+    },
+    "it": {
+      "name": "Rapimento alieno",
+      "description": "Un disco volante sorvola il terminal. Fai passare tutti dal cancello prima che il raggio li raggiunga.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista regionale",
+        "ferry-captain": "Capitana del traghetto",
+        "inspector": "Topografa",
+        "astronaut": "Astronauta",
+        "pilot": "Pilota regionale"
+      }
+    },
+    "pt-BR": {
+      "name": "Abdução alienígena",
+      "description": "Um disco voador paira sobre o terminal. Faça todo mundo passar pelo portão antes que o raio os alcance.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "ferry-captain": "Capitã da balsa",
+        "inspector": "Topógrafa",
+        "astronaut": "Astronauta",
+        "pilot": "Piloto regional"
+      }
+    },
+    "ru": {
+      "name": "Похищение пришельцами",
+      "description": "Над терминалом зависла летающая тарелка. Проведи всех через ворота, пока луч их не настиг.",
+      "cast": {
+        "rail-conductor": "Машинист метро",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист электрички",
+        "ferry-captain": "Капитан парома",
+        "inspector": "Геодезист",
+        "astronaut": "Космонавт",
+        "pilot": "Пилот местных линий"
+      }
+    },
+    "tr": {
+      "name": "Uzaylılar İnsan Kaçırıyor",
+      "description": "Terminalin üzerinde bir uçan daire asılı duruyor. Işın yolculara ulaşmadan herkesi kapıdan geçir.",
+      "cast": {
+        "rail-conductor": "Makinist",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık Görevlisi",
+        "transit-vest": "Banliyö Makinisti",
+        "ferry-captain": "Vapur Kaptanı",
+        "inspector": "Haritacı",
+        "astronaut": "Astronot",
+        "pilot": "Bölgesel Hat Pilotu"
+      }
+    },
+    "ar": {
+      "name": "اختطاف فضائي",
+      "description": "يحوم طبق طائر فوق المحطة. ساعد الجميع على عبور البوابة قبل أن يصل إليهم الشعاع.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائقة الحافلة",
+        "medic": "الطبيب",
+        "transit-vest": "سائق القطار المحلي",
+        "ferry-captain": "قبطانة العبّارة",
+        "inspector": "المسّاحة",
+        "astronaut": "رائد الفضاء",
+        "pilot": "طيار الرحلات المحلية"
+      }
+    },
+    "hy": {
+      "name": "Այլմոլորակայինների առևանգում",
+      "description": "Թռչող ափսեն կախվել է կայարանի վերևում։ Բոլորին անցկացրու դարպասով, քանի դեռ ճառագայթը չի հասել նրանց։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Գնացքի մեքենավար",
+        "ferry-captain": "Լաստանավի նավապետ",
+        "inspector": "Տեղագրող",
+        "astronaut": "Տիեզերագնաց",
+        "pilot": "Տեղական չվերթի օդաչու"
+      }
+    },
+    "uk": {
+      "name": "Викрадення прибульцями",
+      "description": "Над терміналом зависла летюча тарілка. Проведи всіх через ворота, поки промінь їх не наздогнав.",
+      "cast": {
+        "rail-conductor": "Машиніст",
+        "transit-driver": "Водійка автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст електрички",
+        "ferry-captain": "Капітанка порома",
+        "inspector": "Геодезистка",
+        "astronaut": "Астронавт",
+        "pilot": "Пілот місцевих рейсів"
+      }
+    },
+    "pl": {
+      "name": "Porwanie przez kosmitów",
+      "description": "Nad terminalem zawisł latający spodek. Przeprowadź wszystkich przez bramę, zanim dosięgnie ich promień.",
+      "cast": {
+        "rail-conductor": "Motorniczy metra",
+        "transit-driver": "Kierowczyni autobusu",
+        "medic": "Ratownik medyczny",
+        "transit-vest": "Maszynista kolei lokalnej",
+        "ferry-captain": "Kapitanka promu",
+        "inspector": "Geodetka",
+        "astronaut": "Astronauta",
+        "pilot": "Pilot regionalny"
+      }
+    },
+    "zh": {
+      "name": "外星接客",
+      "description": "外星飞船停在车站上空。赶在它带走乘客前，让大家都通过大门。",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "ferry-captain": "渡轮船长",
+        "inspector": "测绘员",
+        "astronaut": "宇航员",
+        "pilot": "通勤机飞行员"
+      }
+    },
+    "ja": {
+      "name": "宇宙人のお迎え",
+      "description": "ターミナルの上空に宇宙船が現れた。乗客が連れていかれる前に、全員をゲートの向こうへ避難させよう。",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "ferry-captain": "フェリー船長",
+        "inspector": "測量士",
+        "astronaut": "宇宙飛行士",
+        "pilot": "近距離便パイロット"
+      }
+    },
+    "ko": {
+      "name": "외계인 픽업",
+      "description": "터미널 위에 비행접시가 떠 있어요. 광선에 붙잡히기 전에 모두 게이트를 통과시키세요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "의무병",
+        "transit-vest": "열차 기관사",
+        "ferry-captain": "페리 선장",
+        "inspector": "측량사",
+        "astronaut": "우주비행사",
+        "pilot": "지역 항공 조종사"
+      }
+    }
+  },
+  "eventClass": "none",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "7848297c27d25c38fdd12d04753ae7453a83fc0aaaa8f9851c1fe8cadb9e93e5",
+      "bytes": 35460
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "63a12d3e33a0c89cacfd8f123d066df8818cc5fe86f6fdb7c7669242723a5fc7",
+      "bytes": 6430
+    }
+  },
+  "scene": {
+    "wallColor": "#dbd1ec",
+    "floorColor": "#d0c4da",
+    "doorColor": "#b5cf57",
+    "humanColor": "#4c455b"
+  },
+  "venues": [
+    {
+      "stations": 5,
+      "layoutId": "ferry-terminal",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Ferry Captain"
+      }
+    },
+    "support": [],
+    "globals": [
+      {
+        "art": "inspector",
+        "name": "Surveyor"
+      },
+      {
+        "art": "astronaut",
+        "name": "Astronaut"
+      },
+      {
+        "art": "pilot",
+        "name": "Commuter Pilot"
+      }
+    ],
+    "collectors": []
+  }
+}

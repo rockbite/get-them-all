@@ -1,0 +1,460 @@
+{
+  "id": "dinosaur-breakout",
+  "version": 9,
+  "requiresCatalog": 20,
+  "schemaVersion": 1,
+  "format": "get-them-out.lte-skin",
+  "name": "Dinosaur Breakout",
+  "description": "A dinosaur smashed the park fence. Help the Ranger get the visitors to the last ferry.",
+  "translations": {
+    "es": {
+      "name": "Fuga de dinosaurios",
+      "description": "Un dinosaurio ha destrozado la valla del parque. Ayuda al guardabosques a llevar a los visitantes hasta el último ferri.",
+      "cast": {
+        "rail-conductor": "Conductor del jeep",
+        "transit-driver": "Conductora de la camioneta",
+        "medic": "Médico de campo",
+        "transit-vest": "Guía de safari",
+        "dispatcher": "Operador ferroviario",
+        "police": "Jefa de transporte",
+        "inspector": "Topógrafa",
+        "construction": "Jefe de tierra",
+        "explorer": "Guardabosques",
+        "beekeeper": "Jefa de rescate"
+      },
+      "messages": {
+        "Cage the dinosaur": "Encierra al dinosaurio",
+        "Watch a video to keep the dinosaur caged for 5 minutes.": "Mira un vídeo para mantener al dinosaurio en la jaula durante 5 minutos.",
+        "Finish the video to cage the dinosaur.": "Mira el vídeo hasta el final para encerrar al dinosaurio."
+      }
+    },
+    "hy": {
+      "name": "Դինոզավրերի փախուստ",
+      "description": "Դինոզավրը կոտրել է այգու ցանկապատը։ Օգնիր անտառապահին այցելուներին հասցնել վերջին լաստանավին։",
+      "cast": {
+        "rail-conductor": "Ջիպի վարորդ",
+        "transit-driver": "Պիկապի վարորդ",
+        "medic": "Դաշտային բժիշկ",
+        "transit-vest": "Սաֆարիի ուղեկցորդ",
+        "dispatcher": "Երկաթուղու կարգավար",
+        "police": "Տրանսպորտի պետ",
+        "inspector": "Տեղագրող",
+        "construction": "Ցամաքային ծառայության պետ",
+        "explorer": "Անտառապահ",
+        "beekeeper": "Փրկարար խմբի պետ"
+      },
+      "messages": {
+        "Cage the dinosaur": "Փակիր դինոզավրին վանդակում",
+        "Watch a video to keep the dinosaur caged for 5 minutes.": "Դիտիր տեսանյութը, որ դինոզավրը 5 րոպե մնա վանդակում։",
+        "Finish the video to cage the dinosaur.": "Դիտիր տեսանյութը մինչև վերջ՝ դինոզավրին վանդակում փակելու համար։"
+      }
+    },
+    "ar": {
+      "name": "هروب الديناصورات",
+      "description": "حطّم ديناصور سياج المنتزه. ساعد حارس المنتزه على إيصال الزوار إلى العبّارة الأخيرة.",
+      "cast": {
+        "rail-conductor": "سائق الجيب",
+        "transit-driver": "سائقة الشاحنة الصغيرة",
+        "medic": "مسعف ميداني",
+        "transit-vest": "مرشد السفاري",
+        "dispatcher": "منسق القطارات",
+        "police": "رئيسة النقل",
+        "inspector": "المسّاحة",
+        "construction": "رئيس الطاقم الأرضي",
+        "explorer": "حارس المحمية",
+        "beekeeper": "رئيسة الإنقاذ"
+      },
+      "messages": {
+        "Cage the dinosaur": "احبس الديناصور",
+        "Watch a video to keep the dinosaur caged for 5 minutes.": "شاهد فيديو لحبس الديناصور في القفص لمدة 5 دقائق.",
+        "Finish the video to cage the dinosaur.": "شاهد الفيديو حتى النهاية لحبس الديناصور في القفص."
+      }
+    },
+    "de": {
+      "name": "Dino-Ausbruch",
+      "description": "Ein Dino hat den Parkzaun durchbrochen. Hilf dem Ranger, die Besucher zur letzten Fähre zu bringen.",
+      "cast": {
+        "rail-conductor": "Jeepfahrer",
+        "transit-driver": "Pickup-Fahrerin",
+        "medic": "Feldsanitäter",
+        "transit-vest": "Safari-Guide",
+        "dispatcher": "Fahrdienstleiter",
+        "police": "Verkehrschefin",
+        "inspector": "Vermesserin",
+        "construction": "Bodencrew-Chef",
+        "explorer": "Ranger",
+        "beekeeper": "Rettungsleiterin"
+      },
+      "messages": {
+        "Cage the dinosaur": "Dino einsperren",
+        "Watch a video to keep the dinosaur caged for 5 minutes.": "Sieh dir ein Video an, um den Dino für 5 Minuten in den Käfig zu sperren.",
+        "Finish the video to cage the dinosaur.": "Sieh dir das Video bis zum Ende an, um den Dino einzusperren."
+      }
+    },
+    "fr": {
+      "name": "Dinosaures en cavale",
+      "description": "Un dinosaure a défoncé la clôture du parc. Aide le garde forestier à conduire les visiteurs jusqu’au dernier ferry.",
+      "cast": {
+        "rail-conductor": "Conducteur de jeep",
+        "transit-driver": "Conductrice de pick-up",
+        "medic": "Secouriste de terrain",
+        "transit-vest": "Guide de safari",
+        "dispatcher": "Régulateur ferroviaire",
+        "police": "Cheffe des transports",
+        "inspector": "Géomètre",
+        "construction": "Chef de piste",
+        "explorer": "Garde forestier",
+        "beekeeper": "Cheffe des secours"
+      },
+      "messages": {
+        "Cage the dinosaur": "Mettre le dinosaure en cage",
+        "Watch a video to keep the dinosaur caged for 5 minutes.": "Regarde une vidéo pour enfermer le dinosaure dans sa cage pendant 5 minutes.",
+        "Finish the video to cage the dinosaur.": "Regarde la vidéo jusqu’au bout pour mettre le dinosaure en cage."
+      }
+    },
+    "it": {
+      "name": "Dinosauri in fuga",
+      "description": "Un dinosauro ha sfondato la recinzione del parco. Aiuta il ranger a portare i visitatori fino all’ultimo traghetto.",
+      "cast": {
+        "rail-conductor": "Autista della jeep",
+        "transit-driver": "Autista del pick-up",
+        "medic": "Medico da campo",
+        "transit-vest": "Guida safari",
+        "dispatcher": "Capomovimento",
+        "police": "Capo trasporti",
+        "inspector": "Topografa",
+        "construction": "Caposquadra di terra",
+        "explorer": "Guardaparco",
+        "beekeeper": "Capo dei soccorsi"
+      },
+      "messages": {
+        "Cage the dinosaur": "Rinchiudi il dinosauro",
+        "Watch a video to keep the dinosaur caged for 5 minutes.": "Guarda un video per tenere il dinosauro in gabbia per 5 minuti.",
+        "Finish the video to cage the dinosaur.": "Guarda il video fino alla fine per rinchiudere il dinosauro."
+      }
+    },
+    "ja": {
+      "name": "恐竜大脱走",
+      "description": "恐竜が柵をこえた！レンジャーと力を合わせて、みんなを最終のフェリーまで連れていこう。",
+      "cast": {
+        "rail-conductor": "ジープ運転手",
+        "transit-driver": "ピックアップ運転手",
+        "medic": "救護隊員",
+        "transit-vest": "サファリガイド",
+        "dispatcher": "鉄道指令員",
+        "police": "交通局長",
+        "inspector": "測量士",
+        "construction": "地上班長",
+        "explorer": "レンジャー",
+        "beekeeper": "救助隊長"
+      },
+      "messages": {
+        "Cage the dinosaur": "恐竜をオリに入れる",
+        "Watch a video to keep the dinosaur caged for 5 minutes.": "動画を見ると、恐竜を5分間オリに閉じ込められます。",
+        "Finish the video to cage the dinosaur.": "動画を最後まで見て、恐竜をオリに閉じ込めましょう。"
+      }
+    },
+    "ko": {
+      "name": "공룡 탈출",
+      "description": "공룡이 공원 울타리 밖으로 나왔어요! 공원 관리원을 도와 방문객들을 마지막 여객선까지 안내하세요.",
+      "cast": {
+        "rail-conductor": "지프 운전사",
+        "transit-driver": "픽업트럭 운전사",
+        "medic": "현장 구조대원",
+        "transit-vest": "사파리 가이드",
+        "dispatcher": "열차 관제사",
+        "police": "교통 책임자",
+        "inspector": "측량사",
+        "construction": "지상반장",
+        "explorer": "산림 경비원",
+        "beekeeper": "구조대장"
+      },
+      "messages": {
+        "Cage the dinosaur": "공룡 가두기",
+        "Watch a video to keep the dinosaur caged for 5 minutes.": "동영상을 보면 공룡을 5분 동안 우리에 가둘 수 있어요.",
+        "Finish the video to cage the dinosaur.": "동영상을 끝까지 보고 공룡을 우리에 가두세요."
+      }
+    },
+    "pl": {
+      "name": "Ucieczka dinozaurów",
+      "description": "Dinozaur staranował ogrodzenie parku. Pomóż strażnikowi doprowadzić zwiedzających na ostatni prom.",
+      "cast": {
+        "rail-conductor": "Kierowca jeepa",
+        "transit-driver": "Kierowczyni pick-upa",
+        "medic": "Medyk terenowy",
+        "transit-vest": "Przewodnik safari",
+        "dispatcher": "Dyżurny ruchu",
+        "police": "Szefowa transportu",
+        "inspector": "Geodetka",
+        "construction": "Szef obsługi naziemnej",
+        "explorer": "Strażnik parku",
+        "beekeeper": "Szefowa ratowników"
+      },
+      "messages": {
+        "Cage the dinosaur": "Zamknij dinozaura w klatce",
+        "Watch a video to keep the dinosaur caged for 5 minutes.": "Obejrzyj film, by zamknąć dinozaura w klatce na 5 minut.",
+        "Finish the video to cage the dinosaur.": "Obejrzyj film do końca, by zamknąć dinozaura w klatce."
+      }
+    },
+    "pt-BR": {
+      "name": "Fuga dos dinossauros",
+      "description": "Um dinossauro derrubou a cerca do parque. Ajude o guarda florestal a levar os visitantes até a última balsa.",
+      "cast": {
+        "rail-conductor": "Motorista do jipe",
+        "transit-driver": "Motorista da picape",
+        "medic": "Socorrista de campo",
+        "transit-vest": "Guia de safári",
+        "dispatcher": "Controlador ferroviário",
+        "police": "Chefe de transportes",
+        "inspector": "Topógrafa",
+        "construction": "Chefe de solo",
+        "explorer": "Guarda-florestal",
+        "beekeeper": "Chefe de resgate"
+      },
+      "messages": {
+        "Cage the dinosaur": "Prenda o dinossauro",
+        "Watch a video to keep the dinosaur caged for 5 minutes.": "Assista a um vídeo para manter o dinossauro na jaula por 5 minutos.",
+        "Finish the video to cage the dinosaur.": "Assista ao vídeo até o fim para prender o dinossauro na jaula."
+      }
+    },
+    "ru": {
+      "name": "Побег динозавров",
+      "description": "Динозавр проломил ограду парка. Помоги рейнджеру довести посетителей до последнего парома.",
+      "cast": {
+        "rail-conductor": "Водитель джипа",
+        "transit-driver": "Водитель пикапа",
+        "medic": "Полевой медик",
+        "transit-vest": "Гид по сафари",
+        "dispatcher": "Диспетчер поездов",
+        "police": "Начальник транспорта",
+        "inspector": "Геодезист",
+        "construction": "Начальник перрона",
+        "explorer": "Егерь",
+        "beekeeper": "Начальник спасателей"
+      },
+      "messages": {
+        "Cage the dinosaur": "Запереть динозавра",
+        "Watch a video to keep the dinosaur caged for 5 minutes.": "Посмотри видео, чтобы запереть динозавра в клетке на 5 минут.",
+        "Finish the video to cage the dinosaur.": "Досмотри видео до конца, чтобы запереть динозавра в клетке."
+      }
+    },
+    "tr": {
+      "name": "Dinozorlar Firarda",
+      "description": "Bir dinozor parkın çitini parçaladı. Park görevlisinin ziyaretçileri son feribota yetiştirmesine yardım et.",
+      "cast": {
+        "rail-conductor": "Cip Sürücüsü",
+        "transit-driver": "Pikap Sürücüsü",
+        "medic": "Saha Sağlıkçısı",
+        "transit-vest": "Safari Rehberi",
+        "dispatcher": "Tren Hareket Memuru",
+        "police": "Ulaşım Şefi",
+        "inspector": "Haritacı",
+        "construction": "Yer Hizmetleri Şefi",
+        "explorer": "Korucu",
+        "beekeeper": "Kurtarma Şefi"
+      },
+      "messages": {
+        "Cage the dinosaur": "Dinozoru kafese kapat",
+        "Watch a video to keep the dinosaur caged for 5 minutes.": "Dinozoru 5 dakika boyunca kafeste tutmak için bir video izle.",
+        "Finish the video to cage the dinosaur.": "Dinozoru kafese kapatmak için videoyu sonuna kadar izle."
+      }
+    },
+    "uk": {
+      "name": "Втеча динозаврів",
+      "description": "Динозавр проломив огорожу парку. Допоможи рейнджеру довести відвідувачів до останнього порома.",
+      "cast": {
+        "rail-conductor": "Водій джипа",
+        "transit-driver": "Водійка пікапа",
+        "medic": "Польовий медик",
+        "transit-vest": "Гід із сафарі",
+        "dispatcher": "Залізничний диспетчер",
+        "police": "Керівниця перевезень",
+        "inspector": "Геодезистка",
+        "construction": "Начальник наземної служби",
+        "explorer": "Лісничий",
+        "beekeeper": "Керівниця рятувальників"
+      },
+      "messages": {
+        "Cage the dinosaur": "Замкнути динозавра",
+        "Watch a video to keep the dinosaur caged for 5 minutes.": "Переглянь відео, щоб замкнути динозавра в клітці на 5 хвилин.",
+        "Finish the video to cage the dinosaur.": "Переглянь відео до кінця, щоб замкнути динозавра в клітці."
+      }
+    },
+    "zh": {
+      "name": "恐龙出逃",
+      "description": "一只恐龙逃出了围栏！和护林员一起把游客送上最后一班渡轮。",
+      "cast": {
+        "rail-conductor": "吉普车司机",
+        "transit-driver": "皮卡司机",
+        "medic": "野外急救员",
+        "transit-vest": "游猎向导",
+        "dispatcher": "铁路调度员",
+        "police": "交通主管",
+        "inspector": "测绘员",
+        "construction": "地勤主管",
+        "explorer": "护林员",
+        "beekeeper": "救援队长"
+      },
+      "messages": {
+        "Cage the dinosaur": "把恐龙关进围栏",
+        "Watch a video to keep the dinosaur caged for 5 minutes.": "观看一段视频，就能把恐龙关在围栏里5分钟。",
+        "Finish the video to cage the dinosaur.": "看完视频，即可把恐龙关进围栏。"
+      }
+    }
+  },
+  "eventClass": "dinosaur-breakout",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "cf30fd37b026c7c9e2f6bb13ab2c519b07877e989c606e6b0b7d6c7795ab7518",
+      "bytes": 48376
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "aa8e572017ee0a2425b54b5889f8f54a23fdf20518b15ef324991aee50f05b24",
+      "bytes": 4308
+    },
+    "behavior": {
+      "file": "behavior.mjs",
+      "sha256": "bfbbd84175eb2c963371aad272944ea0696e7af2453559bd5108fa08f5434335",
+      "bytes": 32744
+    },
+    "cage": {
+      "file": "cage.glb",
+      "sha256": "fa5964c8de064e98f2d9264ede2f070d907d8a9fbf59cd2bc5ee4168ed6b2eda",
+      "bytes": 167884
+    },
+    "allosaurus": {
+      "file": "allosaurus.glb",
+      "sha256": "4437b57509179444038d2636a26616a02467d17cceb4f77fae7d55937df49e54",
+      "bytes": 1069740
+    },
+    "ranger-vehicles": {
+      "file": "ranger-vehicles.glb",
+      "sha256": "7f6edd8481634be8859dbfb940ca6eead06f426ecdbabff1fdb14b5f31f39f06",
+      "bytes": 644412
+    }
+  },
+  "scene": {
+    "wallColor": "#f3e4c9",
+    "floorColor": "#e5dfb9",
+    "doorColor": "#e8a246",
+    "humanColor": "#424242",
+    "sleepingHumanColor": "#a61927"
+  },
+  "venues": [
+    {
+      "stations": 4,
+      "layoutId": "commuter-hub",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "presentation": {
+        "id": "ranger-depots",
+        "layout": {
+          "slots": [
+            {
+              "depth": 4.059,
+              "side": 4.519,
+              "yaw": 34
+            },
+            {
+              "depth": 3.292,
+              "side": -3.213,
+              "yaw": -12
+            },
+            {
+              "depth": 10.327,
+              "side": 4.087,
+              "yaw": -157
+            },
+            {
+              "depth": 16.304,
+              "side": -1.046,
+              "yaw": -14
+            }
+          ],
+          "stations": {
+            "a": {
+              "slot": 0,
+              "type": "disc"
+            },
+            "b": {
+              "slot": 1,
+              "type": "disc"
+            },
+            "c": {
+              "slot": 2,
+              "type": "disc"
+            },
+            "d": {
+              "slot": 3,
+              "type": "disc"
+            }
+          },
+          "openingView": {
+            "focusDepth": 7,
+            "zoom": 0.45,
+            "yaw": -10
+          },
+          "packageOnly": true
+        }
+      }
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Jeep Driver"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Pickup Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Field Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Safari Guide"
+      }
+    },
+    "support": [
+      {
+        "art": "dispatcher",
+        "name": "Rail Dispatcher"
+      },
+      {
+        "art": "police",
+        "name": "Transit Chief"
+      },
+      {
+        "art": "inspector",
+        "name": "Surveyor"
+      },
+      {
+        "art": "construction",
+        "name": "Ground Chief"
+      }
+    ],
+    "globals": [
+      {
+        "art": "explorer",
+        "name": "Ranger"
+      },
+      {
+        "art": "beekeeper",
+        "name": "Rescue Chief"
+      }
+    ],
+    "collectors": []
+  },
+  "behaviorConfig": {
+    "cageSeconds": 300
+  }
+}

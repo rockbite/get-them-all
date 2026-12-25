@@ -1,0 +1,9 @@
+{
+  "mode": "built-in ImageGen",
+  "intent": "edit",
+  "prompt": "Edit this illustration to show ONLY the standalone Rescue puzzle mode. The attached image is the edit target. Preserve the same soft matte clay 3D style, cream background, orange revolving door, ivory puzzle walls and identical faceless charcoal characters. REMOVE the entire train, every carriage, railway track, station platform, crates, and all physical connections to the train. The puzzle exit must end in a simple small safe area on the puzzle board itself, with no path toward any other mode. Keep a few magenta gems as the puzzle reward. This must read as a self-contained rescue puzzle, never a train puzzle or part of the Build scene. Keep the landscape 16:9 format with the LEFTMOST 40% completely blank cream for editable slide text. In the RIGHTMOST 58%, enlarge and recenter the standalone puzzle chamber and its safe exit so it occupies around 75% of the image height, comfortably inset from all edges. Use the existing chamber design with crowd -> orange revolving door -> blue exit gate -> small plain safe area; do not introduce new puzzle mechanics. No people outside the self-contained puzzle board, no trains anywhere, no buildings or construction elements, no text, no logos, no arrows, no UI. Maintain soft contact shadows and the same camera angle.",
+  "editTarget": "images/03-first-rescue.png",
+  "savedImage": "images/03-rescue-separate-mode.png",
+  "pageId": "page_5c8117d3fd0881918523731daa015024",
+  "purpose": "Replace the rejected illustration that physically connected Rescue gameplay to the Build train."
+}

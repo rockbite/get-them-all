@@ -1,0 +1,214 @@
+{
+  "state": {
+    "active": false,
+    "screen": "playing",
+    "level": 1,
+    "rescued": 0,
+    "lost": 0,
+    "total": 12,
+    "moves": 0,
+    "angles": [
+      0,
+      0
+    ],
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      }
+    ],
+    "gems": "0",
+    "labels": [
+      "Get Them Out",
+      "Get Them Out",
+      "0",
+      "0",
+      "The first journey",
+      "The first journey",
+      "8/8 quests completed",
+      "8/8 quests completed",
+      "Route open!",
+      "Route open!",
+      "The station is alive. Your first journey is complete.",
+      "The station is alive. Your first journey is complete.",
+      "Play Rescue",
+      "Play Rescue",
+      "Build",
+      "Build",
+      "Rescue",
+      "Rescue"
+    ],
+    "stats": {
+      "calls": 19,
+      "frameCalls": 1,
+      "drawCalls": 0,
+      "triangles": 0,
+      "points": 0,
+      "lines": 0,
+      "timestamp": 0,
+      "walkers": 0
+    },
+    "map": {
+      "offset": 62,
+      "maxOffset": 1079,
+      "height": 601,
+      "cacheBuilds": 0,
+      "visibleLevels": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "levels": [
+        {
+          "id": 1,
+          "x": 286,
+          "y": 1709,
+          "best": 12,
+          "total": 12
+        },
+        {
+          "id": 2,
+          "x": 92,
+          "y": 1549,
+          "best": 12,
+          "total": 12
+        },
+        {
+          "id": 3,
+          "x": 286,
+          "y": 1389,
+          "best": 12,
+          "total": 12
+        },
+        {
+          "id": 4,
+          "x": 92,
+          "y": 1229,
+          "best": 12,
+          "total": 12
+        },
+        {
+          "id": 5,
+          "x": 286,
+          "y": 1069,
+          "best": 12,
+          "total": 12
+        },
+        {
+          "id": 6,
+          "x": 92,
+          "y": 909,
+          "best": 12,
+          "total": 12
+        },
+        {
+          "id": 7,
+          "x": 286,
+          "y": 749,
+          "best": 16,
+          "total": 16
+        },
+        {
+          "id": 8,
+          "x": 92,
+          "y": 589,
+          "best": 12,
+          "total": 12
+        },
+        {
+          "id": 9,
+          "x": 286,
+          "y": 429,
+          "best": 12,
+          "total": 12
+        },
+        {
+          "id": 10,
+          "x": 92,
+          "y": 269,
+          "best": 12,
+          "total": 12
+        }
+      ]
+    },
+    "build": {
+      "tab": "build",
+      "visible": true,
+      "completed": 8,
+      "pending": null,
+      "busy": false,
+      "saveError": false,
+      "actionLabel": "Continue",
+      "sceneViewport": {
+        "x": 0,
+        "y": 56,
+        "width": 390,
+        "height": 435
+      },
+      "action": {
+        "label": "Play Rescue",
+        "enabled": true,
+        "bounds": {
+          "x": 40,
+          "y": 694,
+          "width": 310,
+          "height": 50
+        }
+      },
+      "scene": {
+        "completed": 8,
+        "pending": null,
+        "activeAnimation": null,
+        "animationTime": 0,
+        "busy": false,
+        "stop": 3,
+        "travelDistance": 0,
+        "width": 390,
+        "height": 435,
+        "action": null
+      }
+    },
+    "buffer": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "errors": []
+}

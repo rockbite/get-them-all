@@ -1,0 +1,2 @@
+# The vendor setup script contains an embedded installer and a checksum of its original bytes.
+ios/App/AppLovinQualityServiceSetup-ios.rb -text -diff

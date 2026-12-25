@@ -1,0 +1,81 @@
+{
+  "rankSavingMultiple": 3,
+  "wheel": {
+    "competingPriceShare": 0.97,
+    "minimumSuccessivePriceFactor": 1.01,
+    "tutorialGearPrice": "5e0",
+    "firstVenueHandUpgrades": {
+      "gear": [0, 8, 14, 19],
+      "flywheel": [5, 11, 16, 22]
+    },
+    "crankTurnsPerSecond": 0.25,
+    "assistSeconds": 1.5,
+    "coastSeconds": 3,
+    "motorReserve": 1.03,
+    "minimumLoadShare": 0.85,
+    "stationDoors": [
+      {"venue":2,"maxLive":3500,"motor":7,"size":1,"blade":1},
+      {"venue":2,"maxLive":6000,"motor":7,"size":2,"blade":1},
+      {"venue":2,"maxLive":9500,"motor":7,"size":3,"blade":1},
+      {"venue":2,"maxLive":12500,"motor":7,"size":4,"blade":1},
+      {"venue":2,"maxLive":15000,"motor":7,"size":5,"blade":1},
+      {"venue":2,"motor":7,"size":6,"blade":1},
+      {"venue":3,"maxLive":4050,"motor":7,"size":3,"blade":1},
+      {"venue":3,"maxLive":6500,"motor":7,"size":4,"blade":1},
+      {"venue":3,"maxLive":14000,"motor":7,"size":5,"blade":1},
+      {"venue":3,"maxLive":20300,"motor":7,"size":6,"blade":1},
+      {"venue":3,"motor":7,"size":7,"blade":1},
+      {"venue":4,"maxLive":5200,"motor":7,"size":4,"blade":1},
+      {"venue":4,"maxLive":9000,"motor":7,"size":5,"blade":1},
+      {"venue":4,"maxLive":15500,"motor":7,"size":6,"blade":1},
+      {"venue":4,"maxLive":24200,"motor":8,"size":6,"blade":2},
+      {"venue":4,"motor":8,"size":7,"blade":2},
+      {"venue":5,"maxLive":6000,"motor":7,"size":5,"blade":1},
+      {"venue":5,"maxLive":11500,"motor":7,"size":6,"blade":1},
+      {"venue":5,"maxLive":15400,"motor":7,"size":6,"blade":2},
+      {"venue":5,"maxLive":18000,"motor":8,"size":6,"blade":2},
+      {"venue":5,"motor":8,"size":7,"blade":2},
+      {"venue":6,"maxLive":6500,"motor":7,"size":6,"blade":1},
+      {"venue":6,"maxLive":13600,"motor":7,"size":7,"blade":1},
+      {"venue":6,"maxLive":18200,"motor":7,"size":7,"blade":2},
+      {"venue":6,"motor":8,"size":7,"blade":2},
+      {"venue":7,"maxLive":6000,"motor":7,"size":6,"blade":1},
+      {"venue":7,"maxLive":15700,"motor":7,"size":7,"blade":1},
+      {"venue":7,"maxLive":21100,"motor":7,"size":7,"blade":2},
+      {"venue":7,"maxLive":24000,"motor":8,"size":7,"blade":2},
+      {"venue":7,"motor":8,"size":7,"blade":5}
+    ],
+    "venueMotorLimits": [
+      {"venue":1,"motor":1,"size":0,"blade":0,"boost":3.375,"pace":1,"paid":362,"seconds":100},
+      {"venue":1,"motor":2,"size":0,"blade":0,"boost":2,"pace":1,"paid":380,"seconds":100},
+      {"venue":1,"motor":3,"size":0,"blade":0,"boost":1.25,"pace":1,"paid":438,"seconds":100},
+      {"venue":1,"motor":4,"size":0,"blade":0,"boost":1.25,"pace":1,"paid":458,"seconds":100}
+    ],
+    "routeControls": [
+      {
+        "venue": 5,
+        "size": 5,
+        "meanLive": 4161.0744,
+        "window": 60,
+        "released": 12629,
+        "referenceLifetime": 9.06757
+      },
+      {
+        "venue": 6,
+        "size": 6,
+        "meanLive": 5000.5256,
+        "window": 60,
+        "released": 13086,
+        "referenceLifetime": 10.56695
+      },
+      {
+        "venue": 7,
+        "size": 6,
+        "meanLive": 5776.8511,
+        "window": 60,
+        "released": 11456,
+        "referenceLifetime": 13.22001
+      }
+    ]
+  }
+}

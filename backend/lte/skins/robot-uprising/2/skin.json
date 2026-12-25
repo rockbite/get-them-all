@@ -1,0 +1,387 @@
+{
+  "id": "robot-uprising",
+  "version": 2,
+  "requiresCatalog": 7,
+  "schemaVersion": 1,
+  "format": "get-them-out.lte-skin",
+  "name": "Robot Uprising",
+  "description": "Robots have taken over the streets. Evacuate the terminal before they reach the gate.",
+  "translations": {
+    "ar": {
+      "name": "انتفاضة الروبوتات",
+      "description": "استولت الروبوتات على الشوارع. أخلِ المحطة قبل أن تصل إلى البوابة.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائقة الحافلة",
+        "medic": "الطبيب",
+        "transit-vest": "سائق القطار المحلي",
+        "dispatcher": "منسق القطارات",
+        "police": "رئيسة النقل",
+        "inspector": "المسّاحة",
+        "ground-crew": "مهندس السكك",
+        "firefighter": "رئيسة الإطفاء",
+        "pilot": "طيار الرحلات المحلية",
+        "explorer": "حارس المحمية",
+        "hazmat": "أخصائي المواد الخطرة",
+        "construction": "رئيس الطاقم الأرضي",
+        "mayor": "العمدة"
+      }
+    },
+    "de": {
+      "name": "Aufstand der Roboter",
+      "description": "Roboter haben die Straßen besetzt. Räume das Terminal, bevor sie das Tor erreichen.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Triebfahrzeugführer",
+        "dispatcher": "Fahrdienstleiter",
+        "police": "Verkehrschefin",
+        "inspector": "Vermesserin",
+        "ground-crew": "Bahningenieur",
+        "firefighter": "Feuerwehrchefin",
+        "pilot": "Regionalpilot",
+        "explorer": "Ranger",
+        "hazmat": "Gefahrgutexperte",
+        "construction": "Bodencrew-Chef",
+        "mayor": "Bürgermeister"
+      }
+    },
+    "es": {
+      "name": "Rebelión de los robots",
+      "description": "Los robots han tomado las calles. Evacúa la terminal antes de que lleguen a la puerta.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductora de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista de cercanías",
+        "dispatcher": "Operador ferroviario",
+        "police": "Jefa de transporte",
+        "inspector": "Topógrafa",
+        "ground-crew": "Ingeniero ferroviario",
+        "firefighter": "Jefa de bomberos",
+        "pilot": "Piloto regional",
+        "explorer": "Guardabosques",
+        "hazmat": "Especialista en riesgos",
+        "construction": "Jefe de tierra",
+        "mayor": "Alcalde"
+      }
+    },
+    "fr": {
+      "name": "Révolte des robots",
+      "description": "Les robots ont pris le contrôle des rues. Évacue le terminal avant qu’ils atteignent la porte.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "dispatcher": "Régulateur ferroviaire",
+        "police": "Cheffe des transports",
+        "inspector": "Géomètre",
+        "ground-crew": "Ingénieur ferroviaire",
+        "firefighter": "Cheffe des pompiers",
+        "pilot": "Pilote régional",
+        "explorer": "Garde forestier",
+        "hazmat": "Spécialiste des risques",
+        "construction": "Chef de piste",
+        "mayor": "Maire"
+      }
+    },
+    "hy": {
+      "name": "Ռոբոտների ապստամբություն",
+      "description": "Ռոբոտները գրավել են փողոցները։ Տարհանիր մարդկանց տերմինալից, մինչև ռոբոտները հասնեն դարպասին։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Գնացքի մեքենավար",
+        "dispatcher": "Երկաթուղու կարգավար",
+        "police": "Տրանսպորտի պետ",
+        "inspector": "Տեղագրող",
+        "ground-crew": "Երկաթուղային ինժեներ",
+        "firefighter": "Հրշեջ խմբի պետ",
+        "pilot": "Տեղական չվերթի օդաչու",
+        "explorer": "Անտառապահ",
+        "hazmat": "Վտանգավոր նյութերի մասնագետ",
+        "construction": "Ցամաքային ծառայության պետ",
+        "mayor": "Քաղաքապետ"
+      }
+    },
+    "it": {
+      "name": "Rivolta dei robot",
+      "description": "I robot hanno occupato le strade. Evacua il terminal prima che raggiungano il cancello.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista regionale",
+        "dispatcher": "Capomovimento",
+        "police": "Capo trasporti",
+        "inspector": "Topografa",
+        "ground-crew": "Ingegnere ferroviario",
+        "firefighter": "Caposquadra dei pompieri",
+        "pilot": "Pilota regionale",
+        "explorer": "Guardaparco",
+        "hazmat": "Specialista NBCR",
+        "construction": "Caposquadra di terra",
+        "mayor": "Sindaco"
+      }
+    },
+    "ja": {
+      "name": "ロボットの反乱",
+      "description": "街中がロボットだらけだ。ゲートにたどり着く前に、ターミナルのみんなを避難させよう。",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "dispatcher": "鉄道指令員",
+        "police": "交通局長",
+        "inspector": "測量士",
+        "ground-crew": "鉄道技師",
+        "firefighter": "消防署長",
+        "pilot": "近距離便パイロット",
+        "explorer": "レンジャー",
+        "hazmat": "危険物処理員",
+        "construction": "地上班長",
+        "mayor": "市長"
+      }
+    },
+    "ko": {
+      "name": "로봇의 반란",
+      "description": "로봇들이 거리를 점령했어요. 로봇들이 게이트에 도착하기 전에 터미널에 있는 사람들을 대피시키세요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "의무병",
+        "transit-vest": "열차 기관사",
+        "dispatcher": "열차 관제사",
+        "police": "교통 책임자",
+        "inspector": "측량사",
+        "ground-crew": "철도 기술자",
+        "firefighter": "소방서장",
+        "pilot": "지역 항공 조종사",
+        "explorer": "산림 경비원",
+        "hazmat": "위험물 담당관",
+        "construction": "지상반장",
+        "mayor": "시장"
+      }
+    },
+    "pl": {
+      "name": "Bunt robotów",
+      "description": "Roboty opanowały ulice. Ewakuuj terminal, zanim dotrą do bramy.",
+      "cast": {
+        "rail-conductor": "Motorniczy metra",
+        "transit-driver": "Kierowczyni autobusu",
+        "medic": "Ratownik medyczny",
+        "transit-vest": "Maszynista kolei lokalnej",
+        "dispatcher": "Dyżurny ruchu",
+        "police": "Szefowa transportu",
+        "inspector": "Geodetka",
+        "ground-crew": "Inżynier kolei",
+        "firefighter": "Komendantka straży",
+        "pilot": "Pilot regionalny",
+        "explorer": "Strażnik parku",
+        "hazmat": "Specjalista ds. skażeń",
+        "construction": "Szef obsługi naziemnej",
+        "mayor": "Burmistrz"
+      }
+    },
+    "pt-BR": {
+      "name": "Revolta dos robôs",
+      "description": "Os robôs tomaram as ruas. Evacue o terminal antes que eles cheguem ao portão.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "dispatcher": "Controlador ferroviário",
+        "police": "Chefe de transportes",
+        "inspector": "Topógrafa",
+        "ground-crew": "Engenheiro ferroviário",
+        "firefighter": "Chefe dos bombeiros",
+        "pilot": "Piloto regional",
+        "explorer": "Guarda-florestal",
+        "hazmat": "Técnico Hazmat",
+        "construction": "Chefe de solo",
+        "mayor": "Prefeito"
+      }
+    },
+    "ru": {
+      "name": "Восстание роботов",
+      "description": "Роботы захватили улицы. Эвакуируй людей из терминала, пока роботы не добрались до ворот.",
+      "cast": {
+        "rail-conductor": "Машинист метро",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист электрички",
+        "dispatcher": "Диспетчер поездов",
+        "police": "Начальник транспорта",
+        "inspector": "Геодезист",
+        "ground-crew": "Путевой инженер",
+        "firefighter": "Начальник пожарных",
+        "pilot": "Пилот местных линий",
+        "explorer": "Егерь",
+        "hazmat": "Специалист химзащиты",
+        "construction": "Начальник перрона",
+        "mayor": "Мэр"
+      }
+    },
+    "tr": {
+      "name": "Robot İsyanı",
+      "description": "Robotlar sokakları ele geçirdi. Kapıya ulaşmadan terminali tahliye et.",
+      "cast": {
+        "rail-conductor": "Makinist",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık Görevlisi",
+        "transit-vest": "Banliyö Makinisti",
+        "dispatcher": "Tren Hareket Memuru",
+        "police": "Ulaşım Şefi",
+        "inspector": "Haritacı",
+        "ground-crew": "Demiryolu Mühendisi",
+        "firefighter": "İtfaiye Şefi",
+        "pilot": "Bölgesel Hat Pilotu",
+        "explorer": "Korucu",
+        "hazmat": "Tehlikeli Madde Uzmanı",
+        "construction": "Yer Hizmetleri Şefi",
+        "mayor": "Belediye Başkanı"
+      }
+    },
+    "uk": {
+      "name": "Повстання роботів",
+      "description": "Роботи захопили вулиці. Евакуюй людей із термінала, поки роботи не дісталися до воріт.",
+      "cast": {
+        "rail-conductor": "Машиніст",
+        "transit-driver": "Водійка автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст електрички",
+        "dispatcher": "Залізничний диспетчер",
+        "police": "Керівниця перевезень",
+        "inspector": "Геодезистка",
+        "ground-crew": "Залізничний інженер",
+        "firefighter": "Очільниця пожежної частини",
+        "pilot": "Пілот місцевих рейсів",
+        "explorer": "Лісничий",
+        "hazmat": "Фахівець із хімзахисту",
+        "construction": "Начальник наземної служби",
+        "mayor": "Міський голова"
+      }
+    },
+    "zh": {
+      "name": "机器人起义",
+      "description": "城里到处都是机器人。趁它们还没到达大门，赶快疏散客运站里的人。",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "dispatcher": "铁路调度员",
+        "police": "交通主管",
+        "inspector": "测绘员",
+        "ground-crew": "铁路工程师",
+        "firefighter": "消防队长",
+        "pilot": "通勤机飞行员",
+        "explorer": "护林员",
+        "hazmat": "危化品专员",
+        "construction": "地勤主管",
+        "mayor": "市长"
+      }
+    }
+  },
+  "eventClass": "none",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "ee2116066329319f97a3505127ea1bdbb9240423bc9b2e9a98e01d071a530f31",
+      "bytes": 55974
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "7c67dd2224b6139c05cebdf4f04cc5c2ff101322ef3985513ede7e9f4bdffe33",
+      "bytes": 9690
+    }
+  },
+  "scene": {
+    "wallColor": "#aebdcc",
+    "floorColor": "#d9d0c4",
+    "doorColor": "#e89b46",
+    "humanColor": "#526983"
+  },
+  "venues": [
+    {
+      "stations": 4,
+      "layoutId": "commuter-hub",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      }
+    },
+    "support": [
+      {
+        "art": "dispatcher",
+        "name": "Rail Dispatcher"
+      },
+      {
+        "art": "police",
+        "name": "Transit Chief"
+      },
+      {
+        "art": "inspector",
+        "name": "Surveyor"
+      },
+      {
+        "art": "ground-crew",
+        "name": "Rail Engineer"
+      },
+      {
+        "art": "firefighter",
+        "name": "Fire Chief"
+      },
+      {
+        "art": "pilot",
+        "name": "Commuter Pilot"
+      },
+      {
+        "art": "explorer",
+        "name": "Ranger"
+      },
+      {
+        "art": "hazmat",
+        "name": "Hazmat Officer"
+      }
+    ],
+    "globals": [
+      {
+        "art": "construction",
+        "name": "Ground Chief"
+      },
+      {
+        "art": "mayor",
+        "name": "Mayor"
+      }
+    ],
+    "collectors": []
+  }
+}

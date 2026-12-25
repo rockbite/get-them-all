@@ -1,0 +1,273 @@
+{
+  "campaignDifficulty": { "priceMultiplier": 1, "smoothEarlyRanks": false },
+  "campaignRewards": { "questCash": "2", "questGems": "1" },
+  "interstitial": {
+    "start": { "campaignVenue": 3, "stationProgressPercent": 50 },
+    "triggers": { "doorUpgradeVisitFinished": true, "stationUpgradeVisitFinished": true, "generalUpgradeVisitFinished": true, "levelFinished": false, "offlineEarningsCollected": false },
+    "cooldowns": { "afterInterstitialSeconds": 180, "afterRewardedAdSeconds": 180, "afterPurchaseDays": 15 },
+    "sessionGrace": { "activeSeconds": 120, "reapplyAfterBackgroundSeconds": 300 },
+    "showImmediatelyAfterPlayWithAds": false
+  },
+  "lteUnlockAbsoluteLevel": 4,
+  "worldPopulation": 8200000000.0,
+  "balloonGemReward": "6",
+  "balloonSpawnSeconds": 60,
+  "balloonVisitSeconds": 15,
+  "balloonIdleIncomeSeconds": 500,
+  "balloonIdleIncomeFraction": 0.1,
+  "incomeBoostSeconds": 300,
+  "immediateUpgrade": { "firstVenue": 3, "minimumRings": "250", "rewardedPercent": 70, "dailyLimit": 3, "resetHour": 4, "maxGems": "1050" },
+  "venueWheelParts": { "widthPurchases": [8, 20], "widthFactor": 1.01, "gearStep": 1.03, "maxGear": 1.12, "coastStepSeconds": 0.2, "maxCoastSeconds": 1 },
+  "miniOffers": {
+    "firstVenue": 3,
+    "firstWait": 45, "visibleSeconds": 30, "claimedWait": 135, "ignoredWait": 35,
+    "repeatLock": 75, "repeatRecovery": 65, "shortfallSeconds": 240,
+    "incomeSeconds": 180, "doorSeconds": 300, "gems": "5"
+  },
+  "consumables": {
+    "maxBankedSeconds": 7200,
+    "doubleIncome": { "seconds": 1200, "multiplier": 2, "icon": "shop-doubleIncome" },
+    "fivefoldIncome": { "seconds": 300, "multiplier": 5, "icon": "shop-fivefoldIncome" },
+    "superDoor": { "seconds": 300, "motor": 2, "crank": 1.5, "entrancePull": 4, "icon": "boost-super-door" }
+  },
+  "ringShop": {
+    "instantRings": { "gems": "30", "seconds": 13500 },
+    "doubleIncome": { "gems": "45" },
+    "fivefoldIncome": { "gems": "70" }
+  },
+  "awayReportSeconds": 180,
+  "offlineMinimumSeconds": 300,
+  "offlineCapSeconds": 10800,
+  "offlineProductionFraction": 0.1,
+  "awayAdMultiplier": 3,
+  "gearRatios": [
+    5.0,
+    4.0,
+    3.0,
+    2.5,
+    2.0,
+    1.5,
+    1.0,
+    0.75,
+    0.5,
+    0.3499999940395355
+  ],
+  "handTopPerGear": 0.15,
+  "motorBaseTip": 0.15000000596046448,
+  "motorGrowth": 2.0,
+  "motorRefRadius": 10.0,
+  "flywheelTau": [
+    3.0,
+    6.0,
+    12.0,
+    25.0,
+    50.0
+  ],
+  "ticketFees": [
+    1.0,
+    2.0,
+    4.0,
+    8.0,
+    16.0,
+    32.0,
+    64.0,
+    128.0,
+    256.0,
+    512.0,
+    1024.0
+  ],
+  "arrivalGroup": [
+    1.0,
+    1.0,
+    2.0,
+    2.5,
+    3.0,
+    4.0,
+    4.0,
+    5.0,
+    6.0
+  ],
+  "arrivalPerSec": [
+    0.18000000715255737,
+    0.36000001430511475,
+    0.6000000238418579,
+    1.100000023841858,
+    2.0,
+    3.5999999046325684,
+    4.5,
+    6.0,
+    8.0
+  ],
+  "arrivalGrowth": 1.600000023841858,
+  "arrivalGroupGrowth": 1.1200000047683716,
+  "doorRadiusGrowth": 1.2200000286102295,
+  "busInterval": [
+    10.0,
+    9.0,
+    8.0
+  ],
+  "busLoad": [
+    70.0,
+    100.0,
+    140.0
+  ],
+  "ticketPromoLevel": 6,
+  "routes": [
+    { "id": "bus", "name": "City bus", "level": 6 },
+    { "id": "ferry", "name": "Harbour ferry", "level": 8 },
+    { "id": "metro", "name": "Metro", "level": 10 },
+    { "id": "train", "name": "Express train", "level": 13 },
+    { "id": "plane", "name": "Airliner", "level": 16 }
+  ],
+  "subwayShare": 0.5,
+  "worldTourLevel": 19,
+  "rushPromoLevel": 8,
+  "campaignPromoLevel": 20,
+  "rushSeconds": 40,
+  "rushFactor": 4,
+  "rushFirstDelay": 75,
+  "rushRepeatMin": 240,
+  "rushRepeatMax": 360,
+  "campaignMinutes": 3,
+  "riderWindow": 10,
+  "riderTipFees": 20,
+  "fanFee": 3,
+  "robotBoost": 1.4,
+  "robotSeconds": 30,
+  "paradeSeconds": 60,
+  "guideTourists": 30,
+  "paradeMarchers": 36,
+  "guestFriendsPerMinute": [
+    0.0,
+    0.5,
+    0.800000011920929,
+    1.100000023841858,
+    1.5,
+    1.899999976158142,
+    2.299999952316284,
+    2.700000047683716,
+    3.0999999046325684,
+    3.5,
+    4.0
+  ],
+  "eventInterval": 240,
+  "eventIntervalPerLevel": 0.85,
+  "eventFirstDelay": 25,
+  "friendGroup": 4,
+  "friendBonusPerFriend": 10.0,
+  "comboTiers": [
+    10,
+    50,
+    100
+  ],
+  "comboBonus": [
+    0.10000000149011612,
+    0.25,
+    0.5
+  ],
+  "comboWindow": 1.5,
+  "comboHandGrace": 0.3499999940395355,
+  "facadeTierSizeLevels": [
+    2,
+    4,
+    7,
+    11,
+    14
+  ],
+  "prices": {
+    "promo": [
+      3,
+      10,
+      25,
+      60,
+      100,
+      200,
+      900,
+      2200,
+      5100,
+      17000,
+      53000,
+      170000,
+      540000,
+      1800000,
+      5600000,
+      18000000,
+      59000000,
+      190000000,
+      610000000,
+      1900000000
+    ],
+    "gear": [
+      5,
+      20,
+      60,
+      160,
+      420,
+      1100,
+      2800,
+      7000,
+      18000
+    ],
+    "flywheel": [
+      25,
+      120,
+      450,
+      1600,
+      5000
+    ],
+    "motor": [
+      40,
+      90,
+      200,
+      450,
+      1000,
+      2400,
+      6000,
+      15000,
+      38000
+    ],
+    "size": [
+      80,
+      180,
+      400,
+      900,
+      2000,
+      4500,
+      11000,
+      26000,
+      99000,
+      380000
+    ],
+    "guests": [
+      150,
+      400,
+      1000,
+      2500,
+      6000,
+      26000,
+      110000,
+      460000,
+      1900000,
+      8000000
+    ],
+    "blade": [
+      300,
+      25000,
+      150000,
+      700000
+    ],
+    "group": [70000000, 735000000, 7700000000, 81000000000],
+    "ticket": [
+      250,
+      800,
+      2000,
+      5000,
+      24000,
+      120000,
+      620000,
+      3200000,
+      16000000,
+      77000000
+    ]
+  }
+}

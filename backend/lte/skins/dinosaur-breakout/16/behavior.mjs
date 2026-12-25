@@ -1,0 +1,1812 @@
+export const apiVersion = 1;
+function packageExports(host) {
+"use strict";
+var behavior = (() => {
+  var __defProp = Object.defineProperty;
+  var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
+  var __getOwnPropNames = Object.getOwnPropertyNames;
+  var __hasOwnProp = Object.prototype.hasOwnProperty;
+  var __export = (target, all) => {
+    for (var name in all)
+      __defProp(target, name, { get: all[name], enumerable: true });
+  };
+  var __copyProps = (to, from, except, desc) => {
+    if (from && typeof from === "object" || typeof from === "function") {
+      for (let key of __getOwnPropNames(from))
+        if (!__hasOwnProp.call(to, key) && key !== except)
+          __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });
+    }
+    return to;
+  };
+  var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
+
+  // src/lte/eventClass/dinosaur-breakout/index.ts
+  var index_exports = {};
+  __export(index_exports, {
+    createEvent: () => createEvent,
+    validateConfig: () => validateConfig
+  });
+
+  // event-host:three/addons/loaders/GLTFLoader.js
+  var { GLTFLoader } = host["three/addons/loaders/GLTFLoader.js"];
+
+  // event-host:three/webgpu
+  var { AnimationMixer, Bone, Box3, BoxGeometry, BufferAttribute, BufferGeometry, Color, DataTexture, DoubleSide, DynamicDrawUsage, Float32BufferAttribute, Frustum, Group, LinearFilter, LoopOnce, Matrix4, Mesh, MeshBasicNodeMaterial, MeshPhysicalNodeMaterial, MeshStandardMaterial, SkinnedMesh, SphereGeometry, TSL, Vector3 } = host["three/webgpu"];
+
+  // src/lte/eventClass/dinosaur-breakout/DinosaurStampede.ts
+  var stampedeTiming = { duration: 10, windup: 0.65, step: 0.27 };
+  var speed = 1.07 / stampedeTiming.step;
+  var turnSpeed = 3.25;
+  var epsilon = 1e-9;
+  var leftFoot = { side: 0.387, plant: 0.622, firstThird: 0.4, secondThird: -0.188 };
+  var rightFoot = { side: -0.388, plant: 0.629, firstThird: 0.427, secondThird: -0.195 };
+  var crossings = [[4.2, -3.6], [10.3, 3.8], [15.5, -0.8], [4.4, 4]];
+  var DinosaurStampede = class {
+    constructor(ctx, onStep) {
+      this.ctx = ctx;
+      this.onStep = onStep;
+      this.state = ctx.gameplay.state;
+    }
+    ctx;
+    onStep;
+    state;
+    depot = new Vector3();
+    rider = { x: 0, z: 0 };
+    begin() {
+      const s = this.state;
+      s.rageStep = 0;
+      s.rageSample = 0;
+      s.rageSoleHits = 0;
+      s.rageLeg = 0;
+      s.rageLaunched = 0;
+      s.rageCoast = 0;
+      s.rageWarning = 0;
+      s.rageStrideX = s.x;
+      s.rageStrideZ = s.z;
+      s.rageStrideYaw = s.yaw;
+    }
+    update(dt, elapsed, remaining) {
+      const start = Math.max(elapsed, stampedeTiming.windup);
+      const end = Math.min(elapsed + dt, stampedeTiming.duration);
+      const s = this.state;
+      if (elapsed < stampedeTiming.windup) {
+        if (!s.rageWarning) {
+          s.rageWarning = 1;
+          if (!this.seek()) this.chooseStreet();
+        }
+        const turn = turnSpeed * Math.min(dt, stampedeTiming.windup - elapsed);
+        s.yaw += Math.max(-turn, Math.min(turn, this.bearingError()));
+        s.rageStrideYaw = s.yaw;
+      }
+      if (end <= start) return;
+      if (!s.rageLaunched) {
+        s.rageLaunched = 1;
+        const sin = Math.sin(s.yaw), cos = Math.cos(s.yaw);
+        s.rageFootX = s.x + sin * leftFoot.plant + cos * leftFoot.side;
+        s.rageFootZ = s.z + cos * leftFoot.plant - sin * leftFoot.side;
+        this.seek();
+        this.steer();
+      }
+      let cursor = start;
+      while (true) {
+        const contact = stampedeTiming.windup + (s.rageSample + 1) * stampedeTiming.step / 3;
+        if (end < contact - epsilon) break;
+        this.move(Math.max(0, contact - cursor));
+        cursor = contact;
+        s.rageSample++;
+        const age = remaining + Math.max(0, end - contact);
+        if (s.rageSample % 3) this.stance(s.rageSample % 3, age);
+        else this.finishStride(age);
+      }
+      this.move(Math.max(0, end - cursor));
+    }
+    finishStride(age) {
+      const s = this.state;
+      const hits = this.plant(age);
+      if (s.rageCoast > 0) s.rageCoast--;
+      else if (hits) {
+        s.rageCoast = 1;
+        s.rageGoalX = s.x + 3.6 * Math.sin(s.yaw);
+        s.rageGoalZ = s.z + 3.6 * Math.cos(s.yaw);
+        s.rageHunt = 0;
+      } else if (!this.seek() && (s.rageHunt || s.rageStep - s.rageLegStart >= 9 || Math.hypot(s.rageGoalX - s.x, s.rageGoalZ - s.z) < 1.25)) this.chooseStreet();
+      this.steer();
+    }
+    seek() {
+      const s = this.state;
+      const { gate, approachAxis: axis } = this.ctx.scene;
+      this.rider.x = s.x + Math.sin(s.yaw) * 2.1;
+      this.rider.z = s.z + Math.cos(s.yaw) * 2.1;
+      if (!this.ctx.gameplay.targetWalker(this.rider, true, true)) return false;
+      if (this.aimAtRider()) return true;
+      this.rider.x = gate.offsetX + axis.x * (gate.radius + 1.5);
+      this.rider.z = gate.offsetZ + axis.z * (gate.radius + 1.5);
+      return this.ctx.gameplay.targetWalker(this.rider, true, true) && this.aimAtRider();
+    }
+    aimAtRider() {
+      const { gate, approachAxis: axis } = this.ctx.scene;
+      const rx = this.rider.x - gate.offsetX, rz = this.rider.z - gate.offsetZ;
+      const depth = rx * axis.x + rz * axis.z - gate.radius, side = rx * axis.z - rz * axis.x;
+      if (Math.hypot(rx, rz) < gate.radius - 0.1 || depth < -2 || depth > 19 || Math.abs(side) > 7) return false;
+      this.setGoal(depth, side);
+      this.state.rageHunt = 1;
+      return true;
+    }
+    chooseStreet() {
+      const s = this.state;
+      const { gate, approachAxis: axis } = this.ctx.scene;
+      const stations = this.ctx.read.stations;
+      for (let n = 0; n < stations.length; n++) {
+        const station = stations[(s.rageLeg + n) % stations.length];
+        if (station.level <= 0 || !this.ctx.scene.stationCenter(station.slot, this.depot)) continue;
+        const dx = this.depot.x - gate.offsetX, dz = this.depot.z - gate.offsetZ;
+        const depth = dx * axis.x + dz * axis.z - gate.radius, side = dx * axis.z - dz * axis.x;
+        const outward = (s.rageLeg + n) % (2 * stations.length) < stations.length;
+        const reach = outward ? 1 : 0.28;
+        this.setGoal(depth * reach + (outward ? 1.4 : 0.25), side * reach);
+        if (Math.hypot(s.rageGoalX - s.x, s.rageGoalZ - s.z) < 1.8) {
+          const otherEnd = outward ? 0.28 : 1;
+          this.setGoal(depth * otherEnd, side * otherEnd);
+        }
+        s.rageLeg += n + 1;
+        return;
+      }
+      const stop = crossings[s.rageLeg++ % crossings.length];
+      this.setGoal(stop[0], stop[1]);
+      if (Math.hypot(s.rageGoalX - s.x, s.rageGoalZ - s.z) < 2) {
+        const next = crossings[s.rageLeg++ % crossings.length];
+        this.setGoal(next[0], next[1]);
+      }
+    }
+    setGoal(depth, side) {
+      const s = this.state;
+      const { gate, approachAxis: axis } = this.ctx.scene;
+      const along = gate.radius + Math.max(-2, Math.min(17.7, depth));
+      const across = Math.max(-5.65, Math.min(5.65, side));
+      const clear = Math.max(1, (gate.radius + 0.65) / Math.max(1e-3, Math.hypot(along, across)));
+      s.rageGoalX = gate.offsetX + (axis.x * along + axis.z * across) * clear;
+      s.rageGoalZ = gate.offsetZ + (axis.z * along - axis.x * across) * clear;
+      s.rageLegStart = s.rageStep;
+      s.rageHunt = 0;
+    }
+    bearingError() {
+      const s = this.state;
+      const desired = Math.atan2(s.rageGoalX - s.x, s.rageGoalZ - s.z);
+      return Math.atan2(Math.sin(desired - s.yaw), Math.cos(desired - s.yaw));
+    }
+    steer() {
+      const s = this.state;
+      const delta = this.bearingError();
+      s.rageSpeed = speed * (1 - 0.4 * Math.min(1, Math.abs(delta)));
+      s.rageTurn = Math.max(-turnSpeed, Math.min(turnSpeed, delta / stampedeTiming.step));
+    }
+    move(dt) {
+      if (dt <= 0) return;
+      const s = this.state;
+      const { gate } = this.ctx.scene;
+      const halfTurn = s.rageTurn * dt * 0.5;
+      const distance = s.rageSpeed * dt * (Math.abs(halfTurn) > 1e-8 ? Math.sin(halfTurn) / halfTurn : 1);
+      const dx = Math.sin(s.yaw + halfTurn) * distance, dz = Math.cos(s.yaw + halfTurn) * distance;
+      const rx = s.x - gate.offsetX, rz = s.z - gate.offsetZ;
+      const rim = Math.min(gate.radius + 0.65, Math.hypot(rx, rz));
+      const clear = Math.max(1, rim / Math.max(1e-3, Math.hypot(rx + dx, rz + dz)));
+      s.x = gate.offsetX + (rx + dx) * clear;
+      s.z = gate.offsetZ + (rz + dz) * clear;
+      s.yaw += 2 * halfTurn;
+    }
+    plant(age) {
+      const s = this.state;
+      const { side, plant: fore } = s.rageStep % 2 === 0 ? rightFoot : leftFoot;
+      const prevSin = Math.sin(s.rageStrideYaw), prevCos = Math.cos(s.rageStrideYaw);
+      const startX = s.rageStrideX + prevSin * fore + prevCos * side;
+      const startZ = s.rageStrideZ + prevCos * fore - prevSin * side;
+      const sin = Math.sin(s.yaw), cos = Math.cos(s.yaw);
+      const x = s.x + sin * fore + cos * side, z = s.z + cos * fore - sin * side;
+      s.rageStrideX = s.x;
+      s.rageStrideZ = s.z;
+      s.rageStrideYaw = s.yaw;
+      s.rageStep++;
+      s.rageFootX = x;
+      s.rageFootZ = z;
+      s.rageSoleHits = this.hits(startX, startZ, x, z, s.yaw, 5, age, true);
+      return s.rageSoleHits;
+    }
+    stance(third, age) {
+      const s = this.state;
+      const foot = s.rageStep % 2 === 1 ? rightFoot : leftFoot;
+      const { side } = foot, fore = third === 1 ? foot.firstThird : foot.secondThird;
+      const sin = Math.sin(s.yaw), cos = Math.cos(s.yaw);
+      const x = s.x + sin * fore + cos * side, z = s.z + cos * fore - sin * side;
+      const fromX = s.rageFootX, fromZ = s.rageFootZ;
+      s.rageFootX = x;
+      s.rageFootZ = z;
+      s.rageSoleHits += this.hits(fromX, fromZ, x, z, s.yaw, 5 - s.rageSoleHits, age, false);
+    }
+    hits(ax, az, x, z, yaw, limit, age, plant) {
+      let hits = 0, pending = 0;
+      if (limit > 0 && this.ctx.gameplay.passengers.available) {
+        const unpaid = this.unpaid();
+        hits = this.ctx.gameplay.hitWalkers(ax, az, x, z, 0.46, limit, true);
+        if (hits) pending = Math.max(0, Math.min(hits, hits - (unpaid - this.unpaid())));
+      }
+      if (hits || plant) this.onStep(x, z, yaw, hits, age, pending);
+      return hits;
+    }
+    unpaid() {
+      let count = 0;
+      for (const station of this.ctx.read.stations) count += station.unpaidWalkers;
+      return count;
+    }
+  };
+
+  // src/lte/eventClass/dinosaur-breakout/TransportCage.ts
+  function ease(start, end, time) {
+    const t = Math.max(0, Math.min(1, (time - start) / (end - start)));
+    return t * t * (3 - 2 * t);
+  }
+  var TransportCage = class {
+    root = new Group();
+    door;
+    skidEdge;
+    constructor(scene, model) {
+      model.scene.updateMatrixWorld(true);
+      const frame = model.scene.getObjectByName("Body");
+      const gate = model.scene.getObjectByName("Gate");
+      if (!frame?.isMesh || !gate?.isMesh || !frame.geometry.hasAttribute("color") || !gate.geometry.hasAttribute("color"))
+        throw Error("Dinosaur Breakout requires a painted transport cage with a hinged gate");
+      const paint = scene.paint(0.62);
+      const hinge = new Group();
+      gate.matrixWorld.decompose(hinge.position, hinge.quaternion, hinge.scale);
+      this.skidEdge = Math.abs(hinge.position.x);
+      this.door = scene.buildParts(() => {
+        const body = scene.clay(frame.geometry.clone().applyMatrix4(frame.matrixWorld), paint);
+        const door = scene.clay(gate.geometry.clone(), paint);
+        hinge.add(door);
+        this.root.add(body, hinge);
+        return door;
+      });
+      this.root.visible = false;
+      scene.root.add(this.root);
+    }
+    pose(x, z, yaw, escaping2, seconds) {
+      const drop = escaping2 ? 0 : 2.4 * (1 - ease(0, 0.3, seconds));
+      const open = escaping2 ? ease(0.12, 0.43, seconds) : 1 - ease(0.18, 0.52, seconds);
+      this.door.rotation.y = -1.82 * open;
+      const tip = escaping2 ? ease(0.4, 0.98, seconds) : 0;
+      const roll = -1.65 * tip;
+      const shake = escaping2 ? Math.sin(seconds * 48) * 0.026 * (1 - ease(0.16, 0.36, seconds)) : 0;
+      const shift = this.skidEdge * (1 - Math.cos(roll));
+      const settle = escaping2 ? (2 * this.skidEdge + 0.6) * ease(0.95, 1.2, seconds) : 0;
+      this.root.position.set(
+        x + Math.cos(yaw) * shift,
+        0.012 + drop - this.skidEdge * Math.sin(roll) - settle,
+        z - Math.sin(yaw) * shift
+      );
+      this.root.rotation.set(0, yaw, roll + shake, "YXZ");
+    }
+  };
+
+  // src/lte/eventClass/dinosaur-breakout/DinosaurArt.ts
+  var clipNames = { walk: "Walk", bite: "Bite", kick: "Kick", caged: "Idle", escape: "Escape", rage: "Walk" };
+  var biteCatch = 0.64;
+  var biteRelease = 1.18;
+  function footprint(enclosed) {
+    const positions = [], uvs = [], indices = [];
+    function patch(x, z, halfWidth, halfLength) {
+      const first = positions.length / 3;
+      positions.push(
+        x - halfWidth,
+        0,
+        z - halfLength,
+        x - halfWidth,
+        0,
+        z + halfLength,
+        x + halfWidth,
+        0,
+        z + halfLength,
+        x + halfWidth,
+        0,
+        z - halfLength
+      );
+      uvs.push(0, 0, 0, 1, 1, 1, 1, 0);
+      indices.push(first, first + 1, first + 2, first, first + 2, first + 3);
+    }
+    patch(0, 0.117, 0.75, 2.1);
+    if (enclosed) for (const side of [-1, 1]) {
+      patch(side * 0.7566, 0.117, 0.2223, 2.79);
+    }
+    const geometry = new BufferGeometry();
+    geometry.setAttribute("position", new Float32BufferAttribute(positions, 3));
+    geometry.setAttribute("uv", new Float32BufferAttribute(uvs, 2));
+    geometry.setIndex(indices);
+    return geometry;
+  }
+  function contactShadow(output, geometry) {
+    const material = new MeshBasicNodeMaterial({ color: 5785141, transparent: true, depthWrite: false });
+    material.opacityNode = TSL.uv().sub(0.5).length().smoothstep(0.08, 0.5).oneMinus().mul(0.19);
+    material.outputNode = output;
+    const shadow = new Mesh(geometry, material);
+    shadow.position.y = 0.018;
+    shadow.renderOrder = 1;
+    return shadow;
+  }
+  function releaseModel(file) {
+    file.scene.removeFromParent();
+    file.scene.traverse((node) => {
+      const mesh = node;
+      if (!mesh.isMesh) return;
+      mesh.geometry.dispose();
+      mesh.skeleton?.dispose();
+      for (const texture of [mesh.material.map, mesh.material.normalMap]) {
+        if (!texture) continue;
+        texture.dispose();
+        if (typeof ImageBitmap !== "undefined" && texture.image instanceof ImageBitmap) texture.image.close();
+      }
+      mesh.material.dispose();
+    });
+  }
+  function createDinosaurArt(ctx) {
+    const actor = new Group();
+    const bodyShadow = footprint(false), crateShadow = footprint(true);
+    const shadow = contactShadow(ctx.scene.output, bodyShadow);
+    actor.add(shadow);
+    const frustum = new Frustum(), bounds = new Box3(), viewProjection = new Matrix4();
+    const loader = new GLTFLoader(), files = [];
+    const actions = /* @__PURE__ */ new Map();
+    const catchGrip = new Vector3(), releaseGrip = new Vector3();
+    const chargeBones = [];
+    let chargeApplied = false;
+    let grip;
+    let cage;
+    let mixer, active;
+    let disposed = false, mode = "walk", seconds = 0;
+    function sampleMotion(next, elapsed) {
+      if (chargeApplied) {
+        for (const { bone, sampled } of chargeBones) bone.quaternion.copy(sampled);
+        chargeApplied = false;
+      }
+      const action = actions.get(next);
+      if (action !== active) {
+        active?.stop();
+        active = action.reset().play();
+        active.paused = true;
+      }
+      const length = action.getClip().duration;
+      const runSteps = Math.max(0, elapsed - stampedeTiming.windup) / stampedeTiming.step;
+      if (next === "rage") action.time = runSteps % 2 * length / 2;
+      else action.time = next === "walk" || next === "caged" ? elapsed % length : Math.max(0, Math.min(length, elapsed));
+      mixer.update(0);
+      if (next === "rage") {
+        const warning = Math.min(1, Math.max(0, elapsed / stampedeTiming.windup));
+        const roar = Math.sin(warning * Math.PI) ** 2;
+        const lean = warning * warning * (3 - 2 * warning);
+        const bounce = (1 - Math.cos(runSteps * Math.PI * 2)) * 0.5;
+        for (const { bone, sampled } of chargeBones) {
+          sampled.copy(bone.quaternion);
+          let pitch = 0;
+          switch (bone.name) {
+            case "Spine":
+              pitch = 0.12 * lean - 0.14 * roar;
+              break;
+            case "Neck":
+              pitch = (0.24 - 0.11 * bounce) * lean - 0.31 * roar;
+              break;
+            case "Head":
+              pitch = (0.045 + 0.04 * bounce) * lean - 0.13 * roar;
+              break;
+            case "Jaw":
+              pitch = 0.06 * lean + 0.4 * roar;
+              break;
+            default:
+              pitch = 0.3 * lean - 0.1 * roar;
+          }
+          bone.rotateX(pitch);
+        }
+        chargeApplied = true;
+      }
+    }
+    function showPose() {
+      if (!mixer || !cage) return;
+      const { x, z } = actor.position, yaw = actor.rotation.y;
+      bounds.min.set(x - 9, 0, z - 9);
+      bounds.max.set(x + 9, 8, z + 9);
+      const camera = ctx.scene.camera;
+      camera.updateWorldMatrix(true, false);
+      frustum.setFromProjectionMatrix(
+        viewProjection.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse),
+        camera.coordinateSystem,
+        camera.reversedDepth
+      );
+      actor.visible = frustum.intersectsBox(bounds);
+      cage.root.visible = actor.visible && (mode === "caged" || mode === "escape");
+      if (!actor.visible && mode !== "bite") return;
+      const skidsOnGround = mode === "caged" && seconds >= 0.26 || mode === "escape" && seconds < 0.45;
+      shadow.geometry = skidsOnGround ? crateShadow : bodyShadow;
+      sampleMotion(mode, seconds);
+      if (cage.root.visible) cage.pose(x, z, yaw, mode === "escape", seconds);
+    }
+    function dispose() {
+      if (disposed) return;
+      disposed = true;
+      actor.removeFromParent();
+      if (cage) cage.root.visible = false;
+      mixer?.stopAllAction();
+      if (mixer) mixer.uncacheRoot(mixer.getRoot());
+      actions.clear();
+      chargeBones.length = 0;
+      grip = void 0;
+      mixer = void 0;
+      for (const file of files) releaseModel(file);
+      files.length = 0;
+      bodyShadow.dispose();
+      crateShadow.dispose();
+      shadow.material.dispose();
+    }
+    async function load(key) {
+      const file = await loader.parseAsync(new Uint8Array(ctx.asset(key)).buffer, "");
+      if (disposed) releaseModel(file);
+      else files.push(file);
+      return file;
+    }
+    const ready = Promise.all([load("allosaurus"), load("cage")]).then(([dinosaur, enclosure]) => {
+      if (disposed) return;
+      const body = dinosaur.scene.getObjectByProperty("isSkinnedMesh", true);
+      const paint = body?.material;
+      if (!paint?.map || !paint.normalMap) throw Error("Dinosaur Breakout requires the painted Allosaurus and its clay normals");
+      const paintUvs = body.geometry.getAttribute("uv"), normalUvs = body.geometry.getAttribute("uv1");
+      if (!paintUvs || !normalUvs) throw Error("Missing Allosaurus texture coordinates");
+      body.geometry.setAttribute("uv", normalUvs);
+      body.geometry.setAttribute("uv1", paintUvs);
+      paint.map.channel = 1;
+      paint.normalMap.channel = 0;
+      const skin = new MeshPhysicalNodeMaterial({
+        color: paint.color,
+        map: paint.map,
+        vertexColors: paint.vertexColors,
+        normalMap: paint.normalMap,
+        normalScale: paint.normalScale,
+        roughness: paint.roughness,
+        metalness: paint.metalness,
+        side: paint.side,
+        specularIntensity: paint.specularIntensity,
+        specularColor: paint.specularColor
+      });
+      skin.outputNode = ctx.scene.output;
+      paint.dispose();
+      body.material = skin;
+      body.frustumCulled = false;
+      actor.add(dinosaur.scene);
+      mixer = new AnimationMixer(dinosaur.scene);
+      for (const mode2 of Object.keys(clipNames)) {
+        const clip = dinosaur.animations.find((clip2) => clip2.name === clipNames[mode2]);
+        if (!clip) throw Error("Missing dinosaur animation " + clipNames[mode2]);
+        actions.set(mode2, mixer.clipAction(clip));
+      }
+      for (const name of ["Spine", "Neck", "Head", "Jaw", "ArmL", "ArmR"]) {
+        const bone = dinosaur.scene.getObjectByName(name);
+        if (!bone) throw Error("Missing Allosaurus charge joint " + name);
+        chargeBones.push({ bone, sampled: bone.quaternion.clone() });
+      }
+      grip = dinosaur.scene.getObjectByName("MouthGrip");
+      if (!grip) throw Error("Missing Allosaurus jaw grip socket");
+      sampleMotion("bite", biteCatch);
+      actor.worldToLocal(grip.getWorldPosition(catchGrip));
+      sampleMotion("bite", biteRelease);
+      actor.worldToLocal(grip.getWorldPosition(releaseGrip));
+      cage = new TransportCage(ctx.scene, enclosure);
+      ctx.scene.root.add(actor);
+      showPose();
+    }).catch((error) => {
+      dispose();
+      throw error;
+    });
+    return {
+      ready,
+      mouthPosition(out, biteSeconds) {
+        if (!grip || disposed) return false;
+        if (biteSeconds === biteCatch || biteSeconds === biteRelease) {
+          actor.localToWorld(out.copy(biteSeconds === biteCatch ? catchGrip : releaseGrip));
+        } else if (biteSeconds !== void 0) {
+          sampleMotion("bite", biteSeconds);
+          grip.getWorldPosition(out);
+          sampleMotion(mode, seconds);
+        } else {
+          if (!actor.visible && mode !== "bite") sampleMotion(mode, seconds);
+          grip.getWorldPosition(out);
+        }
+        return true;
+      },
+      pose(x, z, yaw, next, elapsed) {
+        actor.position.set(x, 0, z);
+        actor.rotation.y = yaw;
+        mode = next;
+        seconds = elapsed;
+        showPose();
+      },
+      dispose
+    };
+  }
+
+  // src/lte/eventClass/dinosaur-breakout/DinosaurEncounter.ts
+  var walking = 0;
+  var biting = 1;
+  var caged = 2;
+  var escaping = 3;
+  var kicking = 4;
+  var raging = 5;
+  var escapeSeconds = 1.2;
+  var ragePeriod = 30;
+  var attacks = {
+    bite: { contact: 0.64, length: 1.55, forward: 1.95, side: 0, radius: 0.4 },
+    kick: { contact: 0.4, length: 0.94, forward: 1.38, side: 0.387, radius: 0.41 }
+  };
+  var stepInterval = 34 / 24;
+  var walkSpeed = 1.07 / stepInterval;
+  var lossCooldown = 6;
+  var patrol = [[3.8, 1.4], [1.7, 3.7], [3.8, 0.5], [1.5, -3.6], [5.4, -1.9]];
+  var cageIcon = [
+    // Raised lifting handle, pallet feet and the cut corners read in silhouette at HUD size.
+    { color: 2110006, points: [18, 8, 18, 4, 21, 1, 30, 1, 33, 4, 33, 8, 29, 8, 29, 5, 22, 5, 22, 8] },
+    { color: 1715248, points: [2, 12, 12, 6, 43, 6, 46, 9, 46, 35, 36, 42, 35, 42, 35, 45, 29, 45, 29, 42, 11, 42, 11, 45, 5, 45, 5, 41, 2, 38] },
+    { color: 6784393, points: [5, 12, 13, 8, 42, 8, 34, 12] },
+    { color: 3429467, points: [36, 15, 44, 10, 44, 34, 36, 39] },
+    { color: 9677996, points: [38, 16, 41, 14, 41, 31, 38, 33] },
+    { color: 3693151, points: [4, 14, 34, 14, 34, 39, 4, 39] },
+    { color: 1189675, points: [7, 17, 31, 17, 31, 34, 7, 34] },
+    { color: 12177613, points: [10, 16, 13, 16, 13, 35, 10, 35] },
+    { color: 12177613, points: [17, 16, 20, 16, 20, 35, 17, 35] },
+    { color: 12177613, points: [24, 16, 27, 16, 27, 35, 24, 35] },
+    { color: 15841099, points: [28, 22, 35, 22, 35, 28, 28, 28] },
+    { color: 4667684, points: [30, 24, 33, 24, 33, 26, 30, 26] },
+    { color: 14129206, points: [5, 35, 32, 35, 32, 39, 5, 39] },
+    { color: 2700857, points: [11, 35, 15, 35, 12, 39, 8, 39] },
+    { color: 2700857, points: [23, 35, 27, 35, 24, 39, 20, 39] }
+  ];
+  var DinosaurEncounter = class {
+    constructor(ctx, pose, cageSeconds, impact, rageEffects) {
+      this.ctx = ctx;
+      this.pose = pose;
+      this.cageSeconds = cageSeconds;
+      this.impact = impact;
+      this.rageEffects = rageEffects;
+      this.state = ctx.gameplay.state;
+      this.stampede = new DinosaurStampede(ctx, (x, z, yaw, hits, age, pendingHits) => this.rageEffects?.step(x, z, yaw, hits, age, pendingHits));
+    }
+    ctx;
+    pose;
+    cageSeconds;
+    impact;
+    rageEffects;
+    state;
+    prey = { x: 0, z: 0 };
+    victim = { x: 0, z: 0 };
+    remaining = 0;
+    tracking = false;
+    nextSearch = 0;
+    stampede;
+    resume(restoreVisual) {
+      const s = this.state;
+      s.rageClock ??= 0;
+      if (s.round === void 0) {
+        const { gate, approachAxis: axis } = this.ctx.scene;
+        const [depth, side] = patrol[0];
+        Object.assign(s, {
+          phase: walking,
+          round: 1,
+          age: 0,
+          walk: 0,
+          waypoint: 1,
+          cooldown: 4,
+          biteWait: 0,
+          x: gate.offsetX + axis.x * (gate.radius + depth) + axis.z * side,
+          z: gate.offsetZ + axis.z * (gate.radius + depth) - axis.x * side,
+          yaw: Math.atan2(-axis.x, -axis.z)
+        });
+      }
+      if (!this.capture() && s.phase !== caged && s.phase !== escaping) {
+        this.offer();
+        if (restoreVisual && s.phase !== raging && s.cooldown > 0 && s.throwX !== void 0)
+          this.showLastHit(restoreVisual, lossCooldown - s.cooldown);
+      }
+      this.draw();
+    }
+    offer() {
+      this.ctx.gameplay.offer({
+        title: "Cage the dinosaur",
+        description: "Stop stampedes and protect fares for 5 minutes.",
+        videoDismissed: "Finish the video to cage the dinosaur.",
+        instance: this.state.round,
+        header: "event",
+        icon: cageIcon
+      });
+    }
+    capture() {
+      const s = this.state;
+      if (s.phase === caged || s.phase === escaping || !this.ctx.gameplay.takeAction()) return false;
+      s.phase = caged;
+      s.rageClock = 0;
+      s.chainedCatch = 0;
+      s.age = 0;
+      this.tracking = false;
+      this.ctx.gameplay.offer();
+      return true;
+    }
+    update(seconds) {
+      const s = this.state;
+      if (this.capture()) {
+        this.draw();
+        return;
+      }
+      while (seconds > 0) {
+        if (s.phase === caged || s.phase === escaping) {
+          const duration2 = s.phase === caged ? this.cageSeconds : escapeSeconds;
+          const remaining = duration2 - s.age;
+          if (seconds < remaining) {
+            s.age += seconds;
+            break;
+          }
+          seconds -= remaining;
+          s.age = 0;
+          if (s.phase === caged) s.phase = escaping;
+          else {
+            s.phase = walking;
+            s.round++;
+            s.cooldown = s.biteWait = this.nextSearch = 0;
+            this.offer();
+          }
+        } else if (s.phase === raging) {
+          const dt = Math.min(seconds, 0.1, stampedeTiming.duration - s.age);
+          seconds -= dt;
+          this.stampede.update(dt, s.age, seconds);
+          s.age += dt;
+          s.rageClock = s.age;
+          if (s.age >= stampedeTiming.duration - 1e-9) {
+            s.phase = walking;
+            s.rageClock = stampedeTiming.duration;
+            s.age = 0;
+            s.biteWait = 0.85;
+            this.tracking = false;
+            this.nextSearch = 0;
+          }
+        } else {
+          const kind = s.phase === biting ? "bite" : s.phase === kicking ? "kick" : void 0;
+          const dt = Math.min(seconds, 0.1, ragePeriod - s.rageClock, kind ? attacks[kind].length - s.age : Infinity);
+          seconds -= dt;
+          this.remaining = seconds;
+          s.cooldown = Math.max(0, s.cooldown - dt);
+          s.biteWait = Math.max(0, s.biteWait - dt);
+          s.rageClock += dt;
+          if (kind) this.attack(kind, dt);
+          else this.walk(dt);
+          if (s.rageClock >= ragePeriod - 1e-9) {
+            s.phase = raging;
+            s.age = s.rageClock = s.cooldown = s.chainedCatch = 0;
+            this.stampede.begin();
+            this.rageEffects?.start(s.x, s.z, seconds);
+          }
+        }
+      }
+      this.draw();
+    }
+    walk(dt) {
+      const s = this.state;
+      const { gate, approachAxis: axis } = this.ctx.scene;
+      const kind = s.nextKick ? "kick" : "bite";
+      const { forward: reach, side: lateral } = attacks[kind];
+      const hunting = s.cooldown < 1.8;
+      this.nextSearch -= dt;
+      if (this.nextSearch <= 0) {
+        this.nextSearch = 0.1;
+        this.tracking = hunting && this.findRider(reach, lateral);
+      }
+      const toPreyX = this.prey.x - s.x, toPreyZ = this.prey.z - s.z;
+      const preyRange = Math.hypot(toPreyX, toPreyZ);
+      const chasing = hunting && this.tracking && preyRange < 8 && preyRange > 0.35;
+      const stop = patrol[s.waypoint];
+      let depth = stop[0], side = stop[1];
+      const aim = Math.atan2(toPreyX, toPreyZ) - Math.atan2(lateral, reach);
+      if (chasing) {
+        const px = this.prey.x - gate.offsetX - Math.sin(aim) * reach - Math.cos(aim) * lateral;
+        const pz = this.prey.z - gate.offsetZ - Math.cos(aim) * reach + Math.sin(aim) * lateral;
+        depth = Math.max(0.65, Math.min(8.5, px * axis.x + pz * axis.z - gate.radius));
+        side = Math.max(-5.75, Math.min(5.75, px * axis.z - pz * axis.x));
+      }
+      const dx = gate.offsetX + axis.x * (gate.radius + depth) + axis.z * side - s.x;
+      const dz = gate.offsetZ + axis.z * (gate.radius + depth) - axis.x * side - s.z;
+      const distance = Math.hypot(dx, dz);
+      if (!chasing && distance < 0.45) s.waypoint = (s.waypoint + 1) % patrol.length;
+      const desired = chasing ? aim : Math.atan2(dx, dz);
+      const difference = Math.atan2(Math.sin(desired - s.yaw), Math.cos(desired - s.yaw));
+      s.yaw += Math.max(-2.5 * dt, Math.min(2.5 * dt, difference));
+      const forwardX = Math.sin(s.yaw), forwardZ = Math.cos(s.yaw);
+      const requiredTime = attacks[kind].length + (kind === "kick" ? attacks.bite.length : 0);
+      if (chasing && !s.cooldown && !s.biteWait && s.rageClock + requiredTime < ragePeriod && Math.hypot(
+        toPreyX - reach * forwardX - lateral * forwardZ,
+        toPreyZ - reach * forwardZ + lateral * forwardX
+      ) < 0.85) {
+        s.phase = kind === "bite" ? biting : kicking;
+        s.age = 0;
+        this.nextSearch = 0;
+        return;
+      }
+      const gaitSeconds = dt * (chasing ? 1.75 : 1);
+      const travel = Math.min(distance, walkSpeed * gaitSeconds);
+      if (distance > 1e-3) {
+        const stride = travel * Math.max(0, (forwardX * dx + forwardZ * dz) / distance);
+        s.x += dx / distance * stride;
+        s.z += dz / distance * stride;
+      }
+      s.walk += gaitSeconds;
+    }
+    findRider(reach, side) {
+      const s = this.state, sin = Math.sin(s.yaw), cos = Math.cos(s.yaw);
+      this.prey.x = s.x + sin * reach + cos * side;
+      this.prey.z = s.z + cos * reach - sin * side;
+      return this.ctx.gameplay.targetWalker(this.prey, true, true);
+    }
+    attack(kind, dt) {
+      const s = this.state, before = s.age;
+      const { contact, length, forward, side, radius } = attacks[kind];
+      s.age += dt;
+      const catching = kind === "bite" && s.chainedCatch === 1;
+      if (!catching && before < contact) {
+        const sin = Math.sin(s.yaw), cos = Math.cos(s.yaw);
+        this.nextSearch -= dt;
+        if (this.nextSearch <= 0) {
+          this.nextSearch = 0.045;
+          this.tracking = this.findRider(forward, side);
+        }
+        if (this.tracking) {
+          const dx = this.prey.x - s.x, dz = this.prey.z - s.z;
+          if (Math.hypot(dx - sin * forward - cos * side, dz - cos * forward + sin * side) < 2.3) {
+            const aimTime = Math.min(dt, contact - before);
+            const desired = Math.atan2(dx, dz) - Math.atan2(side, forward);
+            const delta = Math.atan2(Math.sin(desired - s.yaw), Math.cos(desired - s.yaw));
+            s.yaw += Math.max(-2.2 * aimTime, Math.min(2.2 * aimTime, delta));
+            const rangeError = Math.hypot(dx, dz) - Math.hypot(forward, side);
+            const shift = Math.max(-2.35 * aimTime, Math.min(2.35 * aimTime, rangeError));
+            s.x += Math.sin(s.yaw) * shift;
+            s.z += Math.cos(s.yaw) * shift;
+          }
+        }
+        if (s.age >= contact) this.contact(kind, forward, side, radius, this.remaining + s.age - contact);
+      }
+      if (s.age >= length) {
+        s.phase = kind === "kick" && s.chainedCatch ? biting : walking;
+        if (s.phase === walking) s.chainedCatch = 0;
+        s.age = 0;
+        s.biteWait = 0.85;
+        this.nextSearch = 0;
+      }
+    }
+    contact(kind, forward, side, radius, age) {
+      const { x: hipX, z: hipZ, yaw } = this.state;
+      const { gameplay } = this.ctx;
+      if (this.state.cooldown || gameplay.passengers.available < 2) return;
+      const sin = Math.sin(yaw), cos = Math.cos(yaw);
+      const x = hipX + sin * forward + cos * side, z = hipZ + cos * forward - sin * side;
+      this.victim.x = x;
+      this.victim.z = z;
+      if (!gameplay.targetWalker(this.victim, true, true) || Math.hypot(this.victim.x - x, this.victim.z - z) > radius) return;
+      const { x: riderX, z: riderZ } = this.victim;
+      const unpaid = this.unpaidCount();
+      if (!gameplay.hitWalkers(riderX, riderZ, riderX, riderZ, 1e-4, 1, true)) return;
+      const pending = this.unpaidCount() === unpaid;
+      const s = this.state;
+      s.cooldown = lossCooldown - (s.age - attacks[kind].contact);
+      s.nextKick = kind === "bite" ? 1 : 0;
+      s.throwIndex = ((s.throwIndex ?? 0) + 1) % 20;
+      s.throwX = riderX;
+      s.throwZ = riderZ;
+      s.throwYaw = yaw;
+      s.throwPending = Number(pending);
+      s.chainedCatch = Number(kind === "kick" && s.throwIndex % 4 === 2);
+      this.showLastHit(this.impact, age);
+    }
+    showLastHit(show, age) {
+      const s = this.state;
+      const kind = s.nextKick ? "bite" : "kick";
+      show(
+        kind,
+        s.throwX,
+        s.throwZ,
+        age,
+        s.throwYaw,
+        !!s.throwPending,
+        s.throwIndex % 5 === 2,
+        kind === "kick" && s.throwIndex % 4 === 2
+      );
+    }
+    unpaidCount() {
+      let count = 0;
+      for (const station of this.ctx.read.stations) count += station.unpaidWalkers;
+      return count;
+    }
+    draw() {
+      const s = this.state;
+      const mode = s.phase === walking ? "walk" : s.phase === biting ? "bite" : s.phase === kicking ? "kick" : s.phase === raging ? "rage" : s.phase === caged ? "caged" : "escape";
+      this.pose(s.x, s.z, s.yaw, mode, s.phase === walking ? s.walk : s.age);
+    }
+    end() {
+      this.ctx.gameplay.offer();
+    }
+  };
+
+  // src/lte/eventClass/dinosaur-breakout/DinosaurImpact.ts
+  var impactSounds = {
+    kick: [
+      { waveform: "sine", fromHz: 112, toHz: 42, attackMs: 4, decayMs: 270, gain: 0.054, delayMs: 0 },
+      { waveform: "triangle", fromHz: 260, toHz: 101, decayMs: 105, gain: 0.029, delayMs: 1 },
+      { waveform: "sine", noise: true, fromHz: 1400, toHz: 310, decayMs: 180, gain: 0.02, delayMs: 12 }
+    ],
+    bite: [
+      { waveform: "sine", noise: true, fromHz: 2600, toHz: 980, attackMs: 2, decayMs: 70, gain: 0.032, delayMs: 0 },
+      { waveform: "triangle", fromHz: 485, toHz: 130, attackMs: 2, decayMs: 96, gain: 0.036, delayMs: 8 },
+      { waveform: "sine", fromHz: 130, toHz: 60, decayMs: 140, gain: 0.031, delayMs: 30 }
+    ]
+  };
+  var ochre = new Color(11628598);
+  var chalk = new Color(16768914);
+  var dust = new Color(14261088);
+  var ivory = new Color(16773055);
+  var circle = Array.from({ length: 33 }, (_, i) => [Math.cos(i * Math.PI / 16), Math.sin(i * Math.PI / 16)]);
+  var duration = { kick: 0.46, bite: 0.24 };
+  var DinosaurImpact = class {
+    constructor(ctx) {
+      this.ctx = ctx;
+      this.geometry.setAttribute("position", this.positions);
+      this.geometry.setAttribute("color", this.colors);
+      this.geometry.setDrawRange(0, 0);
+      this.material.outputNode = ctx.scene.output;
+      this.mesh.visible = false;
+      this.mesh.frustumCulled = false;
+      this.mesh.renderOrder = 5;
+      ctx.scene.root.add(this.mesh);
+    }
+    ctx;
+    geometry = new BufferGeometry();
+    positions = new BufferAttribute(new Float32Array(336 * 3), 3).setUsage(DynamicDrawUsage);
+    colors = new BufferAttribute(new Float32Array(336 * 3), 3).setUsage(DynamicDrawUsage);
+    material = new MeshBasicNodeMaterial({
+      vertexColors: true,
+      transparent: true,
+      depthWrite: false,
+      side: DoubleSide,
+      forceSinglePass: true
+    });
+    mesh = new Mesh(this.geometry, this.material);
+    right = new Vector3();
+    up = new Vector3();
+    screen = new Vector3();
+    count = 0;
+    age = 0;
+    kind = "kick";
+    show(kind, x, z, age) {
+      if (age >= duration[kind]) return;
+      this.kind = kind;
+      this.age = age;
+      this.mesh.position.set(x, kind === "bite" ? 0.91 : 0.045, z);
+      this.mesh.visible = true;
+      this.material.depthTest = kind === "kick";
+      this.update(0);
+      if (age < 0.2) {
+        this.screen.copy(this.mesh.position).project(this.ctx.scene.camera);
+        this.ctx.audio.play(impactSounds[kind], Math.max(-0.75, Math.min(0.75, this.screen.x * 0.65)), kind);
+      }
+    }
+    update(dt) {
+      if (!this.mesh.visible) return;
+      this.age += dt;
+      if (this.age >= duration[this.kind]) {
+        this.mesh.visible = false;
+        return;
+      }
+      const camera = this.ctx.scene.camera;
+      camera.updateWorldMatrix(true, false);
+      this.right.setFromMatrixColumn(camera.matrixWorld, 0);
+      this.up.setFromMatrixColumn(camera.matrixWorld, 1);
+      const t = this.age / duration[this.kind];
+      this.material.opacity = Math.min(1, (1 - t) * 3);
+      this.count = 0;
+      if (this.kind === "kick") this.kick(t);
+      else this.bite(t);
+      this.geometry.setDrawRange(0, this.count);
+      for (const attribute of [this.positions, this.colors]) {
+        attribute.clearUpdateRanges();
+        attribute.addUpdateRange(0, this.count * 3);
+        attribute.needsUpdate = true;
+      }
+    }
+    vertex(x, y, z, color) {
+      this.positions.setXYZ(this.count, x, y, z);
+      this.colors.setXYZ(this.count++, color.r, color.g, color.b);
+    }
+    face(x, y, z, dx, dy, color) {
+      this.vertex(
+        x + this.right.x * dx + this.up.x * dy,
+        y + this.right.y * dx + this.up.y * dy,
+        z + this.right.z * dx + this.up.z * dy,
+        color
+      );
+    }
+    ring(radius, width, y, color) {
+      for (let i = 0; i < 32; i++) {
+        const [ax, az] = circle[i], [bx, bz] = circle[i + 1], inner = radius - width;
+        this.vertex(ax * inner, y, az * inner, color);
+        this.vertex(ax * radius, y, az * radius, color);
+        this.vertex(bx * radius, y, bz * radius, color);
+        this.vertex(bx * radius, y, bz * radius, color);
+        this.vertex(bx * inner, y, bz * inner, color);
+        this.vertex(ax * inner, y, az * inner, color);
+      }
+    }
+    kick(t) {
+      const spread = 1 - (1 - t) ** 2;
+      const radius = 0.2 + 0.8 * spread;
+      this.ring(radius, 0.15 - 0.08 * t, 0.025, ochre);
+      for (let i = 0; i < 5; i++) {
+        const angle = i * 2.4, distance = 0.16 + spread * (0.58 + i % 3 * 0.14);
+        const x = Math.cos(angle) * distance, z = Math.sin(angle) * distance;
+        const size = (0.13 + 0.08 * Math.sin(Math.PI * t)) * (1 - t * 0.4);
+        const y = size * 0.6 + 0.5 * spread + 0.12 * Math.sin(i);
+        for (let edge = 0; edge < 8; edge++) {
+          const [ax, ay] = circle[edge * 4], [bx, by] = circle[(edge + 1) * 4];
+          this.face(x, y, z, 0, 0, dust);
+          this.face(x, y, z, ax * size, ay * size * 0.8, ay > 0.1 ? chalk : ochre);
+          this.face(x, y, z, bx * size, by * size * 0.8, by > 0.1 ? chalk : ochre);
+        }
+      }
+    }
+    bite(t) {
+      for (let i = 0; i < 4; i++) {
+        const [dx, dy] = circle[i * 8 + 3], inner = 0.27 + 0.32 * t, outer = inner + 0.18 * (1 - t);
+        this.face(0, 0, 0, dx * inner - dy * 0.04, dy * inner + dx * 0.04, ivory);
+        this.face(0, 0, 0, dx * outer, dy * outer, chalk);
+        this.face(0, 0, 0, dx * inner + dy * 0.04, dy * inner - dx * 0.04, ivory);
+      }
+    }
+    dispose() {
+      this.mesh.removeFromParent();
+      this.geometry.dispose();
+      this.material.dispose();
+    }
+  };
+
+  // src/lte/eventClass/dinosaur-breakout/RangerTrip.ts
+  var smooth = (u) => u * u * (3 - 2 * u);
+  var RangerTrip = class {
+    lastUnpaid;
+    clockKey;
+    queuedKey;
+    constructor(slot) {
+      this.clockKey = "rangerTripSeconds" + slot;
+      this.queuedKey = "rangerTripQueued" + slot;
+    }
+    distance(station, dt, saved) {
+      const { state, unpaidWalkers, cycleSeconds } = station;
+      const newLoad = this.lastUnpaid !== void 0 && unpaidWalkers > this.lastUnpaid;
+      this.lastUnpaid = unpaidWalkers;
+      const key = this.clockKey;
+      const automatic = state === "automated";
+      const duration2 = Math.max(automatic ? 2.5 : 1, cycleSeconds);
+      const finishingFastTrip = cycleSeconds < 1 && (saved[key] !== void 0 || newLoad);
+      if (state === "locked" || state === "ready" && !finishingFastTrip) {
+        delete saved[key];
+        delete saved[this.queuedKey];
+        return 0;
+      }
+      let age = saved[key];
+      if (age === void 0) {
+        if (automatic && !newLoad) return 0;
+        age = 0;
+      } else if (newLoad && (automatic || finishingFastTrip)) {
+        saved[this.queuedKey] = 1;
+      }
+      age = Math.min(duration2, age + dt);
+      if (age >= duration2 && saved[this.queuedKey]) {
+        delete saved[this.queuedKey];
+        saved[key] = 0;
+      } else if (age >= duration2 && (automatic || state === "ready")) delete saved[key];
+      else saved[key] = age;
+      const dwell = Math.min(duration2 * 0.065, automatic ? 0.55 : 0.18);
+      const drive = Math.min(duration2 * 0.42, 1.15);
+      const u = Math.max(0, Math.min(1, (age - dwell) / drive, (duration2 - age) / drive));
+      return smooth(u);
+    }
+  };
+
+  // src/lte/eventClass/dinosaur-breakout/RangerStations.ts
+  var fleet = [
+    { mesh: "RangerJeep", doorZ: -0.15 },
+    { mesh: "FieldPickup", doorZ: 0.1 },
+    { mesh: "Medical4x4", doorZ: -0.72 },
+    { mesh: "SafariTransport", doorZ: -0.64 }
+  ];
+  function boardingSteps() {
+    const positions = [], colors = [];
+    for (const [x, y, width, height, depth, hex] of [
+      [0.56, 0.085, 0.34, 0.17, 0.9, 8357757],
+      [0.464, 0.173, 0.095, 8e-3, 0.82, 15842639],
+      [0.86, 0.128, 0.26, 0.256, 0.9, 7568755],
+      [1.16, 0.174, 0.34, 0.348, 0.9, 6450532]
+    ]) {
+      const box = new BoxGeometry(width, height, depth);
+      const vertices = box.getAttribute("position"), index = box.index, color = new Color(hex);
+      for (let i = 0; i < index.count; i++) {
+        const v = index.getX(i);
+        positions.push(vertices.getX(v) + x, vertices.getY(v) + y, vertices.getZ(v));
+        colors.push(color.r, color.g, color.b);
+      }
+      box.dispose();
+    }
+    const geometry = new BufferGeometry();
+    geometry.setAttribute("position", new Float32BufferAttribute(positions, 3));
+    geometry.setAttribute("color", new Float32BufferAttribute(colors, 3));
+    geometry.computeVertexNormals();
+    return geometry;
+  }
+  var RangerStations = class {
+    constructor(ctx) {
+      this.ctx = ctx;
+      this.ready = this.load();
+    }
+    ctx;
+    ready;
+    bays = [];
+    center = new Vector3();
+    disposed = false;
+    async load() {
+      const { scene } = this.ctx;
+      const bytes = this.ctx.asset("ranger-vehicles");
+      const file = await new GLTFLoader().parseAsync(new Uint8Array(bytes).buffer, "");
+      try {
+        if (this.disposed) return;
+        file.scene.updateMatrixWorld(true);
+        const models = fleet.map(({ mesh: name }) => {
+          const mesh = file.scene.getObjectByName(name);
+          if (!mesh?.isMesh || !mesh.geometry.hasAttribute("color") || !mesh.geometry.hasAttribute("normal"))
+            throw Error("Dinosaur Breakout requires a painted vehicle: " + name);
+          return mesh;
+        });
+        const ground = scene.paint(0.93);
+        scene.buildParts(() => {
+          for (const mesh of models) {
+            const geometry = mesh.geometry.clone().applyMatrix4(mesh.matrixWorld);
+            geometry.computeBoundingBox();
+            const bounds = geometry.boundingBox;
+            const vehicle = scene.clay(geometry, scene.paint(0.7));
+            vehicle.name = mesh.name;
+            const landing = scene.clay(boardingSteps(), ground);
+            landing.name = mesh.name + " boarding steps";
+            this.bays.push({
+              vehicle,
+              landing,
+              halfWidth: Math.max(-bounds.min.x, bounds.max.x),
+              trip: new RangerTrip(this.bays.length)
+            });
+          }
+        });
+        this.update(0);
+      } finally {
+        file.scene.traverse((object) => {
+          const mesh = object;
+          if (!mesh.isMesh) return;
+          mesh.geometry.dispose();
+          for (const material of Array.isArray(mesh.material) ? mesh.material : [mesh.material]) material.dispose();
+        });
+      }
+    }
+    update(dt) {
+      if (this.disposed || !this.bays.length) return;
+      const { scene, read } = this.ctx;
+      const { gate, approachAxis } = scene;
+      for (const station of read.stations) {
+        const bay = this.bays[station.slot];
+        if (!bay) continue;
+        const { vehicle, landing } = bay;
+        landing.visible = scene.stationCenter(station.slot, this.center);
+        const distance = bay.trip.distance(station, dt, this.ctx.gameplay.state);
+        vehicle.visible = landing.visible && distance < 1;
+        if (!landing.visible) continue;
+        const x = this.center.x, z = this.center.z;
+        const side = (x - gate.offsetX) * approachAxis.z - (z - gate.offsetZ) * approachAxis.x >= 0 ? 1 : -1;
+        const yaw = side * Math.PI / 6;
+        const sin = Math.sin(yaw), cos = Math.cos(yaw);
+        const outwardX = side * cos, outwardZ = -side * sin;
+        const doorGap = cos + 0.16;
+        const offset = doorGap + bay.halfWidth;
+        const doorZ = fleet[station.slot].doorZ;
+        landing.rotation.y = side > 0 ? yaw : yaw + Math.PI;
+        landing.position.set(x, 0, z);
+        const travel = 17 * distance;
+        const afterSteps = Math.max(0, travel - 4.35), bend = Math.min(7, afterSteps);
+        const turn = bend / 7, arc = bend * turn / 2;
+        const forward = Math.min(4.35, travel) + bend - arc;
+        const outward = arc + Math.max(0, afterSteps - 7);
+        const laneX = side * approachAxis.z, laneZ = -side * approachAxis.x;
+        vehicle.position.set(
+          x + outwardX * offset + sin * (forward - doorZ) + laneX * outward,
+          0,
+          z + outwardZ * offset + cos * (forward - doorZ) + laneZ * outward
+        );
+        vehicle.rotation.y = Math.atan2(sin * (1 - turn) + laneX * turn, cos * (1 - turn) + laneZ * turn);
+        vehicle.scale.setScalar(smooth(Math.min(1, (1 - distance) * 18)));
+        const brightness = station.state === "locked" ? 0.44 : 1;
+        vehicle.paint.color.setRGB(brightness, brightness, brightness);
+      }
+    }
+    dispose() {
+      this.disposed = true;
+      for (const { vehicle, landing } of this.bays) vehicle.visible = landing.visible = false;
+    }
+  };
+
+  // src/lte/eventClass/dinosaur-breakout/StampedeLossTally.ts
+  var life = 1.4;
+  var paper = new Color(16770476);
+  var ink = new Color(2368799);
+  var digits = [
+    [1, 2, 2.5, 0.6, 4.7, 0.6, 6, 2.3, 6, 8, 4.7, 9.4, 2.4, 9.4, 1, 7.8, 1, 2],
+    [1, 2.9, 3.7, 0.7, 3.7, 9.3, 1.6, 9.3, 5.8, 9.3],
+    [0.8, 2.5, 2.1, 0.8, 4.7, 0.7, 6, 2.3, 5.7, 4.2, 0.9, 9.2, 6.2, 9.2],
+    [0.9, 1, 5.9, 1, 3.2, 4.7, 5.2, 4.9, 6.1, 6.4, 5.7, 8.6, 4, 9.4, 2, 9.3, 0.7, 8.4],
+    [5, 9.3, 5, 0.7, 0.5, 6.5, 6.6, 6.5],
+    [5.8, 1, 1.4, 1, 1.1, 4.7, 3.8, 4.5, 5.8, 5.4, 6, 7.5, 5, 9.1, 2.7, 9.4, 0.8, 8.7],
+    [5.6, 1, 3.8, 0.7, 2.3, 1.4, 1, 3.6, 0.9, 7.4, 2.1, 9.1, 4.4, 9.4, 5.9, 7.7, 5.7, 5.7, 4.3, 4.9, 2.5, 5, 1.1, 6.4],
+    [0.6, 1, 6.3, 1, 2.8, 9.3],
+    [3.5, 4.8, 1.4, 3.7, 1.2, 2, 2.5, 0.7, 4.5, 0.7, 5.9, 2, 5.7, 3.7, 3.5, 4.8, 1.3, 6.1, 1, 7.9, 2.4, 9.3, 4.8, 9.3, 6, 7.9, 5.8, 6.1, 3.5, 4.8],
+    [1.6, 9.1, 3.8, 9.3, 5.8, 7.5, 6, 3, 4.8, 0.9, 2.2, 0.7, 0.9, 2.4, 1.1, 4.3, 2.5, 5.3, 4.4, 5.1, 5.8, 3.8]
+  ];
+  var circle2 = Array.from({ length: 11 }, (_, i) => [Math.cos(i * Math.PI / 5), Math.sin(i * Math.PI / 5)]);
+  var StampedeLossTally = class {
+    constructor(ctx) {
+      this.ctx = ctx;
+      this.geometry.setAttribute("position", this.positions);
+      this.geometry.setAttribute("color", this.colors);
+      this.material.outputNode = ctx.scene.output;
+      this.mesh.frustumCulled = false;
+      this.mesh.renderOrder = 6;
+      this.mesh.visible = false;
+      this.mesh.name = "Stampede passenger losses";
+      ctx.scene.root.add(this.mesh);
+    }
+    ctx;
+    geometry = new BufferGeometry();
+    positions = new BufferAttribute(new Float32Array(6e3 * 3), 3).setUsage(DynamicDrawUsage);
+    colors = new BufferAttribute(new Float32Array(6e3 * 3), 3).setUsage(DynamicDrawUsage);
+    material = new MeshBasicNodeMaterial({
+      vertexColors: true,
+      transparent: true,
+      depthTest: false,
+      depthWrite: false,
+      side: DoubleSide,
+      forceSinglePass: true
+    });
+    mesh = new Mesh(this.geometry, this.material);
+    age = Infinity;
+    count = 0;
+    x = 0;
+    z = 0;
+    reset() {
+      this.ctx.gameplay.state.rageLossCount = 0;
+      this.mesh.visible = false;
+      this.age = Infinity;
+    }
+    hit(x, z, hits, age) {
+      if (hits <= 0) return;
+      const state = this.ctx.gameplay.state;
+      state.rageLossCount = (state.rageLossCount ?? 0) + hits;
+      if (age >= life) return;
+      this.x = x;
+      this.z = z;
+      this.age = age;
+      this.build(state.rageLossCount);
+      this.update(0);
+    }
+    update(dt) {
+      this.age += dt;
+      this.mesh.visible = this.age < life;
+      if (!this.mesh.visible) return;
+      const camera = this.ctx.scene.camera, pixels = 2 / (390 * camera.projectionMatrix.elements[0]);
+      this.mesh.position.set(this.x, 2.65, this.z);
+      this.mesh.quaternion.copy(camera.quaternion);
+      this.mesh.translateY((12 + 4 * Math.min(1, this.age / 0.35)) * pixels);
+      this.mesh.scale.setScalar(pixels * (1 + 0.08 * Math.max(0, 1 - this.age / 0.16)));
+      this.material.opacity = Math.min(1, (life - this.age) / 0.27);
+    }
+    build(total) {
+      const text = String(total), width = 32 + 11 * text.length, left = -width * 0.5;
+      this.count = 0;
+      this.capsule(left, width, 11.5, ink);
+      this.capsule(left + 1.2, width - 2.4, 10.3, paper);
+      const icon = left + 11;
+      this.disc(icon, 5.5, 2.65, ink);
+      this.line(icon, 1.2, icon, -1.8, 2.3);
+      for (const side of [-1, 1]) {
+        this.line(icon + side * 0.9, 1.4, icon + side * 3.6, -1.3, 1.03);
+        this.line(icon + side * 0.75, -2, icon + side * 2, -6, 1.17);
+      }
+      this.line(left + 19, 0, left + 24, 0, 1.35);
+      for (let digit = 0; digit < text.length; digit++) {
+        const path = digits[text.charCodeAt(digit) - 48], x = left + 28 + digit * 11;
+        for (let i = 2; i < path.length; i += 2) {
+          this.line(x + path[i - 2] * 1.18, 6 - path[i - 1] * 1.2, x + path[i] * 1.18, 6 - path[i + 1] * 1.2, 1.11);
+        }
+      }
+      this.geometry.setDrawRange(0, this.count);
+      for (const attr of [this.positions, this.colors]) {
+        attr.clearUpdateRanges();
+        attr.addUpdateRange(0, this.count * 3);
+        attr.needsUpdate = true;
+      }
+    }
+    capsule(left, width, r, color) {
+      const a = left + r, b = left + width - r;
+      this.quad(a, -r, b, -r, b, r, a, r, color);
+      this.disc(a, 0, r, color);
+      this.disc(b, 0, r, color);
+    }
+    line(ax, ay, bx, by, r) {
+      const dx = bx - ax, dy = by - ay, k = r / Math.hypot(dx, dy);
+      const nx = -dy * k, ny = dx * k;
+      this.quad(ax + nx, ay + ny, bx + nx, by + ny, bx - nx, by - ny, ax - nx, ay - ny, ink);
+      this.disc(ax, ay, r, ink);
+      this.disc(bx, by, r, ink);
+    }
+    disc(x, y, radius, color) {
+      for (let i = 0; i < 10; i++) {
+        this.vertex(x, y, color);
+        this.vertex(x + circle2[i][0] * radius, y + circle2[i][1] * radius, color);
+        this.vertex(x + circle2[i + 1][0] * radius, y + circle2[i + 1][1] * radius, color);
+      }
+    }
+    quad(ax, ay, bx, by, cx, cy, dx, dy, color) {
+      this.vertex(ax, ay, color);
+      this.vertex(bx, by, color);
+      this.vertex(cx, cy, color);
+      this.vertex(cx, cy, color);
+      this.vertex(dx, dy, color);
+      this.vertex(ax, ay, color);
+    }
+    vertex(x, y, color) {
+      this.positions.setXYZ(this.count, x, y, 0);
+      this.colors.setXYZ(this.count++, color.r, color.g, color.b);
+    }
+    dispose() {
+      this.mesh.removeFromParent();
+      this.geometry.dispose();
+      this.material.dispose();
+    }
+  };
+
+  // src/lte/eventClass/dinosaur-breakout/StampedeEffects.ts
+  var stampedeSounds = {
+    stampedeRoar: [
+      { waveform: "triangle", fromHz: 106, toHz: 41, attackMs: 52, holdMs: 70, decayMs: 350, gain: 0.063, delayMs: 0 },
+      { waveform: "sine", noise: true, fromHz: 1080, toHz: 170, attackMs: 68, decayMs: 360, gain: 0.046, delayMs: 15 },
+      { waveform: "triangle", fromHz: 193, toHz: 64, decayMs: 260, gain: 0.02, delayMs: 96 }
+    ],
+    stampedeFoot: [
+      { waveform: "sine", fromHz: 92, toHz: 38, attackMs: 2, decayMs: 128, gain: 0.038, delayMs: 0 },
+      { waveform: "sine", noise: true, fromHz: 665, toHz: 165, decayMs: 100, gain: 0.014, delayMs: 3 }
+    ],
+    stampedeHit: [
+      { waveform: "triangle", fromHz: 174, toHz: 42, attackMs: 2, decayMs: 160, gain: 0.06, delayMs: 0 },
+      { waveform: "sine", noise: true, fromHz: 1800, toHz: 300, decayMs: 130, gain: 0.033, delayMs: 5 },
+      { waveform: "triangle", fromHz: 510, toHz: 162, decayMs: 125, gain: 0.016, delayMs: 23 }
+    ]
+  };
+  var dustLife = 0.56;
+  var fallLife = 0.94;
+  var amber = new Color(16756531);
+  var honey = new Color(16768133);
+  var ochre2 = new Color(11303253);
+  var clayDust = new Color(14333322);
+  var dustLight = new Color(16768938);
+  var circle3 = Array.from({ length: 25 }, (_, i) => [Math.cos(i * Math.PI / 12), Math.sin(i * Math.PI / 12)]);
+  var saturate = (n) => Math.max(0, Math.min(1, n));
+  function fallingPassenger() {
+    const sphere = new SphereGeometry(1, 6, 4);
+    const position = sphere.attributes.position, index = sphere.index;
+    const vertices = [];
+    function part(x, y, rx, ry, rz, turn) {
+      const sin = Math.sin(turn), cos = Math.cos(turn);
+      for (let i = 0; i < index.count; i++) {
+        const j = index.getX(i), nx = position.getX(j), ny = position.getY(j), nz = position.getZ(j);
+        vertices.push(
+          x + cos * rx * nx - sin * ry * ny,
+          y + sin * rx * nx + cos * ry * ny,
+          rz * nz,
+          0.76 + 0.24 * ny + 0.1 * nx + 0.08 * nz
+        );
+      }
+    }
+    part(0, 0.35, 0.225, 0.225, 0.221, 0);
+    part(0, 0, 0.185, 0.218, 0.146, 0);
+    for (const side of [-1, 1]) {
+      part(side * 0.255, 0.044, 0.062, 0.192, 0.063, side * 0.94);
+      part(side * 0.128, -0.278, 0.075, 0.205, 0.077, side * 0.25);
+    }
+    sphere.dispose();
+    return new Float32Array(vertices);
+  }
+  var passenger = fallingPassenger();
+  var dustSlots = 4;
+  var fallSlots = 8;
+  var maxVertices = dustSlots * (24 * 6 + 5 * 8 * 3 + 5 * 3) + fallSlots * passenger.length / 4 + 24 * 6 * 2;
+  var StampedeEffects = class {
+    constructor(ctx) {
+      this.ctx = ctx;
+      this.tally = new StampedeLossTally(ctx);
+      this.passengerColor = new Color(ctx.skin.scene.humanColor ?? "#424242");
+      this.pendingColor = new Color(ctx.skin.scene.sleepingHumanColor ?? "#a61927");
+      this.geometry.setAttribute("position", this.positions);
+      this.geometry.setAttribute("color", this.colors);
+      this.geometry.setAttribute("strength", this.strengths);
+      this.geometry.setDrawRange(0, 0);
+      this.material.opacityNode = TSL.attribute("strength", "float");
+      this.material.outputNode = ctx.scene.output;
+      this.mesh.name = "Stampede footfalls and fallen passengers";
+      this.mesh.visible = false;
+      this.mesh.frustumCulled = false;
+      this.mesh.renderOrder = 5;
+      ctx.scene.root.add(this.mesh);
+    }
+    ctx;
+    geometry = new BufferGeometry();
+    positions = new BufferAttribute(new Float32Array(3 * maxVertices), 3).setUsage(DynamicDrawUsage);
+    colors = new BufferAttribute(new Float32Array(3 * maxVertices), 3).setUsage(DynamicDrawUsage);
+    strengths = new BufferAttribute(new Float32Array(maxVertices), 1).setUsage(DynamicDrawUsage);
+    material = new MeshBasicNodeMaterial({
+      vertexColors: true,
+      transparent: true,
+      depthWrite: false,
+      side: DoubleSide,
+      forceSinglePass: true
+    });
+    mesh = new Mesh(this.geometry, this.material);
+    warning = { x: 0, z: 0, age: Infinity };
+    prints = Array.from({ length: dustSlots }, () => ({ x: 0, z: 0, yaw: 0, age: Infinity, hit: false }));
+    fallen = Array.from({ length: fallSlots }, () => ({ x: 0, z: 0, yaw: 0, age: Infinity, reach: 0, pending: false }));
+    tally;
+    passengerColor;
+    pendingColor;
+    right = new Vector3();
+    up = new Vector3();
+    screen = new Vector3();
+    printIndex = 0;
+    fallIndex = 0;
+    count = 0;
+    longFrame = false;
+    start(x, z, age) {
+      this.tally.reset();
+      if (age >= stampedeTiming.windup) return;
+      this.warning.x = x;
+      this.warning.z = z;
+      this.warning.age = Math.max(0, age);
+      this.sound("stampedeRoar", x, z, age);
+      this.draw();
+    }
+    step(x, z, yaw, hits, age, pendingHits = 0) {
+      age = Math.max(0, age);
+      this.tally.hit(x, z, hits, age);
+      if (age < dustLife) {
+        const print = this.prints[this.printIndex++ % this.prints.length];
+        print.x = x;
+        print.z = z;
+        print.yaw = yaw;
+        print.hit = hits > 0;
+        print.age = age;
+        this.sound(print.hit ? "stampedeHit" : "stampedeFoot", x, z, age);
+      }
+      if (age >= fallLife) return;
+      for (let i = 0; i < Math.min(hits, fallSlots); i++) {
+        const j = this.fallIndex++, slot = this.fallen[j % this.fallen.length];
+        slot.x = x;
+        slot.z = z;
+        slot.age = age;
+        slot.yaw = yaw + (j % 2 ? -1 : 1) * (1.04 + j % 3 * 0.27);
+        slot.pending = i < pendingHits;
+        slot.reach = 1.24 + j % 3 * 0.23;
+      }
+      this.draw();
+    }
+    update(dt) {
+      this.tally.update(dt);
+      this.longFrame = dt > 0.25;
+      if (!this.mesh.visible) return;
+      this.warning.age += dt;
+      for (const print of this.prints) print.age += dt;
+      for (const slot of this.fallen) slot.age += dt;
+      this.draw();
+    }
+    sound(key, x, z, age) {
+      if (age >= 0.14 || this.longFrame) return;
+      this.screen.set(x, 0, z).project(this.ctx.scene.camera);
+      this.ctx.audio.play(stampedeSounds[key], Math.max(-0.75, Math.min(0.75, this.screen.x * 0.65)), key);
+    }
+    draw() {
+      this.count = 0;
+      const camera = this.ctx.scene.camera;
+      camera.updateWorldMatrix(true, false);
+      this.right.setFromMatrixColumn(camera.matrixWorld, 0);
+      this.up.setFromMatrixColumn(camera.matrixWorld, 1);
+      const w = this.warning;
+      if (w.age < stampedeTiming.windup) {
+        const t = w.age / stampedeTiming.windup;
+        this.ring(w.x, w.z, 1.15 + 1.28 * t, 0.15, amber, 0.95 * (1 - t * t), true);
+        this.ring(w.x, w.z, 0.88 + 0.98 * t, 0.065, honey, 0.93 * (1 - t * t), true);
+      }
+      for (const print of this.prints) {
+        if (print.age < dustLife) this.footprint(print.x, print.z, print.yaw, print.age / dustLife, print.hit);
+      }
+      for (const f of this.fallen) {
+        if (f.age < fallLife) this.fall(f.x, f.z, f.yaw, f.age, f.reach, f.pending ? this.pendingColor : this.passengerColor);
+      }
+      this.geometry.setDrawRange(0, this.count);
+      this.mesh.visible = this.count > 0;
+      if (!this.count) return;
+      for (const attribute of [this.positions, this.colors, this.strengths]) {
+        attribute.clearUpdateRanges();
+        attribute.addUpdateRange(0, this.count * attribute.itemSize);
+        attribute.needsUpdate = true;
+      }
+    }
+    vertex(x, y, z, color, alpha, shade = 1) {
+      this.positions.setXYZ(this.count, x, y, z);
+      this.colors.setXYZ(this.count, color.r * shade, color.g * shade, color.b * shade);
+      this.strengths.setX(this.count++, alpha);
+    }
+    face(x, y, z, u, v, color, alpha) {
+      const r = this.right, a = this.up;
+      this.vertex(x + r.x * u + a.x * v, y + r.y * u + a.y * v, z + r.z * u + a.z * v, color, alpha);
+    }
+    ring(x, z, radius, width, color, alpha, broken) {
+      const inner = radius - width;
+      for (let i = 0; i < 24; i++) {
+        if (broken && i % 6 === 5) continue;
+        const [ax, az] = circle3[i], [bx, bz] = circle3[i + 1];
+        this.vertex(x + ax * inner, 0.055, z + az * inner, color, alpha);
+        this.vertex(x + ax * radius, 0.055, z + az * radius, color, alpha);
+        this.vertex(x + bx * radius, 0.055, z + bz * radius, color, alpha);
+        this.vertex(x + bx * radius, 0.055, z + bz * radius, color, alpha);
+        this.vertex(x + bx * inner, 0.055, z + bz * inner, color, alpha);
+        this.vertex(x + ax * inner, 0.055, z + az * inner, color, alpha);
+      }
+    }
+    footprint(x, z, yaw, t, hit) {
+      const spread = 1 - (1 - t) ** 2, alpha = 1 - t * t;
+      if (hit) this.ring(x, z, 0.26 + spread * 0.9, 0.1, amber, alpha * 0.85, false);
+      for (let i = 0; i < 5; i++) {
+        const a = yaw + Math.PI + (i - 2) * 0.68, distance = 0.15 + spread * (0.62 + i % 2 * 0.26);
+        const px = x + Math.sin(a) * distance, pz = z + Math.cos(a) * distance;
+        const r = (0.12 + spread * 0.14) * (i % 2 ? 0.82 : 1), y = r * 0.6 + spread * (0.35 + i % 2 * 0.12);
+        for (let j = 0; j < 8; j++) {
+          const [ax, ay] = circle3[j * 3], [bx, by] = circle3[(j + 1) * 3];
+          this.face(px, y, pz, 0, 0, clayDust, alpha * 0.86);
+          this.face(px, y, pz, ax * r, ay * r * 0.8, ay > 0 ? dustLight : ochre2, alpha * 0.68);
+          this.face(px, y, pz, bx * r, by * r * 0.8, by > 0 ? dustLight : ochre2, alpha * 0.68);
+        }
+        if (!hit || t >= 0.64) continue;
+        const [ux, uy] = circle3[(i * 5 + 1) % 24], base = 0.25 + 0.6 * spread, tip = base + 0.4 * (1 - t / 0.64);
+        this.face(x, 0.47, z, ux * base - uy * 0.052, uy * base + ux * 0.052, honey, alpha);
+        this.face(x, 0.47, z, ux * tip, uy * tip, dustLight, alpha);
+        this.face(x, 0.47, z, ux * base + uy * 0.052, uy * base - ux * 0.052, amber, alpha);
+      }
+    }
+    fall(x, z, yaw, age, reach, paint) {
+      const u = saturate(age / 0.55), slide = saturate((age - 0.55) / 0.17);
+      const tilt = Math.PI * 0.51 * u + 0.17 * Math.sin(Math.PI * slide);
+      const sin = Math.sin(yaw), cos = Math.cos(yaw), st = Math.sin(tilt), ct = Math.cos(tilt);
+      const travel = reach * (1 - (1 - u) ** 2) + 0.25 * slide;
+      const y = 0.48 * (1 - u) + 0.225 * u + 3.3 * u * (1 - u) + 0.1 * Math.sin(Math.PI * slide);
+      const alpha = saturate((fallLife - age) / 0.19);
+      x += sin * travel;
+      z += cos * travel;
+      for (let i = 0; i < passenger.length; i += 4) {
+        const px = passenger[i], py = passenger[i + 1], pz = passenger[i + 2], forward = py * st + pz * ct;
+        this.vertex(
+          x + px * cos + forward * sin,
+          y + py * ct - pz * st,
+          z - px * sin + forward * cos,
+          paint,
+          alpha,
+          passenger[i + 3]
+        );
+      }
+    }
+    clear() {
+      this.tally.reset();
+      this.warning.age = Infinity;
+      for (const p of this.prints) p.age = Infinity;
+      for (const f of this.fallen) f.age = Infinity;
+      this.geometry.setDrawRange(0, 0);
+      this.mesh.visible = false;
+      this.longFrame = false;
+    }
+    dispose() {
+      this.tally.dispose();
+      this.mesh.removeFromParent();
+      this.geometry.dispose();
+      this.material.dispose();
+    }
+  };
+
+  // src/lte/eventClass/dinosaur-breakout/ThrownPassenger.ts
+  var mouthHold = 0.54;
+  var kickToCatch = 1.18;
+  var lensFlight = 0.82;
+  var lensStick = 0.53;
+  var lensSlide = 0.87;
+  var bounceSeconds = 0.38;
+  var fadeSeconds = 0.42;
+  var lensThwap = [
+    { waveform: "triangle", fromHz: 218, toHz: 64, attackMs: 2, decayMs: 92, gain: 0.059, delayMs: 0 },
+    { waveform: "sine", noise: true, fromHz: 1850, toHz: 410, decayMs: 44, gain: 0.036, delayMs: 0 },
+    { waveform: "sine", fromHz: 98, toHz: 171, decayMs: 68, gain: 0.019, delayMs: 35 }
+  ];
+  var clamp = (n) => Math.max(0, Math.min(1, n));
+  var ease2 = (n) => {
+    const t = clamp(n);
+    return t * t * (3 - 2 * t);
+  };
+  var ThrownPassenger = class {
+    constructor(ctx, mouthPosition) {
+      this.ctx = ctx;
+      this.mouthPosition = mouthPosition;
+      const { scene } = ctx;
+      this.paint = scene.paint(0.85);
+      this.root.name = "Tossed passenger";
+      this.root.visible = false;
+      this.root.add(this.body);
+      scene.root.add(this.root);
+      scene.buildParts(() => {
+        const ellipsoid = (parent, name, x, y, rx, ry, rz, cy = 0) => {
+          const geometry = new SphereGeometry(1, 12, 8).scale(rx, ry, rz).translate(0, cy, 0);
+          const part = scene.clay(geometry, this.paint);
+          part.name = name;
+          part.position.set(x, y, 0);
+          parent.add(part);
+          this.parts.push({ part, rx, ry, rz, cy });
+          return part;
+        };
+        ellipsoid(this.body, "Head", 0, 0.35, 0.225, 0.225, 0.221);
+        ellipsoid(this.body, "Torso", 0, 0, 0.185, 0.218, 0.146);
+        for (const side of [-1, 1]) {
+          const arm = ellipsoid(this.body, "Upper arm", side * 0.147, 0.105, 0.058, 0.105, 0.06, -0.075);
+          const elbow = ellipsoid(arm, "Forearm", 0, -0.156, 0.048, 0.096, 0.055, -0.066);
+          const leg = ellipsoid(this.body, "Thigh", side * 0.089, -0.148, 0.074, 0.111, 0.077, -0.079);
+          const knee = ellipsoid(leg, "Shin", 0, -0.16, 0.063, 0.115, 0.072, -0.078);
+          this.limbs.push({ side, arm, elbow, leg, knee });
+        }
+      });
+    }
+    ctx;
+    mouthPosition;
+    root = new Group();
+    body = new Group();
+    parts = [];
+    limbs = [];
+    paint;
+    start = new Vector3();
+    release = new Vector3();
+    socket = new Vector3();
+    lens = new Vector3();
+    age = 0;
+    yaw = 0;
+    side = 1;
+    towardCamera = false;
+    combo = false;
+    kind = "bite";
+    released = false;
+    catchSampled = false;
+    disposed = false;
+    show(kind, x, z, yaw, pending, towardCamera, age, kickCatch = false) {
+      if (this.disposed) return;
+      this.kind = kind;
+      this.combo = kind === "kick" && kickCatch;
+      this.start.set(x, kind === "kick" ? 0.5 : 0.66, z);
+      this.release.copy(this.start);
+      this.yaw = yaw;
+      this.side = Math.sin(x * 2.1 + z + yaw) < 0 ? -1 : 1;
+      this.towardCamera = towardCamera;
+      this.paint.color.set(pending ? this.ctx.skin.scene.sleepingHumanColor ?? "#a61927" : this.ctx.skin.scene.humanColor ?? "#424242");
+      this.age = Math.max(0, age);
+      this.released = this.catchSampled = false;
+      this.root.visible = true;
+      this.update(0);
+    }
+    update(dt) {
+      if (!this.root.visible) return;
+      const before = this.age;
+      this.age += dt;
+      const catchTime = this.combo ? kickToCatch : 0;
+      const launchTime = this.kind === "bite" || this.combo ? catchTime + mouthHold : 0;
+      const flight = this.towardCamera ? lensFlight : this.kind === "bite" || this.combo ? 1.32 : 1.12;
+      const air = this.age - launchTime, after = air - flight;
+      if (after >= (this.towardCamera ? lensStick + lensSlide : bounceSeconds + fadeSeconds)) {
+        this.clear();
+        return;
+      }
+      this.root.scale.setScalar(1);
+      this.root.rotation.set(0, this.yaw, 0);
+      if (air < 0) {
+        const popping = this.age < catchTime;
+        if ((!popping || !this.catchSampled) && this.mouthPosition(this.socket, popping ? 0.64 : void 0)) {
+          this.release.copy(this.socket);
+          this.catchSampled = popping;
+        }
+        this.root.position.copy(this.release);
+        let swing = 1;
+        if (popping) {
+          const u2 = clamp(this.age / catchTime);
+          this.root.position.lerpVectors(this.start, this.release, u2);
+          this.root.position.y += 5.8 * u2 * (1 - u2);
+          swing = ease2(u2);
+        }
+        this.body.rotation.set(0.14 * swing, 0, this.side * swing * (1.17 + 0.13 * Math.sin(this.age * 13)));
+        this.flail(this.age, 1, 0);
+        return;
+      }
+      if (!this.released) {
+        if (launchTime && this.mouthPosition(this.socket, 1.18)) this.release.copy(this.socket);
+        this.released = true;
+      }
+      const u = clamp(air / flight);
+      const caughtRoll = launchTime ? this.side * 1.17 : 0;
+      if (this.towardCamera) {
+        this.lensPose(u, after, caughtRoll);
+        if (dt > 0 && dt <= 0.25 && before < launchTime + flight && this.age >= launchTime + flight)
+          this.ctx.audio.play(lensThwap, this.side * 0.14, "lensThwap");
+      } else {
+        const bounce = clamp(after / bounceSeconds), fade = ease2((after - bounceSeconds) / fadeSeconds);
+        const forward = (launchTime ? 5.2 : 4.3) * u + 0.57 * bounce;
+        const aside = this.side * (0.76 * u + 0.15 * bounce);
+        const sin = Math.sin(this.yaw), cos = Math.cos(this.yaw);
+        this.root.position.set(
+          this.release.x + forward * sin + aside * cos,
+          (1 - u) * this.release.y + 4 * (launchTime ? 2.08 : 1.66) * u * (1 - u),
+          this.release.z + forward * cos - aside * sin
+        );
+        this.body.rotation.set(
+          2 * Math.PI * u + 0.26 * Math.sin(Math.PI * bounce),
+          0,
+          caughtRoll * (1 - u) + this.side * (2.5 * Math.PI * u + 0.32 * Math.sin(Math.PI * bounce))
+        );
+        this.root.scale.setScalar(1 - fade);
+        this.flail(this.age, 1 - ease2((u - 0.76) / 0.24), 0);
+        if (u > 0.75) this.floorContact(after >= 0 ? 0.38 * 4 * bounce * (1 - bounce) : 0, after >= 0);
+      }
+    }
+    flail(time, energy, spread) {
+      for (const { side, arm, elbow, leg, knee } of this.limbs) {
+        const swing = Math.sin(time * 14 + side * 1.4), kick = Math.cos(time * 12 - side);
+        arm.rotation.set(0.36 * swing * energy, 0, side * (0.75 + 0.72 * swing * energy + 1.46 * spread));
+        elbow.rotation.set(-0.26 * energy, 0, side * (0.35 + (0.66 + 0.53 * kick) * energy));
+        leg.rotation.set(kick * 0.92 * energy, 0, side * (0.26 + 0.27 * swing * energy + 0.55 * spread));
+        knee.rotation.set(0.2 + (0.65 + 0.56 * swing) * energy, 0, side * 0.1);
+      }
+    }
+    /** On the lens the same rider is flattened and splayed in camera space. It has no HUD hit target. */
+    lensPose(u, after, caughtRoll) {
+      const camera = this.ctx.scene.camera;
+      camera.updateWorldMatrix(true, false);
+      const projection = camera.projectionMatrix.elements;
+      const width = 2 / projection[0], height = 2 / projection[5];
+      const size = Math.min(width * 0.48, height * 0.48);
+      const slide = clamp((after - lensStick) / lensSlide);
+      const nx = this.side * (0.14 + 0.08 * slide), ny = 0.1 - 1.85 * slide * slide;
+      this.lens.set(
+        (nx - projection[12]) / projection[0],
+        (ny - projection[13]) / projection[5],
+        -camera.near - size * 0.49 - 0.6
+      ).applyMatrix4(camera.matrixWorld);
+      const approach = u * u;
+      this.root.position.lerpVectors(this.release, this.lens, approach);
+      this.root.position.y += 5.4 * u * (1 - u);
+      this.root.quaternion.slerp(camera.quaternion, ease2(u));
+      const scale = 1 + (size - 1) * approach * approach;
+      const flatten = ease2((u - 0.84) / 0.16);
+      const impact = after < 0 ? 0 : Math.max(0, 1 - after / 0.18);
+      this.root.scale.set(scale * (1 + 0.24 * impact), scale * (1 - 0.17 * impact), scale * (1 - 0.82 * flatten));
+      this.body.rotation.set(
+        2 * Math.PI * u,
+        0,
+        caughtRoll * (1 - u) + this.side * ((2 * Math.PI + 0.16) * u + 0.3 * slide)
+      );
+      this.flail(this.age, 1 - flatten, flatten);
+    }
+    floorContact(clearance, landed) {
+      this.root.updateWorldMatrix(true, true);
+      let bottom = Infinity;
+      for (const { part, rx, ry, rz, cy } of this.parts) {
+        const m = part.matrixWorld.elements;
+        const radius = Math.hypot(m[1] * rx, m[5] * ry, m[9] * rz);
+        bottom = Math.min(bottom, m[13] + m[5] * cy - radius);
+      }
+      if (landed || bottom < 0.012) this.root.position.y += 0.012 + clearance - bottom;
+    }
+    clear() {
+      this.root.visible = false;
+    }
+    dispose() {
+      this.clear();
+      this.disposed = true;
+    }
+  };
+
+  // src/lte/eventClass/dinosaur-breakout/index.ts
+  function validateConfig(value) {
+    if (!value || typeof value !== "object" || !("cageSeconds" in value) || value.cageSeconds !== 300)
+      throw Error("Dinosaur Breakout requires a five-minute cage");
+  }
+  function createEvent(ctx) {
+    const config = ctx.skin.behaviorConfig;
+    validateConfig(config);
+    const art = createDinosaurArt(ctx);
+    const impacts = new DinosaurImpact(ctx);
+    const stampede = new StampedeEffects(ctx);
+    const stations = new RangerStations(ctx);
+    const rider = new ThrownPassenger(ctx, art.mouthPosition);
+    let contact;
+    const queueRider = (...args) => {
+      contact = args;
+    };
+    const encounter = new DinosaurEncounter(ctx, (x, z, yaw, mode, seconds) => {
+      art.pose(x, z, yaw, mode, seconds);
+      if (mode === "caged") {
+        rider.clear();
+        stampede.clear();
+        impacts.mesh.visible = false;
+        contact = void 0;
+      }
+    }, config.cageSeconds, (...args) => {
+      const [kind, x, z, age] = args;
+      impacts.show(kind, x, z, age);
+      queueRider(...args);
+    }, stampede);
+    function showRider() {
+      if (!contact) return;
+      const [kind, x, z, age, yaw, pending, towardCamera, kickCatch] = contact;
+      rider.show(kind, x, z, yaw, pending, towardCamera, age, kickCatch);
+      contact = void 0;
+    }
+    let ready = false;
+    return {
+      audioPreviews: { ...impactSounds, ...stampedeSounds, lensThwap },
+      ready: Promise.all([art.ready, stations.ready]).then(() => {
+        ready = true;
+        showRider();
+      }),
+      onStart: () => encounter.resume(),
+      onResume: () => encounter.resume(queueRider),
+      update(dt) {
+        if (!ready) return;
+        stations.update(dt);
+        impacts.update(dt);
+        stampede.update(dt);
+        encounter.update(dt);
+        if (contact) showRider();
+        else rider.update(dt);
+      },
+      onEnd() {
+        encounter.end();
+        rider.clear();
+        stampede.clear();
+        impacts.mesh.visible = false;
+      },
+      dispose() {
+        rider.dispose();
+        stations.dispose();
+        impacts.dispose();
+        stampede.dispose();
+        art.dispose();
+      }
+    };
+  }
+  return __toCommonJS(index_exports);
+})();
+
+return behavior;
+}
+export function bind(host) { return packageExports(host).createEvent; }

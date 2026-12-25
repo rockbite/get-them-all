@@ -1,0 +1,24 @@
+{
+  "name": "@rockbite/capacitor-privacy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Native Usercentrics consent and iOS App Tracking Transparency for Get Them Out.",
+  "license": "UNLICENSED",
+  "files": [
+    "android/src/main/",
+    "android/build.gradle",
+    "ios/Sources",
+    "Package.swift"
+  ],
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    },
+    "android": {
+      "src": "android"
+    }
+  },
+  "peerDependencies": {
+    "@capacitor/core": "8.4.0"
+  }
+}

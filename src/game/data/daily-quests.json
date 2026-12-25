@@ -1,0 +1,55 @@
+{
+  "unlockLevel": 5,
+  "resetHour": 4,
+  "firstDayMinimumHours": 6,
+  "questsPerDay": 5,
+  "slots": { "easy": 2, "normal": 2, "hard": 1 },
+  "maxPerType": 2,
+  "maxUpgradesWithoutLevels": 3,
+  "stationLookaheadVenues": 2,
+  "ringQuest": { "chance": 20, "cooldownDays": 3 },
+  "rerollsPerDay": 1,
+  "minimumRingTarget": "100",
+  "ringSignificantFigures": 2,
+  "pool": [
+    { "id": "levels", "family": "levels", "type": "levels", "difficulty": "hard", "weight": 40, "targets": [3, 2, 1, 1, 1, 1, 1] },
+    { "id": "rings_120m", "family": "rings", "type": "rings", "difficulty": "normal", "seconds": 7200 },
+    { "id": "ads_2", "family": "ads", "type": "ads", "difficulty": "easy", "weight": 20, "target": 2 },
+    { "id": "ads_5", "family": "ads", "type": "ads", "difficulty": "normal", "weight": 20, "target": 5 },
+    { "id": "ads_10", "family": "ads", "type": "ads", "difficulty": "hard", "weight": 15, "target": 10 },
+    { "id": "boxes_1", "family": "boxes", "type": "boxes", "difficulty": "easy", "weight": 20, "target": 1 },
+    { "id": "boxes_4", "family": "boxes", "type": "boxes", "difficulty": "normal", "weight": 20, "target": 4 },
+    { "id": "boxes_7", "family": "boxes", "type": "boxes", "difficulty": "hard", "weight": 15, "target": 7 },
+    { "id": "station_easy", "family": "station", "type": "upgrade", "difficulty": "easy", "weight": 20, "targets": [80, 80, 80, 80, 80, 120, 160] },
+    { "id": "station_normal", "family": "station", "type": "upgrade", "difficulty": "normal", "weight": 20, "targets": [240, 240, 240, 240, 240, 350, 500] },
+    { "id": "venue_easy", "family": "venue", "type": "upgrade", "difficulty": "easy", "weight": 15, "target": 20 },
+    { "id": "venue_normal", "family": "venue", "type": "upgrade", "difficulty": "normal", "weight": 15, "target": 30 },
+    { "id": "venue_hard", "family": "venue", "type": "upgrade", "difficulty": "hard", "weight": 15, "target": 50 },
+    { "id": "gate_easy", "family": "gate", "type": "upgrade", "difficulty": "easy", "weight": 15, "targets": [5, 10, 20, 20, 20, 20, 20] },
+    { "id": "gate_normal", "family": "gate", "type": "upgrade", "difficulty": "normal", "weight": 15, "targets": [10, 20, 40, 40, 40, 40, 40] },
+    { "id": "gate_hard", "family": "gate", "type": "upgrade", "difficulty": "hard", "weight": 15, "targets": [15, 30, 60, 60, 60, 60, 60] },
+    { "id": "manager_upgrade", "family": "manager", "type": "upgrade", "difficulty": "normal", "weight": 10, "target": 2 }
+  ],
+  "tiers": {
+    "easy": [
+      { "kind": "manager_cash", "amount": "10", "weight": 60 },
+      { "kind": "gems", "amount": "3", "weight": 40 }
+    ],
+    "normal": [
+      { "kind": "manager_cash", "amount": "25", "weight": 60 },
+      { "kind": "gems", "amount": "5", "weight": 40 }
+    ],
+    "hard": [
+      { "kind": "manager_cash", "amount": "40", "weight": 15 },
+      { "kind": "gems", "amount": "10", "weight": 10 },
+      { "kind": "double_income", "seconds": 300, "weight": 25 },
+      { "kind": "super_door", "seconds": 300, "weight": 25 },
+      { "kind": "fivefold_income", "seconds": 120, "weight": 10 },
+      { "kind": "manager_card", "amount": "1", "weight": 15 }
+    ]
+  },
+  "cardOdds": {
+    "quest": { "common": 80, "rare": 16, "epic": 4, "legendary": 0 },
+    "bonus": { "common": 45, "rare": 30, "epic": 20, "legendary": 5 }
+  }
+}

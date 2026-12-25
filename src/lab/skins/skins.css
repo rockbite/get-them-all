@@ -1,0 +1,20 @@
+.inspector { grid-template-rows: minmax(0, 1fr) auto; }
+.controls { padding-block: 20px; }
+#art { display: block; width: 100%; aspect-ratio: 2.5; object-fit: cover; border-radius: 6px; }
+h2 { font-size: 23px; letter-spacing: -.04em; margin: 12px 0 20px; }
+h3 { font-size: 14px; margin: 22px 0 8px; }
+fieldset { margin: 0; padding: 0; border: 0; }
+.row, .tint { display: flex; align-items: center; gap: 9px; min-height: 42px; font-size: 13px; }
+.row { justify-content: space-between; }
+.row select, #copy-event, #copy-name { min-width: 0; font: inherit; color: inherit; background: white; border: 1px solid var(--edge); border-radius: 5px; padding: 6px; }
+.tint { border-top: 1px solid var(--edge); }
+.tint input { width: 45px; height: 30px; padding: 1px; cursor: pointer; }
+.tint label { flex: 1; }
+.tint output { color: var(--muted); font: 11px ui-monospace, monospace; }
+.tint button { border: 0; background: none; font-size: 12px; text-decoration: underline; }
+.tint button:disabled { color: var(--muted); text-decoration: none; }
+.compare { display: flex; align-items: center; gap: 7px; margin: 15px 0 0; font-size: 13px; }
+#copy-form { padding: 20px; }
+#copy-form label { display: grid; gap: 8px; margin-bottom: 16px; }
+.reference-launch { color: inherit; text-decoration: none; }
+@media (max-width: 680px) { footer { display: block; } .save-state { margin-bottom: 6px; } }

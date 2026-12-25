@@ -1,0 +1,99 @@
+:root {
+  background: #808080;
+  color-scheme: dark;
+}
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+/* Protect the document/root as well as the canvases: iOS can select their
+   containing surface during a long press. Real editing fields opt back in. */
+html, body, #game {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+#game input, #game textarea, #game [contenteditable]:not([contenteditable="false"]) {
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+}
+
+body {
+  display: grid;
+  place-items: center;
+}
+
+#game {
+  background: #f8eddf;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+}
+
+#game[data-presentation="desktop-frame"] {
+  width: min(100%, calc(100dvh * 390 / 844));
+}
+
+.game-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.game-canvas[hidden] { display: none; }
+
+#game {
+  --hud-left: env(safe-area-inset-left, 0px);
+  --hud-right: env(safe-area-inset-right, 0px);
+  --hud-top: env(safe-area-inset-top, 0px);
+  --hud-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* A full-size editing surface keeps the WebView IME's caret usable on Android. */
+.game-ime {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: min(300px, 100%);
+  height: 44px;
+  font-size: 16px;
+  opacity: 0;
+  pointer-events: none;
+  box-sizing: border-box;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+  outline: none;
+  background: transparent;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+/* This is GameTextField's real editor, enabled only while typing. Its bounds
+   track the Pixi field; all other game surfaces retain selection protection. */
+.game-ime:focus {
+  opacity: 1;
+  pointer-events: auto;
+  z-index: 2;
+  touch-action: auto;
+}
+
+.game-ime::placeholder { color: var(--placeholder-color); opacity: 1; }

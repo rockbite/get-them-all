@@ -1,0 +1,440 @@
+{
+  "id": "pandemic-evacuation",
+  "version": 4,
+  "requiresCatalog": 20,
+  "schemaVersion": 1,
+  "format": "get-them-out.lte-skin",
+  "name": "Pandemic Evacuation",
+  "description": "Evacuate the harbour. Sick passengers turn yellow and can infect people nearby. Send the helicopter to spray medicine and cure everyone.",
+  "translations": {
+    "ar": {
+      "name": "الإخلاء من الوباء",
+      "description": "أخلِ الميناء. يتحول الركاب المرضى إلى اللون الأصفر وقد ينقلون العدوى إلى من حولهم. أرسل المروحية لرش الدواء وعلاج الجميع.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائقة الحافلة",
+        "medic": "الطبيب",
+        "transit-vest": "سائق القطار المحلي",
+        "ferry-captain": "قبطانة العبّارة",
+        "hazmat": "أخصائي المواد الخطرة",
+        "nurse": "المسعف الميداني"
+      },
+      "messages": {
+        "Send the helicopter": "أرسل المروحية",
+        "Cure all sick passengers.": "عالج جميع الركاب المرضى.",
+        "Finish the video to send the helicopter.": "أكمل مشاهدة الفيديو لإرسال المروحية."
+      },
+      "plurals": {
+        "Cure {count} sick passengers.": {
+          "other": "عدد الركاب الذين سيُعالجون هو {count}"
+        }
+      }
+    },
+    "de": {
+      "name": "Pandemie-Evakuierung",
+      "description": "Evakuiere den Hafen. Kranke Fahrgäste werden gelb und können andere in ihrer Nähe anstecken. Schick den Helikopter, um Medizin zu versprühen und alle zu heilen.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Triebfahrzeugführer",
+        "ferry-captain": "Fährkapitänin",
+        "hazmat": "Gefahrgutexperte",
+        "nurse": "Feldsanitäter"
+      },
+      "messages": {
+        "Send the helicopter": "Helikopter schicken",
+        "Cure all sick passengers.": "Heile alle kranken Fahrgäste.",
+        "Finish the video to send the helicopter.": "Sieh das Video zu Ende, um den Helikopter zu schicken."
+      },
+      "plurals": {
+        "Cure {count} sick passengers.": {
+          "one": "Heile {count} kranken Fahrgast.",
+          "other": "Heile {count} kranke Fahrgäste."
+        }
+      }
+    },
+    "es": {
+      "name": "Evacuación por pandemia",
+      "description": "Evacúa el puerto. Los pasajeros enfermos se vuelven amarillos y pueden contagiar a quienes están cerca. Envía el helicóptero para rociar la medicina y curarlos a todos.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductora de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista de cercanías",
+        "ferry-captain": "Capitana de ferri",
+        "hazmat": "Especialista en riesgos",
+        "nurse": "Sanitario"
+      },
+      "messages": {
+        "Send the helicopter": "Enviar el helicóptero",
+        "Cure all sick passengers.": "Cura a todos los pasajeros enfermos.",
+        "Finish the video to send the helicopter.": "Termina de ver el vídeo para enviar el helicóptero."
+      },
+      "plurals": {
+        "Cure {count} sick passengers.": {
+          "one": "Cura a {count} pasajero enfermo.",
+          "other": "Cura a {count} pasajeros enfermos."
+        }
+      }
+    },
+    "fr": {
+      "name": "Alerte pandémique",
+      "description": "Évacue le port. Les passagers malades deviennent jaunes et peuvent contaminer leurs voisins. Envoie l’hélicoptère pulvériser le remède pour soigner tout le monde.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "ferry-captain": "Capitaine de ferry",
+        "hazmat": "Spécialiste des risques",
+        "nurse": "Secouriste"
+      },
+      "messages": {
+        "Send the helicopter": "Envoyer l’hélicoptère",
+        "Cure all sick passengers.": "Soigne tous les passagers malades.",
+        "Finish the video to send the helicopter.": "Regarde la vidéo jusqu’au bout pour envoyer l’hélicoptère."
+      },
+      "plurals": {
+        "Cure {count} sick passengers.": {
+          "one": "Soigne {count} passager malade.",
+          "other": "Soigne {count} passagers malades."
+        }
+      }
+    },
+    "hy": {
+      "name": "Տարհանում համավարակից",
+      "description": "Տարհանիր նավահանգիստը։ Հիվանդ ուղևորները դեղնում են և կարող են վարակել մոտակայքում գտնվողներին։ Ուղարկիր ուղղաթիռը՝ դեղ ցողելու և բոլորին բուժելու համար։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Գնացքի մեքենավար",
+        "ferry-captain": "Լաստանավի նավապետ",
+        "hazmat": "Վտանգավոր նյութերի մասնագետ",
+        "nurse": "Դաշտային բժիշկ"
+      },
+      "messages": {
+        "Send the helicopter": "Ուղարկել ուղղաթիռը",
+        "Cure all sick passengers.": "Բուժիր բոլոր հիվանդ ուղևորներին։",
+        "Finish the video to send the helicopter.": "Դիտիր տեսանյութը մինչև վերջ՝ ուղղաթիռն ուղարկելու համար։"
+      },
+      "plurals": {
+        "Cure {count} sick passengers.": {
+          "other": "Բուժիր {count} հիվանդ ուղևորի։"
+        }
+      }
+    },
+    "it": {
+      "name": "Evacuazione pandemica",
+      "description": "Evacua il porto. I passeggeri malati diventano gialli e possono contagiare chi è vicino. Invia l’elicottero a spruzzare la medicina per curare tutti.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista regionale",
+        "ferry-captain": "Capitana del traghetto",
+        "hazmat": "Specialista NBCR",
+        "nurse": "Soccorritore"
+      },
+      "messages": {
+        "Send the helicopter": "Invia l’elicottero",
+        "Cure all sick passengers.": "Cura tutti i passeggeri malati.",
+        "Finish the video to send the helicopter.": "Guarda il video fino alla fine per inviare l’elicottero."
+      },
+      "plurals": {
+        "Cure {count} sick passengers.": {
+          "one": "Cura {count} passeggero malato.",
+          "other": "Cura {count} passeggeri malati."
+        }
+      }
+    },
+    "ja": {
+      "name": "感染流行下の避難",
+      "description": "港から全員を避難させよう。感染した乗客は黄色くなり、近くの人にも感染が広がるよ。ヘリで薬をまいて全員を治そう！",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "ferry-captain": "フェリー船長",
+        "hazmat": "危険物処理員",
+        "nurse": "救護隊員"
+      },
+      "messages": {
+        "Send the helicopter": "ヘリを出動させる",
+        "Cure all sick passengers.": "感染した乗客を全員治そう。",
+        "Finish the video to send the helicopter.": "動画を最後まで見てヘリを出動させよう。"
+      },
+      "plurals": {
+        "Cure {count} sick passengers.": {
+          "other": "感染した乗客{count}人を治そう。"
+        }
+      }
+    },
+    "ko": {
+      "name": "감염병 대피",
+      "description": "항구에서 모두를 대피시키세요. 감염된 승객은 노란색으로 변하고 주변 사람에게 병을 옮길 수 있어요. 헬기로 약을 보내 모두를 치료하세요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "의무병",
+        "transit-vest": "열차 기관사",
+        "ferry-captain": "페리 선장",
+        "hazmat": "위험물 담당관",
+        "nurse": "현장 의무관"
+      },
+      "messages": {
+        "Send the helicopter": "헬기 출동",
+        "Cure all sick passengers.": "감염된 승객을 모두 치료하세요.",
+        "Finish the video to send the helicopter.": "동영상을 끝까지 시청하면 헬기가 출동합니다."
+      },
+      "plurals": {
+        "Cure {count} sick passengers.": {
+          "other": "감염된 승객 {count}명을 치료하세요."
+        }
+      }
+    },
+    "pl": {
+      "name": "Ewakuacja w pandemii",
+      "description": "Ewakuuj port. Chorzy pasażerowie żółkną i mogą zarazić osoby w pobliżu. Wyślij helikopter, by rozpylić lek i wyleczyć wszystkich.",
+      "cast": {
+        "rail-conductor": "Motorniczy metra",
+        "transit-driver": "Kierowczyni autobusu",
+        "medic": "Ratownik medyczny",
+        "transit-vest": "Maszynista kolei lokalnej",
+        "ferry-captain": "Kapitanka promu",
+        "hazmat": "Specjalista ds. skażeń",
+        "nurse": "Ratownik polowy"
+      },
+      "messages": {
+        "Send the helicopter": "Wyślij helikopter",
+        "Cure all sick passengers.": "Wylecz wszystkich chorych pasażerów.",
+        "Finish the video to send the helicopter.": "Obejrzyj film do końca, aby wysłać helikopter."
+      },
+      "plurals": {
+        "Cure {count} sick passengers.": {
+          "one": "Wylecz {count} chorego pasażera.",
+          "other": "Wylecz {count} chorych pasażerów."
+        }
+      }
+    },
+    "pt-BR": {
+      "name": "Evacuação na pandemia",
+      "description": "Evacue o porto. Os passageiros doentes ficam amarelos e podem infectar quem estiver por perto. Envie o helicóptero para borrifar o remédio e curar todos.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "ferry-captain": "Capitã da balsa",
+        "hazmat": "Técnico Hazmat",
+        "nurse": "Socorrista de campo"
+      },
+      "messages": {
+        "Send the helicopter": "Enviar helicóptero",
+        "Cure all sick passengers.": "Cure todos os passageiros doentes.",
+        "Finish the video to send the helicopter.": "Assista ao vídeo até o fim para enviar o helicóptero."
+      },
+      "plurals": {
+        "Cure {count} sick passengers.": {
+          "one": "Cure {count} passageiro doente.",
+          "other": "Cure {count} passageiros doentes."
+        }
+      }
+    },
+    "ru": {
+      "name": "Эвакуация при пандемии",
+      "description": "Эвакуируй порт. Больные пассажиры желтеют и могут заразить тех, кто рядом. Вызови вертолёт, чтобы распылить лекарство и вылечить всех.",
+      "cast": {
+        "rail-conductor": "Машинист метро",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист электрички",
+        "ferry-captain": "Капитан парома",
+        "hazmat": "Специалист химзащиты",
+        "nurse": "Полевой медик"
+      },
+      "messages": {
+        "Send the helicopter": "Вызвать вертолёт",
+        "Cure all sick passengers.": "Вылечи всех больных пассажиров.",
+        "Finish the video to send the helicopter.": "Досмотри видео, чтобы вызвать вертолёт."
+      },
+      "plurals": {
+        "Cure {count} sick passengers.": {
+          "one": "Вылечи {count} больного пассажира.",
+          "other": "Вылечи {count} больных пассажиров."
+        }
+      }
+    },
+    "tr": {
+      "name": "Salgın Tahliyesi",
+      "description": "Limanı tahliye et. Hastalanan yolcular sarıya döner ve hastalığı yakınlarındaki kişilere bulaştırabilir. İlaç püskürtüp herkesi iyileştirmek için helikopteri gönder.",
+      "cast": {
+        "rail-conductor": "Makinist",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık Görevlisi",
+        "transit-vest": "Banliyö Makinisti",
+        "ferry-captain": "Vapur Kaptanı",
+        "hazmat": "Tehlikeli Madde Uzmanı",
+        "nurse": "Saha Sağlıkçısı"
+      },
+      "messages": {
+        "Send the helicopter": "Helikopter gönder",
+        "Cure all sick passengers.": "Tüm hasta yolcuları iyileştir.",
+        "Finish the video to send the helicopter.": "Helikopteri göndermek için videoyu sonuna kadar izle."
+      },
+      "plurals": {
+        "Cure {count} sick passengers.": {
+          "other": "{count} hasta yolcuyu iyileştir."
+        }
+      }
+    },
+    "uk": {
+      "name": "Евакуація під час пандемії",
+      "description": "Евакуюй порт. Хворі пасажири жовтіють і можуть заразити тих, хто поруч. Виклич гелікоптер, щоб розпилити ліки й вилікувати всіх.",
+      "cast": {
+        "rail-conductor": "Машиніст",
+        "transit-driver": "Водійка автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст електрички",
+        "ferry-captain": "Капітанка порома",
+        "hazmat": "Фахівець із хімзахисту",
+        "nurse": "Санітар"
+      },
+      "messages": {
+        "Send the helicopter": "Викликати гелікоптер",
+        "Cure all sick passengers.": "Вилікуй усіх хворих пасажирів.",
+        "Finish the video to send the helicopter.": "Додивись відео, щоб викликати гелікоптер."
+      },
+      "plurals": {
+        "Cure {count} sick passengers.": {
+          "one": "Вилікуй {count} хворого пасажира.",
+          "other": "Вилікуй {count} хворих пасажирів."
+        }
+      }
+    },
+    "zh": {
+      "name": "疫区疏散",
+      "description": "疏散港口的乘客。生病的乘客会变成黄色，还可能传染给附近的人。派出直升机喷药，治好所有人！",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "ferry-captain": "渡轮船长",
+        "hazmat": "危化品专员",
+        "nurse": "战地医护员"
+      },
+      "messages": {
+        "Send the helicopter": "派出直升机",
+        "Cure all sick passengers.": "治愈所有生病的乘客。",
+        "Finish the video to send the helicopter.": "看完视频即可派出直升机。"
+      },
+      "plurals": {
+        "Cure {count} sick passengers.": {
+          "other": "治愈{count}名生病的乘客。"
+        }
+      }
+    }
+  },
+  "eventClass": "pandemic-evacuation",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "422d882e9af479fa98f877d6b5d0ed8aa09a59e0b5c6ce89277d49c2ef5dc8e9",
+      "bytes": 43202
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "d8e59c12418682d11c48b5e037d366c386f577ea1d8ec94980cb9817aa27f00d",
+      "bytes": 7472
+    },
+    "action-art": {
+      "file": "action-art.webp",
+      "sha256": "6364687e2d4fe551c50588a5a8b489018e7db65a1590579dc65be219f614511e",
+      "bytes": 50846
+    },
+    "action-icon": {
+      "file": "action-icon.webp",
+      "sha256": "69b79d9d51d513aecdbf28bbb5ade528441a78cf17a1a442f395dee918154cec",
+      "bytes": 16722
+    },
+    "behavior": {
+      "file": "behavior.mjs",
+      "sha256": "37c41929f9d46a33f441e2ba112c30153d71c3e3a422e0c82b3b9bca0d873f3e",
+      "bytes": 18667
+    },
+    "medical": {
+      "file": "medical.glb",
+      "sha256": "05225cceca0de330690c9f3840594c4b848eb4a63860aff169d6e26b120b6c1b",
+      "bytes": 312632
+    }
+  },
+  "scene": {
+    "wallColor": "#a9e0d5",
+    "floorColor": "#e7e6dc",
+    "doorColor": "#f79138",
+    "humanColor": "#4b5365",
+    "sleepingHumanColor": "#a61927",
+    "restingSpacing": 0.75
+  },
+  "venues": [
+    {
+      "stations": 5,
+      "layoutId": "ferry-terminal",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Ferry Captain"
+      }
+    },
+    "support": [],
+    "globals": [
+      {
+        "art": "hazmat",
+        "name": "Hazmat Officer"
+      }
+    ],
+    "collectors": [
+      {
+        "art": "nurse",
+        "name": "Field Medic"
+      }
+    ]
+  },
+  "behaviorConfig": {
+    "intervalSeconds": 180,
+    "maxIntervalSeconds": 240,
+    "contactSeconds": 2,
+    "contactRadius": 0.8,
+    "maxContacts": 4,
+    "sickColor": "#ffdf00"
+  }
+}

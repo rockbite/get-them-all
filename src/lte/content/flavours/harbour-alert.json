@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "name": "Harbour Alert",
+  "skin": {
+    "id": "godzilla-evacuation",
+    "version": 9
+  },
+  "scene": {
+    "wallColor": "#ebf3f4",
+    "doorColor": "#91bad9",
+    "humanColor": "#686c6e",
+    "floorColor": "#ebeef0"
+  }
+}

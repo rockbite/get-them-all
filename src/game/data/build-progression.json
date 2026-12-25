@@ -1,0 +1,12 @@
+{
+  "quests": [
+    { "id": 1, "key": "engine", "title": "Wake the engine", "gems": "12" },
+    { "id": 2, "key": "radio", "title": "Repair the radio", "gems": "8" },
+    { "id": 3, "key": "carriage", "title": "Restore the passenger carriage", "gems": "10" },
+    { "id": 4, "key": "railway", "title": "Open the railway", "gems": "10" },
+    { "id": 5, "key": "crane", "title": "Add the crane carriage", "gems": "22" },
+    { "id": 6, "key": "bridge", "title": "Repair the bridge", "gems": "24" },
+    { "id": 7, "key": "tunnel", "title": "Light the tunnel", "gems": "16" },
+    { "id": 8, "key": "station", "title": "Bring the station back to life", "gems": "22" }
+  ]
+}

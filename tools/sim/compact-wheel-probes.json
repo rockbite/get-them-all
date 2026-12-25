@@ -1,0 +1,18 @@
+{
+  "city": 1,
+  "venue": 2,
+  "warm": 65,
+  "seconds": 45,
+  "permittedDrift": 5,
+  "arrivals": 3042,
+  "samples": [
+    {"motor":5,"size":1,"blade":0,"released":1475,"paid":1472},
+    {"motor":6,"size":1,"blade":0,"released":3042,"paid":2838},
+    {"motor":6,"size":1,"blade":1,"released":3042,"paid":2784},
+    {"motor":6,"size":2,"blade":1,"released":3042,"paid":3047},
+    {"motor":7,"size":1,"blade":0,"released":3042,"paid":2962},
+    {"motor":7,"size":1,"blade":1,"released":3042,"paid":3039},
+    {"motor":7,"size":2,"blade":1,"released":3042,"paid":3098},
+    {"motor":7,"size":3,"blade":1,"released":3042,"paid":3002}
+  ]
+}

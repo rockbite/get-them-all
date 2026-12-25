@@ -1,0 +1,332 @@
+{
+  "id": "zombie-outbreak",
+  "version": 7,
+  "requiresCatalog": 15,
+  "schemaVersion": 1,
+  "format": "get-them-out.lte-skin",
+  "name": "Zombie Outbreak",
+  "description": "Evacuate the harbour. When someone turns green, the infection can spread to nearby survivors. Watch a video to cure them all.",
+  "translations": {
+    "ar": {
+      "name": "تفشّي الزومبي",
+      "description": "أخلِ الميناء. عندما يتحول أحد الناجين إلى اللون الأخضر، قد ينقل العدوى إلى من حوله. شاهد مقطع فيديو لعلاج الجميع.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائقة الحافلة",
+        "medic": "الطبيب",
+        "transit-vest": "سائق القطار المحلي",
+        "firefighter": "رئيسة الإطفاء",
+        "police": "رئيسة النقل",
+        "ferry-captain": "قبطان العبّارة"
+      },
+      "messages": {
+        "Cure the outbreak": "أوقف العدوى",
+        "Cure every infected survivor.": "عالج جميع الناجين المصابين."
+      }
+    },
+    "de": {
+      "name": "Zombie-Ausbruch",
+      "description": "Evakuiere den Hafen. Färbt sich jemand grün, können sich Überlebende in der Nähe anstecken. Sieh dir ein Video an, um alle zu heilen.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Triebfahrzeugführer",
+        "firefighter": "Feuerwehrchefin",
+        "police": "Verkehrschefin",
+        "ferry-captain": "Fährkapitänin"
+      },
+      "messages": {
+        "Cure the outbreak": "Seuche heilen",
+        "Cure every infected survivor.": "Heile alle infizierten Überlebenden."
+      }
+    },
+    "es": {
+      "name": "Brote zombi",
+      "description": "Evacúa el puerto. Cuando alguien se pone verde, puede contagiar a los supervivientes cercanos. Mira un vídeo para curarlos a todos.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductora de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista de cercanías",
+        "firefighter": "Jefa de bomberos",
+        "police": "Jefa de transporte",
+        "ferry-captain": "Capitán de ferri"
+      },
+      "messages": {
+        "Cure the outbreak": "Detén el brote",
+        "Cure every infected survivor.": "Cura a todos los supervivientes infectados."
+      }
+    },
+    "fr": {
+      "name": "Invasion de zombies",
+      "description": "Évacuez le port. Si quelqu’un devient vert, il peut contaminer les survivants à proximité. Regardez une vidéo pour soigner tout le monde.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "firefighter": "Cheffe des pompiers",
+        "police": "Cheffe des transports",
+        "ferry-captain": "Capitaine de ferry"
+      },
+      "messages": {
+        "Cure the outbreak": "Endiguer l’épidémie",
+        "Cure every infected survivor.": "Soignez tous les survivants infectés."
+      }
+    },
+    "hy": {
+      "name": "Զոմբիների գրոհ",
+      "description": "Տարհանիր նավահանգիստը։ Երբ մեկը կանաչի, կարող է վարակել մոտակայքում գտնվողներին։ Դիտիր տեսանյութ՝ բոլորին բուժելու համար։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Գնացքի մեքենավար",
+        "firefighter": "Հրշեջ խմբի պետ",
+        "police": "Տրանսպորտի պետ",
+        "ferry-captain": "Լաստանավի կապիտան"
+      },
+      "messages": {
+        "Cure the outbreak": "Կանգնեցնել վարակը",
+        "Cure every infected survivor.": "Բուժիր բոլոր վարակված փրկվածներին։"
+      }
+    },
+    "it": {
+      "name": "Invasione di zombi",
+      "description": "Evacua il porto. Quando qualcuno diventa verde, può contagiare i sopravvissuti vicini. Guarda un video per curare tutti.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista regionale",
+        "firefighter": "Caposquadra dei pompieri",
+        "police": "Capo trasporti",
+        "ferry-captain": "Capitano del traghetto"
+      },
+      "messages": {
+        "Cure the outbreak": "Ferma il contagio",
+        "Cure every infected survivor.": "Cura tutti i sopravvissuti infetti."
+      }
+    },
+    "ja": {
+      "name": "アンデッド・パニック",
+      "description": "港から避難させよう。体が緑になった生存者は、近くの人に感染を広げます。動画を見ると全員を治療できます。",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "firefighter": "消防署長",
+        "police": "交通局長",
+        "ferry-captain": "フェリー船長"
+      },
+      "messages": {
+        "Cure the outbreak": "感染を食い止める",
+        "Cure every infected survivor.": "感染した生存者を全員治療します。"
+      }
+    },
+    "ko": {
+      "name": "언데드의 습격",
+      "description": "항구에서 사람들을 대피시키세요. 몸이 초록색으로 변한 생존자는 주변 사람들을 감염시킬 수 있어요. 영상을 보면 모두 치료할 수 있어요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "의무병",
+        "transit-vest": "열차 기관사",
+        "firefighter": "소방서장",
+        "police": "교통 책임자",
+        "ferry-captain": "페리 선장"
+      },
+      "messages": {
+        "Cure the outbreak": "감염 막기",
+        "Cure every infected survivor.": "감염된 생존자를 모두 치료하세요."
+      }
+    },
+    "pl": {
+      "name": "Inwazja zombie",
+      "description": "Ewakuuj port. Gdy ktoś zrobi się zielony, może zarazić ocalałych w pobliżu. Obejrzyj film, aby wszystkich wyleczyć.",
+      "cast": {
+        "rail-conductor": "Motorniczy metra",
+        "transit-driver": "Kierowczyni autobusu",
+        "medic": "Ratownik medyczny",
+        "transit-vest": "Maszynista kolei lokalnej",
+        "firefighter": "Komendantka straży",
+        "police": "Szefowa transportu",
+        "ferry-captain": "Kapitan promu"
+      },
+      "messages": {
+        "Cure the outbreak": "Powstrzymaj epidemię",
+        "Cure every infected survivor.": "Wylecz wszystkich zakażonych ocalałych."
+      }
+    },
+    "pt-BR": {
+      "name": "Surto zumbi",
+      "description": "Evacue o porto. Quando alguém fica verde, pode infectar os sobreviventes por perto. Assista a um vídeo para curar todos.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "firefighter": "Chefe dos bombeiros",
+        "police": "Chefe de transportes",
+        "ferry-captain": "Capitã da balsa"
+      },
+      "messages": {
+        "Cure the outbreak": "Conter o surto",
+        "Cure every infected survivor.": "Cure todos os sobreviventes infectados."
+      }
+    },
+    "ru": {
+      "name": "Нашествие зомби",
+      "description": "Эвакуируйте порт. Если кто-то позеленел, он может заразить выживших поблизости. Посмотрите видео, чтобы вылечить всех.",
+      "cast": {
+        "rail-conductor": "Машинист метро",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист электрички",
+        "firefighter": "Начальник пожарных",
+        "police": "Начальник транспорта",
+        "ferry-captain": "Капитан парома"
+      },
+      "messages": {
+        "Cure the outbreak": "Остановить вспышку",
+        "Cure every infected survivor.": "Вылечите всех заражённых выживших."
+      }
+    },
+    "tr": {
+      "name": "Zombi salgını",
+      "description": "Limanı tahliye et. Biri yeşile döndüğünde yakınındaki insanlara hastalığı bulaştırabilir. Herkesi iyileştirmek için bir video izle.",
+      "cast": {
+        "rail-conductor": "Makinist",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık Görevlisi",
+        "transit-vest": "Banliyö Makinisti",
+        "firefighter": "İtfaiye Şefi",
+        "police": "Ulaşım Şefi",
+        "ferry-captain": "Vapur Kaptanı"
+      },
+      "messages": {
+        "Cure the outbreak": "Salgını durdur",
+        "Cure every infected survivor.": "Hayatta kalan tüm enfekte kişileri iyileştir."
+      }
+    },
+    "uk": {
+      "name": "Навала зомбі",
+      "description": "Евакуюйте порт. Якщо хтось позеленів, він може заразити вцілілих поблизу. Перегляньте відео, щоб вилікувати всіх.",
+      "cast": {
+        "rail-conductor": "Машиніст",
+        "transit-driver": "Водійка автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст електрички",
+        "firefighter": "Очільниця пожежної частини",
+        "police": "Керівниця перевезень",
+        "ferry-captain": "Капітан порома"
+      },
+      "messages": {
+        "Cure the outbreak": "Зупинити спалах",
+        "Cure every infected survivor.": "Вилікуйте всіх інфікованих уцілілих."
+      }
+    },
+    "zh": {
+      "name": "生化围城",
+      "description": "疏散港口的人群。有人变绿时，可能会传染给附近的幸存者。观看视频即可治愈所有人。",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "firefighter": "消防队长",
+        "police": "交通主管",
+        "ferry-captain": "渡轮船长"
+      },
+      "messages": {
+        "Cure the outbreak": "遏制疫情",
+        "Cure every infected survivor.": "治愈所有受感染的幸存者。"
+      }
+    }
+  },
+  "eventClass": "zombie-outbreak",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "7901aa75d9d20190e05e3f5a45acccd1d986adb1fd91b4e6e4a612caeef43868",
+      "bytes": 37298
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "638502d05a3b778eb37ce87313618717b4e7224283313e31dd8f2db865520ae7",
+      "bytes": 8128
+    },
+    "behavior": {
+      "file": "behavior.mjs",
+      "sha256": "3ddd3e4062a261594a841f6dadfb0bb9be2cb8fdf8e98ba61f7c9dfb028de1a7",
+      "bytes": 4373
+    }
+  },
+  "scene": {
+    "wallColor": "#ded8c8",
+    "floorColor": "#c3b4bf",
+    "doorColor": "#f0a150",
+    "humanColor": "#655e78",
+    "sleepingHumanColor": "#a61927"
+  },
+  "venues": [
+    {
+      "stations": 5,
+      "layoutId": "ferry-terminal",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Ferry Captain"
+      }
+    },
+    "support": [],
+    "globals": [
+      {
+        "art": "firefighter",
+        "name": "Fire Chief"
+      }
+    ],
+    "collectors": [
+      {
+        "art": "police",
+        "name": "Transit Chief"
+      }
+    ]
+  },
+  "outbreak": {
+    "intervalSeconds": 180,
+    "maxIntervalSeconds": 240,
+    "biteIntervalSeconds": 2,
+    "biteRadius": 0.8,
+    "maxBitesPerTick": 4,
+    "infectedColor": "#83d668"
+  }
+}

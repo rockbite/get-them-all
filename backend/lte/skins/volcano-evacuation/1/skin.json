@@ -1,0 +1,556 @@
+{
+  "format": "get-them-out.lte-skin",
+  "schemaVersion": 1,
+  "id": "volcano-evacuation",
+  "version": 1,
+  "requiresCatalog": 7,
+  "name": "Volcano Evacuation",
+  "description": "Lava is reaching the valley. Open the airport gates so everyone can get out.",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "39c635b4c2b5fb9952e086f36f411bb0e4a604d3c4cdb1557696e79612aae2b0",
+      "bytes": 44724
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "4e53111730c2729906c2752edfb7155cf79469b1945c684927f97b35cea3944b",
+      "bytes": 9618
+    }
+  },
+  "scene": {
+    "wallColor": "#f4dbce",
+    "doorColor": "#ef9b49",
+    "humanColor": "#665b70",
+    "floorColor": "#edd9cf"
+  },
+  "venues": [
+    {
+      "stations": 10,
+      "layoutId": "international-airport",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      },
+      "ferry": {
+        "art": "ferry-captain",
+        "name": "Ferry Captain"
+      },
+      "train": {
+        "art": "ground-crew",
+        "name": "Rail Engineer"
+      },
+      "helipad": {
+        "art": "surgeon",
+        "name": "Rescue Pilot"
+      },
+      "twin-prop": {
+        "art": "pilot",
+        "name": "Commuter Pilot"
+      },
+      "jumbo": {
+        "art": "army-officer",
+        "name": "Airline Captain"
+      },
+      "zeppelin": {
+        "art": "bellhop",
+        "name": "Airship Captain"
+      }
+    },
+    "support": [
+      {
+        "art": "dispatcher",
+        "name": "Rail Dispatcher"
+      },
+      {
+        "art": "police",
+        "name": "Transit Chief"
+      },
+      {
+        "art": "construction",
+        "name": "Ground Chief"
+      },
+      {
+        "art": "firefighter",
+        "name": "Fire Chief"
+      },
+      {
+        "art": "hazmat",
+        "name": "Hazmat Officer"
+      },
+      {
+        "art": "candidate",
+        "name": "Air Controller"
+      },
+      {
+        "art": "explorer",
+        "name": "Ranger"
+      },
+      {
+        "art": "inspector",
+        "name": "Surveyor"
+      },
+      {
+        "art": "marine",
+        "name": "Marine"
+      },
+      {
+        "art": "nurse",
+        "name": "Field Medic"
+      }
+    ],
+    "globals": [
+      {
+        "art": "beekeeper",
+        "name": "Rescue Chief"
+      },
+      {
+        "art": "mayor",
+        "name": "Mayor"
+      }
+    ],
+    "collectors": [
+      {
+        "art": "admiral",
+        "name": "Admiral"
+      }
+    ]
+  },
+  "eventClass": "none",
+  "translations": {
+    "ar": {
+      "name": "إجلاء بسبب البركان",
+      "description": "الحمم تصل إلى الوادي. افتح بوابات المطار ليتمكن الجميع من المغادرة.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائقة الحافلة",
+        "medic": "الطبيب",
+        "transit-vest": "سائق القطار المحلي",
+        "ferry-captain": "قبطانة العبّارة",
+        "ground-crew": "مهندس السكك",
+        "surgeon": "طيار الإنقاذ",
+        "pilot": "طيار الرحلات المحلية",
+        "army-officer": "قائد الطائرة",
+        "bellhop": "قبطان المنطاد",
+        "dispatcher": "منسق القطارات",
+        "police": "رئيسة النقل",
+        "construction": "رئيس الطاقم الأرضي",
+        "firefighter": "رئيسة الإطفاء",
+        "hazmat": "أخصائي المواد الخطرة",
+        "candidate": "المراقب الجوي",
+        "explorer": "حارس المحمية",
+        "inspector": "المسّاحة",
+        "beekeeper": "رئيسة الإنقاذ",
+        "nurse": "المسعف الميداني",
+        "marine": "جندي البحرية",
+        "mayor": "العمدة",
+        "admiral": "الأدميرال"
+      }
+    },
+    "de": {
+      "name": "Evakuierung am Vulkan",
+      "description": "Die Lava erreicht das Tal. Öffne die Tore am Flughafen, damit alle entkommen.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Triebfahrzeugführer",
+        "ferry-captain": "Fährkapitänin",
+        "ground-crew": "Bahningenieur",
+        "surgeon": "Rettungspilot",
+        "pilot": "Regionalpilot",
+        "army-officer": "Flugkapitän",
+        "bellhop": "Luftschiffkapitän",
+        "dispatcher": "Fahrdienstleiter",
+        "police": "Verkehrschefin",
+        "construction": "Bodencrew-Chef",
+        "firefighter": "Feuerwehrchefin",
+        "hazmat": "Gefahrgutexperte",
+        "candidate": "Fluglotse",
+        "explorer": "Ranger",
+        "inspector": "Vermesserin",
+        "beekeeper": "Rettungsleiterin",
+        "nurse": "Feldsanitäter",
+        "marine": "Marinesoldat",
+        "mayor": "Bürgermeister",
+        "admiral": "Admiral"
+      }
+    },
+    "es": {
+      "name": "Evacuación volcánica",
+      "description": "La lava está llegando al valle. Abre las puertas del aeropuerto para que todos puedan salir.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductora de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista de cercanías",
+        "ferry-captain": "Capitana de ferri",
+        "ground-crew": "Ingeniero ferroviario",
+        "surgeon": "Piloto de rescate",
+        "pilot": "Piloto regional",
+        "army-officer": "Comandante de vuelo",
+        "bellhop": "Capitán de dirigible",
+        "dispatcher": "Operador ferroviario",
+        "police": "Jefa de transporte",
+        "construction": "Jefe de tierra",
+        "firefighter": "Jefa de bomberos",
+        "hazmat": "Especialista en riesgos",
+        "candidate": "Controlador aéreo",
+        "explorer": "Guardabosques",
+        "inspector": "Topógrafa",
+        "beekeeper": "Jefa de rescate",
+        "nurse": "Sanitario",
+        "marine": "Infante de marina",
+        "mayor": "Alcalde",
+        "admiral": "Almirante"
+      }
+    },
+    "fr": {
+      "name": "Évacuation volcanique",
+      "description": "La lave atteint la vallée. Ouvrez les portes de l’aéroport pour que tout le monde puisse partir.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "ferry-captain": "Capitaine de ferry",
+        "ground-crew": "Ingénieur ferroviaire",
+        "surgeon": "Pilote de secours",
+        "pilot": "Pilote régional",
+        "army-officer": "Commandant de bord",
+        "bellhop": "Capitaine de dirigeable",
+        "dispatcher": "Régulateur ferroviaire",
+        "police": "Cheffe des transports",
+        "construction": "Chef de piste",
+        "firefighter": "Cheffe des pompiers",
+        "hazmat": "Spécialiste des risques",
+        "candidate": "Contrôleur aérien",
+        "explorer": "Garde forestier",
+        "inspector": "Géomètre",
+        "beekeeper": "Cheffe des secours",
+        "nurse": "Secouriste",
+        "marine": "Fusilier marin",
+        "mayor": "Maire",
+        "admiral": "Amiral"
+      }
+    },
+    "hy": {
+      "name": "Տարհանում հրաբխի մոտ",
+      "description": "Լավան հասնում է հովիտ։ Բացիր օդանավակայանի դարպասները, որ բոլորը կարողանան հեռանալ։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Գնացքի մեքենավար",
+        "ferry-captain": "Լաստանավի նավապետ",
+        "ground-crew": "Երկաթուղային ինժեներ",
+        "surgeon": "Փրկարար օդաչու",
+        "pilot": "Տեղական չվերթի օդաչու",
+        "army-officer": "Օդանավի հրամանատար",
+        "bellhop": "Դիրիժաբլի հրամանատար",
+        "dispatcher": "Երկաթուղու կարգավար",
+        "police": "Տրանսպորտի պետ",
+        "construction": "Ցամաքային ծառայության պետ",
+        "firefighter": "Հրշեջ խմբի պետ",
+        "hazmat": "Վտանգավոր նյութերի մասնագետ",
+        "candidate": "Օդային երթևեկության կարգավար",
+        "explorer": "Անտառապահ",
+        "inspector": "Տեղագրող",
+        "beekeeper": "Փրկարար խմբի պետ",
+        "nurse": "Դաշտային բժիշկ",
+        "marine": "Ծովային հետևակային",
+        "mayor": "Քաղաքապետ",
+        "admiral": "Ծովակալ"
+      }
+    },
+    "it": {
+      "name": "Evacuazione dal vulcano",
+      "description": "La lava sta raggiungendo la valle. Apri i cancelli dell’aeroporto per far uscire tutti.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista regionale",
+        "ferry-captain": "Capitana del traghetto",
+        "ground-crew": "Ingegnere ferroviario",
+        "surgeon": "Pilota di soccorso",
+        "pilot": "Pilota regionale",
+        "army-officer": "Comandante di linea",
+        "bellhop": "Capitano del dirigibile",
+        "dispatcher": "Capomovimento",
+        "police": "Capo trasporti",
+        "construction": "Caposquadra di terra",
+        "firefighter": "Caposquadra dei pompieri",
+        "hazmat": "Specialista NBCR",
+        "candidate": "Controllore di volo",
+        "explorer": "Guardaparco",
+        "inspector": "Topografa",
+        "beekeeper": "Capo dei soccorsi",
+        "nurse": "Soccorritore",
+        "marine": "Fante di marina",
+        "mayor": "Sindaco",
+        "admiral": "Ammiraglio"
+      }
+    },
+    "ja": {
+      "name": "火山からの避難",
+      "description": "火山から流れ出すマグマが街に近づいている。空港のゲートを開けて、全員を避難させよう。",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "ferry-captain": "フェリー船長",
+        "ground-crew": "鉄道技師",
+        "surgeon": "救助ヘリ操縦士",
+        "pilot": "近距離便パイロット",
+        "army-officer": "旅客機の機長",
+        "bellhop": "飛行船の船長",
+        "dispatcher": "鉄道指令員",
+        "police": "交通局長",
+        "construction": "地上班長",
+        "firefighter": "消防署長",
+        "hazmat": "危険物処理員",
+        "candidate": "航空管制官",
+        "explorer": "レンジャー",
+        "inspector": "測量士",
+        "beekeeper": "救助隊長",
+        "nurse": "救護隊員",
+        "marine": "海兵隊員",
+        "mayor": "市長",
+        "admiral": "提督"
+      }
+    },
+    "ko": {
+      "name": "화산 대피",
+      "description": "용암이 마을로 밀려오고 있어요. 공항 게이트를 열어 모두가 대피할 수 있게 해 주세요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "의무병",
+        "transit-vest": "열차 기관사",
+        "ferry-captain": "페리 선장",
+        "ground-crew": "철도 기술자",
+        "surgeon": "구조 헬기 조종사",
+        "pilot": "지역 항공 조종사",
+        "army-officer": "여객기 기장",
+        "bellhop": "비행선 선장",
+        "dispatcher": "열차 관제사",
+        "police": "교통 책임자",
+        "construction": "지상반장",
+        "firefighter": "소방서장",
+        "hazmat": "위험물 담당관",
+        "candidate": "항공 관제사",
+        "explorer": "산림 경비원",
+        "inspector": "측량사",
+        "beekeeper": "구조대장",
+        "nurse": "현장 의무관",
+        "marine": "해병",
+        "mayor": "시장",
+        "admiral": "제독"
+      }
+    },
+    "pl": {
+      "name": "Ewakuacja spod wulkanu",
+      "description": "Lawa dociera do doliny. Otwórz bramki na lotnisku, aby wszyscy mogli się ewakuować.",
+      "cast": {
+        "rail-conductor": "Motorniczy metra",
+        "transit-driver": "Kierowczyni autobusu",
+        "medic": "Ratownik medyczny",
+        "transit-vest": "Maszynista kolei lokalnej",
+        "ferry-captain": "Kapitanka promu",
+        "ground-crew": "Inżynier kolei",
+        "surgeon": "Pilot ratunkowy",
+        "pilot": "Pilot regionalny",
+        "army-officer": "Kapitan samolotu",
+        "bellhop": "Kapitan sterowca",
+        "dispatcher": "Dyżurny ruchu",
+        "police": "Szefowa transportu",
+        "construction": "Szef obsługi naziemnej",
+        "firefighter": "Komendantka straży",
+        "hazmat": "Specjalista ds. skażeń",
+        "candidate": "Kontroler lotów",
+        "explorer": "Strażnik parku",
+        "inspector": "Geodetka",
+        "beekeeper": "Szefowa ratowników",
+        "nurse": "Ratownik polowy",
+        "marine": "Piechur morski",
+        "mayor": "Burmistrz",
+        "admiral": "Admirał"
+      }
+    },
+    "pt-BR": {
+      "name": "Evacuação vulcânica",
+      "description": "A lava está chegando ao vale. Abra os portões do aeroporto para que todos possam sair.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "ferry-captain": "Capitã da balsa",
+        "ground-crew": "Engenheiro ferroviário",
+        "surgeon": "Piloto de resgate",
+        "pilot": "Piloto regional",
+        "army-officer": "Comandante de voo",
+        "bellhop": "Capitão do dirigível",
+        "dispatcher": "Controlador ferroviário",
+        "police": "Chefe de transportes",
+        "construction": "Chefe de solo",
+        "firefighter": "Chefe dos bombeiros",
+        "hazmat": "Técnico Hazmat",
+        "candidate": "Controlador de voo",
+        "explorer": "Guarda-florestal",
+        "inspector": "Topógrafa",
+        "beekeeper": "Chefe de resgate",
+        "nurse": "Socorrista de campo",
+        "marine": "Fuzileiro naval",
+        "mayor": "Prefeito",
+        "admiral": "Almirante"
+      }
+    },
+    "ru": {
+      "name": "Эвакуация у вулкана",
+      "description": "Лава подступает к долине. Откройте ворота аэропорта, чтобы все успели выбраться.",
+      "cast": {
+        "rail-conductor": "Машинист метро",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист электрички",
+        "ferry-captain": "Капитан парома",
+        "ground-crew": "Путевой инженер",
+        "surgeon": "Пилот-спасатель",
+        "pilot": "Пилот местных линий",
+        "army-officer": "Командир авиалайнера",
+        "bellhop": "Капитан дирижабля",
+        "dispatcher": "Диспетчер поездов",
+        "police": "Начальник транспорта",
+        "construction": "Начальник перрона",
+        "firefighter": "Начальник пожарных",
+        "hazmat": "Специалист химзащиты",
+        "candidate": "Авиадиспетчер",
+        "explorer": "Егерь",
+        "inspector": "Геодезист",
+        "beekeeper": "Начальник спасателей",
+        "nurse": "Полевой медик",
+        "marine": "Морпех",
+        "mayor": "Мэр",
+        "admiral": "Адмирал"
+      }
+    },
+    "tr": {
+      "name": "Yanardağ Tahliyesi",
+      "description": "Lavlar vadiye ulaşıyor. Herkesin çıkabilmesi için havaalanının kapılarını aç.",
+      "cast": {
+        "rail-conductor": "Makinist",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık Görevlisi",
+        "transit-vest": "Banliyö Makinisti",
+        "ferry-captain": "Vapur Kaptanı",
+        "ground-crew": "Demiryolu Mühendisi",
+        "surgeon": "Kurtarma Pilotu",
+        "pilot": "Bölgesel Hat Pilotu",
+        "army-officer": "Kaptan Pilot",
+        "bellhop": "Zeplin Kaptanı",
+        "dispatcher": "Tren Hareket Memuru",
+        "police": "Ulaşım Şefi",
+        "construction": "Yer Hizmetleri Şefi",
+        "firefighter": "İtfaiye Şefi",
+        "hazmat": "Tehlikeli Madde Uzmanı",
+        "candidate": "Hava Trafik Kontrolörü",
+        "explorer": "Korucu",
+        "inspector": "Haritacı",
+        "beekeeper": "Kurtarma Şefi",
+        "nurse": "Saha Sağlıkçısı",
+        "marine": "Deniz Piyadesi",
+        "mayor": "Belediye Başkanı",
+        "admiral": "Amiral"
+      }
+    },
+    "uk": {
+      "name": "Евакуація біля вулкана",
+      "description": "Лава підступає до долини. Відчиніть ворота аеропорту, щоб усі встигли вибратися.",
+      "cast": {
+        "rail-conductor": "Машиніст",
+        "transit-driver": "Водійка автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст електрички",
+        "ferry-captain": "Капітанка порома",
+        "ground-crew": "Залізничний інженер",
+        "surgeon": "Пілот-рятувальник",
+        "pilot": "Пілот місцевих рейсів",
+        "army-officer": "Командир літака",
+        "bellhop": "Капітан дирижабля",
+        "dispatcher": "Залізничний диспетчер",
+        "police": "Керівниця перевезень",
+        "construction": "Начальник наземної служби",
+        "firefighter": "Очільниця пожежної частини",
+        "hazmat": "Фахівець із хімзахисту",
+        "candidate": "Авіадиспетчер",
+        "explorer": "Лісничий",
+        "inspector": "Геодезистка",
+        "beekeeper": "Керівниця рятувальників",
+        "nurse": "Санітар",
+        "marine": "Морпіх",
+        "mayor": "Міський голова",
+        "admiral": "Адмірал"
+      }
+    },
+    "zh": {
+      "name": "火山疏散",
+      "description": "火山下的山谷已是一片火海。打开机场大门，让所有人安全撤离。",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "ferry-captain": "渡轮船长",
+        "ground-crew": "铁路工程师",
+        "surgeon": "救援飞行员",
+        "pilot": "通勤机飞行员",
+        "army-officer": "客机机长",
+        "bellhop": "飞艇艇长",
+        "dispatcher": "铁路调度员",
+        "police": "交通主管",
+        "construction": "地勤主管",
+        "firefighter": "消防队长",
+        "hazmat": "危化品专员",
+        "candidate": "空管员",
+        "explorer": "护林员",
+        "inspector": "测绘员",
+        "beekeeper": "救援队长",
+        "nurse": "战地医护员",
+        "marine": "海军陆战队员",
+        "mayor": "市长",
+        "admiral": "舰队司令"
+      }
+    }
+  }
+}

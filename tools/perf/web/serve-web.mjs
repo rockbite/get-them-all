@@ -1,0 +1,1 @@
+import {createServer} from 'node:http';import sirv from 'sirv';const serve=sirv('/app/dist',{etag:true});createServer((req,res)=>{if(req.url.startsWith('/api/')){res.writeHead(404).end();return;}serve(req,res);}).listen(Number(process.env.PORT||8080),'0.0.0.0');

@@ -1,0 +1,302 @@
+{
+  "id": "main-managers-a",
+  "version": 2,
+  "requiresCatalog": 1,
+  "schemaVersion": 1,
+  "format": "get-them-out.lte-reward-pack",
+  "stages": [
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "50"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "gems",
+          "amount": "5"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "box",
+          "box": "small",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "75"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "75"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "gems",
+          "amount": "10"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "box",
+          "box": "big",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "100"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "200"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 6
+        },
+        {
+          "kind": "gems",
+          "amount": "25"
+        }
+      ]
+    }
+  ],
+  "ranks": [
+    {
+      "from": 1,
+      "to": 1,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 12
+        },
+        {
+          "kind": "gems",
+          "amount": "100"
+        },
+        {
+          "kind": "box",
+          "box": "big",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "from": 2,
+      "to": 2,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 10
+        },
+        {
+          "kind": "gems",
+          "amount": "60"
+        },
+        {
+          "kind": "box",
+          "box": "big",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "from": 3,
+      "to": 6,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 8
+        },
+        {
+          "kind": "gems",
+          "amount": "40"
+        },
+        {
+          "kind": "box",
+          "box": "small",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "from": 7,
+      "to": 10,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 6
+        },
+        {
+          "kind": "gems",
+          "amount": "25"
+        },
+        {
+          "kind": "box",
+          "box": "small",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "from": 11,
+      "to": 20,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 4
+        },
+        {
+          "kind": "gems",
+          "amount": "15"
+        }
+      ]
+    },
+    {
+      "from": 21,
+      "to": 50,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 3
+        },
+        {
+          "kind": "cash",
+          "amount": "300"
+        }
+      ]
+    },
+    {
+      "from": 51,
+      "to": 100,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 2
+        },
+        {
+          "kind": "cash",
+          "amount": "150"
+        }
+      ]
+    },
+    {
+      "from": 101,
+      "to": 150,
+      "items": [
+        {
+          "kind": "manager-cards",
+          "managerId": "marine",
+          "count": 1
+        },
+        {
+          "kind": "cash",
+          "amount": "75"
+        }
+      ]
+    },
+    {
+      "from": 151,
+      "to": 200,
+      "items": [
+        {
+          "kind": "cash",
+          "amount": "50"
+        }
+      ]
+    }
+  ]
+}

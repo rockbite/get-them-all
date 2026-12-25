@@ -1,0 +1,21 @@
+{
+  "generator": "Built-in image_gen",
+  "concepts": [
+    {
+      "title": "Diagonal promenade",
+      "savedPath": "/Users/haykkirakosyan/StudioProjects/get-them-out/output/design-concepts/park-camera-options-2026-12-23/01-diagonal-promenade.png",
+      "generatedSource": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-87c814e1-2a22-4d84-ad79-850a702a1b10.png"
+    },
+    {
+      "title": "Overhead serpentine",
+      "savedPath": "/Users/haykkirakosyan/StudioProjects/get-them-out/output/design-concepts/park-camera-options-2026-12-23/02-overhead-serpentine.png",
+      "generatedSource": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-1362ff39-ba36-453f-bb22-ee7da73cc4a5.png"
+    },
+    {
+      "title": "Curved courtyard",
+      "savedPath": "/Users/haykkirakosyan/StudioProjects/get-them-out/output/design-concepts/park-camera-options-2026-12-23/03-curved-courtyard.png",
+      "generatedSource": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-3bbba3f2-f812-4aff-812c-4bc28ce4caf1.png"
+    }
+  ],
+  "gameChanges": "None; concepts only"
+}

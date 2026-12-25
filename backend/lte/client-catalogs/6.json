@@ -1,0 +1,190 @@
+{
+  "version": 6,
+  "layouts": {
+    "subway": {
+      "stations": {
+        "a": "subway"
+      },
+      "levelIds": [
+        "level-1"
+      ]
+    },
+    "bus-interchange": {
+      "stations": {
+        "a": "subway",
+        "b": "bus"
+      },
+      "levelIds": [
+        "level-2"
+      ]
+    },
+    "ambulance-bay": {
+      "stations": {
+        "a": "subway",
+        "b": "bus",
+        "c": "ambulance"
+      },
+      "levelIds": [
+        "level-3"
+      ]
+    },
+    "commuter-hub": {
+      "stations": {
+        "a": "subway",
+        "b": "bus",
+        "c": "ambulance",
+        "d": "local-train"
+      },
+      "levelIds": [
+        "level-4"
+      ]
+    },
+    "ferry-terminal": {
+      "stations": {
+        "a": "subway",
+        "b": "bus",
+        "c": "ambulance",
+        "d": "local-train",
+        "e": "ferry"
+      },
+      "levelIds": [
+        "level-5"
+      ]
+    },
+    "heliport": {
+      "stations": {
+        "a": "subway",
+        "b": "bus",
+        "c": "ambulance",
+        "d": "local-train",
+        "e": "ferry",
+        "f": "train",
+        "g": "helipad"
+      },
+      "levelIds": [
+        "level-6"
+      ]
+    },
+    "international-airport": {
+      "stations": {
+        "a": "subway",
+        "b": "bus",
+        "c": "ambulance",
+        "d": "local-train",
+        "e": "ferry",
+        "f": "train",
+        "g": "helipad",
+        "h": "twin-prop",
+        "i": "jumbo",
+        "j": "zeppelin"
+      },
+      "levelIds": [
+        "level-7"
+      ]
+    },
+    "stage-zero": {
+      "stations": {
+        "a": "starship"
+      },
+      "levelIds": []
+    }
+  },
+  "managerArt": [
+    "admiral",
+    "army-officer",
+    "astronaut",
+    "beekeeper",
+    "bellhop",
+    "candidate",
+    "construction",
+    "dispatcher",
+    "executive",
+    "explorer",
+    "ferry-captain",
+    "firefighter",
+    "ground-crew",
+    "hazmat",
+    "inspector",
+    "marine",
+    "mayor",
+    "medic",
+    "nurse",
+    "pilot",
+    "police",
+    "rail-conductor",
+    "smiling-president",
+    "surgeon",
+    "transit-driver",
+    "transit-vest"
+  ],
+  "managers": [
+    "rail-conductor",
+    "transit-driver",
+    "medic",
+    "transit-vest",
+    "ferry-captain",
+    "ground-crew",
+    "surgeon",
+    "pilot",
+    "army-officer",
+    "bellhop",
+    "dispatcher",
+    "police",
+    "candidate",
+    "mayor",
+    "firefighter",
+    "smiling-president",
+    "executive",
+    "astronaut",
+    "admiral",
+    "explorer",
+    "beekeeper",
+    "nurse",
+    "inspector",
+    "hazmat",
+    "marine",
+    "construction"
+  ],
+  "eventClasses": [
+    "none",
+    "package-v1"
+  ],
+  "boxes": [
+    "small",
+    "big"
+  ],
+  "questTypes": [
+    "collect-idle-currency",
+    "collect-dynamic-idle-currency",
+    "have-idle-currency",
+    "collect-soft-currency",
+    "spend-soft-currency",
+    "collect-cards",
+    "own-business",
+    "have-business-at-level",
+    "have-businesses-at-level",
+    "have-total-customers",
+    "purchase-customers",
+    "collect-from-business",
+    "automate-business",
+    "have-character-at-level",
+    "have-characters-at-level",
+    "upgrade-characters",
+    "have-business-card-at-level",
+    "have-business-cards-at-level",
+    "upgrade-businesses",
+    "open-crates",
+    "complete-trades"
+  ],
+  "crateDisplayTypes": [
+    "GoalBronze",
+    "Breakpoint",
+    "Timer",
+    "GoalSilver",
+    "StoreSilver",
+    "GoalGold",
+    "StoreGold",
+    "StoreLegendary",
+    "None:6"
+  ]
+}

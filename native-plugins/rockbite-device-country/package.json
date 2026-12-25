@@ -1,0 +1,23 @@
+{
+  "name": "@rockbite/capacitor-device-country",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "files": [
+    "android/src/main/",
+    "android/build.gradle",
+    "ios/Sources/",
+    "Package.swift"
+  ],
+  "capacitor": {
+    "android": {
+      "src": "android"
+    },
+    "ios": {
+      "src": "ios"
+    }
+  },
+  "peerDependencies": {
+    "@capacitor/core": "8.4.0"
+  }
+}

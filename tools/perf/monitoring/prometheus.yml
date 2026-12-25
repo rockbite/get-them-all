@@ -1,0 +1,29 @@
+global:
+  scrape_interval: 3s
+  scrape_timeout: 2s
+scrape_configs:
+  - job_name: api
+    scheme: https
+    authorization:
+      credentials_file: /run/secrets/metrics-token
+    static_configs:
+      - targets: [get-them-out-api-performance.up.railway.app]
+        labels: {environment: performance}
+  - job_name: postgres
+    metrics_path: /postgres
+    static_configs:
+      - targets: ['samples:8080']
+        labels: {environment: performance}
+  - job_name: redis
+    metrics_path: /redis
+    static_configs:
+      - targets: ['samples:8080']
+        labels: {environment: performance}
+  - job_name: readiness
+    metrics_path: /probe
+    params:
+      module: [http_ready]
+      target: [https://get-them-out-api-performance.up.railway.app/readyz]
+    static_configs:
+      - targets: ['blackbox:9115']
+        labels: {environment: performance}

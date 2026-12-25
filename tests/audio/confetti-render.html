@@ -1,0 +1,62 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Confetti waveform regression</title>
+<h1>Native Web Audio confetti checks</h1>
+<p>Development-only waveform checks for starts, tails and mid-ramp cancellation.</p>
+<button id="run">Render checks</button>
+<pre id="result">Ready</pre>
+<script type="module">
+// Run with the existing Vite server at /tests/audio/confetti-render.html. This page is not a game build entry.
+import { cues } from '/src/audio/CueCatalog.ts';
+import { connectCueVoice, scheduleCueTone, stopCueVoice } from '/src/audio/CueSynth.ts';
+const result = document.getElementById('result');
+const check = (condition, message) => { if (!condition) throw Error(message); };
+const peak = (data, start = 0, end = data.length) => {
+  let value = 0; for (let i = start; i < end; i++) value = Math.max(value, Math.abs(data[i])); return value;
+};
+async function render(key, rate, abortAt) {
+  const context = new OfflineAudioContext(1, Math.ceil(rate * 1.2), rate);
+  const buffer = context.createBuffer(1, rate, rate), noise = buffer.getChannelData(0);
+  let seed = 0x48c13a75;
+  for (let i = 0; i < noise.length; i++) { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; noise[i] = seed / 2147483648 - 1; }
+  const voices = [];
+  for (const tone of cues[key].tones) {
+    const source = tone.noise ? context.createBufferSource() : context.createOscillator();
+    if (tone.noise) source.buffer = buffer;
+    const level = context.createGain(), filter = tone.noise ? context.createBiquadFilter() : undefined;
+    connectCueVoice(source, level, context.destination, filter);
+    scheduleCueTone(source, level, .008, tone, 4, 1, filter);
+    voices.push({ source, level });
+  }
+  let at;
+  const suspended = abortAt === undefined ? undefined : context.suspend(abortAt);
+  const rendered = context.startRendering();
+  if (suspended) {
+    await suspended; at = context.currentTime;
+    for (const { source, level } of voices) stopCueVoice(source, level, at);
+    await context.resume();
+  }
+  return { data: (await rendered).getChannelData(0), at };
+}
+document.getElementById('run').onclick = async () => {
+  result.textContent = 'Rendering…';
+  try {
+    let renders = 0, boundaryError = 0;
+    for (const rate of [44100, 48000, 96000]) for (const key of ['confetti', 'completionConfetti']) {
+      const baseline = await render(key, rate); renders++;
+      check(peak(baseline.data, 0, Math.floor(rate * .008)) === 0, key + ': nonzero startup');
+      check(peak(baseline.data) > .001, key + ': inaudible test signal');
+      check(peak(baseline.data, Math.floor(rate * 1.1)) < 1e-9, key + ': ringing tail after envelope');
+      for (const abortAt of [.02, .2, .44]) {
+        const cancelled = await render(key, rate, abortAt); renders++;
+        const edge = Math.round(cancelled.at * rate);
+        const error = Math.abs(cancelled.data[edge] - baseline.data[edge]);
+        boundaryError = Math.max(boundaryError, error);
+        check(error < 1e-6, key + ': cancellation stepped in gain, error ' + error);
+        check(peak(cancelled.data, Math.ceil((cancelled.at + .02) * rate)) < 1e-9, key + ': nonzero cancellation tail');
+      }
+    }
+    result.textContent = 'PASS: ' + renders + ' native renders at 44.1 / 48 / 96 kHz.\nStartup and release tails are silent.\nWorst cancellation boundary error: ' + boundaryError.toExponential(3);
+  } catch (error) { result.textContent = 'FAIL: ' + (error.stack || error); }
+};
+</script>

@@ -1,0 +1,21 @@
+App/build
+App/Pods
+# App Quality binaries and instrumentation tools are installed by the pinned vendor setup script.
+App/AppLovinQualityService/
+App/output
+App/App/public
+DerivedData
+xcuserdata
+
+# Cordova plugins for Capacitor
+capacitor-cordova-ios-plugins
+
+# Generated Config files
+App/App/capacitor.config.json
+App/App/config.xml
+
+App/App/Runtime-Info.plist
+App/App/Runtime.entitlements
+
+# CI archive receipts and exports
+/build/

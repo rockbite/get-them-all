@@ -1,0 +1,12 @@
+{
+  "generator": "Built-in image_gen",
+  "refinements": [
+    {
+      "concept": "02-overhead-serpentine",
+      "purpose": "Remove bypasses so the walkway visits all seven attractions before the single manual wheel.",
+      "inputImage": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-d579209d-bb92-4f78-b98f-b9c8d72447a1.png",
+      "prompt": "Use case: precise-object-edit. Edit this in-game park concept. Keep the seven attractions, identical charcoal people, white background, ivory/orange style, heart 240 HUD, Build/Rescue bottom tabs, the single bottom-right rotary gate, and the composition unchanged. Correct ONLY the visitor walkway topology and its directional chevrons.\n\nThe current image accidentally has an outer-left bypass running straight past several attractions. REMOVE that bypass. Replace the road network with ONE unbranched snake connecting all seven attractions in this exact order:\n1 bounce pad at bottom left -> 2 slide at bottom right -> 3 teacups at middle right -> 4 fountain at middle left -> 5 bumper cars at upper left -> 6 swings at upper right -> 7 stage at top center.\nThen stage -> the existing outer-right return corridor -> rotary wheel -> the existing bottom edge path -> bounce pad.\nNo other connectors, forks, shortcuts or loops. Every road junction must have only two directions, onward or backward. The distinct right-hand return lane must remain free of rides.\n\nSpecific corrections: there must be no road running up the far-left side from the bounce pad to the fountain or from bumper cars directly to the stage. Bounce pad exits RIGHT to slide. Slide exits NORTH to teacups. Teacups exit LEFT toward the fountain, with left-pointing chevrons. Fountain exits NORTH to bumper cars. Bumper cars exit RIGHT to swings, with right-pointing chevrons. Swings exit NORTHWEST to stage. Stage exits RIGHT into the return corridor. All removed roads become plain white ground. Use ride entrance/exit openings on their rounded bases so visitors visibly visit each ride along this single route. Preserve hearts above attractions only, never at the wheel. Do not add more attractions or any text labels. This path correction is essential to the gameplay.",
+      "generatedSource": "/Users/haykkirakosyan/.codex/generated_images/01a2a1e6-5163-7063-b84b-0bf60dd969ce/exec-1362ff39-ba36-453f-bb22-ee7da73cc4a5.png"
+    }
+  ]
+}

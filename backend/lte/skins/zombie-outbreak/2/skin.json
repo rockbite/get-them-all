@@ -1,0 +1,279 @@
+{
+  "id": "zombie-outbreak",
+  "version": 2,
+  "requiresCatalog": 7,
+  "schemaVersion": 1,
+  "format": "get-them-out.lte-skin",
+  "name": "Zombie Outbreak",
+  "description": "The fire chief has opened the harbour gate. Guide the last evacuees through before the zombies reach the pier.",
+  "translations": {
+    "ar": {
+      "name": "تفشّي الزومبي",
+      "description": "فتح قائد الإطفاء بوابة الميناء. ساعد آخر النازحين على العبور قبل وصول الزومبي إلى الرصيف.",
+      "cast": {
+        "rail-conductor": "قائد القطار",
+        "transit-driver": "سائقة الحافلة",
+        "medic": "الطبيب",
+        "transit-vest": "سائق القطار المحلي",
+        "firefighter": "رئيسة الإطفاء",
+        "hazmat": "أخصائي المواد الخطرة",
+        "nurse": "المسعف الميداني",
+        "police": "رئيسة النقل"
+      }
+    },
+    "de": {
+      "name": "Zombie-Ausbruch",
+      "description": "Der Feuerwehrchef hat das Hafentor geöffnet. Bring die letzten Menschen hindurch, bevor die Zombies den Kai erreichen.",
+      "cast": {
+        "rail-conductor": "Zugbegleiter",
+        "transit-driver": "Busfahrerin",
+        "medic": "Sanitäter",
+        "transit-vest": "Triebfahrzeugführer",
+        "firefighter": "Feuerwehrchefin",
+        "hazmat": "Gefahrgutexperte",
+        "nurse": "Feldsanitäter",
+        "police": "Verkehrschefin"
+      }
+    },
+    "es": {
+      "name": "Brote zombi",
+      "description": "El jefe de bomberos ha abierto la puerta del puerto. Guía a los últimos evacuados antes de que los zombis lleguen al muelle.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Conductora de autobús",
+        "medic": "Médico",
+        "transit-vest": "Maquinista de cercanías",
+        "firefighter": "Jefa de bomberos",
+        "hazmat": "Especialista en riesgos",
+        "nurse": "Sanitario",
+        "police": "Jefa de transporte"
+      }
+    },
+    "fr": {
+      "name": "Invasion de zombies",
+      "description": "Le chef des pompiers a ouvert la porte du port. Fais passer les derniers évacués avant que les zombies atteignent le quai.",
+      "cast": {
+        "rail-conductor": "Chef de train",
+        "transit-driver": "Conductrice de bus",
+        "medic": "Médecin",
+        "transit-vest": "Conducteur de train",
+        "firefighter": "Cheffe des pompiers",
+        "hazmat": "Spécialiste des risques",
+        "nurse": "Secouriste",
+        "police": "Cheffe des transports"
+      }
+    },
+    "hy": {
+      "name": "Զոմբիների գրոհ",
+      "description": "Հրշեջ խմբի պետը բացել է նավահանգստի դարպասը։ Վերջին մարդկանց անցկացրու դարպասով, մինչև զոմբիները հասնեն կառամատույցին։",
+      "cast": {
+        "rail-conductor": "Մեքենավար",
+        "transit-driver": "Ավտոբուսի վարորդ",
+        "medic": "Բժիշկ",
+        "transit-vest": "Գնացքի մեքենավար",
+        "firefighter": "Հրշեջ խմբի պետ",
+        "hazmat": "Վտանգավոր նյութերի մասնագետ",
+        "nurse": "Դաշտային բժիշկ",
+        "police": "Տրանսպորտի պետ"
+      }
+    },
+    "it": {
+      "name": "Invasione di zombi",
+      "description": "Il capo dei vigili del fuoco ha aperto il cancello del porto. Fai passare gli ultimi sfollati prima che gli zombi raggiungano il molo.",
+      "cast": {
+        "rail-conductor": "Capotreno",
+        "transit-driver": "Autista di bus",
+        "medic": "Medico",
+        "transit-vest": "Macchinista regionale",
+        "firefighter": "Caposquadra dei pompieri",
+        "hazmat": "Specialista NBCR",
+        "nurse": "Soccorritore",
+        "police": "Capo trasporti"
+      }
+    },
+    "ja": {
+      "name": "アンデッド・パニック",
+      "description": "消防署長が港のゲートを開けた。アンデッドが港に現れる前に、残った人たちを避難させよう。",
+      "cast": {
+        "rail-conductor": "車掌",
+        "transit-driver": "バス運転手",
+        "medic": "救急隊員",
+        "transit-vest": "電車運転士",
+        "firefighter": "消防署長",
+        "hazmat": "危険物処理員",
+        "nurse": "救護隊員",
+        "police": "交通局長"
+      }
+    },
+    "ko": {
+      "name": "언데드의 습격",
+      "description": "소방 대장이 연 항구 게이트로 대피하세요. 언데드가 부두에 도착하기 전에 남은 사람들을 데려오세요.",
+      "cast": {
+        "rail-conductor": "차장",
+        "transit-driver": "버스 기사",
+        "medic": "의무병",
+        "transit-vest": "열차 기관사",
+        "firefighter": "소방서장",
+        "hazmat": "위험물 담당관",
+        "nurse": "현장 의무관",
+        "police": "교통 책임자"
+      }
+    },
+    "pl": {
+      "name": "Inwazja zombie",
+      "description": "Komendant straży pożarnej otworzył bramę portu. Przeprowadź przez nią ostatnich ewakuowanych, zanim zombie dotrą na nabrzeże.",
+      "cast": {
+        "rail-conductor": "Motorniczy metra",
+        "transit-driver": "Kierowczyni autobusu",
+        "medic": "Ratownik medyczny",
+        "transit-vest": "Maszynista kolei lokalnej",
+        "firefighter": "Komendantka straży",
+        "hazmat": "Specjalista ds. skażeń",
+        "nurse": "Ratownik polowy",
+        "police": "Szefowa transportu"
+      }
+    },
+    "pt-BR": {
+      "name": "Surto zumbi",
+      "description": "O chefe dos bombeiros abriu o portão do porto. Guie os últimos moradores pelo portão antes que os zumbis cheguem ao cais.",
+      "cast": {
+        "rail-conductor": "Maquinista",
+        "transit-driver": "Motorista de ônibus",
+        "medic": "Socorrista",
+        "transit-vest": "Maquinista de trem",
+        "firefighter": "Chefe dos bombeiros",
+        "hazmat": "Técnico Hazmat",
+        "nurse": "Socorrista de campo",
+        "police": "Chefe de transportes"
+      }
+    },
+    "ru": {
+      "name": "Нашествие зомби",
+      "description": "Начальник пожарной части открыл портовые ворота. Выведи последних жителей, пока зомби не добрались до причала.",
+      "cast": {
+        "rail-conductor": "Машинист метро",
+        "transit-driver": "Водитель автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машинист электрички",
+        "firefighter": "Начальник пожарных",
+        "hazmat": "Специалист химзащиты",
+        "nurse": "Полевой медик",
+        "police": "Начальник транспорта"
+      }
+    },
+    "tr": {
+      "name": "Zombi salgını",
+      "description": "İtfaiye şefi liman kapısını açtı. Zombiler iskeleye ulaşmadan kalan herkesi kapıdan geçir.",
+      "cast": {
+        "rail-conductor": "Makinist",
+        "transit-driver": "Otobüs Şoförü",
+        "medic": "Sağlık Görevlisi",
+        "transit-vest": "Banliyö Makinisti",
+        "firefighter": "İtfaiye Şefi",
+        "hazmat": "Tehlikeli Madde Uzmanı",
+        "nurse": "Saha Sağlıkçısı",
+        "police": "Ulaşım Şefi"
+      }
+    },
+    "uk": {
+      "name": "Навала зомбі",
+      "description": "Начальник пожежної частини відчинив портову браму. Виведи останніх мешканців, поки зомбі не дісталися причалу.",
+      "cast": {
+        "rail-conductor": "Машиніст",
+        "transit-driver": "Водійка автобуса",
+        "medic": "Медик",
+        "transit-vest": "Машиніст електрички",
+        "firefighter": "Очільниця пожежної частини",
+        "hazmat": "Фахівець із хімзахисту",
+        "nurse": "Санітар",
+        "police": "Керівниця перевезень"
+      }
+    },
+    "zh": {
+      "name": "生化围城",
+      "description": "消防队长已经打开了港口的大门。城里的人正迈着僵直的步子向码头走来，赶快带最后的乘客撤离！",
+      "cast": {
+        "rail-conductor": "列车员",
+        "transit-driver": "公交司机",
+        "medic": "医护员",
+        "transit-vest": "列车司机",
+        "firefighter": "消防队长",
+        "hazmat": "危化品专员",
+        "nurse": "战地医护员",
+        "police": "交通主管"
+      }
+    }
+  },
+  "eventClass": "none",
+  "assets": {
+    "header": {
+      "file": "header.webp",
+      "sha256": "7901aa75d9d20190e05e3f5a45acccd1d986adb1fd91b4e6e4a612caeef43868",
+      "bytes": 37298
+    },
+    "icon": {
+      "file": "icon.webp",
+      "sha256": "638502d05a3b778eb37ce87313618717b4e7224283313e31dd8f2db865520ae7",
+      "bytes": 8128
+    }
+  },
+  "scene": {
+    "wallColor": "#ded8c8",
+    "floorColor": "#c3b4bf",
+    "doorColor": "#f0a150",
+    "humanColor": "#655e78"
+  },
+  "venues": [
+    {
+      "stations": 4,
+      "layoutId": "commuter-hub",
+      "stationIds": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    }
+  ],
+  "cast": {
+    "leads": {
+      "subway": {
+        "art": "rail-conductor",
+        "name": "Conductor"
+      },
+      "bus": {
+        "art": "transit-driver",
+        "name": "Bus Driver"
+      },
+      "ambulance": {
+        "art": "medic",
+        "name": "Medic"
+      },
+      "local-train": {
+        "art": "transit-vest",
+        "name": "Train Operator"
+      }
+    },
+    "support": [],
+    "globals": [
+      {
+        "art": "firefighter",
+        "name": "Fire Chief"
+      },
+      {
+        "art": "hazmat",
+        "name": "Hazmat Officer"
+      },
+      {
+        "art": "nurse",
+        "name": "Field Medic"
+      }
+    ],
+    "collectors": [
+      {
+        "art": "police",
+        "name": "Transit Chief"
+      }
+    ]
+  }
+}

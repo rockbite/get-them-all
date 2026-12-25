@@ -1,0 +1,82 @@
+{
+  "name": "get-them-out",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#rules/*": "./src/game/*.ts"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5193 --strictPort",
+    "lint": "tsc --noEmit",
+    "build": "npm run lint && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5193 --strictPort",
+    "assets:pack": "node --import tsx tools/pack-rescue-map.ts && node tools/pack-train.mjs && node tools/pack-hud.mjs",
+    "vfx:pack": "node tools/pack-nixie.mjs",
+    "prebuild": "npm run assets:pack && npm run vfx:pack",
+    "predev": "npm run assets:pack && npm run vfx:pack",
+    "test:game": "node --import tsx --test tests/game/*.test.ts",
+    "test:platform": "node --import tsx --test tests/platform/*.test.ts",
+    "puzzles:verify": "node --import tsx tools/puzzles/verify.ts",
+    "cap:sync": "npm run build && cap sync",
+    "capacitor:copy:after": "node tools/sync-android-auth.mjs",
+    "capacitor:sync:after": "node tools/sync-native.mjs",
+    "android:sync": "npm run build && cap sync android",
+    "android:apk": "npm run android:sync && cd android && ./gradlew assembleDebug",
+    "ios:sync": "npm run build && cap sync ios",
+    "ios:open": "cap open ios",
+    "start": "node tools/serve-web.mjs"
+  },
+  "dependencies": {
+    "nixie-fx": "0.1.25",
+    "pixi.js": "^8.23.0",
+    "three": "^0.187.0",
+    "@capacitor/android": "8.4.0",
+    "@capacitor/app": "8.1.0",
+    "@capacitor/core": "8.4.0",
+    "@capacitor/ios": "8.4.0",
+    "@capacitor/local-notifications": "8.3.1",
+    "@capacitor/push-notifications": "8.1.3",
+    "@capacitor/splash-screen": "8.0.1",
+    "appsflyer-capacitor-plugin": "6.18.0",
+    "@capawesome/capacitor-live-update": "8.7.1",
+    "@rockbite/capacitor-applovin-max": "file:native-plugins/rockbite-applovin-max",
+    "@rockbite/capacitor-privacy": "file:native-plugins/rockbite-privacy",
+    "@rockbite/capacitor-play-billing": "file:native-plugins/rockbite-play-billing",
+    "@rockbite/capacitor-storekit": "file:native-plugins/rockbite-storekit",
+    "@rockbite/capacitor-notifications": "file:native-plugins/rockbite-notifications",
+    "@rockbite/capacitor-audio-session": "file:native-plugins/rockbite-audio-session",
+    "@rockbite/capacitor-helpshift": "file:native-plugins/rockbite-helpshift",
+    "@rockbite/capacitor-store-review": "file:native-plugins/rockbite-store-review",
+    "@rockbite/capacitor-haptics": "file:native-plugins/rockbite-haptics",
+    "@rockbite/capacitor-firebase-identity": "file:native-plugins/rockbite-firebase-identity",
+    "@rockbite/capacitor-secure-store": "file:native-plugins/rockbite-secure-store",
+    "@rockbite/capacitor-device-country": "file:native-plugins/rockbite-device-country",
+    "@rockbite/capacitor-player-identity": "file:native-plugins/rockbite-player-identity",
+    "@capacitor/filesystem": "8.1.5",
+    "@capacitor/share": "8.0.3",
+    "sirv": "3.0.2",
+    "@rockbite/lte-runner": "file:vendor/lte-runner",
+    "zod": "4.0.17"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "esbuild": "0.28.2",
+    "pngjs": "^7.0.0",
+    "playwright-core": "1.64.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "@capacitor/cli": "8.4.0",
+    "@capawesome/cli": "4.27.2",
+    "tsx": "^4.20.6",
+    "plist": "3.1.1"
+  },
+  "overrides": {
+    "nixie-fx": {
+      "three": "$three"
+    }
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

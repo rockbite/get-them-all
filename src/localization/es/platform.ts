@@ -1,0 +1,20 @@
+export default {
+  'Loading Get Them Out…': 'Cargando Get Them Out…',
+  'Could not open your game.': 'No se pudo abrir tu partida.',
+  'Get Them Out could not start. See the browser console for details.':
+    'No se pudo iniciar Get Them Out. Consulta la consola del navegador para más información.',
+  'Retry': 'Reintentar',
+  'Rate Us': 'Valóranos',
+  'Enjoying Get Them Out?': '¿Te gusta Get Them Out?',
+  'Tap a star to rate the game.': 'Toca una estrella para valorar el juego.',
+  'Notice': 'Aviso',
+  'To continue playing, you need to confirm that you have read and agree to our Terms of Service.': 'Para seguir jugando, debes confirmar que has leído y aceptas nuestros Términos del servicio.',
+  'I fully and freely agree with the {terms} and {privacy}': 'Acepto plena y libremente los {terms} y la {privacy}',
+  'I am 16+ (or holding parental responsibility)': 'Tengo 16 años o más (o ejerzo la responsabilidad parental)',
+  'I accept': 'Acepto',
+  'Support': 'Soporte',
+  'Contact support': 'Contactar con soporte',
+  'Leave a review': 'Escribir una reseña',
+  '{rating} out of 5 stars': '{rating} de 5 estrellas',
+  'Ready to open the gate again?': '¿Todo listo para volver a abrir la puerta?',
+};
