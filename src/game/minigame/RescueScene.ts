@@ -13,8 +13,6 @@ import { rescueWallPaths } from './RescueWallPaths';
 import { rescueWallGeometry } from './RescueWallGeometry';
 import { RescueFlowArt } from './RescueFlowArt';
 import { RescueWoodenDoorArt } from './RescueWoodenDoorArt';
-import { RescueGlassDoorArt } from './RescueGlassDoorArt';
-import { rescueGlassCorridor } from './RescueLayout';
 import { RescueHatArt } from './RescueHatArt';
 import { rescueExits } from './RescueRoutes';
 
@@ -26,7 +24,6 @@ export class RescueScene {
   readonly wheels: RescueGateArt[] = [];
   readonly regions: RescueWheelRegion[] = [];
   private readonly woodenDoors: RescueWoodenDoorArt[] = [];
-  private readonly glassDoors: RescueGlassDoorArt[] = [];
   private readonly root = new Group();
   private readonly board = new Group();
   private readonly floor = createFloor();
@@ -92,13 +89,6 @@ export class RescueScene {
       art.root.position.set((passage[0] + passage[2]) / 2, 0, den[3] + settings.wallThickness / 2 + .1);
       this.woodenDoors.push(art); this.board.add(art.root);
     }
-    for (const door of puzzle.glassDoors) {
-      const corridor = rescueGlassCorridor(d, d.rooms[door.room])!, across = door.ux ? 1 : 0;
-      const art = new RescueGlassDoorArt(this.art, settings, corridor[across + 2] - corridor[across] - settings.wallThickness);
-      art.root.position.set(door.ux ? door.x : (corridor[0] + corridor[2]) / 2, 0, door.ux ? (corridor[1] + corridor[3]) / 2 : door.z);
-      if (door.ux) art.root.rotation.y = Math.PI / 2;
-      this.glassDoors.push(art); this.board.add(art.root);
-    }
   }
 
   frame(width: number, height: number, top: number, bottom: number, puzzle: RescuePuzzle) {
@@ -141,14 +131,6 @@ export class RescueScene {
     this.projectPerson(x, z + .1, target, .74);
   }
 
-  /** Screen box of a glass door, for tapping it. */
-  glassRegion(index: number) {
-    const { root, width } = this.glassDoors[index], { x, z } = root.position, a = { x: 0, y: 0 }, b = { x: 0, y: 0 };
-    const dx = Math.cos(root.rotation.y) * width / 2, dz = Math.sin(root.rotation.y) * width / 2;
-    this.projectPerson(x - dx, z - dz, a, 1.1); this.projectPerson(x + dx, z + dz, b, 0);
-    return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, width: Math.abs(b.x - a.x), height: Math.abs(b.y - a.y) };
-  }
-
   projectPerson(x: number, z: number, target: { x: number; y: number }, height = 1.05) {
     this.projected.set(x, height, z).applyMatrix4(this.board.matrixWorld).project(this.world.camera);
     target.x = (this.projected.x + 1) * this.width / 2;
@@ -174,7 +156,6 @@ export class RescueScene {
     this.hats.pose(puzzle.actors);
     for (const finish of this.finishes) finish.pose(puzzle);
     for (let i = 0; i < this.woodenDoors.length; i++) this.woodenDoors[i].pose(puzzle.woodenDoors[i]);
-    for (let i = 0; i < this.glassDoors.length; i++) this.glassDoors[i].pose(puzzle.glassDoors[i]);
     this.flow.pose(puzzle);
   }
 
@@ -187,7 +168,6 @@ export class RescueScene {
     for (const finish of this.finishes) finish.destroy();
     for (const wheel of this.wheels) wheel.destroy();
     for (const door of this.woodenDoors) door.destroy();
-    for (const door of this.glassDoors) door.destroy();
     for (const geometry of this.geometries) geometry.dispose();
     for (const batch of this.batches) batch.dispose();
     this.floor.geometry.dispose(); this.floor.material.dispose();

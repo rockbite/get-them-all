@@ -23,11 +23,6 @@ export interface RescueWoodenDoorLayout {
   count: number;
   columns: number;
 }
-/** An automatic glass door across a straight corridor. Zombies pass; people wait for the player to open it. */
-export interface RescueGlassDoorLayout {
-  /** From the centre of the revolving door this room leads to. */
-  distance: number;
-}
 /** A further way out, reserved for one group. */
 export interface RescueExitLayout { center: readonly number[]; group: RescueGroup }
 /** Gems for each red-hat person: `most` at the start, minus `step` every `seconds`, never below `least`. */
@@ -48,7 +43,6 @@ export interface RescueRoomLayout {
   /** Interior corner points for a bent passage. */
   corners?: readonly (readonly number[])[];
   woodenDoor?: RescueWoodenDoorLayout;
-  glassDoor?: RescueGlassDoorLayout;
 }
 export interface RescueLayout {
   id: number;
@@ -112,19 +106,6 @@ function rescueReward(layout: RescueLayout, vip = layout.rewardPerSurvivor) {
     .add(new BigNumber(vip).mul(new BigNumber().set(vips)));
 }
 
-/** The straight stretch of floor that holds both the glass door and the mouth it leads to. */
-export function rescueGlassCorridor(d: RescueLayout, room: RescueRoomLayout) {
-  const { center, radius } = d.wheels[room.wheel], angle = room.port * Math.PI / 2;
-  const ux = Math.round(Math.sin(angle)), uz = -Math.round(Math.cos(angle));
-  const holds = (v: readonly number[], distance: number) => {
-    const x = center[0] + ux * distance, z = center[1] + uz * distance;
-    return x >= v[0] && x <= v[2] && z >= v[1] && z <= v[3];
-  };
-  // Clear of the queue at the mouth, with room for a waiting row behind the panes.
-  const { distance } = room.glassDoor!;
-  return distance >= radius + 1 ? room.floor.find(v => holds(v, radius) && holds(v, distance + 1)) : undefined;
-}
-
 export function validateRescueLayout(d: RescueLayout) {
   const point = (v: readonly number[], size: number) => v.length === size && v.every(Number.isFinite);
   const rect = (v: readonly number[]) => point(v, 4) && v[0] < v[2] && v[1] < v[3];
@@ -151,8 +132,6 @@ export function validateRescueLayout(d: RescueLayout) {
     || ![d.safeRadius, d.walkSpeed].every(n => Number.isFinite(n) && n > 0)
     || d.maxAngularSpeed !== undefined && (!Number.isFinite(d.maxAngularSpeed) || d.maxAngularSpeed <= 0)
     || !/^\d+(\.\d+)?$/.test(d.rewardPerSurvivor)) throw Error('Invalid revolving rescue layout');
-  for (const room of d.rooms) if (room.glassDoor && (!Number.isFinite(room.glassDoor.distance)
-    || !d.wheels[room.wheel].outlets || !rescueGlassCorridor(d, room))) throw Error('Invalid rescue glass door');
   validateGroups(d);
   for (const room of d.rooms) {
     const door = room.woodenDoor;

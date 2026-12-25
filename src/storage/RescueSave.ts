@@ -20,7 +20,7 @@ interface RescueSavePayload {
     profile: { name: string };
     gems: string;
     puzzles: Record<string, LevelProgress>;
-    tutorials: { rescueIntroViews: number; woodenDoorIntroSeen?: true; vipIntroSeen?: true; glassDoorIntroSeen?: true };
+    tutorials: { rescueIntroViews: number; woodenDoorIntroSeen?: true; vipIntroSeen?: true };
     build: BuildProgress;
     park: ParkProgress;
   };
@@ -94,13 +94,12 @@ function readSave(raw: string | null): RescueSavePayload {
   // Absent in saves from before level 21 explained its red hats.
   const vipSeen = tutorials.vipIntroSeen;
   if (vipSeen !== undefined && vipSeen !== true) throw Error('Invalid saved Rescue tutorial progress');
-  // Absent in saves from before glass doors had an introduction.
-  const glassSeen = tutorials.glassDoorIntroSeen;
-  if (glassSeen !== undefined && glassSeen !== true) throw Error('Invalid saved Rescue tutorial progress');
   amount(data.gems);
   const puzzles: Record<string, LevelProgress> = {};
   for (const [key, value] of Object.entries(record(data.puzzles))) {
     if (!/^[1-9]\d*$/.test(key)) throw Error('Invalid saved Rescue level');
+    // Level 27 was removed. Its gems stay in the balance.
+    if (key === '27') continue;
     const layout = rescueLayout(Number(key)), progress = matchRewardKind(layout, record(value)), best = amount(progress.best);
     const maximum = rescueMaximumReward(layout);
     if (typeof progress.completed !== 'boolean' || best.compareTo(maximum) > 0
@@ -120,7 +119,7 @@ function readSave(raw: string | null): RescueSavePayload {
   return { version: 1, updatedAtMs: saved.updatedAtMs, data: {
     profile: { name: profile.name }, gems: data.gems as string, puzzles,
     tutorials: { rescueIntroViews: views, ...(doorSeen ? { woodenDoorIntroSeen: doorSeen } : {}),
-      ...(vipSeen ? { vipIntroSeen: vipSeen } : {}), ...(glassSeen ? { glassDoorIntroSeen: glassSeen } : {}) },
+      ...(vipSeen ? { vipIntroSeen: vipSeen } : {}) },
     build: readBuild(data.build),
     park: readParkProgress(data.park),
   } };
@@ -155,7 +154,6 @@ export class RescueSave {
   get needsRescueIntro() { return this.payload.data.tutorials.rescueIntroViews < 2; }
   get needsWoodenDoorIntro() { return !this.payload.data.tutorials.woodenDoorIntroSeen; }
   get needsVipIntro() { return !this.payload.data.tutorials.vipIntroSeen; }
-  get needsGlassDoorIntro() { return !this.payload.data.tutorials.glassDoorIntroSeen; }
   get buildCompleted() { return this.payload.data.build.completed; }
   get buildPending() { return this.payload.data.build.pending; }
   get needsBuildIntro() { return !this.payload.data.build.introSeen; }
@@ -286,23 +284,6 @@ export class RescueSave {
     if (this.needsVipIntro) return;
     const next = this.copy();
     delete next.data.tutorials.vipIntroSeen;
-    this.commit(next);
-  }
-
-  recordGlassDoorIntro() {
-    this.requireCurrent();
-    if (!this.needsGlassDoorIntro) return;
-    const next = this.copy();
-    next.data.tutorials.glassDoorIntroSeen = true;
-    this.commit(next);
-  }
-
-  /** Development shortcut: the glass door introduction plays again; levels and gems stay. */
-  resetGlassDoorIntro() {
-    this.requireCurrent();
-    if (this.needsGlassDoorIntro) return;
-    const next = this.copy();
-    delete next.data.tutorials.glassDoorIntroSeen;
     this.commit(next);
   }
 

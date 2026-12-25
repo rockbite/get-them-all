@@ -1,10 +1,5 @@
 export default {
   "Drag the doors. People and zombies follow the arrows.": "Arrastra las puertas. Las personas y los zombis siguen las flechas.",
-  "Glass door": "Puerta de cristal",
-  "Glass doors open by themselves for zombies.": "Las puertas de cristal se abren solas para los zombis.",
-  "They stay closed for people.": "No se abren para las personas.",
-  "Send the zombies away first.": "Primero, aleja a los zombis.",
-  "Tap the glass door to let people through.": "Toca la puerta de cristal para dejar pasar a las personas.",
   "Replay": "Repetir",
   "Puzzle lab": "Laboratorio de puzles",
   "Difficulty {level}/10": "Dificultad {level}/10",

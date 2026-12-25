@@ -141,7 +141,7 @@ test('the puzzle UI buffers flyouts and replay progress, paying only on results 
     credited: new BigNumber(), attemptCredited: new BigNumber(), onReward: (amount: BigNumber) => flights.push(amount.toSaveString()),
     ads: () => undefined, screen: 'playing', root: { visible: true }, hidden: [], modal: { close() {} },
     drag: { cancel() {}, update() {} }, exitButton: { clear() {}, update() {} }, scene: { pose() {} },
-    resultContent: { update() {} }, glass: { update() {}, refreshCopy() {}, destroy() {} }, vipBadge: { update() {}, clear() {}, destroy() {} }, countdowns: [], countdownRoot: { visible: true }, layout() {}, redraw() {}, createPuzzle() { return new RescuePuzzle(); },
+    resultContent: { update() {} }, vipBadge: { update() {}, clear() {}, destroy() {} }, countdowns: [], countdownRoot: { visible: true }, layout() {}, redraw() {}, createPuzzle() { return new RescuePuzzle(); },
   });
   t.mock.getter(HudModal, 'top', () => flow.modal);
   t.mock.method(flow.puzzle, 'update', () => { flow.puzzle.reward.set(new BigNumber('5')); flow.puzzle.rescued = 5; });
@@ -224,7 +224,7 @@ test('automatic completion pays after the final gem flyout and Continue cannot p
     credited: new BigNumber(), attemptCredited: new BigNumber(), onReward: (amount: BigNumber) => flights.push(amount.toSaveString()),
     ads: () => undefined, screen: 'playing', root: { visible: true }, hidden: [], modal: { close() {} },
     drag: { cancel() {}, update() {} }, exitButton: { flying: true, clear() {}, update() {} }, scene: { pose() {} },
-    resultContent: { update() {} }, glass: { update() {}, refreshCopy() {}, destroy() {} }, vipBadge: { update() {}, clear() {}, destroy() {} }, countdowns: [], countdownRoot: { visible: true }, layout() {}, redraw() {},
+    resultContent: { update() {} }, vipBadge: { update() {}, clear() {}, destroy() {} }, countdowns: [], countdownRoot: { visible: true }, layout() {}, redraw() {},
   });
   t.mock.getter(HudModal, 'top', () => flow.modal);
   t.mock.method(flow.puzzle, 'update', () => {

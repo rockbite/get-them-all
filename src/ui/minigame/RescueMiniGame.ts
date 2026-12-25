@@ -4,7 +4,7 @@ import type { PuzzleAnalytics } from '../../analytics/PuzzleAnalytics';
 import { playSound } from '../../audio/GameSound';
 import { BigNumber } from '../../game-data/BigNumber';
 import { RescueBestReward, RescuePuzzle } from '../../game/minigame/RescuePuzzle';
-import { rescueLayout, rescueSurvivorCapacity, type RescueLayout } from '../../game/minigame/RescueLayout';
+import { rescueLayout, rescueSurvivorCapacity } from '../../game/minigame/RescueLayout';
 import { RescueScene } from '../../game/minigame/RescueScene';
 import type { RescueContext } from '../../game/minigame/RescueContext';
 import type { SceneSettings } from '../../game/settings';
@@ -14,14 +14,12 @@ import { HudInput } from '../HudInput';
 import { HudModal } from '../HudModal';
 import { hudBottomInset } from '../hudBottomInset';
 import { RescueDoorDrag } from './RescueDoorDrag';
-import { RescueGlassDoorTaps } from './RescueGlassDoorTaps';
 import { RescueExitButton } from './RescueExitButton';
 import { RescueResultContent } from './RescueResultContent';
 import { RescueDoorCountdown } from './RescueDoorCountdown';
 import { RescueVipBadge } from './RescueVipBadge';
 import { RescueIntroDialog } from './RescueIntroDialog';
 import { VipIntroDialog } from './VipIntroDialog';
-import { GlassDoorIntroDialog } from './GlassDoorIntroDialog';
 import { WoodenDoorIntroDialog } from './WoodenDoorIntroDialog';
 
 type Screen = 'playing' | 'result' | 'exit';
@@ -38,8 +36,6 @@ export interface RescueIntroProgress {
   recordWoodenDoorIntro(): void;
   readonly needsVipIntro: boolean;
   recordVipIntro(): void;
-  readonly needsGlassDoorIntro: boolean;
-  recordGlassDoorIntro(): void;
 }
 
 /** Buffer rescued gems across attempts; credit the standalone wallet on completion or exit. */
@@ -54,15 +50,12 @@ export class RescueMiniGame {
   private readonly panelInput: HudInput;
   private scene: RescueScene;
   private drag: RescueDoorDrag;
-  private glass: RescueGlassDoorTaps;
-  /** A development board outside the campaign: nothing is saved or paid. */
-  private trial?: RescueLayout;
   private readonly exitButton: RescueExitButton;
   private readonly resultContent: RescueResultContent;
   private intro?: RescueIntroDialog;
+  private trial = false;
   private doorIntro?: WoodenDoorIntroDialog;
   private vipIntro?: VipIntroDialog;
-  private glassIntro?: GlassDoorIntroDialog;
   private readonly countdowns: RescueDoorCountdown[] = [];
   private readonly countdownRoot = new Container({ eventMode: 'none' });
   private readonly vipBadge: RescueVipBadge;
@@ -89,9 +82,9 @@ export class RescueMiniGame {
     private readonly world: RescueContext, private readonly settings: SceneSettings, private readonly tutorial: RescueIntroProgress,
     private readonly rewards: RescueProgressPort, private readonly onReward: (amount: BigNumber) => void) {
     this.scene = new RescueScene(world, settings, this.puzzle);
-    this.drag = new RescueDoorDrag(this.scene, () => this.puzzle, this.playable);
-    this.glass = new RescueGlassDoorTaps(this.scene, () => this.puzzle, this.playable);
-    this.root.addChild(this.drag.root, this.glass.root);
+    this.drag = new RescueDoorDrag(this.scene, () => this.puzzle,
+      () => this.active && this.screen === 'playing' && HudModal.top === this.modal && !document.hidden);
+    this.root.addChild(this.drag.root);
     this.root.addChild(this.countdownRoot);
     this.vipBadge = new RescueVipBadge(kit, this.root);
     this.root.addChild(this.face);
@@ -108,7 +101,6 @@ export class RescueMiniGame {
   }
 
   get active() { return this.root.visible; }
-  private readonly playable = () => this.active && this.screen === 'playing' && HudModal.top === this.modal && !document.hidden;
   get currentPuzzle() { return this.puzzle; }
   get currentScreen() { return this.screen; }
   checkpoint() {
@@ -124,13 +116,13 @@ export class RescueMiniGame {
     this.intro?.render(renderer);
     this.doorIntro?.render(renderer);
     this.vipIntro?.render(renderer);
-    this.glassIntro?.render(renderer);
     this.scene.render(renderer);
     return true;
   }
 
-  open(id = 1, onClose?: () => void, analytics?: PuzzleAnalytics, trial?: RescueLayout) {
-    const layout = trial ?? rescueLayout(id);
+  /** A trial plays any level, locked or not: nothing is saved or paid. */
+  open(id = 1, onClose?: () => void, analytics?: PuzzleAnalytics, trial = false) {
+    const layout = rescueLayout(id);
     if (this.active) {
       // Replacing a puzzle is not a return to its previous browser or campaign continuation.
       this.onClose = undefined;
@@ -140,13 +132,12 @@ export class RescueMiniGame {
     this.analytics = analytics;
     this.onClose = onClose;
     this.trial = trial;
-    this.drag.destroy(); this.glass.destroy(); this.scene.destroy();
+    this.drag.destroy(); this.scene.destroy();
     this.puzzle = this.createPuzzle(layout.id);
     this.scene = new RescueScene(this.world, this.settings, this.puzzle);
-    this.drag = new RescueDoorDrag(this.scene, () => this.puzzle, this.playable);
-    this.glass = new RescueGlassDoorTaps(this.scene, () => this.puzzle, this.playable);
-    const layer = this.root.getChildIndex(this.countdownRoot);
-    this.root.addChildAt(this.drag.root, layer); this.root.addChildAt(this.glass.root, layer + 1);
+    this.drag = new RescueDoorDrag(this.scene, () => this.puzzle,
+      () => this.active && this.screen === 'playing' && HudModal.top === this.modal && !document.hidden);
+    this.root.addChildAt(this.drag.root, this.root.getChildIndex(this.countdownRoot));
     this.resetCountdowns();
     this.exitButton.clear();
     this.best = new RescueBestReward();
@@ -162,7 +153,7 @@ export class RescueMiniGame {
       stage.setChildIndex(this.root, stage.children.length - 1);
     }
     this.root.visible = true;
-    this.modal.showModal(!this.needsDoorIntro && !this.needsGlassIntro && !this.needsVipIntro && !this.tutorial.needsRescueIntro);
+    this.modal.showModal(!this.needsDoorIntro && !this.needsVipIntro && !this.tutorial.needsRescueIntro);
     this.screen = 'playing';
     this.width = 0;
     this.layout();
@@ -173,9 +164,6 @@ export class RescueMiniGame {
 
   /** A wooden-door level explains its door before anything else. */
   private get needsDoorIntro() { return this.puzzle.woodenDoors.length > 0 && this.tutorial.needsWoodenDoorIntro; }
-
-  /** The first level with an automatic glass door explains who it stops and how it opens. */
-  private get needsGlassIntro() { return this.puzzle.glassDoors.length > 0 && this.tutorial.needsGlassDoorIntro; }
 
   /** The first level that rewards quick VIP rescues explains them. */
   private get needsVipIntro() { return !!this.puzzle.layout.vipReward && this.tutorial.needsVipIntro; }
@@ -196,19 +184,13 @@ export class RescueMiniGame {
   }
 
   private showIntro() {
-    let intro: RescueIntroDialog | WoodenDoorIntroDialog | GlassDoorIntroDialog | VipIntroDialog;
+    let intro: RescueIntroDialog | WoodenDoorIntroDialog | VipIntroDialog;
     if (this.needsDoorIntro) {
       if (!this.doorIntro) {
         this.doorIntro = new WoodenDoorIntroDialog(this.kit, this.world, this.settings, () => this.tutorial.recordWoodenDoorIntro());
         this.root.addChild(this.doorIntro.dialog.root);
       }
       intro = this.doorIntro;
-    } else if (this.needsGlassIntro) {
-      if (!this.glassIntro) {
-        this.glassIntro = new GlassDoorIntroDialog(this.kit, this.world, this.settings, () => this.tutorial.recordGlassDoorIntro());
-        this.root.addChild(this.glassIntro.dialog.root);
-      }
-      intro = this.glassIntro;
     } else if (this.needsVipIntro) {
       if (!this.vipIntro) {
         this.vipIntro = new VipIntroDialog(this.kit, this.world, this.settings, () => this.tutorial.recordVipIntro());
@@ -234,7 +216,6 @@ export class RescueMiniGame {
     this.intro?.close();
     this.doorIntro?.close();
     this.vipIntro?.close();
-    this.glassIntro?.close();
     this.drag.cancel();
     this.exitButton.clear();
     this.root.visible = false;
@@ -273,7 +254,7 @@ export class RescueMiniGame {
   }
 
   private createPuzzle(id = this.puzzle.layout.id) {
-    return new RescuePuzzle(this.trial ?? rescueLayout(id), undefined, this.settings.wingThickness, this.settings.wallThickness);
+    return new RescuePuzzle(rescueLayout(id), undefined, this.settings.wingThickness, this.settings.wallThickness);
   }
 
   private showExit() {
@@ -340,10 +321,8 @@ export class RescueMiniGame {
     this.intro?.update(dt, this.viewHeight, this.top, this.bottom);
     this.doorIntro?.update(dt, this.viewHeight, this.top, this.bottom);
     this.vipIntro?.update(dt, this.viewHeight, this.top, this.bottom);
-    this.glassIntro?.update(dt, this.viewHeight, this.top, this.bottom);
     if (!dt) this.drag.cancel();
     this.drag.update(this.screen === 'playing');
-    this.glass.update(this.screen === 'playing');
     if (!document.hidden && HudModal.top === this.modal) {
       if (this.screen === 'playing') {
         const saved = this.puzzle.rescued, lost = this.puzzle.lost, moves = this.puzzle.moveCount;
@@ -385,7 +364,6 @@ export class RescueMiniGame {
     this.exitButton.layout(this.viewHeight - this.bottom - 67);
     this.vipBadge.layout(335, this.top + 104, scale);
     this.drag.layout();
-    this.glass.layout();
     this.redraw();
   }
 
@@ -429,7 +407,6 @@ export class RescueMiniGame {
     this.exitButton.root.visible = playing;
     this.exitButton.refresh(puzzle);
     this.drag.refreshCopy();
-    this.glass.refreshCopy();
     const summary = this.screen === 'result' || this.screen === 'exit';
     this.panel.visible = summary;
     this.resultContent.root.visible = summary;
@@ -445,8 +422,7 @@ export class RescueMiniGame {
     if (playing) {
       this.button('replay', t('Replay'), 137.5, top + 112, 115, 'yellow', () => this.replay(), false, 36, false, .55);
       const y = this.viewHeight - this.bottom - 96;
-      const hint = kit.label(this.face, puzzle.glassDoors.length ? t('Tap the glass door to let people through.')
-        : puzzle.layout.vipReward ? t('Red hats leave by the VIP exit. Save them sooner for more gems.')
+      const hint = kit.label(this.face, puzzle.layout.vipReward ? t('Red hats leave by the VIP exit. Save them sooner for more gems.')
         : puzzle.layout.exits ? t('People in a color leave by the exit of the same color.')
         : puzzle.layout.wheels[0].outlets
         ? t('Drag the doors. People and zombies follow the arrows.')
@@ -477,13 +453,12 @@ export class RescueMiniGame {
     this.onClose = undefined;
     this.analytics = undefined;
     if (this.active) { this.screen = 'playing'; this.dismiss(); }
-    this.drag.destroy(); this.glass.destroy();
+    this.drag.destroy();
     this.exitButton.destroy();
     this.resultContent.destroy();
     this.intro?.destroy();
     this.doorIntro?.destroy();
     this.vipIntro?.destroy();
-    this.glassIntro?.destroy();
     this.modal.destroy(); this.input.destroy(); this.panelInput.destroy();
     this.scene.destroy(); this.root.destroy({ children: true });
   }

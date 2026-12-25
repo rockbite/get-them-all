@@ -8,7 +8,6 @@ import { referenceSettings } from '../settings';
 import { RescueTraffic } from './RescueTraffic';
 import { RescueEncounters } from './RescueEncounters';
 import { RescueWoodenDoor } from './RescueWoodenDoor';
-import { RescueGlassDoor, rescueGlassDoorway, rescueGlassSensor } from './RescueGlassDoor';
 import type { RescueGroup } from './RescueGroups';
 import { rescueExits } from './RescueRoutes';
 import { RescueVipReward } from './RescueVipReward';
@@ -74,7 +73,6 @@ export class RescuePuzzle {
   readonly actors: RescueActor[] = [];
   readonly wheels: RescueWheel[];
   readonly woodenDoors: RescueWoodenDoor[] = [];
-  readonly glassDoors: RescueGlassDoor[] = [];
   readonly reward = new BigNumber();
   readonly rewardPerSurvivor: BigNumber;
   /** Present on levels with red-hat people. */
@@ -113,9 +111,6 @@ export class RescuePuzzle {
       const zombies = this.zombies.slice(first);
       for (const zombie of zombies) { zombie.area = 'den'; zombie.motion = 'pounding'; zombie.yaw = Math.PI; }
       this.woodenDoors.push(new RescueWoodenDoor(i, seconds, zombies));
-    });
-    layout.rooms.forEach((room, i) => {
-      if (room.glassDoor) this.glassDoors.push(new RescueGlassDoor(i, layout.wheels[room.wheel], room.port, room.glassDoor.distance));
     });
     this.traffic = new RescueTraffic(this, wingThickness, wallThickness);
     this.encounters = new RescueEncounters(this);
@@ -195,30 +190,6 @@ export class RescuePuzzle {
     this.draggingWheel = -1;
   }
 
-  /** Lets people through as well, until nobody has passed for a moment. It is a touch like any other, so it also starts the timers. */
-  openGlassDoor(index: number) {
-    const door = this.glassDoors[index];
-    if (!door || door.opened || this.finished) return false;
-    door.open(); this.started = true;
-    this.moveCount++;
-    return true;
-  }
-
-  private sensed(door: RescueGlassDoor) {
-    for (const zombie of this.zombies) if (zombie.moving && zombie.room === door.room && zombie.area !== 'wheel' && zombie.area !== 'den'
-      && Math.abs(door.before(zombie.x, zombie.z)) < rescueGlassSensor) return true;
-    return false;
-  }
-
-  /** People walking up to or away from the panes count, and so does anyone standing between them. */
-  private passing(door: RescueGlassDoor) {
-    for (const person of this.survivors) if (person.state === 'walking' && person.room === door.room && person.area !== 'wheel' && person.area !== 'exit') {
-      const distance = Math.abs(door.before(person.x, person.z));
-      if (distance < rescueGlassDoorway || person.moving && distance < rescueGlassSensor) return true;
-    }
-    return false;
-  }
-
   private resolve() {
     for (const actor of this.survivors) {
       if (actor.state !== 'walking' || actor.motion === 'bitten') continue;
@@ -251,10 +222,6 @@ export class RescuePuzzle {
         for (const zombie of door.zombies) {
           zombie.area = this.layout.rooms[door.room].kind; zombie.motion = 'hunt'; zombie.breached = true;
         }
-      }
-      for (const door of this.glassDoors) {
-        const sensed = this.sensed(door);
-        door.advance(dt, sensed, sensed || this.passing(door));
       }
       for (const wheel of this.wheels) {
         wheel.previousAngle = wheel.angle;

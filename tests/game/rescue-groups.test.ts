@@ -241,7 +241,7 @@ test('results saved before the VIP levels moved keep their rescues', () => {
   assert.equal(save.status(21), 'available'); assert.equal(save.bestRescued(21), 5);
   // Level 26 grew from twelve people to sixteen.
   save = load({ best: '1.2e1', completed: true }, colors);
-  assert.equal(save.status(colors), 'completed'); assert.equal(save.status(colors + 1), 'available');
+  assert.equal(save.status(colors), 'completed'); assert.equal(save.bestRescued(colors), 16);
   save = load({ best: '8e0', completed: false }, colors);
   assert.equal(save.status(colors), 'available'); assert.equal(save.bestRescued(colors), 8);
   assert.throws(() => load({ best: '1.3e1', completed: true }, colors), /Invalid saved Rescue progress/);

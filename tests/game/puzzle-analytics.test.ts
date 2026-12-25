@@ -38,7 +38,7 @@ async function fixture(t: TestContext, covered = false) {
     credited: new BigNumber(), attemptCredited: new BigNumber(),
     onReward: (amount: BigNumber) => flights.push(amount.toSaveString()),
     drag: { cancel() {}, update() {} }, exitButton: { flying: false, clear() {}, update() {} },
-    scene: { pose() {} }, glass: { update() {}, refreshCopy() {}, destroy() {} }, vipBadge: { update() {}, clear() {}, destroy() {} }, countdowns: [], countdownRoot: { visible: true }, resultContent: { update() {} },
+    scene: { pose() {} }, vipBadge: { update() {}, clear() {}, destroy() {} }, countdowns: [], countdownRoot: { visible: true }, resultContent: { update() {} },
     layout() {}, redraw() {}, createPuzzle() { return new RescuePuzzle(); },
   });
   t.mock.getter(HudModal, 'top', () => covered ? undefined : flow.modal);

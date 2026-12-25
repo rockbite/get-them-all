@@ -84,7 +84,6 @@ test('levels 12 to 20 are full rescues at different paces with their wooden door
   for (const id of [12, 13, 14, 15, 16, 17, 18, 19, 20]) {
     const layout = rescueLayout(id), { solution } = proofs.find(item => item.id === id)!;
     assert.deepEqual(new RescuePuzzle(layout).woodenDoors.map(door => door.seconds), woodenSeconds[id] ?? [10, 10]);
-    assert.ok(layout.rooms.every(room => !room.glassDoor));
     for (const dt of [1 / 30, 1 / 60, 1 / 120]) for (const settle of [1.5, 3])
       assert.ok(replaySolution(layout, solution, dt, settle).passed, `${id} ${dt} ${settle}`);
     assert.ok(replaySolution(layout, solution, 1 / 60, 12).lost > 0, 'dawdling lets the zombies in');

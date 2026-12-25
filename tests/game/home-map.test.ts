@@ -76,7 +76,7 @@ test('map redraws replace badge subscriptions, move attention to the next level,
   try {
     assert.equal(markers.state(rescueMarker).count, 1);
     assert.equal(badge.visible, true);
-    for (let completed = 0; completed <= 27; completed++) {
+    for (let completed = 0; completed <= 26; completed++) {
       state.completed = completed;
       state.revision++;
       map.refresh();
@@ -84,13 +84,13 @@ test('map redraws replace badge subscriptions, move attention to the next level,
       markers.requestRefresh();
       await Promise.resolve();
       const rows = markers.inspect();
-      for (let id = 1; id <= 27; id++) {
+      for (let id = 1; id <= 26; id++) {
         assert.equal(rows.find(row => row.id === levelMarker(id))!.registrations, 1,
           'each redraw retains exactly one badge subscriber per level');
         assert.equal(markers.state(levelMarker(id)).count, Number(id === completed + 1));
       }
-      assert.equal(markers.state(rescueMarker).count, Number(completed < 27));
-      assert.equal(badge.visible, completed < 27);
+      assert.equal(markers.state(rescueMarker).count, Number(completed < 26));
+      assert.equal(badge.visible, completed < 26);
     }
     map.destroy();
     tab.destroy({ children: true });
@@ -122,7 +122,7 @@ test('scrolling reaches every gate while clipped targets stay above the safe-are
       const reached = new Set<number>();
       for (let offset = 0; offset <= map.scroll.max + 50; offset += 50) {
         map.scroll.scrollTo(offset);
-        for (let id = 1; id <= 27; id++) {
+        for (let id = 1; id <= 26; id++) {
           if (!target(id).visible) continue;
           reached.add(id);
           const bounds = target(id).getBounds();
@@ -131,7 +131,7 @@ test('scrolling reaches every gate while clipped targets stay above the safe-are
           assert.ok(bounds.maxY <= frame.navigationY * frame.pixelsPerUnit + 1e-6);
         }
       }
-      assert.equal(reached.size, 27);
+      assert.equal(reached.size, 26);
     }
   } finally {
     if (original) Object.defineProperty(globalThis, 'getComputedStyle', original);

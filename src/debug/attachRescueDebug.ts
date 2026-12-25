@@ -7,7 +7,7 @@ import type { RescueSave } from '../storage/RescueSave';
 import type { HudKit } from '../ui/HudKit';
 import type { RescueMiniGame } from '../ui/minigame/RescueMiniGame';
 import { rescueTimerDelay } from '../game/minigame/RescuePuzzle';
-import { rescueLayout, rescueLayouts } from '../game/minigame/RescueLayout';
+import { rescueLayouts } from '../game/minigame/RescueLayout';
 import { attachRescueConsole } from './attachRescueConsole';
 import solutions from '../../tools/puzzles/solutions.json';
 import { BigNumber } from '../game-data/BigNumber';
@@ -41,7 +41,6 @@ export function attachRescueDebug(options: DebugOptions) {
     wait(Math.min(settle, rescueTimerDelay));
     for (const [wheel, direction] of solution.solution) {
       if (puzzle.finished || puzzle.lost) break;
-      if (wheel === -1) { puzzle.openGlassDoor(direction); wait(); continue; }
       const target = puzzle.wheels[wheel].angle + direction * Math.PI / 2;
       if (!puzzle.beginDrag(wheel)) break;
       for (let i = 0; i < 240 && Math.abs(target - puzzle.wheels[wheel].angle) > 1e-8 && !puzzle.lost; i++) {
@@ -71,14 +70,8 @@ export function attachRescueDebug(options: DebugOptions) {
       const id = Number(args[0]);
       if (args.length !== 1 || !Number.isInteger(id) || id < 1 || id > rescueLayouts.length)
         throw Error(`Use try 1 through ${rescueLayouts.length}.`);
-      debug.close(); mini.open(id, undefined, undefined, rescueLayout(id));
+      debug.close(); mini.open(id, undefined, undefined, true);
     } });
-    registry.register({ name: 'reset-glass-door', args: '', help: 'Show the glass door introduction again. Keeps levels and gems.',
-      button: { label: 'Reset glass door' }, execute(args, context) {
-        if (args.length) throw Error('Use reset-glass-door on its own.');
-        progress.resetGlassDoorIntro();
-        context.print('The glass door introduction plays the next time you open level 27.');
-      } });
     registry.register({ name: 'reset-wooden-door', args: '', help: 'Show the wooden door introduction again. Keeps levels and gems.',
       button: { label: 'Reset wooden door' }, execute(args, context) {
         if (args.length) throw Error('Use reset-wooden-door on its own.');

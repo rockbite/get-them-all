@@ -9,8 +9,6 @@ import { rescueAdmission, rescueDeparturePort, rescueExitAccepts, rescueExits, t
 
 export const rescueMouthHalfAngle = .4;
 export const rescueBodyRadius = .24;
-/** Between a waiting person and the middle of the glass. */
-const glassGap = .42;
 const quarter = Math.PI / 2;
 const wrap = (angle: number) => Math.atan2(Math.sin(angle), Math.cos(angle));
 const clamp = (value: number, low: number, high: number) => Math.max(low, Math.min(high, value));
@@ -47,14 +45,6 @@ export class RescueTraffic {
       [x, door.passage[1] + rescueBodyRadius + .02], [x, door.passage[3] - rescueBodyRadius - .02]] });
   }
 
-  /** The closed glass door this person is waiting behind. Zombies never wait. */
-  private holding(actor: RescueActor, x = actor.x, z = actor.z) {
-    if (actor.zombie || actor.area === 'wheel' || actor.area === 'exit') return undefined;
-    for (const door of this.puzzle.glassDoors)
-      if (door.room === actor.room && !door.opened && door.before(x, z) > 0) return door;
-    return undefined;
-  }
-
   private pound(actor: RescueActor, dt: number) {
     const door = this.puzzle.layout.rooms[actor.room].woodenDoor!, columns = door.columns;
     const x = (door.passage[0] + door.passage[2]) / 2 + (actor.slot % columns - (columns - 1) / 2) * .64;
@@ -82,13 +72,6 @@ export class RescueTraffic {
 
   private queue(actor: RescueActor, dt: number) {
     if (actor.breached && rescueTarget(actor, this.puzzle)) { actor.motion = 'hunt'; this.hunt(actor, dt); return; }
-    const glass = this.holding(actor);
-    if (glass) {
-      const back = glassGap + actor.queueRank * .64, side = actor.lane ? .36 : -.36;
-      this.move(actor, glass.x + glass.ux * back - glass.uz * side, glass.z + glass.uz * back + glass.ux * side,
-        this.puzzle.layout.walkSpeed * dt);
-      return;
-    }
     const wheel = actor.queueWheel, port = actor.queuePort;
     const layout = this.puzzle.layout.wheels[wheel], rotor = this.puzzle.wheels[wheel];
     const angle = port * quarter + (actor.lane ? .12 : -.12);
@@ -271,10 +254,6 @@ export class RescueTraffic {
   }
 
   private walk(actor: RescueActor, dt: number) {
-    const glass = this.holding(actor);
-    if (glass && this.rooms[actor.room].clear(actor.x, actor.z, glass.x + glass.ux * glassGap, glass.z + glass.uz * glassGap)) {
-      actor.motion = 'queue'; this.queue(actor, dt); return;
-    }
     const passage = actor.area !== 'exit' && this.puzzle.layout.wheels[actor.wheel].outlets;
     const joinsQueue = passage || actor.area === 'holding';
     if (passage) this.uncross(actor);
@@ -376,13 +355,7 @@ export class RescueTraffic {
       return;
     }
     if (actor.area === 'den') this.dens[actor.room]!.constrain(actor);
-    else if (actor.area !== 'exit') {
-      this.rooms[actor.room].constrain(actor);
-      // Where the person started this step decides the side, so a crowd cannot push anyone through the glass.
-      const glass = this.holding(actor, actor.previousX, actor.previousZ);
-      const push = glass ? glassGap - .04 - glass.before(actor.x, actor.z) : 0;
-      if (push > 0) { actor.x += glass!.ux * push; actor.z += glass!.uz * push; }
-    }
+    else if (actor.area !== 'exit') this.rooms[actor.room].constrain(actor);
     else if (actor.z < this.exits[-1 - actor.room].center[1] - d.safeRadius) {
       const wheel = d.wheels[actor.wheel], half = Math.sin(rescueMouthHalfAngle) * wheel.radius - rescueBodyRadius;
       actor.x = clamp(actor.x, wheel.center[0] - half, wheel.center[0] + half);
@@ -395,15 +368,13 @@ export class RescueTraffic {
       const actor = this.puzzle.actors[i];
       actor.previousX = actor.x; actor.previousZ = actor.z; actor.queueRank = 0;
       if (actor.motion !== 'queue') continue;
-      const wheel = this.puzzle.layout.wheels[actor.queueWheel], glass = this.holding(actor);
+      const wheel = this.puzzle.layout.wheels[actor.queueWheel];
       const ux = Math.sin(actor.queuePort * quarter), uz = -Math.cos(actor.queuePort * quarter);
       const distance = (actor.x - wheel.center[0]) * ux + (actor.z - wheel.center[1]) * uz;
       for (let j = 0; j < this.puzzle.actors.length; j++) {
         const other = this.puzzle.actors[j];
         if (other === actor || other.state !== 'walking' || other.motion !== 'queue' || other.room !== actor.room
           || other.queueWheel !== actor.queueWheel || other.queuePort !== actor.queuePort || other.lane !== actor.lane) continue;
-        // People behind the glass and everyone past it form separate queues.
-        if (this.holding(other) !== glass) continue;
         const ahead = (other.x - wheel.center[0]) * ux + (other.z - wheel.center[1]) * uz;
         if (ahead < distance - .001 || Math.abs(ahead - distance) <= .001 && j < i) actor.queueRank++;
       }
