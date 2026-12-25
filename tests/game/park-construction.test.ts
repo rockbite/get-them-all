@@ -21,10 +21,17 @@ test('every configured stage has actual geometry, restores partially, and reveal
         const state = scene.inspect();
         assert.deepEqual(state.filter(a => a.available).map(a => a.id), parkAttractions.slice(0, i + 1).map(a => a.id));
         assert.equal(state[i].completed, part);
-        scene.animatePart(ride.id, part + 1);
-        assert.equal(scene.busy, true);
-        scene.update(2, simulation.rides, camera);
+        let landings = 0, finished = 0;
+        scene.onLand = () => { landings++; };
+        scene.onFinish = id => { assert.equal(id, ride.id); finished++; };
+        const duration = scene.animatePart(ride.id, part + 1);
+        assert.ok(duration > 1 && duration < 5, ride.key + ' reveal takes ' + duration + 's');
+        for (let time = 0; time < duration - .1; time += 1 / 30) scene.update(1 / 30, simulation.rides, camera);
+        assert.equal(scene.busy, true, 'the reported duration covers the whole reveal');
+        for (let i = 0; i < 6; i++) scene.update(1 / 30, simulation.rides, camera);
         assert.equal(scene.busy, false);
+        assert.ok(landings > 0, 'every paid part visibly lands');
+        assert.equal(finished, part === ride.parts.length - 1 ? 1 : 0);
       }
       counts[i] = ride.parts.length;
       scene.setProgress(counts, true);

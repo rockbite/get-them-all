@@ -1,117 +1,152 @@
-import { CylinderGeometry, Group, Quaternion, Vector3 } from 'three/webgpu';
-import { ParkMaterials, ParkShapeBatch, parkColors as C, roundedPlatform } from './ParkGeometry';
+import { BufferGeometry, Float32BufferAttribute, Group, Quaternion, Vector3 } from 'three/webgpu';
+import { ferrisModel, swingsModel } from './ParkTallRides';
+import { bumperModel, stageModel } from './ParkArenaRides';
+import { bounce, bounceSpot, plotTop, slideChute, slideCushion, slideHill, slideHillHeight, slideStairs, teacups, type Spot } from '../../../game/park/ParkRideShapes';
+import type { ParkAttraction, ParkAttractionKey } from '../../../game/park/ParkCatalog';
+import { ParkMaterials, ParkShapeBatch, parkColors as C, sweepOutline } from './ParkGeometry';
 
-export interface RideModel { root: Group; moving: Group[]; parts: Record<string, Group[]>; }
+/** `parts` are the paid stages; `moving` groups are driven by ParkRideMotion. */
+export interface RideModel { root: Group; moving: Group[]; parts: Record<string, Group[]> }
 
-function model(parts: Record<string, Group[]>, moving: Group[] = [], parents: Group[] = []): RideModel {
+export function rideModel(parts: Record<string, Group[]>, moving: Group[] = [], parents: Group[] = []): RideModel {
   const root = new Group();
   for (const groups of Object.values(parts)) for (const group of groups) if (!group.parent) root.add(group);
   for (const parent of parents) root.add(parent);
   return { root, moving, parts };
 }
 
-export function trampolineModel(materials: ParkMaterials): RideModel {
-  const body = new ParkShapeBatch(materials), cushion = new ParkShapeBatch(materials), rim = new ParkShapeBatch(materials);
-  body.add(roundedPlatform(4.15, 3.55, .18, .7), C.ivory);
-  for (let x = 0; x < 3; x++) for (let z = 0; z < 3; z++)
-    cushion.box(1.27, .40, 1.04, C.orange, (x - 1) * 1.25, .41, (z - 1) * 1.02, .18);
-  for (const x of [-1.98, 1.98]) rim.box(.16, .25, 3.1, C.bright, x, .35, 0, .07);
-  for (const z of [-1.64, 1.64]) rim.box(3.75, .25, .16, C.bright, 0, .35, z, .07);
-  const cushions = cushion.finish();
-  return model({ base: [body.finish()], cushions: [cushions], rim: [rim.finish()] }, [cushions]);
+/** Pivot a finished part in place, so it can squash or spin around its own centre. */
+export function pivoted(group: Group, x: number, y: number, z: number) {
+  for (const child of group.children) child.position.set(-x, -y, -z);
+  group.position.set(x, y, z);
+  return group;
 }
 
-export function slideModel(materials: ParkMaterials): RideModel {
-  const supports = new ParkShapeBatch(materials), ramp = new ParkShapeBatch(materials);
-  for (const x of [-1.01, -.29, .25, .96]) supports.bar(x, .36, 1.24, x, 1.77, -1.06, .075, C.ivory);
-  for (let i = 0; i < 8; i++)
-    supports.box(.66, .18, .40, C.orange, -.65, .25 + i * .20, 1.25 - i * .31, .055);
-  supports.box(1.90, .18, .48, C.ivory, 0, 1.79, -1.12);
-  for (const x of [-1.02, -.28]) {
-    supports.bar(x, .57, 1.24, x, 2.0, -1.05, .055, C.ivory);
-    supports.bar(x, 1.75, -1.12, x, 2.12, -1.12, .06, C.ivory);
+function hillGeometry() {
+  const rings = 26, slices = 64, positions: number[] = [], indices: number[] = [], h = slideHill;
+  for (let r = 0; r <= rings; r++) for (let s = 0; s < slices; s++) {
+    const a = s / slices * Math.PI * 2, u = r / rings;
+    const x = h.x + Math.sin(a) * h.rx * u, z = h.z + Math.cos(a) * h.rz * u;
+    positions.push(x, plotTop - .04 + slideHillHeight(x, z), z);
+    if (r) {
+      const a0 = (r - 1) * slices + s, a1 = (r - 1) * slices + (s + 1) % slices, b0 = r * slices + s, b1 = r * slices + (s + 1) % slices;
+      indices.push(a0, b0, a1, a1, b0, b1);
+    }
   }
-  const chute = new ParkShapeBatch(materials);
-  chute.box(.76, .10, 2.91, C.orange, 0, 0, 0, .045);
-  const group = chute.finish();
-  group.position.set(.60, 1.03, .15); group.rotation.x = Math.atan2(1.5, 2.4);
-  ramp.bar(.22, 1.82, -1.07, .22, .32, 1.37, .055, C.bright);
-  ramp.bar(.99, 1.82, -1.07, .99, .32, 1.37, .055, C.bright);
-  const rampRoot = ramp.finish(); rampRoot.add(group);
-  return model({ supports: [supports.finish()], ramp: [rampRoot] });
+  const geometry = new BufferGeometry();
+  geometry.setAttribute('position', new Float32BufferAttribute(positions, 3));
+  geometry.setIndex(indices); geometry.computeVertexNormals();
+  return geometry;
 }
 
-export function teacupModel(materials: ParkMaterials): RideModel {
-  const b = new ParkShapeBatch(materials);
-  b.cylinder(1.95, .12, C.ivory, 0, .29); b.cylinder(.28, .24, C.orange, 0, .47);
-  const turntable = new Group(), parts: RideModel['parts'] = { base: [b.finish()] };
+/** A shallow half-pipe: round lips, a wide floor and a visible outer skin. */
+function chuteOutline() {
+  const outline: [number, number][] = [], inner = .42, outer = .56, depth = .3;
+  for (let i = 0; i <= 12; i++) { const a = Math.PI + i / 12 * Math.PI; outline.push([Math.cos(a) * inner, Math.sin(a) * depth + .22]); }
+  for (let i = 0; i <= 4; i++) { const a = Math.PI - i / 4 * Math.PI; outline.push([(inner + outer) / 2 + Math.cos(a) * .07, .22 + Math.sin(a) * .07]); }
+  for (let i = 0; i <= 12; i++) { const a = -i / 12 * Math.PI; outline.push([Math.cos(a) * outer, Math.sin(a) * (depth + .13) + .22]); }
+  for (let i = 0; i <= 4; i++) { const a = Math.PI - i / 4 * Math.PI; outline.push([-(inner + outer) / 2 + Math.cos(a) * .07, .22 + Math.sin(a) * .07]); }
+  return outline;
+}
+
+function slideModel(materials: ParkMaterials): RideModel {
+  const hill = new ParkShapeBatch(materials), ramp = new ParkShapeBatch(materials), cushion = new ParkShapeBatch(materials);
+  const at: Spot = { x: 0, y: 0, z: 0, yaw: 0 }, q = new Quaternion(), up = new Vector3(0, 1, 0);
+  // Broad soft shapes need far less contact shading than small parts, or they turn grey.
+  hill.add(hillGeometry(), C.sage, 0, 0, 0, undefined, 1, 1, 1, .07);
+  for (const [x, z, r] of [[2.0, -.5, .34], [1.86, -1.0, .46], [-2.06, -1.3, .4]]) hill.ball(r, C.fern, x, plotTop + r * .5, z);
+  // A few tiny flowers, sitting on the grass wherever the hill happens to be.
+  for (const [x, z, color] of [[-.62, .5, C.ivory], [-.2, .98, C.rose], [.12, .28, C.butter], [-.95, .98, C.butter]])
+    hill.ball(.1, color, x, plotTop + slideHillHeight(x, z) + .02, z, .7);
+
+  for (let i = 0; i < slideHill.steps; i++) {
+    slideStairs.at((i + .5) / slideHill.steps, at);
+    hill.box(.92, .36, .46, i % 2 ? C.bright : C.orange, at.x, at.y - .2, at.z, .13, q.setFromAxisAngle(up, at.yaw));
+  }
+  const path = Array.from({ length: 41 }, (_, i) => { slideChute.at(i / 40, at); return new Vector3(at.x, at.y, at.z); });
+  const outline = chuteOutline();
+  // Three chute sections clip together one after another.
+  for (let i = 0; i < 3; i++) ramp.add(sweepOutline(path, outline, i * 13, i === 2 ? 40 : i * 13 + 13), i === 1 ? C.bright : C.orange);
+  slideChute.at(.02, at);
+  const cos = Math.cos(at.yaw), sin = Math.sin(at.yaw);
+  const arch = Array.from({ length: 13 }, (_, i) => {
+    const a = Math.PI - i / 12 * Math.PI, across = Math.cos(a) * .68, rise = Math.sin(a) * .7;
+    return [at.x + across * cos, at.y + (i === 0 || i === 12 ? -.1 : .95) + rise, at.z - across * sin] as const;
+  });
+  ramp.tube(arch, .15, C.orange);
+  ramp.ball(.2, C.butter, at.x, at.y + 1.75, at.z);
+  const c = slideCushion;
+  cushion.ring(c.radius - .2, .28, C.coral, c.x, .56, c.z, true);
+  cushion.ball(c.radius - .24, C.ivory, c.x, .5, c.z, .3);
+  const landing = pivoted(cushion.finish(), c.x, plotTop, c.z);
+  return rideModel({ supports: [hill.finish()], ramp: [ramp.finish(), landing] }, [landing]);
+}
+
+function trampolineModel(materials: ParkMaterials): RideModel {
+  const base = new ParkShapeBatch(materials), rim = new ParkShapeBatch(materials), domes: Group[] = [];
+  base.box(4.5, .5, 4.1, C.ivory, 0, .5, 0, .25);
+  for (let slot = 0; slot < 6; slot++) {
+    const spot = bounceSpot(slot), dome = new ParkShapeBatch(materials);
+    dome.ball(.72, (slot + Math.floor(slot / 3)) % 2 ? C.butter : C.teal, spot.x, .62, spot.z, .5, 1.04, .92);
+    domes.push(pivoted(dome.finish(), spot.x, bounce.bottom + .1, spot.z));
+  }
+  const x = 2.02, z = 1.82;
+  // Two stacked inflatable tubes per wall. The front stays low, so nothing hides the jumpers.
+  for (const side of [-1, 1]) {
+    rim.tube([[side * x, .92, -z], [side * x, .92, z]], .25, C.teal);
+    rim.tube([[side * x, 1.3, -z], [side * x, 1.3, z * .55]], .24, C.ivory);
+  }
+  rim.tube([[-x, .92, -z], [x, .92, -z]], .25, C.teal);
+  rim.tube([[-x, 1.34, -z], [x, 1.34, -z]], .26, C.ivory);
+  rim.tube([[-x, .84, z], [-.95 * x, .84, z]], .24, C.teal);
+  rim.tube([[-.18, .84, z], [x, .84, z]], .24, C.ivory);
+  for (const [tx, tz, h] of [[-x, -z, 1.62], [x, -z, 1.62], [-x, z, 1.02], [x, z, 1.02]] as const) rim.join(() => {
+    rim.cylinder(.42, h, C.orange, tx, .28 + h / 2, tz, .37);
+    rim.ring(.33, .13, C.ivory, tx, .3 + h, tz, true);
+    rim.ball(.38, C.butter, tx, .54 + h, tz);
+  });
+  for (let i = 0; i < 2; i++) rim.box(.86, .22, .34, i ? C.orange : C.bright, -1.12, .4 + i * .14, z + .36 - i * .2, .1);
+  return rideModel({ base: [base.finish()], cushions: domes, rim: [rim.finish()] }, domes);
+}
+
+function teacupModel(materials: ParkMaterials): RideModel {
+  const tray = new ParkShapeBatch(materials), lid = new ParkShapeBatch(materials);
+  tray.cylinder(2.16, .14, C.blush, 0, .34, 0, 2.12);
+  tray.join(() => {
+    tray.lathe([[0, .02], [.36, .02], [.6, .2], [.72, .52], [.66, .86], [.46, 1.08], [.36, 1.12], [0, 1.12]], C.orange, 0, .42, 0);
+    tray.tube([[.55, 1.0, 0], [.86, 1.06, 0], [1.0, 1.3, 0], [1.16, 1.5, 0]], .12, C.orange);
+    tray.tube([[-.5, 1.28, 0], [-.92, 1.3, 0], [-1.0, .98, 0], [-.62, .74, 0]], .1, C.bright);
+    tray.ring(.44, .07, C.bright, 0, 1.5, 0, true);
+  });
+  lid.join(() => {
+    lid.lathe([[.44, 0], [.42, .1], [.26, .22], [0, .27]], C.ivory, 0, 1.52, 0);
+    lid.ball(.15, C.coral, 0, 1.88, 0);
+  });
+  const lidGroup = pivoted(lid.finish(), 0, 1.54, 0);
+  const turntable = new Group(), cups: Group[] = [];
+  const parts: RideModel['parts'] = { base: [tray.finish(), lidGroup] };
   for (let i = 0; i < 3; i++) {
-    const angle = i * Math.PI * 2 / 3, cup = new ParkShapeBatch(materials);
-    cup.add(new CylinderGeometry(.68, .57, .38, 32, 1, true), C.orange, 0, .57);
-    cup.cylinder(.56, .035, C.cream, 0, .43);
-    cup.box(.94, .09, .24, C.ivory, 0, .655, .10, .035);
-    cup.ring(.61, .045, C.bright, 0, .78, 0, true);
-    cup.ring(.22, .055, C.orange, .74, .60, 0);
-    const part = cup.finish();
-    part.position.set(Math.sin(angle) * 1.12, 0, Math.cos(angle) * 1.12); part.rotation.y = angle;
-    turntable.add(part); parts['cup' + (i + 1)] = [part];
+    const cup = new ParkShapeBatch(materials), color = [C.rose, C.teal, C.butter][i], accent = C.ivory;
+    cup.join(() => {
+      cup.lathe([[0, .42], [.62, .42], [.9, .54], [.88, .6], [.55, .52], [0, .52]], accent);
+      cup.lathe([[.3, .5], [.42, .56], [.62, .76], [.72, 1.02], [.74, 1.22], [.68, 1.24], [.62, 1.04], [.5, .82], [0, .74]], color);
+      cup.ring(.71, .055, accent, 0, 1.24, 0, true);
+      cup.tube([[.62, 1.12, 0], [.98, 1.14, 0], [1.02, .88, 0], [.62, .78, 0]], .085, accent);
+    });
+    const group = cup.finish(); cups.push(group); turntable.add(group);
+    parts['cup' + (i + 1)] = [group];
   }
-  return model(parts, [turntable], [turntable]);
+  for (let i = 0; i < 3; i++) cups[i].position.set(Math.sin(i * Math.PI * 2 / 3) * teacups.orbit, 0, Math.cos(i * Math.PI * 2 / 3) * teacups.orbit);
+  return rideModel(parts, [...cups, lidGroup], [turntable]);
 }
 
-export function bumperModel(materials: ParkMaterials): RideModel {
-  const b = new ParkShapeBatch(materials);
-  b.add(roundedPlatform(4.72, 4.28, .045, .75), 0xc5c2bd, 0, .25);
-  const cars: Group[] = [], parts: RideModel['parts'] = { arena: [b.finish()] };
-  for (let i = 0; i < 4; i++) {
-    const c = new ParkShapeBatch(materials);
-    c.cylinder(.49, .15, C.dark, 0, .35, 0, .49);
-    c.add(new CylinderGeometry(.37, .42, .30, 32, 1, true), C.orange, 0, .51);
-    c.ring(.37, .035, C.orange, 0, .66, 0, true);
-    c.box(.50, .29, .18, C.ivory, 0, .72, .18);
-    c.cylinder(.26, .05, C.cream, 0, .555, -.03); c.ring(.12, .025, C.dark, 0, .90, -.20);
-    const car = c.finish(); cars.push(car); parts['car' + (i + 1)] = [car];
-  }
-  return model(parts, cars);
-}
+const builders: Record<ParkAttractionKey, (materials: ParkMaterials, capacity: number) => RideModel> = {
+  slide: slideModel, trampoline: trampolineModel, teacups: teacupModel, ferris: ferrisModel,
+  bumper: bumperModel, swings: swingsModel, stage: stageModel,
+};
 
-export function swingsModel(materials: ParkMaterials): RideModel {
-  const supports = new ParkShapeBatch(materials), beam = new ParkShapeBatch(materials), mats = new ParkShapeBatch(materials);
-  for (const x of [-1.42, 1.42]) {
-    supports.bar(x, .27, -.94, x, 2.18, 0, .10, C.orange);
-    supports.bar(x, .27, .94, x, 2.18, 0, .10, C.orange);
-  }
-  beam.bar(-1.48, 2.18, 0, 1.48, 2.18, 0, .12, C.orange);
-  const swings: Group[] = [], chains: Group[] = [], seats: Group[] = [];
-  for (let i = 0; i < 2; i++) {
-    const chain = new ParkShapeBatch(materials), seat = new ParkShapeBatch(materials);
-    chain.bar(-.27, 0, 0, -.27, -1.5, 0, .026, C.ivory);
-    chain.bar(.27, 0, 0, .27, -1.5, 0, .026, C.ivory);
-    seat.box(.70, .13, .42, C.orange, 0, -1.5, 0, .06);
-    const part = new Group(), chainRoot = chain.finish(), seatRoot = seat.finish();
-    part.add(chainRoot, seatRoot); part.position.set(i === 0 ? -.75 : .75, 2.0, 0);
-    swings.push(part); chains.push(chainRoot); seats.push(seatRoot);
-    mats.box(1.15, .07, 2.7, C.cream, part.position.x, .26, 0, .03);
-  }
-  return model({ supports: [supports.finish()], beam: [beam.finish()], chains, seats, mats: [mats.finish()] }, swings, swings);
-}
-
-export function stageModel(materials: ParkMaterials): RideModel {
-  const deck = new ParkShapeBatch(materials), backdrop = new ParkShapeBatch(materials), emblem = new ParkShapeBatch(materials);
-  deck.add(roundedPlatform(4.10, 2.75, .13, 1.0), C.ivory, 0, .12);
-  backdrop.box(3.08, 1.08, .25, C.orange, 0, .92, -.92, .5);
-  emblem.bar(.10, 1.11, -.73, .10, 1.53, -.73, .035, C.ivory);
-  emblem.bar(.10, 1.53, -.73, .40, 1.47, -.73, .035, C.ivory);
-  emblem.bar(.40, 1.47, -.73, .40, 1.12, -.73, .035, C.ivory);
-  const q = new Quaternion().setFromUnitVectors(new Vector3(0, 1, 0), new Vector3(0, 0, 1));
-  emblem.add(new CylinderGeometry(.11, .11, .04, 16), C.ivory, .02, 1.10, -.72, q);
-  emblem.add(new CylinderGeometry(.11, .11, .04, 16), C.ivory, .32, 1.10, -.72, q);
-  const parts: RideModel['parts'] = { deck: [deck.finish()], backdrop: [backdrop.finish()], emblem: [emblem.finish()] };
-  for (let i = 0; i < 2; i++) {
-    const speaker = new ParkShapeBatch(materials), x = i ? 1.75 : -1.75;
-    speaker.box(.48, .94, .38, C.orange, x, .79, -.57);
-    for (const y of [.59, .98]) speaker.add(new CylinderGeometry(.12, .12, .025, 20), C.ivory, x, y, -.36, q);
-    parts['speaker' + (i + 1)] = [speaker.finish()];
-  }
-  return model(parts);
+export function buildRide(materials: ParkMaterials, ride: ParkAttraction) {
+  const model = builders[ride.key](materials, ride.capacity);
+  model.root.rotation.y = ride.facing;
+  return model;
 }

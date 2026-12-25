@@ -37,7 +37,7 @@ export class ParkCrowdSpacing {
 
   constrain(v: ParkVisitor, x: number, z: number, visitors: readonly ParkVisitor[], navigation: ParkNavigation, remaining: number) {
     this.x = x; this.z = z;
-    if (v.y > .5) return;
+    if (v.y > .5 || v.squeeze > 0 && navigation.canStep(v.x, v.z, x, z)) return;
     const cellX = Math.floor(x), cellZ = Math.floor(z), diameter = parkLayout.visitorRadius * 2;
     let neighborCount = 0;
     for (let dz = -1; dz <= 1; dz++) for (let dx = -1; dx <= 1; dx++) {

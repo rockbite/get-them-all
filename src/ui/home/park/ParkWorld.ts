@@ -16,6 +16,11 @@ export type ParkHit = { kind: 'gate' } | { kind: 'attraction'; id: number };
 /** One retained Three scene. The existing application owns its frame and the single Pixi HUD pass. */
 export class ParkWorld {
   readonly scene = new Scene();
+  /** Construction beats for sound and haptics. */
+  onLand?: (index: number, total: number, radius: number) => void;
+  onUnlock?: () => void;
+  onFinish?: (id: number) => void;
+  private readonly calm = window.matchMedia('(prefers-reduced-motion: reduce)');
   readonly view = new ParkCamera();
   private readonly materials = new ParkMaterials(TSL.workingToColorSpace(TSL.output, SRGBColorSpace));
   private readonly art = createSceneArt(this.materials.output);
@@ -38,6 +43,12 @@ export class ParkWorld {
     key.position.set(-Math.cos(azimuth), 1.55, -Math.sin(azimuth));
     this.scene.add(fill, key);
     this.attractions = new ParkAttractions(this.materials);
+    this.attractions.onLand = landing => {
+      if (!this.calm.matches) this.view.bump(.006 + Math.min(.02, landing.radius * .009));
+      this.onLand?.(landing.index, landing.total, landing.radius);
+    };
+    this.attractions.onUnlock = () => { if (!this.calm.matches) this.view.bump(.02); this.onUnlock?.(); };
+    this.attractions.onFinish = id => { if (!this.calm.matches) this.view.bump(.035); this.onFinish?.(id); };
     this.crowd = new ParkCrowd(settings, this.materials.output);
     this.ground = new ParkGround(this.art, settings);
     this.gateArt = new ParkGateArt(gate, this.art);
@@ -50,6 +61,7 @@ export class ParkWorld {
 
   get camera() { return this.view.camera; }
   get busy() { return this.attractions.busy; }
+  get lockFalling() { return this.attractions.lockFalling; }
   resize(width: number, height: number, contentTop: number, contentBottom: number) {
     this.view.resize(width, height, contentTop, contentBottom);
   }
@@ -58,7 +70,7 @@ export class ParkWorld {
     this.view.update(dt);
     this.ground.update(sim);
     this.gateArt.update();
-    this.attractions.update(dt, sim.rides, this.view);
+    this.attractions.update(dt, sim.rides, this.view, sim.visitors);
     this.crowd.update(dt, sim.visitors, this.view);
     const b = this.view.bounds;
     for (let i = 0; i < this.shadowMeshes.length; i++) {
@@ -78,10 +90,20 @@ export class ParkWorld {
     for (const a of parkAttractions) if (this.attractions.available(a.id)) end = Math.min(end, a.position.z - a.footprint.depth / 2);
     this.view.setParkEnd(end - 2);
   }
-  animatePart(id: number, completed: number) { this.attractions.animatePart(id, completed); this.focusAttraction(id); }
+  /** Returns how long the part takes to build itself. */
+  animatePart(id: number, completed: number) {
+    this.closeUp(id);
+    return this.attractions.animatePart(id, completed);
+  }
+  closeUp(id: number) {
+    const a = parkAttraction(id);
+    this.view.closeUp(a.position.x, a.position.z, a.footprint.width, a.footprint.depth, this.attractions.height(id));
+  }
+  endCloseUp() { this.view.release(); }
+  confetti(x: number, y: number, z: number, count: number, power: number) { this.attractions.puffs.confetti(x, y, z, count, power); }
   pan(dx: number, dy: number) { this.view.pan(dx, dy); }
   zoom(factor: number, x?: number, y?: number) { this.view.zoom(factor, x, y); }
-  focusAttraction(id: number) { const a = parkAttraction(id); this.view.focus(-.5, a.position.z); }
+  focusAttraction(id: number) { const a = parkAttraction(id); this.view.focus(-2, a.position.z - this.attractions.height(id) * .22); }
   focusGate() { this.view.focus(2.8, parkLayout.gate.z); }
   screenToGround(x: number, y: number, out: ParkGroundPoint) { return this.view.screenToGround(x, y, out); }
   project(x: number, y: number, z: number, out: ParkScreenPoint) { return this.view.project(x, y, z, out); }

@@ -38,6 +38,9 @@ export class BuildScreen {
   private saveError = false;
   private nextId = 0;
   private clock = 0;
+  /** 0 = docked, 1 = out of the way below the screen. */
+  private dockAway = 0;
+  private readonly calm = window.matchMedia('(prefers-reduced-motion: reduce)');
   private frame?: HomeFrame;
 
   constructor(private readonly kit: HudKit, private readonly model: BuildModel, private readonly callbacks: BuildCallbacks) {
@@ -50,8 +53,20 @@ export class BuildScreen {
   get upcomingId() { return this.nextId; }
 
   layout(frame: HomeFrame) {
-    this.frame = frame; this.dock.position.set(0, frame.navigationY);
+    this.frame = frame; this.placeDock(0);
     this.popup.update(0, frame);
+  }
+
+  /** Rescue leaves the stage while a ride builds itself, and stays away until the next part's card closes. */
+  private placeDock(dt: number) {
+    if (!this.frame) return;
+    // The save retry lives on the dock, so a failed save always brings it back.
+    const target = this.saveError ? 0 : this.busy ? 1 : this.modalOpen ? Math.round(this.dockAway) : 0;
+    const step = this.calm.matches ? 1 : dt / .28;
+    this.dockAway += Math.max(-step, Math.min(step, target - this.dockAway));
+    const t = this.dockAway, room = this.frame.height - this.frame.navigationY + 12;
+    this.dock.position.set(0, this.frame.navigationY + room * t * t * (3 - 2 * t));
+    this.dock.visible = t < 1; this.dock.interactiveChildren = target === 0;
   }
 
   private refresh(force = false) {
@@ -104,19 +119,18 @@ export class BuildScreen {
   }
   setSceneBusy(value: boolean) { this.busy = value; this.refresh(true); }
   setSaveError(value: boolean) { if (this.saveError !== value) { this.saveError = value; this.refresh(true); } }
-  constructionComplete() { this.popup.complete(); }
   closePopup() { this.popup.close(); }
 
   update(dt: number) {
     if (!this.root.visible) return;
-    this.clock += dt; this.refresh();
+    this.clock += dt; this.refresh(); this.placeDock(dt);
     if (this.frame) this.popup.update(dt, this.frame);
   }
 
   inspect() {
     const bounds = this.markerInput.get('park-build-marker')?.getBounds();
     return { visible: this.root.visible, unlocked: [...this.model.parkUnlocked], population: this.model.parkPopulation,
-      busy: this.busy, saveError: this.saveError, upcoming: this.nextId,
+      busy: this.busy, rescueVisible: this.dock.visible, saveError: this.saveError, upcoming: this.nextId,
       marker: { visible: this.marker.visible, bounds: bounds ? { x: bounds.x, y: bounds.y, width: bounds.width, height: bounds.height } : null },
       construction: this.popup.inspect(), action: this.popup.inspect().action };
   }

@@ -4,15 +4,13 @@ import { PNG } from 'pngjs';
 import { Box3, Matrix3, Mesh, Vector3, TSL } from 'three/webgpu';
 import { parkAttractions } from '../src/game/park/ParkCatalog';
 import { ParkMaterials, disposeParkGeometry } from '../src/ui/home/park/ParkGeometry';
-import { bumperModel, slideModel, stageModel, swingsModel, teacupModel, trampolineModel } from '../src/ui/home/park/ParkRideModels';
-import { ferrisModel } from '../src/ui/home/park/ParkFerris';
+import { buildRide } from '../src/ui/home/park/ParkRideModels';
 
 const size = 192, materials = new ParkMaterials(TSL.output);
-const builders = { trampoline: trampolineModel, slide: slideModel, teacups: teacupModel, bumper: bumperModel, swings: swingsModel, stage: stageModel };
 const right = new Vector3(.8, 0, -.6), up = new Vector3(-.36, .8, -.48), depth = new Vector3(.48, .6, .64);
 const light = new Vector3(-.4, .85, .6).normalize();
 for (const ride of parkAttractions) {
-  const model = ride.key === 'ferris' ? ferrisModel(materials, ride.capacity) : builders[ride.key](materials);
+  const model = buildRide(materials, ride);
   model.root.updateMatrixWorld(true);
   for (const part of ride.parts) {
     for (const groups of Object.values(model.parts)) for (const group of groups) group.visible = false;

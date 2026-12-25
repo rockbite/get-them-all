@@ -106,7 +106,6 @@ export class ParkConstructionPopup {
   }
 
   close() { this.dialog.closeImmediately(); }
-  complete() { if (this.id && this.model.parkUnlocked.includes(this.id)) this.dialog.close(); }
 
   inspect() {
     const action = this.dialog.input.get('park-build-action'), bounds = action?.getBounds();

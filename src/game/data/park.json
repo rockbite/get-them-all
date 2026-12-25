@@ -10,7 +10,7 @@
     },
     "returnX": 4.2,
     "gateRadius": 2,
-    "walkingSpeed": 1.8,
+    "walkingSpeed": 2.3,
     "visitorRadius": 0.21
   },
   "attractions": [
@@ -19,32 +19,34 @@
       "key": "slide",
       "title": "Slide",
       "position": {
-        "x": -2.4,
+        "x": -2.87,
         "z": 0
       },
       "footprint": {
-        "width": 3.2,
-        "depth": 3.7
+        "width": 4.9,
+        "depth": 5.0
       },
+      "facing": 0,
       "entry": {
-        "x": -0.65,
-        "z": 2.2
+        "x": -1.72,
+        "z": 2.92
       },
       "exit": {
-        "x": 0.65,
-        "z": 2.2
+        "x": 1.2,
+        "z": 3.0
       },
       "queue": {
         "origin": {
-          "x": -2.5,
-          "z": 2.5
+          "x": 1.16,
+          "z": 3.72
         },
-        "columns": 3,
-        "rows": 3,
+        "columns": 4,
+        "rows": 2,
+        "overflowRows": 6,
         "spacing": 0.96
       },
-      "capacity": 3,
-      "interactionDuration": 6.5,
+      "capacity": 4,
+      "interactionDuration": 6,
       "happiness": "2",
       "cost": "12",
       "currency": "gems",
@@ -76,28 +78,30 @@
       "key": "trampoline",
       "title": "Trampoline",
       "position": {
-        "x": -2.4,
-        "z": -5.5
+        "x": -2.87,
+        "z": -8.15
       },
       "footprint": {
-        "width": 4.4,
-        "depth": 3.8
+        "width": 4.9,
+        "depth": 4.6
       },
+      "facing": 0,
       "entry": {
-        "x": -2.65,
-        "z": 1.25
+        "x": -1.72,
+        "z": 2.72
       },
       "exit": {
-        "x": -2.65,
-        "z": -1.25
+        "x": 2.89,
+        "z": -0.805
       },
       "queue": {
         "origin": {
-          "x": -1.1,
-          "z": 2.6
+          "x": 1.16,
+          "z": 3.52
         },
-        "columns": 3,
-        "rows": 4,
+        "columns": 4,
+        "rows": 2,
+        "overflowRows": 6,
         "spacing": 0.96
       },
       "capacity": 6,
@@ -143,28 +147,30 @@
       "key": "teacups",
       "title": "Teacups",
       "position": {
-        "x": -2.7,
-        "z": -10.2
+        "x": -2.92,
+        "z": -16.3
       },
       "footprint": {
-        "width": 4.3,
-        "depth": 4.3
+        "width": 5.0,
+        "depth": 5.0
       },
+      "facing": 18,
       "entry": {
-        "x": -2.65,
-        "z": 1.3
+        "x": -1.72,
+        "z": 2.92
       },
       "exit": {
-        "x": -2.65,
-        "z": -1.3
+        "x": 2.94,
+        "z": -0.875
       },
       "queue": {
         "origin": {
-          "x": -3,
-          "z": 1.7
+          "x": 1.16,
+          "z": 3.72
         },
         "columns": 4,
-        "rows": 3,
+        "rows": 2,
+        "overflowRows": 6,
         "spacing": 0.96
       },
       "capacity": 6,
@@ -220,32 +226,34 @@
       "key": "ferris",
       "title": "Ferris wheel",
       "position": {
-        "x": -3,
-        "z": -16.8
+        "x": -3.32,
+        "z": -24.65
       },
       "footprint": {
-        "width": 6,
-        "depth": 6.3
+        "width": 5.8,
+        "depth": 5.0
       },
+      "facing": 12,
       "entry": {
-        "x": -0.6,
-        "z": 3.7
+        "x": -1.72,
+        "z": 2.92
       },
       "exit": {
-        "x": 0.7,
-        "z": 3.7
+        "x": 3.34,
+        "z": -0.875
       },
       "queue": {
         "origin": {
-          "x": -3.7,
-          "z": 3.8
+          "x": 1.16,
+          "z": 3.72
         },
         "columns": 4,
-        "rows": 3,
+        "rows": 2,
+        "overflowRows": 6,
         "spacing": 0.96
       },
-      "capacity": 6,
-      "interactionDuration": 24,
+      "capacity": 8,
+      "interactionDuration": 20,
       "happiness": "5",
       "cost": "180",
       "currency": "gems",
@@ -307,28 +315,30 @@
       "key": "bumper",
       "title": "Bumper cars",
       "position": {
-        "x": -2.5,
-        "z": -24
+        "x": -2.87,
+        "z": -32.75
       },
       "footprint": {
-        "width": 5.2,
-        "depth": 4.8
+        "width": 4.9,
+        "depth": 4.5
       },
+      "facing": 0,
       "entry": {
-        "x": -3.1,
-        "z": 1.5
+        "x": -1.72,
+        "z": 2.67
       },
       "exit": {
-        "x": -3.1,
-        "z": -1.5
+        "x": 2.89,
+        "z": -0.787
       },
       "queue": {
         "origin": {
-          "x": -3.45,
-          "z": 1.8
+          "x": 1.16,
+          "z": 3.47
         },
         "columns": 4,
-        "rows": 3,
+        "rows": 2,
+        "overflowRows": 6,
         "spacing": 0.96
       },
       "capacity": 4,
@@ -394,32 +404,34 @@
       "key": "swings",
       "title": "Swings",
       "position": {
-        "x": -2.6,
-        "z": -29.5
+        "x": -2.87,
+        "z": -40.8
       },
       "footprint": {
-        "width": 3.6,
-        "depth": 3.8
+        "width": 4.9,
+        "depth": 4.9
       },
+      "facing": 0,
       "entry": {
-        "x": -2.3,
-        "z": 1.4
+        "x": -1.72,
+        "z": 2.87
       },
       "exit": {
-        "x": -2.3,
-        "z": -1.4
+        "x": 2.89,
+        "z": -0.858
       },
       "queue": {
         "origin": {
-          "x": -2.7,
-          "z": 1.8
+          "x": 1.16,
+          "z": 3.67
         },
-        "columns": 3,
-        "rows": 3,
+        "columns": 4,
+        "rows": 2,
+        "overflowRows": 6,
         "spacing": 0.96
       },
-      "capacity": 2,
-      "interactionDuration": 7,
+      "capacity": 8,
+      "interactionDuration": 8.5,
       "happiness": "9",
       "cost": "650",
       "currency": "gems",
@@ -436,7 +448,7 @@
         },
         {
           "id": "beam",
-          "title": "Crossbar",
+          "title": "Turntable",
           "cost": "120",
           "requiresPopulation": 0,
           "visuals": [
@@ -481,32 +493,34 @@
       "key": "stage",
       "title": "Music stage",
       "position": {
-        "x": -2.1,
-        "z": -34.8
+        "x": -2.92,
+        "z": -48.95
       },
       "footprint": {
-        "width": 4.7,
-        "depth": 3.5
+        "width": 5.0,
+        "depth": 4.7
       },
+      "facing": 10,
       "entry": {
-        "x": -2.85,
-        "z": 1.2
+        "x": -1.72,
+        "z": 2.77
       },
       "exit": {
-        "x": -2.85,
-        "z": -1.2
+        "x": 2.94,
+        "z": -0.823
       },
       "queue": {
         "origin": {
-          "x": -3.2,
-          "z": 1.6
+          "x": 1.16,
+          "z": 3.57
         },
         "columns": 4,
-        "rows": 3,
+        "rows": 2,
+        "overflowRows": 6,
         "spacing": 0.96
       },
       "capacity": 8,
-      "interactionDuration": 6,
+      "interactionDuration": 8,
       "happiness": "12",
       "cost": "1000",
       "currency": "gems",

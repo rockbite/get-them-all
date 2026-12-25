@@ -12,7 +12,11 @@ export class ParkCamera {
   private height = 844;
   private top = 70;
   private bottom = 680;
-  private span = 12.6;
+  private span = 11.8;
+  private targetSpan = this.span;
+  /** The player's own zoom, restored after a construction close-up. */
+  private restSpan = this.span;
+  private site?: { x: number; z: number; width: number; depth: number; height: number };
   private x = -.5;
   private z = -1.5;
   private targetX = this.x;
@@ -32,17 +36,32 @@ export class ParkCamera {
 
   setParkEnd(end: number) {
     this.parkEnd = end;
+    if (this.site) return;
     this.z = this.clampZ(this.z); this.targetZ = this.clampZ(this.targetZ); this.dirty = true;
   }
 
   resize(width: number, height: number, top: number, bottom: number) {
     this.width = width; this.height = height; this.top = top; this.bottom = bottom;
-    this.z = this.clampZ(this.z); this.targetZ = this.clampZ(this.targetZ);
+    if (!this.site) { this.z = this.clampZ(this.z); this.targetZ = this.clampZ(this.targetZ); }
     this.dirty = true; this.update(0);
   }
 
+  /** Fit the whole ride, however tall, into the space the HUD leaves free. */
+  private frameSite() {
+    const s = this.site!, sin = Math.sin(this.elevation), lean = Math.cos(this.elevation) / sin * s.height * .5;
+    const across = s.width * this.cosYaw + s.depth * this.sinYaw + 1.1;
+    const down = (s.depth * this.cosYaw + s.width * this.sinYaw) * sin + s.height * Math.cos(this.elevation) + .7;
+    this.targetSpan = Math.max(7.6, Math.min(20, Math.max(across, down * this.width / Math.max(120, this.bottom - this.top))));
+    this.targetX = s.x - lean * this.sinYaw; this.targetZ = s.z - lean * this.cosYaw;
+  }
+
   update(dt: number) {
+    if (this.site) this.frameSite();
     const k = dt > 0 ? 1 - Math.exp(-7 * dt) : 0;
+    if (Math.abs(this.targetSpan - this.span) > .002) {
+      this.span += (this.targetSpan - this.span) * (dt > 0 ? 1 - Math.exp(-4.5 * dt) : 0);
+      this.dirty = true;
+    }
     if (Math.abs(this.targetX - this.x) + Math.abs(this.targetZ - this.z) > .002) {
       this.x += (this.targetX - this.x) * k;
       this.z += (this.targetZ - this.z) * k;
@@ -72,6 +91,7 @@ export class ParkCamera {
   }
 
   pan(dx: number, dy: number) {
+    this.site = undefined;
     const across = dx * this.span / this.width, down = dy * this.span / this.width / Math.sin(this.elevation);
     this.x = Math.max(-5, Math.min(5, this.x - across * this.cosYaw - down * this.sinYaw));
     this.z = this.clampZ(this.z + across * this.sinYaw - down * this.cosYaw);
@@ -81,9 +101,10 @@ export class ParkCamera {
 
   zoom(factor: number, screenX = this.width / 2, screenY = (this.top + this.bottom) / 2) {
     if (!Number.isFinite(factor) || factor <= 0) return;
+    this.site = undefined;
     this.screenToGround(screenX, screenY, this.a);
     const oldX = this.a.x, oldZ = this.a.z;
-    this.span = Math.max(8.2, Math.min(20, this.span / factor));
+    this.span = this.targetSpan = this.restSpan = Math.max(8.2, Math.min(20, this.span / factor));
     this.dirty = true; this.update(0);
     this.screenToGround(screenX, screenY, this.b);
     this.x += oldX - this.b.x; this.z += oldZ - this.b.z;
@@ -99,7 +120,16 @@ export class ParkCamera {
     return Math.max(minimum, Math.min(6, z));
   }
 
-  focus(x: number, z: number) { this.targetX = x; this.targetZ = this.clampZ(z); }
+  focus(x: number, z: number) { this.release(); this.targetX = x; this.targetZ = this.clampZ(z); }
+
+  /** Lean in on a building site, then drift back to the player's zoom. */
+  closeUp(x: number, z: number, width: number, depth: number, height: number) { this.site = { x, z, width, depth, height }; }
+  release() {
+    if (this.site) { this.site = undefined; this.targetX = this.x; this.targetZ = this.clampZ(this.z); }
+    this.targetSpan = this.restSpan;
+  }
+  /** A quick inward bump on an impact; the ordinary easing carries it back out. */
+  bump(amount: number) { this.span *= 1 - amount; this.dirty = true; }
 
   screenToGround(x: number, y: number, out: ParkGroundPoint) {
     return this.screenToPlane(x, y, 0, out);

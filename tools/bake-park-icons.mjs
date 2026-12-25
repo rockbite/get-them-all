@@ -1,6 +1,7 @@
 // Retained HUD atlas artwork; no vector drawing or canvas rasterization at runtime.
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { PNG } from 'pngjs';
 import { blur } from './bake-clay.mjs';
 
@@ -76,4 +77,4 @@ bake('park-build', (x, y) => {
   const u = 72 + dx * .76 + dy * .65, v = 72 - dx * .65 + dy * .76;
   return rounded(u, v, 61, 37, 83, 132, 9) || rounded(u, v, 29, 18, 115, 56, 10);
 }, (_x, y) => [255 - y * .07, 246 - y * .2, 224 - y * .22]);
-execFileSync(process.execPath, ['--import', 'tsx', new URL('./bake-park-previews.ts', import.meta.url).pathname], { stdio: 'inherit' });
+execFileSync(process.execPath, ['--import', 'tsx', fileURLToPath(new URL('./bake-park-previews.ts', import.meta.url))], { stdio: 'inherit' });

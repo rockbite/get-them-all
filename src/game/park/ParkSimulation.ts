@@ -10,6 +10,14 @@ import type { ParkPose, ParkRideRuntime, ParkVisitor } from './ParkTypes';
 export interface ParkSimulationCallbacks { onInteraction?(attractionId: number, visitorId: number): void }
 const TAU = Math.PI * 2;
 
+/**
+ * People stand a little off their mark, so a full queue reads as a crowd instead of a grid. Queue marks leave a
+ * walker .12 of slack between two people; both may lean in, so each stays under half of it or the aisle closes.
+ */
+const queueSlack = .045, startSlack = .09;
+const looseX = (id: number, slack = queueSlack) => Math.sin(id * 12.9) * slack;
+const looseZ = (id: number, slack = queueSlack) => Math.sin(id * 7.3 + 1) * slack;
+
 /** Rendering-independent park loop. Every logical rescued visitor remains represented. */
 export class ParkSimulation {
   readonly visitors: ParkVisitor[] = [];
@@ -23,10 +31,11 @@ export class ParkSimulation {
   private readonly spacing = new ParkCrowdSpacing();
   readonly gate: ParkGate;
   get gateAngle() { return this.gate.door.angle; }
+  get waitingAtGate() { return this.gateQueueCount; }
   get gateTurning() { return this.gate.door.angularSpeed > .001; }
   elapsed = 0;
   private readonly pendingHappiness = new BigNumber();
-  private readonly pose: ParkPose = { x: 0, y: 0, z: 0, yaw: 0, animation: 'idle', animationTime: 0 };
+  private readonly pose: ParkPose = { x: 0, y: 0, z: 0, yaw: 0, animation: 'idle', animationTime: 0, pitch: 0, arms: 0, floor: 0 };
   private gateQueue = new Int32Array(0);
   private gateQueueCount = 0;
   private totalInteractions = 0;
@@ -62,12 +71,13 @@ export class ParkSimulation {
     const initial = this.visitors.length;
     for (let id = initial; id < count; id++) {
       const v: ParkVisitor = {
-        id, x: parkLayout.start.x + (id % 6 - 2.5) * .68, y: 0,
-        z: parkLayout.start.z + Math.floor(id / 6) * .68, yaw: Math.PI,
-        animation: 'idle', animationTime: id * .37, phase: 'idle', rideId: 0, slot: -1,
+        id, x: parkLayout.start.x + (id % 6 - 2.5) * .68 + looseX(id, startSlack), y: 0,
+        z: parkLayout.start.z + Math.floor(id / 6) * .68 + looseZ(id, startSlack), yaw: Math.PI,
+        animation: 'idle', animationTime: id * .37, pitch: 0, arms: 0, floor: 0, phase: 'idle', rideId: 0, slot: -1,
         progress: 0, walking: false, loopCount: 0, interactions: 0, elapsed: 0,
         rideStartAngle: 0, path: new Float64Array(128), pathCount: 0, pathIndex: 0,
         targetX: 0, targetZ: 0, boardingStage: 0, queueIndex: -1, rewardGiven: false,
+        hopX: 0, hopY: 0, hopZ: 0, hopYaw: 0, hop: 0, hopTime: 1, goalX: 0, goalZ: 0, nearest: 0, stalled: 0, squeeze: 0, joy: 0,
       };
       this.visitors.push(v);
       if (this.operationalIds.length) this.enqueue(v, this.operationalIds[0]);
@@ -145,7 +155,7 @@ export class ParkSimulation {
       const columns = Math.max(3, Math.ceil(this.visitors.length / maxRows));
       const row = Math.floor(q / columns), column = row % 2 ? columns - 1 - q % columns : q % columns;
       const x = parkLayout.gate.x + column * spacing, z = parkLayout.gate.z - parkLayout.gateRadius - .4 - row * spacing;
-      if (v.queueIndex !== q) { v.queueIndex = q; this.plan(v, x, z); }
+      if (v.queueIndex !== q) { v.queueIndex = q; this.plan(v, x + (q ? looseX(v.id) : 0), z + (q ? looseZ(v.id) : 0)); }
     }
     this.gate.prepareIntake();
     while (this.gateQueueCount) {
@@ -169,14 +179,14 @@ export class ParkSimulation {
         const reverse = row % 2 === 0 ? headAtLeft : !headAtLeft;
         column = reverse ? queue.columns - 1 - q % queue.columns : q % queue.columns;
       } else {
-        // Overflow expands onto open outer ground, never into the next attraction's queue.
-        const extra = q - block, extraColumn = Math.floor(extra / queue.rows);
+        // Overflow winds along the open outer lane, never into the next attraction's queue.
+        const extra = q - block, extraColumn = Math.floor(extra / queue.overflowRows);
         column = queue.columns + extraColumn;
-        row = extraColumn % 2 === 0 ? queue.rows - 1 - extra % queue.rows : extra % queue.rows;
+        row = extraColumn % 2 === 0 ? extra % queue.overflowRows : queue.overflowRows - 1 - extra % queue.overflowRows;
       }
       const x = a.position.x + queue.origin.x - column * spacing;
       const z = a.position.z + queue.origin.z + row * spacing;
-      if (v.queueIndex !== q) { v.queueIndex = q; this.plan(v, x, z); }
+      if (v.queueIndex !== q) { v.queueIndex = q; this.plan(v, x + (q ? looseX(v.id) : 0), z + (q ? looseZ(v.id) : 0)); }
     }
   }
 
@@ -199,7 +209,8 @@ export class ParkSimulation {
 
   private updateVisitor(v: ParkVisitor, dt: number) {
     if (v.phase === 'gate') return;
-    v.animationTime += dt; v.walking = false;
+    v.animationTime += dt; v.walking = false; v.pitch = v.arms = v.floor = 0;
+    if (v.joy > 0) v.joy = Math.max(0, v.joy - dt);
     if (v.phase === 'idle') { v.animation = 'idle'; return; }
     if (v.phase === 'queue' || v.phase === 'gateQueue') { this.follow(v, dt); return; }
     if (v.phase === 'returning') {
@@ -216,11 +227,11 @@ export class ParkSimulation {
     const ride = this.rides[v.rideId - 1], a = ride.definition;
     if (v.phase === 'boarding') {
       if (v.boardingStage === 0) {
-        if (this.follow(v, dt)) { v.boardingStage = 1; v.pathCount = 0; }
+        if (this.follow(v, dt)) { v.boardingStage = 1; v.pathCount = 0; this.beginHop(v, ride); }
         return;
       }
       sampleParkRidePose(a, v.slot, 0, this.pose, ride.angle);
-      if (this.move(v, this.pose.x, this.pose.z, this.pose.y, dt)) {
+      if (this.leap(v, this.pose.x, this.pose.y, this.pose.z, this.pose.yaw, dt)) {
         v.phase = 'riding'; v.elapsed = 0; v.rideStartAngle = ride.angle;
       }
       return;
@@ -234,16 +245,17 @@ export class ParkSimulation {
       sampleParkRidePose(a, v.slot, v.progress, this.pose, ride.angle);
       v.x = this.pose.x; v.y = this.pose.y; v.z = this.pose.z; v.yaw = this.pose.yaw;
       v.animation = this.pose.animation; v.animationTime = this.pose.animationTime;
+      v.pitch = this.pose.pitch; v.arms = this.pose.arms; v.floor = this.pose.floor;
       if (completedRide(ride, v)) {
         if (!v.rewardGiven) {
-          this.pendingHappiness.add(a.reward).round(); v.rewardGiven = true; v.interactions++; this.totalInteractions++;
+          this.pendingHappiness.add(a.reward).round(); v.rewardGiven = true; v.joy = 3.2; v.interactions++; this.totalInteractions++;
           this.callbacks.onInteraction?.(ride.id, v.id);
         }
         v.phase = 'exiting'; this.exitTarget(v, ride);
       }
       return;
     }
-    if (v.phase === 'exiting' && this.move(v, v.targetX, v.targetZ, 0, dt, .45)) {
+    if (v.phase === 'exiting' && this.leap(v, v.targetX, 0, v.targetZ, v.hopYaw, dt)) {
       ride.slots[v.slot] = -1; ride.occupied--; v.slot = -1;
       const next = this.nextRide(v.rideId);
       if (next) this.enqueue(v, next); else this.beginReturn(v);
@@ -251,7 +263,7 @@ export class ParkSimulation {
   }
 
   private readonly leaveGate = (v: ParkVisitor) => {
-    v.phase = 'gateExit';
+    v.phase = 'gateExit'; v.joy = 1.6;
     this.plan(v, parkLayout.start.x, parkLayout.start.z);
   };
 
@@ -261,8 +273,35 @@ export class ParkSimulation {
   }
 
   private exitTarget(v: ParkVisitor, ride: ParkRideRuntime) {
-    v.targetX = ride.definition.position.x + ride.definition.exit.x;
-    v.targetZ = ride.definition.position.z + ride.definition.exit.z;
+    // Scatter landings over the exit area, so a full ride empties like a crowd and not a stack.
+    v.targetX = ride.definition.position.x + ride.definition.exit.x + (v.id * 7 % 5 - 2) * .05;
+    v.targetZ = ride.definition.position.z + ride.definition.exit.z + (v.id * 11 % 7 - 3) * (ride.definition.key === 'slide' ? .04 : .2);
+    this.beginHop(v, ride);
+    v.hopYaw = Math.atan2(v.targetX - v.x, v.targetZ - v.z);
+  }
+
+  private beginHop(v: ParkVisitor, ride: ParkRideRuntime) {
+    if (v.phase === 'boarding') sampleParkRidePose(ride.definition, v.slot, 0, this.pose, ride.angle);
+    const x = v.phase === 'boarding' ? this.pose.x : v.targetX, z = v.phase === 'boarding' ? this.pose.z : v.targetZ;
+    v.hopX = v.x; v.hopY = v.y; v.hopZ = v.z; v.hopYaw = v.yaw; v.hop = 0;
+    v.hopTime = Math.max(.34, Math.min(.85, Math.hypot(x - v.x, z - v.z) / 3.9 + Math.abs(v.y) * .06));
+  }
+
+  /** One springy arc between the ground and a seat. The seat may move while the person is in the air. */
+  private leap(v: ParkVisitor, x: number, y: number, z: number, yaw: number, dt: number) {
+    v.hop = Math.min(1, v.hop + dt / v.hopTime);
+    const t = v.hop, distance = Math.hypot(x - v.hopX, z - v.hopZ);
+    v.x = v.hopX + (x - v.hopX) * t; v.z = v.hopZ + (z - v.hopZ) * t;
+    v.y = v.hopY + (y - v.hopY) * t + 4 * t * (1 - t) * (.4 + distance * .16);
+    const from = v.phase === 'exiting' ? v.yaw : v.hopYaw, turn = Math.atan2(Math.sin(yaw - from), Math.cos(yaw - from));
+    v.yaw = from + turn * (v.phase === 'exiting' ? Math.min(1, dt * 12) : t);
+    v.animation = 'jump'; v.arms = -2.5 * Math.sin(t * Math.PI); v.floor = 0;
+    return t === 1;
+  }
+
+  /** People near a grand opening jump and cheer without leaving their place. */
+  celebrate(x: number, z: number, radius: number) {
+    for (const v of this.visitors) if (Math.hypot(v.x - x, v.z - z) < radius) v.joy = Math.max(v.joy, 2.2 + v.id % 5 * .2);
   }
 
   private enqueue(v: ParkVisitor, id: number) {
@@ -293,12 +332,22 @@ export class ParkSimulation {
     return v.pathIndex >= v.pathCount;
   }
 
+  /** Somebody standing exactly in the way can hold a walker forever, so after a second they squeeze past. */
+  private watchProgress(v: ParkVisitor, x: number, z: number, distance: number, dt: number) {
+    if (v.goalX !== x || v.goalZ !== z) { v.goalX = x; v.goalZ = z; v.nearest = Infinity; }
+    v.squeeze = Math.max(0, v.squeeze - dt);
+    if (distance < v.nearest - .05) { v.nearest = distance; v.stalled = 0; return; }
+    v.stalled += dt;
+    if (v.stalled > 1.1) { v.stalled = 0; v.squeeze = .55; }
+  }
+
   private move(v: ParkVisitor, x: number, z: number, y: number, dt: number, arrivalRadius = .04) {
     const dx = x - v.x, dz = z - v.z, dy = y - v.y;
-    const distance = Math.hypot(dx, dz, dy), speed = parkLayout.walkingSpeed * (1 + (v.id % 5 - 2) * .025);
+    const distance = Math.hypot(dx, dz, dy), speed = parkLayout.walkingSpeed * (1 + (v.id % 5 - 2) * .04) * (v.joy > 0 ? 1.12 : 1);
     // A shared exit is an area, not a point every departing rider must occupy at once.
     if (distance <= arrivalRadius) return true;
     if (distance <= speed * dt) { v.x = x; v.z = z; v.y = y; return true; }
+    this.watchProgress(v, x, z, distance, dt);
     this.spacing.constrain(v, v.x + dx / distance * speed * dt, v.z + dz / distance * speed * dt, this.visitors, this.navigation, distance);
     v.x = this.spacing.x; v.z = this.spacing.z; v.y += dy / distance * speed * dt;
     if (Math.abs(dx) + Math.abs(dz) > .001) {

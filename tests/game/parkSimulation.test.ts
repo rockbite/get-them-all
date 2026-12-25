@@ -147,3 +147,18 @@ test('a populated park grows from12 to124 and every visitor physically finishes 
   assert.ok(sim.inspect().loops > 20, 'the settled crowd must continue moving after manual gate rotations');
   assert.ok(sim.inspect().interactions > 124 * 7);
 });
+
+test('nobody walks on the spot forever behind a standing visitor in the gate queue', () => {
+  // These crowds used to leave a straggler pressed against somebody already waiting in the row ahead.
+  for (const [population, rides, lead] of [[60, 7, 170], [30, 7, 170], [60, 5, 0]]) {
+    const sim = new ParkSimulation();
+    sim.setOperational(parkAttractions.slice(0, rides).map(a => a.id)); sim.setPopulation(12);
+    for (let time = 0; time < lead; time += .1) sim.update(.1);
+    sim.setPopulation(population);
+    const waiting = () => sim.visitors.every(v => v.phase === 'gate' || v.phase === 'gateQueue' && v.pathIndex === v.pathCount);
+    let time = 0;
+    for (; time < 1500 && !waiting(); time += .1) sim.update(.1);
+    assert.ok(waiting(), population + ' visitors on ' + rides + ' rides settle at the closed gate');
+    sim.destroy();
+  }
+});

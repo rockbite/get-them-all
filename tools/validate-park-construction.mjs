@@ -1,6 +1,7 @@
 // Local acceptance run in a disposable browser context; never touches the player's browser save.
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright-core';
+import { fileURLToPath } from 'node:url';
 import { mkdirSync, writeFileSync, readFileSync } from 'node:fs';
 const output = new URL('../output/park-construction-validation/', import.meta.url);
 mkdirSync(output, { recursive: true });
@@ -9,7 +10,7 @@ const context = await browser.newContext({ viewport: { width: 390, height: 844 }
 const page = await context.newPage(), errors = [], checks = [];
 page.on('pageerror', e => errors.push(String(e)));
 const snapshot = () => page.evaluate(() => window.__GET_THEM_OUT__.snapshot());
-const shot = name => page.screenshot({ path: new URL(name + '.png', output).pathname, scale: 'css' });
+const shot = name => page.screenshot({ path: fileURLToPath(new URL(name + '.png', output)), scale: 'css' });
 const tap = async bounds => { assert.ok(bounds); await page.touchscreen.tap(bounds.x + bounds.width / 2, bounds.y + bounds.height / 2); };
 async function command(value) {
   await page.keyboard.press('Backquote');
@@ -17,7 +18,17 @@ async function command(value) {
   await input.fill(value); await input.press('Enter'); await page.keyboard.press('Escape');
 }
 async function ready() { await page.waitForFunction(() => !!window.__GET_THEM_OUT__); await page.waitForTimeout(250); }
+/** A paid part assembles itself; the card returns for the next part, or the plot after it drops in. */
+async function assembled(final) {
+  await page.waitForFunction(final => {
+    const b = window.__GET_THEM_OUT__.snapshot().build;
+    return !b.scene.busy && b.construction.open === !final;
+  }, final, { timeout: 8000 });
+  await page.waitForTimeout(final ? 400 : 250);
+}
 async function openBuild() {
+  await page.waitForFunction(() => window.__GET_THEM_OUT__.snapshot().build.marker.visible, null, { timeout: 8000 });
+  await page.waitForTimeout(500);
   const state = await snapshot();
   await tap(state.build.marker.bounds); await page.waitForTimeout(250);
   assert.equal((await snapshot()).build.construction.open, true);
@@ -45,17 +56,22 @@ try {
   assert.equal((await snapshot()).build.tab, 'build');
 
   await openBuild(); await tap((await snapshot()).build.action.bounds);
-  await page.waitForTimeout(1700);
+  await page.waitForTimeout(500);
+  state = await snapshot();
+  assert.equal(state.build.construction.open, false, 'the card steps aside while the ride builds itself');
+  assert.equal(state.build.rescueVisible, false, 'Rescue leaves the screen during the build');
+  await assembled(false);
   state = await snapshot(); assert.equal(state.build.construction.completed, 1); assert.deepEqual(state.build.simulation.operational, []);
   await shot('05-slide-supports');
   await page.reload(); await ready(); state = await snapshot();
   assert.equal(state.build.scene.attractions[0].completed, 1); assert.deepEqual(state.build.simulation.operational, []);
   await shot('06-partial-reload');
-  await openBuild(); await tap((await snapshot()).build.action.bounds); await page.waitForTimeout(2100);
+  await openBuild(); await tap((await snapshot()).build.action.bounds); await assembled(true);
   state = await snapshot(); assert.deepEqual(state.build.simulation.operational, [1]);
   assert.deepEqual(state.build.scene.attractions.filter(a => a.available).map(a => a.id), [1, 2]);
   await shot('07-slide-open-next-slot');
   checks.push({ slideCompletion: state.build });
+  await page.waitForTimeout(3600); // The camera stays with the first riders, then glides to the next lock.
   await openBuild(); assert.equal((await snapshot()).build.action.enabled, false);
   await shot('02-unaffordable'); await page.keyboard.press('Escape'); await page.waitForTimeout(250);
 
@@ -72,7 +88,7 @@ try {
     await openBuild();
     for (let i = 0; i < ride.parts.length; i++) {
       state = await snapshot(); assert.equal(state.build.construction.completed, i);
-      await tap(state.build.action.bounds); await page.waitForTimeout(i === ride.parts.length - 1 ? 2100 : 1700);
+      await tap(state.build.action.bounds); await assembled(i === ride.parts.length - 1);
       state = await snapshot();
       if (i < ride.parts.length - 1) {
         assert.equal(state.build.simulation.operational.includes(ride.id), false);

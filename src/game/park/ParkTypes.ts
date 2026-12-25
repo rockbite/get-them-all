@@ -6,6 +6,8 @@ export type ParkVisitorPhase = 'idle' | 'queue' | 'boarding' | 'riding' | 'exiti
 export interface ParkPose {
   x: number; y: number; z: number; yaw: number;
   animation: ParkAnimation; animationTime: number;
+  /** Lean around the body's own centre, arm raise, and the surface that catches this person's shadow. */
+  pitch: number; arms: number; floor: number;
 }
 export interface ParkVisitor extends ParkPose {
   readonly id: number;
@@ -26,6 +28,12 @@ export interface ParkVisitor extends ParkPose {
   targetX: number;
   targetZ: number;
   boardingStage: number;
+  /** Hop on and off rides: launch point, progress and duration. */
+  hopX: number; hopY: number; hopZ: number; hopYaw: number; hop: number; hopTime: number;
+  /** Seconds of visible delight left after a ride, a gate pass or a grand opening. */
+  /** Jam relief: the point being walked to, the closest approach so far, time without progress, time left to squeeze by. */
+  goalX: number; goalZ: number; nearest: number; stalled: number; squeeze: number;
+  joy: number;
   queueIndex: number;
   rewardGiven: boolean;
 }
