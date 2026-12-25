@@ -14,15 +14,17 @@ test('the glass door lesson lets zombies through, holds people, sends the zombie
         // Nothing walks through panes that are still in the way.
         if (Math.abs(actor.z - glassDoorDemoZ) < .3) assert.equal(door.slide, 1);
       }
-      if (!door.opened) assert.ok(people.every(person => person.z < glassDoorDemoZ - .5), 'nobody passes closed glass');
+      if (demo.moment >= glassDoorBeats.shut) assert.ok(people.every(person => person.z > glassDoorDemoZ + .5), 'the glass closes behind everyone');
+      else if (!door.opened) assert.ok(people.every(person => person.z < glassDoorDemoZ - .5), 'nobody passes closed glass');
       else assert.ok(zombies.every(zombie => zombie.x > 2.5), 'the glass opens once the zombies are gone');
       if (zombies.every(zombie => zombie.z > glassDoorDemoZ) && !door.slide) note('closed behind them');
       if (people[0].motion === 'pounding') note('held');
       if (zombies.every(zombie => zombie.x > 2.5)) note('sent away');
       if (door.opened) note('tapped');
+      if (order.includes('tapped') && !door.opened && !door.slide) note('closed again');
       if (people.every(person => person.z > 3.2)) note('rescued');
     }
-    assert.deepEqual(order, ['closed behind them', 'held', 'sent away', 'tapped', 'rescued']);
+    assert.deepEqual(order, ['closed behind them', 'held', 'sent away', 'tapped', 'closed again', 'rescued']);
     demo.reset();
     assert.equal(door.opened, false); assert.equal(demo.time, 0); assert.equal(Math.abs(demo.angle), 0);
   }

@@ -8,7 +8,7 @@ import { referenceSettings } from '../settings';
 import { RescueTraffic } from './RescueTraffic';
 import { RescueEncounters } from './RescueEncounters';
 import { RescueWoodenDoor } from './RescueWoodenDoor';
-import { RescueGlassDoor, rescueGlassSensor } from './RescueGlassDoor';
+import { RescueGlassDoor, rescueGlassDoorway, rescueGlassSensor } from './RescueGlassDoor';
 import type { RescueGroup } from './RescueGroups';
 import { rescueExits } from './RescueRoutes';
 import { RescueVipReward } from './RescueVipReward';
@@ -195,11 +195,11 @@ export class RescuePuzzle {
     this.draggingWheel = -1;
   }
 
-  /** Lets people through as well, from now on. It is a touch like any other, so it also starts the timers. */
+  /** Lets people through as well, until nobody has passed for a moment. It is a touch like any other, so it also starts the timers. */
   openGlassDoor(index: number) {
     const door = this.glassDoors[index];
     if (!door || door.opened || this.finished) return false;
-    door.opened = this.started = true;
+    door.open(); this.started = true;
     this.moveCount++;
     return true;
   }
@@ -207,6 +207,15 @@ export class RescuePuzzle {
   private sensed(door: RescueGlassDoor) {
     for (const zombie of this.zombies) if (zombie.moving && zombie.room === door.room && zombie.area !== 'wheel' && zombie.area !== 'den'
       && Math.abs(door.before(zombie.x, zombie.z)) < rescueGlassSensor) return true;
+    return false;
+  }
+
+  /** People walking up to or away from the panes count, and so does anyone standing between them. */
+  private passing(door: RescueGlassDoor) {
+    for (const person of this.survivors) if (person.state === 'walking' && person.room === door.room && person.area !== 'wheel' && person.area !== 'exit') {
+      const distance = Math.abs(door.before(person.x, person.z));
+      if (distance < rescueGlassDoorway || person.moving && distance < rescueGlassSensor) return true;
+    }
     return false;
   }
 
@@ -243,7 +252,10 @@ export class RescuePuzzle {
           zombie.area = this.layout.rooms[door.room].kind; zombie.motion = 'hunt'; zombie.breached = true;
         }
       }
-      for (const door of this.glassDoors) door.advance(dt, this.sensed(door));
+      for (const door of this.glassDoors) {
+        const sensed = this.sensed(door);
+        door.advance(dt, sensed, sensed || this.passing(door));
+      }
       for (const wheel of this.wheels) {
         wheel.previousAngle = wheel.angle;
         // Only sampled drag input turns a puzzle door, with no flywheel buildup or coasting.

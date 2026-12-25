@@ -4,6 +4,7 @@ import catalog from '../../src/game/data/minigames.json';
 import solutions from '../../tools/puzzles/solutions.json';
 import { glassDoorTrial } from '../../src/debug/glassDoorTrial';
 import { validateRescueLayout, type RescueLayout } from '../../src/game/minigame/RescueLayout';
+import { rescueGlassCloseDelay } from '../../src/game/minigame/RescueGlassDoor';
 import { RescuePuzzle } from '../../src/game/minigame/RescuePuzzle';
 import { replaySolution } from '../../tools/puzzles/replay';
 import level from './fixtures/glass-door-level.json';
@@ -51,10 +52,35 @@ test('the glass holds the whole crowd, even while zombies wait past it, until th
     assert.equal(puzzle.moveCount, moves + 1);
     wait(puzzle, 6, dt);
     assert.ok(puzzle.survivors.every(person => person.area === 'wheel' && person.wheel === 1));
-    assert.equal(door.slide, 1, 'it stays open');
+    assert.equal(door.opened, false); assert.equal(door.slide, 0, 'it closes behind them');
     turn(puzzle, 1, -1, dt); turn(puzzle, 1, -1, dt); wait(puzzle, 6, dt);
     assert.equal(puzzle.rescued, 4);
     assert.equal(puzzle.lost, 0);
+  }
+});
+
+test('an opened glass door closes one second after the last person passes, and can be opened again', () => {
+  for (const dt of [1 / 30, 1 / 60, 1 / 120]) {
+    const puzzle = new RescuePuzzle(glassDoorTrial), [door] = puzzle.glassDoors;
+    // Nobody is there yet: it closes after the same second.
+    assert.ok(puzzle.openGlassDoor(0));
+    wait(puzzle, rescueGlassCloseDelay - .1, dt); assert.equal(door.opened, true);
+    wait(puzzle, .2, dt); assert.equal(door.opened, false);
+    wait(puzzle, .4, dt); assert.equal(door.slide, 0);
+
+    turn(puzzle, 0, 1, dt); wait(puzzle, 6, dt); turn(puzzle, 0, 1, dt); wait(puzzle, 6, dt);
+    turn(puzzle, 1, 1, dt); wait(puzzle, 3, dt);
+    assert.ok(puzzle.openGlassDoor(0), 'it opens again');
+    let quiet = 0;
+    wait(puzzle, 8, dt, () => {
+      const passing = puzzle.survivors.some(person => person.area !== 'wheel' && person.moving && Math.abs(door.before(person.x, person.z)) < 1.4);
+      quiet = passing ? 0 : quiet + dt;
+      if (door.slide < 1) for (const person of puzzle.survivors) if (person.area === 'holding' && !door.opened && quiet)
+        assert.ok(Math.abs(door.before(person.x, person.z)) > .3, 'the panes never close on anyone');
+      if (passing) assert.ok(door.opened, 'it waits for the whole group');
+    });
+    assert.ok(puzzle.survivors.every(person => person.area === 'wheel'));
+    assert.equal(door.opened, false); assert.equal(puzzle.lost, 0);
   }
 });
 
@@ -91,6 +117,9 @@ test('level 27 is the first level with a glass door, and tapping it too early lo
   assert.ok(replaySolution(layout, [[-1, 0]]).lost > 0, 'the zombies behind the glass are still there');
   const closed = replaySolution(layout, solution.filter(([wheel]) => wheel !== -1));
   assert.ok(!closed.passed, 'the people behind the glass need the tap');
+  const taps = solution.flatMap(([wheel], i) => wheel === -1 ? [i] : []);
+  assert.equal(taps.length, 2);
+  assert.ok(!replaySolution(layout, solution.filter((_, i) => i !== taps[1])).passed, 'it closed behind the first group, so the second needs its own tap');
   const open = structuredClone(layout);
   for (const room of open.rooms) delete room.glassDoor;
   assert.ok(replaySolution(open, solution.filter(([wheel]) => wheel !== -1)).lost > 0, 'the glass is what keeps the crowd safe');

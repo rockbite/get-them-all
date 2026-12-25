@@ -24,11 +24,12 @@ export const glassDoorBeats = {
   bumps: [3.15, 3.6],
   /** The revolving door sends the zombies down the side corridor. */
   sendAway: 4.75,
-  /** The player opens the glass, the people step into the revolving door and it takes them to the exit. */
-  tap: 6.75, seated: 7.85, swing: 8.15,
-  safe: 10.3, finale: 10.85, end: 12,
+  /** The player opens the glass, the people step into the revolving door and the glass closes behind them. */
+  tap: 6.75, seated: 7.85, shut: 8.6,
+  /** Then the revolving door takes them to the exit. */
+  swing: 8.95, safe: 11.1, finale: 11.65, end: 12.8,
 } as const;
-const { run, trapped, bumps, sendAway, tap, seated, swing, safe, finale, end } = glassDoorBeats;
+const { run, trapped, bumps, sendAway, tap, seated, shut, swing, safe, finale, end } = glassDoorBeats;
 const slideTime = .3, awayTime = .6, swingTime = .95, stagger = .07, hitstop = .08;
 const stills = [1.45, 3.75, sendAway + 1.1, tap + .5, end];
 const radius = 2.5, half = Math.sin(rescueMouthHalfAngle) * radius, mouth = Math.cos(rescueMouthHalfAngle) * radius;
@@ -57,7 +58,7 @@ const cameraKeys: readonly CameraKey[] = [
   { at: 0, x: 0, z: -5.6, zoom: 1.2 }, { at: glassParts, x: 0, z: -4.4, zoom: 1.32 }, { at: trapped + .1, x: 0, z: -2.9, zoom: 1.25 },
   { at: bumps[0], x: 0, z: -4.6, zoom: 1.5 }, { at: bumps[1] + .4, x: 0, z: -4.6, zoom: 1.56 },
   { at: sendAway - .1, x: .3, z: -2.3, zoom: 1.2 }, { at: sendAway + 1.1, x: 1.6, z: -1.9, zoom: 1.2 },
-  { at: tap - .15, x: 0, z: -3.9, zoom: 1.45 }, { at: seated, x: 0, z: -2.2, zoom: 1.28 },
+  { at: tap - .15, x: 0, z: -3.9, zoom: 1.45 }, { at: seated, x: 0, z: -3, zoom: 1.3 }, { at: shut + .2, x: 0, z: -2.8, zoom: 1.28 },
   { at: swing + swingTime, x: 0, z: .3, zoom: 1.2 }, { at: safe, x: 0, z: 2.2, zoom: 1.24 }, { at: end, x: 0, z: 2.4, zoom: 1.3 },
 ];
 
@@ -107,12 +108,12 @@ export class RescueGlassDoorDemo {
     const t = this.moment = !reduced ? this.time : this.time < 2.6 ? stills[0] : this.time < 4.7 ? stills[1]
       : this.time < 6.7 ? stills[2] : this.time < 8.7 ? stills[3] : stills[4];
     const { door } = this;
-    door.opened = t >= tap;
+    door.opened = t >= tap && t < shut;
     door.sensed = t < closes;
-    door.slide = door.opened ? fraction(t, tap, slideTime) : Math.min(fraction(t, glassParts, slideTime), 1 - fraction(t, closes, slideTime));
+    door.slide = t >= tap ? Math.min(fraction(t, tap, slideTime), 1 - fraction(t, shut, slideTime)) : Math.min(fraction(t, glassParts, slideTime), 1 - fraction(t, closes, slideTime));
     door.shake = 0;
     for (const at of bumps) if (t >= at && t < at + .4) door.shake = .05 * Math.exp(-(t - at) * 11) * Math.sin((t - at) * 46);
-    door.glow = door.opened ? 1 - fraction(t, tap + .1, 1) : door.sensed ? pulse(t, glassParts, .7)
+    door.glow = door.opened ? 1 - fraction(t, tap + .1, 1) : t >= shut ? 1 - fraction(t, shut, .7) : door.sensed ? pulse(t, glassParts, .7)
       : Math.max(...bumps.map(at => t >= at ? 1 - fraction(t, at, .42) : 0));
     // One quarter sends the zombies aside; a half turn back takes the people past the closed side to the exit.
     this.angle = quarter * ease(fraction(t, sendAway, awayTime)) - 2 * quarter * ease(fraction(t, swing, swingTime));
