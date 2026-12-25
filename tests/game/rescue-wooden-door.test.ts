@@ -3,7 +3,7 @@ import test from 'node:test';
 import { rescueLayout, validateRescueLayout } from '../../src/game/minigame/RescueLayout';
 import { RescuePuzzle } from '../../src/game/minigame/RescuePuzzle';
 import { rescueWallPaths } from '../../src/game/minigame/RescueWallPaths';
-import { RescueWoodenDoorDemo } from '../../src/game/minigame/RescueWoodenDoorDemo';
+import { RescueWoodenDoorDemo, woodenDoorDemoZ } from '../../src/game/minigame/RescueWoodenDoorDemo';
 import { referenceSettings } from '../../src/game/settings';
 import { replaySolution } from '../../tools/puzzles/replay';
 import proofs from '../../tools/puzzles/solutions.json';
@@ -92,20 +92,30 @@ test('den and room share one outer wall, and malformed doors are rejected', () =
   }
 });
 
-test('the wooden door briefing breaks the door, reaches the survivor and then completes', () => {
+test('the door lesson swings the people out just before the planks break, with and without reduced motion', () => {
   for (const reduced of [false, true]) {
     const demo = new RescueWoodenDoorDemo(), order: string[] = [];
     const note = (step: string) => { if (!order.includes(step)) order.push(step); };
+    const people = demo.actors.filter(actor => !actor.zombie), zombies = demo.actors.filter(actor => actor.zombie);
     while (!demo.complete) {
       demo.update(1 / 60, reduced);
-      for (const actor of demo.actors) assert.ok(actor.phase >= 0 && actor.phase < Math.PI * 2);
-      if (!demo.door.broken) assert.ok(demo.actors.slice(1).every(zombie => zombie.z < -.5));
-      if (demo.actors[1].motion === 'pounding') note('pounding');
-      if (demo.door.broken) note('broken');
-      if (demo.actors[0].motion === 'bitten') note('caught');
+      for (const actor of demo.actors) {
+        assert.ok(actor.phase >= 0 && actor.phase < Math.PI * 2);
+        assert.notEqual(actor.motion, 'bitten'); assert.equal(actor.fade, 1);
+      }
+      if (!demo.door.broken) assert.ok(zombies.every(zombie => zombie.z < woodenDoorDemoZ - .5));
+      if (zombies[0].motion === 'pounding') note('pounding');
+      if (demo.angle > 0) note('swing');
+      if (demo.door.broken) {
+        note('broken');
+        // The blades already stand between the two groups.
+        assert.ok(demo.angle > Math.PI / 2);
+        assert.ok(Math.min(...people.map(person => person.z)) > Math.max(...zombies.map(zombie => zombie.z)));
+      }
+      if (people.every(person => person.z > 3.2)) note('rescued');
     }
-    assert.deepEqual(order, ['pounding', 'broken', 'caught']);
+    assert.deepEqual(order, ['pounding', 'swing', 'broken', 'rescued']);
     demo.reset();
-    assert.equal(demo.door.broken, false);
+    assert.equal(demo.door.broken, false); assert.equal(demo.angle, 0);
   }
 });
