@@ -309,7 +309,13 @@ test('the wooden door briefing is remembered once and older saves still see it',
   save.recordWoodenDoorIntro();
   save = new RescueSave(storage);
   assert.equal(save.needsWoodenDoorIntro, false);
+  save.settle(1, rescueMaximumReward(rescueLayouts[0]), true);
+  const gems = save.gems.toSaveString();
+  save.resetWoodenDoorIntro();
+  save = new RescueSave(storage);
+  assert.equal(save.needsWoodenDoorIntro, true);
   assert.equal(save.needsRescueIntro, true, 'the first introduction keeps its own count');
+  assert.equal(save.status(1), 'completed'); assert.equal(save.gems.toSaveString(), gems);
 });
 
 test('the glass door briefing is remembered on its own, and older saves still see it', () => {
@@ -321,13 +327,10 @@ test('the glass door briefing is remembered on its own, and older saves still se
   save.recordGlassDoorIntro();
   save = new RescueSave(storage);
   assert.equal(save.needsGlassDoorIntro, false); assert.equal(save.needsVipIntro, false);
-  save.settle(1, rescueMaximumReward(rescueLayouts[0]), true);
-  const gems = save.gems.toSaveString();
   save.resetGlassDoorIntro();
   save = new RescueSave(storage);
   assert.equal(save.needsGlassDoorIntro, true);
   assert.equal(save.needsVipIntro, false, 'the VIP introduction keeps its own flag');
-  assert.equal(save.status(1), 'completed'); assert.equal(save.gems.toSaveString(), gems);
 });
 
 test('the VIP briefing is remembered on its own, and saves from before it still load and see it', () => {
@@ -340,4 +343,11 @@ test('the VIP briefing is remembered on its own, and saves from before it still 
   save = new RescueSave(storage);
   assert.equal(save.needsVipIntro, false);
   assert.equal(save.needsWoodenDoorIntro, false);
+  save.settle(1, rescueMaximumReward(rescueLayouts[0]), true);
+  const gems = save.gems.toSaveString();
+  save.resetVipIntro();
+  save = new RescueSave(storage);
+  assert.equal(save.needsVipIntro, true);
+  assert.equal(save.needsWoodenDoorIntro, false, 'the door introduction keeps its own flag');
+  assert.equal(save.status(1), 'completed'); assert.equal(save.gems.toSaveString(), gems);
 });

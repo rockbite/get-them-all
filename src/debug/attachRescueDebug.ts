@@ -85,6 +85,18 @@ export function attachRescueDebug(options: DebugOptions) {
         progress.resetGlassDoorIntro();
         context.print('The glass door introduction plays the next time you open level 27.');
       } });
+    registry.register({ name: 'reset-wooden-door', args: '', help: 'Show the wooden door introduction again. Keeps levels and gems.',
+      button: { label: 'Reset wooden door' }, execute(args, context) {
+        if (args.length) throw Error('Use reset-wooden-door on its own.');
+        progress.resetWoodenDoorIntro();
+        context.print('The wooden door introduction plays the next time you open level 11.');
+      } });
+    registry.register({ name: 'reset-vip', args: '', help: 'Show the VIP introduction again. Keeps levels and gems.',
+      button: { label: 'Reset VIP' }, execute(args, context) {
+        if (args.length) throw Error('Use reset-vip on its own.');
+        progress.resetVipIntro();
+        context.print('The VIP introduction plays the next time you open a VIP level, such as level 21.');
+      } });
     registry.register({ name: 'solve', args: '', help: 'Replay the stored solution through the real puzzle simulation.', execute(_args, context) {
       debug.close(); context.print(JSON.stringify(solve()));
     } });
