@@ -251,6 +251,15 @@ export class RescueSave {
     this.commit(next);
   }
 
+  /** Development shortcut: the wooden door introduction plays again; levels and gems stay. */
+  resetWoodenDoorIntro() {
+    this.requireCurrent();
+    if (this.needsWoodenDoorIntro) return;
+    const next = this.copy();
+    delete next.data.tutorials.woodenDoorIntroSeen;
+    this.commit(next);
+  }
+
   /** Persist the screen-introduction handoff independently of any puzzle result or Build purchase. */
   recordBuildIntro() {
     this.requireCurrent();

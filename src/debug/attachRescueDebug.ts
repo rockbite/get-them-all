@@ -76,6 +76,12 @@ export function attachRescueDebug(options: DebugOptions) {
         if (args.length) throw Error('Use glass-door on its own.');
         debug.close(); mini.open(glassDoorTrial.id, undefined, undefined, glassDoorTrial);
       } });
+    registry.register({ name: 'reset-door-intro', args: '', help: 'Show the wooden door introduction again. Keeps levels and gems.',
+      button: { label: 'Reset door intro' }, execute(args, context) {
+        if (args.length) throw Error('Use reset-door-intro on its own.');
+        progress.resetWoodenDoorIntro();
+        context.print('The door introduction plays the next time you open level 11.');
+      } });
     registry.register({ name: 'solve', args: '', help: 'Replay the stored solution through the real puzzle simulation.', execute(_args, context) {
       debug.close(); context.print(JSON.stringify(solve()));
     } });
