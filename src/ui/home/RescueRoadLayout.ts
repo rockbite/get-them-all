@@ -1,6 +1,6 @@
 /** Shared by the asset baker and the live map; coordinates are in the 390-unit HUD. */
 export const rescueRoadWidth = 390;
-export const rescueRoadHeight = 4240;
+export const rescueRoadHeight = 4400;
 export const rescueGateWidth = 128;
 export const rescueGateHeight = 102;
 export const rescueScoreHeight = 44;

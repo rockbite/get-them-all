@@ -15,10 +15,10 @@ import { replaySolution } from '../../tools/puzzles/replay';
 import proofs from '../../tools/puzzles/solutions.json';
 
 test('only the selected puzzles and the special-mechanic levels are playable, with the requested renumbering', () => {
-  assert.deepEqual(rescueLayouts.map(layout => layout.id), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]);
+  assert.deepEqual(rescueLayouts.map(layout => layout.id), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]);
   assert.deepEqual(proofs.slice(0, 9).map(proof => proof.previousId), [1, 4, 91, 101, 102, 103, 104, 105, 106]);
   for (const layout of rescueLayouts) validateRescueLayout(layout);
-  for (const id of [0, 27, 91, 100, 101, 102, 103, 104, 105, 106, 1.5, NaN])
+  for (const id of [0, 28, 91, 100, 101, 102, 103, 104, 105, 106, 1.5, NaN])
     assert.throws(() => rescueLayout(id), /Unknown rescue puzzle/);
 });
 
@@ -112,7 +112,7 @@ test('ratings cover the new catalog and remain atomic when saving fails', () => 
   fail = true;
   assert.throws(() => feedback.set(1, 'right'), /quota/);
   assert.equal(feedback.get(1), 'easy');
-  assert.throws(() => feedback.set(27, 'easy'), /Unknown rescue puzzle/);
+  assert.throws(() => feedback.set(28, 'easy'), /Unknown rescue puzzle/);
   values.set(playerSaveKey('rescue-puzzle-feedback'), '{broken');
   assert.throws(() => new RescuePuzzleFeedback(storage));
 });
@@ -124,10 +124,10 @@ test('Puzzle lab is the only puzzle shortcut, while commands retain all playable
   registerRescueCheats(registry, id => opened.push(id), () => browsed++, () => [{ id: 4, rating: 'easy' }]);
   assert.deepEqual(registry.list().filter(command => command.button).map(command => command.name),
     ['puzzles']);
-  for (let id = 1; id <= 26; id++) registry.execute(`mini${id}`, [], context);
-  assert.deepEqual(opened, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]);
+  for (let id = 1; id <= 27; id++) registry.execute(`mini${id}`, [], context);
+  assert.deepEqual(opened, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]);
   registry.execute('mini', ['10'], context); assert.equal(opened.at(-1), 10);
-  registry.execute('mini', ['101'], context); assert.equal(opened.length, 27);
+  registry.execute('mini', ['101'], context); assert.equal(opened.length, 28);
   registry.execute('puzzles', [], context); assert.equal(browsed, 1);
   registry.execute('puzzles', ['10'], context); assert.equal(browsed, 1);
   assert.equal(messages.length, 2);

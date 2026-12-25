@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import catalog from '../../src/game/data/minigames.json';
+import solutions from '../../tools/puzzles/solutions.json';
 import { glassDoorTrial } from '../../src/debug/glassDoorTrial';
 import { validateRescueLayout, type RescueLayout } from '../../src/game/minigame/RescueLayout';
 import { RescuePuzzle } from '../../src/game/minigame/RescuePuzzle';
@@ -75,6 +77,20 @@ test('the two-door layout kept for a later level is a full rescue, and needs its
   for (const dt of [1 / 30, 1 / 60, 1 / 120]) for (const settle of [2, 5])
     assert.ok(replaySolution(layout, solution, dt, settle).passed, `${dt} ${settle}`);
   assert.ok(replaySolution(layout, [[-1, 0]]).lost > 0, 'opening the first door at once feeds the zombies');
+  const open = structuredClone(layout);
+  for (const room of open.rooms) delete room.glassDoor;
+  assert.ok(replaySolution(open, solution.filter(([wheel]) => wheel !== -1)).lost > 0, 'the glass is what keeps the crowd safe');
+});
+
+test('level 27 is the first level with a glass door, and tapping it too early loses', () => {
+  const rescue = catalog.rescue as unknown as RescueLayout[];
+  assert.equal(rescue.find(layout => layout.rooms.some(room => room.glassDoor))?.id, 27);
+  const layout = rescue.find(({ id }) => id === 27)!, { solution } = solutions.find(({ id }) => id === 27)!;
+  for (const dt of [1 / 30, 1 / 60, 1 / 120]) for (const settle of [1, 2, 5])
+    assert.ok(replaySolution(layout, solution, dt, settle).passed, `${dt} ${settle}`);
+  assert.ok(replaySolution(layout, [[-1, 0]]).lost > 0, 'the zombies behind the glass are still there');
+  const closed = replaySolution(layout, solution.filter(([wheel]) => wheel !== -1));
+  assert.ok(!closed.passed, 'the people behind the glass need the tap');
   const open = structuredClone(layout);
   for (const room of open.rooms) delete room.glassDoor;
   assert.ok(replaySolution(open, solution.filter(([wheel]) => wheel !== -1)).lost > 0, 'the glass is what keeps the crowd safe');

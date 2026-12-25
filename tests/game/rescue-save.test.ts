@@ -41,9 +41,9 @@ test('first run exposes only level one and all full rescues persist their sequen
     assert.equal(save.completedCount, level.id);
     assert.equal(save.gems.compareTo(total), 0);
   }
-  assert.equal(save.completedCount, 26);
-  assert.equal(save.gems.compareTo(new BigNumber('436')), 0);
-  assert.equal(storage.writes, 26, 'one atomic write per result');
+  assert.equal(save.completedCount, 27);
+  assert.equal(save.gems.compareTo(new BigNumber('448')), 0);
+  assert.equal(storage.writes, 27, 'one atomic write per result');
 });
 
 test('partial exits and replays grant only the improvement and never unlock the next level', () => {
@@ -85,7 +85,7 @@ test('best rescued distinguishes unplayed and zero-rescue attempts, survives rel
     save.settle(level.id, rescueMaximumReward(level), true, rescueSurvivorCount(level));
     assert.equal(save.bestRescued(level.id), rescueSurvivorCount(level));
   }
-  assert.equal(save.gems.toNativeInt(), 436);
+  assert.equal(save.gems.toNativeInt(), 448);
 });
 
 test('completion is an explicit full-rescue result, independent of whether more gems are paid', () => {
@@ -141,7 +141,7 @@ test('profile and the original two introduction views survive reload', () => {
 
 test('invalid results, unknown levels and locked levels cannot affect persistence', () => {
   const storage = new MemoryStorage(), save = new RescueSave(storage);
-  for (const id of [0, 27, NaN, 1.5]) {
+  for (const id of [0, 28, NaN, 1.5]) {
     assert.throws(() => save.status(id));
     assert.throws(() => save.settle(id, new BigNumber('1'), false));
   }

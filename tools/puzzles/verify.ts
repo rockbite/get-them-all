@@ -3,7 +3,7 @@ import { rescueLayout, rescueLayouts, validateRescueLayout } from '../../src/gam
 import proofs from './solutions.json';
 import { replaySolution } from './replay';
 
-assert.deepEqual(rescueLayouts.map(layout => layout.id), Array.from({ length: 26 }, (_, i) => i + 1));
+assert.deepEqual(rescueLayouts.map(layout => layout.id), Array.from({ length: 27 }, (_, i) => i + 1));
 assert.deepEqual(proofs.map(proof => proof.id), rescueLayouts.map(layout => layout.id));
 for (const proof of proofs) {
   const layout = rescueLayout(proof.id);
@@ -20,4 +20,4 @@ for (const proof of proofs) {
   }
   console.log(`Puzzle ${layout.id}: ${result.rescued}/${result.total} rescued.`);
 }
-console.log('All twenty-six puzzles verified in the continuous gameplay simulation.');
+console.log('All twenty-seven puzzles verified in the continuous gameplay simulation.');
