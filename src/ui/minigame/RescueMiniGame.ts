@@ -21,6 +21,7 @@ import { RescueDoorCountdown } from './RescueDoorCountdown';
 import { RescueVipBadge } from './RescueVipBadge';
 import { RescueIntroDialog } from './RescueIntroDialog';
 import { VipIntroDialog } from './VipIntroDialog';
+import { GlassDoorIntroDialog } from './GlassDoorIntroDialog';
 import { WoodenDoorIntroDialog } from './WoodenDoorIntroDialog';
 
 type Screen = 'playing' | 'result' | 'exit';
@@ -37,6 +38,8 @@ export interface RescueIntroProgress {
   recordWoodenDoorIntro(): void;
   readonly needsVipIntro: boolean;
   recordVipIntro(): void;
+  readonly needsGlassDoorIntro: boolean;
+  recordGlassDoorIntro(): void;
 }
 
 /** Buffer rescued gems across attempts; credit the standalone wallet on completion or exit. */
@@ -59,6 +62,7 @@ export class RescueMiniGame {
   private intro?: RescueIntroDialog;
   private doorIntro?: WoodenDoorIntroDialog;
   private vipIntro?: VipIntroDialog;
+  private glassIntro?: GlassDoorIntroDialog;
   private readonly countdowns: RescueDoorCountdown[] = [];
   private readonly countdownRoot = new Container({ eventMode: 'none' });
   private readonly vipBadge: RescueVipBadge;
@@ -120,6 +124,7 @@ export class RescueMiniGame {
     this.intro?.render(renderer);
     this.doorIntro?.render(renderer);
     this.vipIntro?.render(renderer);
+    this.glassIntro?.render(renderer);
     this.scene.render(renderer);
     return true;
   }
@@ -157,7 +162,7 @@ export class RescueMiniGame {
       stage.setChildIndex(this.root, stage.children.length - 1);
     }
     this.root.visible = true;
-    this.modal.showModal(!this.needsDoorIntro && !this.needsVipIntro && !this.tutorial.needsRescueIntro);
+    this.modal.showModal(!this.needsDoorIntro && !this.needsGlassIntro && !this.needsVipIntro && !this.tutorial.needsRescueIntro);
     this.screen = 'playing';
     this.width = 0;
     this.layout();
@@ -168,6 +173,9 @@ export class RescueMiniGame {
 
   /** A wooden-door level explains its door before anything else. */
   private get needsDoorIntro() { return this.puzzle.woodenDoors.length > 0 && this.tutorial.needsWoodenDoorIntro; }
+
+  /** The first level with an automatic glass door explains who it stops and how it opens. */
+  private get needsGlassIntro() { return this.puzzle.glassDoors.length > 0 && this.tutorial.needsGlassDoorIntro; }
 
   /** The first level that rewards quick VIP rescues explains them. */
   private get needsVipIntro() { return !!this.puzzle.layout.vipReward && this.tutorial.needsVipIntro; }
@@ -188,13 +196,19 @@ export class RescueMiniGame {
   }
 
   private showIntro() {
-    let intro: RescueIntroDialog | WoodenDoorIntroDialog | VipIntroDialog;
+    let intro: RescueIntroDialog | WoodenDoorIntroDialog | GlassDoorIntroDialog | VipIntroDialog;
     if (this.needsDoorIntro) {
       if (!this.doorIntro) {
         this.doorIntro = new WoodenDoorIntroDialog(this.kit, this.world, this.settings, () => this.tutorial.recordWoodenDoorIntro());
         this.root.addChild(this.doorIntro.dialog.root);
       }
       intro = this.doorIntro;
+    } else if (this.needsGlassIntro) {
+      if (!this.glassIntro) {
+        this.glassIntro = new GlassDoorIntroDialog(this.kit, this.world, this.settings, () => this.tutorial.recordGlassDoorIntro());
+        this.root.addChild(this.glassIntro.dialog.root);
+      }
+      intro = this.glassIntro;
     } else if (this.needsVipIntro) {
       if (!this.vipIntro) {
         this.vipIntro = new VipIntroDialog(this.kit, this.world, this.settings, () => this.tutorial.recordVipIntro());
@@ -220,6 +234,7 @@ export class RescueMiniGame {
     this.intro?.close();
     this.doorIntro?.close();
     this.vipIntro?.close();
+    this.glassIntro?.close();
     this.drag.cancel();
     this.exitButton.clear();
     this.root.visible = false;
@@ -325,6 +340,7 @@ export class RescueMiniGame {
     this.intro?.update(dt, this.viewHeight, this.top, this.bottom);
     this.doorIntro?.update(dt, this.viewHeight, this.top, this.bottom);
     this.vipIntro?.update(dt, this.viewHeight, this.top, this.bottom);
+    this.glassIntro?.update(dt, this.viewHeight, this.top, this.bottom);
     if (!dt) this.drag.cancel();
     this.drag.update(this.screen === 'playing');
     this.glass.update(this.screen === 'playing');
@@ -467,6 +483,7 @@ export class RescueMiniGame {
     this.intro?.destroy();
     this.doorIntro?.destroy();
     this.vipIntro?.destroy();
+    this.glassIntro?.destroy();
     this.modal.destroy(); this.input.destroy(); this.panelInput.destroy();
     this.scene.destroy(); this.root.destroy({ children: true });
   }

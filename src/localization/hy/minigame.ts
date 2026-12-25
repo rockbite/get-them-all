@@ -1,5 +1,9 @@
 export default {
   "Drag the doors. People and zombies follow the arrows.": "Քաշիր դռները։ Մարդիկ և զոմբիները հետևում են սլաքներին։",
+  "Glass door": "Ապակե դուռ",
+  "Glass doors open by themselves for zombies.": "Ապակե դռները զոմբիների առջև ինքնուրույն են բացվում։",
+  "They stay closed for people.": "Մարդկանց համար դրանք չեն բացվում։",
+  "Send the zombies away first.": "Սկզբում հեռացրու զոմբիներին։",
   "Tap the glass door to let people through.": "Հպիր ապակե դռանը, որ մարդիկ անցնեն։",
   "Replay": "Կրկնել",
   "Puzzle lab": "Գլուխկոտրուկների փորձարկում",

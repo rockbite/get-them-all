@@ -318,6 +318,21 @@ test('the wooden door briefing is remembered once and older saves still see it',
   assert.equal(save.status(1), 'completed'); assert.equal(save.gems.toSaveString(), gems);
 });
 
+test('the glass door briefing is remembered on its own, and older saves still see it', () => {
+  const storage = new MemoryStorage();
+  let save = new RescueSave(storage);
+  save.recordVipIntro();
+  save = new RescueSave(storage);
+  assert.equal(save.needsGlassDoorIntro, true);
+  save.recordGlassDoorIntro();
+  save = new RescueSave(storage);
+  assert.equal(save.needsGlassDoorIntro, false); assert.equal(save.needsVipIntro, false);
+  save.resetGlassDoorIntro();
+  save = new RescueSave(storage);
+  assert.equal(save.needsGlassDoorIntro, true);
+  assert.equal(save.needsVipIntro, false, 'the VIP introduction keeps its own flag');
+});
+
 test('the VIP briefing is remembered on its own, and saves from before it still load and see it', () => {
   const storage = new MemoryStorage();
   let save = new RescueSave(storage);

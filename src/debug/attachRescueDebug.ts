@@ -79,6 +79,12 @@ export function attachRescueDebug(options: DebugOptions) {
         if (args.length) throw Error('Use glass-door on its own.');
         debug.close(); mini.open(glassDoorTrial.id, undefined, undefined, glassDoorTrial);
       } });
+    registry.register({ name: 'glass-intro', args: '', help: 'Watch the glass door introduction on its test board. Keeps levels and gems.',
+      button: { label: 'Glass door intro' }, execute(args) {
+        if (args.length) throw Error('Use glass-intro on its own.');
+        progress.resetGlassDoorIntro();
+        debug.close(); mini.open(glassDoorTrial.id, undefined, undefined, glassDoorTrial);
+      } });
     registry.register({ name: 'reset-door-intro', args: '', help: 'Show the wooden door introduction again. Keeps levels and gems.',
       button: { label: 'Reset door intro' }, execute(args, context) {
         if (args.length) throw Error('Use reset-door-intro on its own.');
