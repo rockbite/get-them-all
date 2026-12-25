@@ -8,7 +8,7 @@ import { HudKit, ink, muted } from '../HudKit';
 import type { HomeFrame } from './HomeLayout';
 import type { HomeModel } from './HomeModel';
 import { levelMarker } from './homeMarkers';
-import { rescueGateHeight, rescueGateWidth, rescueRoadHeight, rescueRoadStop,
+import { rescueGateHeight, rescueGateWidth, rescueRoadHeight, rescueRoadResolution, rescueRoadStop,
   rescueRoadTileHeight, rescueRoadWidth, rescueScoreHeight } from './RescueRoadLayout';
 import { RescueRoadScroll } from './RescueRoadScroll';
 
@@ -17,7 +17,7 @@ export class RescueMapScreen {
   readonly root = new Container({ label: 'Rescue level map' });
   private readonly heading = this.root.addChild(new Container({ eventMode: 'none' }));
   private readonly source = new Container({ label: 'Rescue road artwork', eventMode: 'none' });
-  private readonly cache = RenderTexture.create({ width: rescueRoadWidth, height: rescueRoadHeight, resolution: 2 });
+  private readonly cache = RenderTexture.create({ width: rescueRoadWidth, height: rescueRoadHeight, resolution: rescueRoadResolution });
   private readonly frame = new Rectangle(0, 0, rescueRoadWidth, 1);
   private readonly crop = new Texture({ source: this.cache.source, frame: this.frame, dynamic: true });
   private readonly picture = new Sprite({ texture: this.crop, eventMode: 'none' });

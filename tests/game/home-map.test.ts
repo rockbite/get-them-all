@@ -9,6 +9,7 @@ import type { HudKit } from '../../src/ui/HudKit';
 import type { HomeModel, RescueLevelStatus } from '../../src/ui/home/HomeModel';
 import { homeMarkerProviders, levelMarker, rescueMarker } from '../../src/ui/home/homeMarkers';
 import { RescueMapScreen } from '../../src/ui/home/RescueMapScreen';
+import { rescueRoadHeight, rescueRoadResolution } from '../../src/ui/home/RescueRoadLayout';
 import { homeFrame } from '../../src/ui/home/HomeLayout';
 import { rescueLayouts, rescueSurvivorCount } from '../../src/game/minigame/RescueLayout';
 
@@ -158,4 +159,8 @@ test('scrolling reuses the map cache and hidden offscreen hit targets cannot ope
     map.scroll.scrollTo(-100);
     assert.equal(map.scroll.offset, 0);
   } finally { map.destroy(); markers.dispose(); }
+});
+
+test('the whole road fits one texture on GPUs limited to 8192 pixels', () => {
+  assert.ok(rescueRoadHeight * rescueRoadResolution <= 8192 && rescueRoadResolution >= 1.5, `${rescueRoadResolution}`);
 });
