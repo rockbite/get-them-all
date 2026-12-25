@@ -226,3 +226,18 @@ test('results saved before the VIP levels moved keep their rescues', () => {
   assert.throws(() => load({ best: '2e1', completed: false, rescued: 99 }), /Invalid saved Rescue progress/);
   assert.throws(() => load({ best: '2e1', completed: false }), /Invalid saved Rescue progress/);
 });
+
+test('level 25 adds the only wooden door among the VIP levels, and waiting for it costs people', () => {
+  const doors = rescueLayouts.filter(layout => layout.vipReward && layout.rooms.some(room => room.woodenDoor));
+  assert.deepEqual(doors.map(layout => layout.id), [25]);
+  const moves = solution(25), play = (order: readonly (readonly number[])[]) => {
+    const puzzle = new RescuePuzzle(rescueLayout(25));
+    for (const [wheel, direction] of order) { if (puzzle.finished || puzzle.lost) break; turn(puzzle, wheel, direction); wait(puzzle, 1.5); }
+    wait(puzzle, 3);
+    return puzzle;
+  };
+  assert.equal(play(moves).rescued, 16);
+  // The first turn takes the threatened people away from the planks; without it zombies reach them.
+  assert.equal(moves[0][0], 4);
+  assert.ok(play(moves.slice(1)).lost > 0);
+});
