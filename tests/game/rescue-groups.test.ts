@@ -151,6 +151,20 @@ test('reserved routes are marked for their group, and both exits have open walls
   }
 });
 
+test('level 26 mixes its two colors in shared doors, then gives each its own path and exit', () => {
+  const puzzle = new RescuePuzzle(rescueLayout(colors)), doors = new Map([['survivor', new Set<number>()], ['purple', new Set<number>()]]);
+  const note = () => { for (const person of puzzle.survivors) if (person.area === 'wheel') doors.get(person.group)!.add(person.wheel); };
+  wait(puzzle, 1); note();
+  const turned = new Set<number>();
+  for (const [wheel, direction] of solution(colors)) { turned.add(wheel); turn(puzzle, wheel, direction); for (let i = 0; i < 20; i++) { wait(puzzle, .1); note(); } }
+  assert.equal(puzzle.rescued, 16);
+  assert.equal(turned.size, puzzle.wheels.length, 'every door is used');
+  const plain = doors.get('survivor')!, purple = doors.get('purple')!;
+  assert.equal([...plain].filter(door => purple.has(door)).length, 3);
+  assert.ok([...plain].filter(door => !purple.has(door)).length >= 2);
+  assert.ok([...purple].filter(door => !plain.has(door)).length >= 2);
+});
+
 test('malformed groups, exits and rewards are rejected', () => {
   const broken = (change: (layout: any) => void) => {
     const layout = structuredClone(rescueLayout(vips)) as any;
@@ -225,6 +239,12 @@ test('results saved before the VIP levels moved keep their rescues', () => {
   assert.equal(save.status(21), 'completed'); assert.equal(save.bestRescued(21), 12); assert.equal(save.status(22), 'available');
   save = load({ best: '5e0', completed: false }, 21);
   assert.equal(save.status(21), 'available'); assert.equal(save.bestRescued(21), 5);
+  // Level 26 grew from twelve people to sixteen.
+  save = load({ best: '1.2e1', completed: true }, colors);
+  assert.equal(save.status(colors), 'completed'); assert.equal(save.status(colors + 1), 'available');
+  save = load({ best: '8e0', completed: false }, colors);
+  assert.equal(save.status(colors), 'available'); assert.equal(save.bestRescued(colors), 8);
+  assert.throws(() => load({ best: '1.3e1', completed: true }, colors), /Invalid saved Rescue progress/);
   assert.throws(() => load({ best: '2e1', completed: false, rescued: 99 }), /Invalid saved Rescue progress/);
   assert.throws(() => load({ best: '2e1', completed: false }), /Invalid saved Rescue progress/);
 });

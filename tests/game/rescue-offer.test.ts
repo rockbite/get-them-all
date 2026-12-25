@@ -4,7 +4,7 @@ import { BigNumber } from '../../src/game-data/BigNumber';
 import { rescueLayout, rescueLayouts, rescueMaximumReward } from '../../src/game/minigame/RescueLayout';
 
 /** Every person pays one gem, except red hats at up to five. */
-const rewards: Record<number, string> = { 7: '16', 21: '28', 22: '28', 23: '28', 24: '48', 25: '48' };
+const rewards: Record<number, string> = { 7: '16', 21: '28', 22: '28', 23: '28', 24: '48', 25: '48', 26: '16' };
 
 test('the bonus invitation advertises every available gem in the authored puzzles', () => {
   for (const layout of rescueLayouts) {

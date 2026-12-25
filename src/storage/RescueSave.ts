@@ -56,6 +56,9 @@ function matchRewardKind(layout: RescueLayout, progress: Record<string, unknown>
     if (people > total || progress.completed && people !== total) throw Error('Invalid saved Rescue progress');
     return { ...rest, rescued: people, ...(progress.completed ? { best: rescueMinimumReward(layout).toSaveString() } : {}) };
   }
+  // Level 26 had twelve people before it grew to sixteen. A full rescue of the smaller board stays a full rescue.
+  if (layout.id === 26 && rescued === undefined && progress.completed && amount(progress.best).toNativeInt() === 12)
+    return { ...progress, best: rescueMinimumReward(layout).toSaveString() };
   if (typeof rescued !== 'number') return progress;
   if (!Number.isInteger(rescued) || rescued < 0 || rescued > total) throw Error('Invalid saved Rescue progress');
   return { ...rest, best: new BigNumber(layout.rewardPerSurvivor).mul(new BigNumber(String(rescued))).toSaveString() };

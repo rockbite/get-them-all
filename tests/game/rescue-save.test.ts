@@ -42,7 +42,7 @@ test('first run exposes only level one and all full rescues persist their sequen
     assert.equal(save.gems.compareTo(total), 0);
   }
   assert.equal(save.completedCount, 27);
-  assert.equal(save.gems.compareTo(new BigNumber('448')), 0);
+  assert.equal(save.gems.compareTo(new BigNumber('452')), 0);
   assert.equal(storage.writes, 27, 'one atomic write per result');
 });
 
@@ -85,7 +85,7 @@ test('best rescued distinguishes unplayed and zero-rescue attempts, survives rel
     save.settle(level.id, rescueMaximumReward(level), true, rescueSurvivorCount(level));
     assert.equal(save.bestRescued(level.id), rescueSurvivorCount(level));
   }
-  assert.equal(save.gems.toNativeInt(), 448);
+  assert.equal(save.gems.toNativeInt(), 452);
 });
 
 test('completion is an explicit full-rescue result, independent of whether more gems are paid', () => {
