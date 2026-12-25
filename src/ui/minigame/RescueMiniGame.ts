@@ -226,6 +226,14 @@ export class RescueMiniGame {
     this.dismiss();
   }
 
+  /** Developer shortcut: a clean full rescue, whatever this attempt has already lost, settled as usual. */
+  debugWin() {
+    if (!this.active) return;
+    this.puzzle = this.createPuzzle();
+    this.puzzle.debugRescueAll();
+    this.finish();
+  }
+
   private claimReward() {
     this.best.record(this.puzzle);
     this.settleProgress();

@@ -82,9 +82,13 @@ export async function boot(host: HTMLElement, splash: LoadingSplash) {
         parkFocus: id => home!.focusPark(id),
         parkStep: seconds => home!.advancePark(seconds),
         showBuild: () => { if (!mini?.active) home?.select('build'); },
+        homeTab: () => home!.currentTab,
+        buildParkPart: () => home!.debugBuildPart(id => progress.addDebugParkPart(id)),
         reset() {
           resetting = true;
+          // Both owners flush unsaved progress as the page unloads; retire them before clearing the save.
           mini?.destroy(); mini = undefined;
+          home?.destroy(); home = undefined;
           progress.reset();
           location.reload();
         } });

@@ -283,6 +283,17 @@ export class RescueSave {
     } finally { wallet.free(); cost.free(); }
   }
 
+  /** Developer shortcut: raise the next part of the current attraction without charging for it. */
+  addDebugParkPart(id: number) {
+    this.requireCurrent();
+    const attraction = parkAttraction(id);
+    if (parkAttractions.find(a => this.parkParts(a.id) < a.parts.length) !== attraction)
+      throw Error('Park attraction is not under construction');
+    const next = this.copy();
+    next.data.park.parts[attraction.key] = this.parkParts(id) + 1;
+    this.commit(next);
+  }
+
   /** The scene batches completed interactions; a failed write leaves its caller-owned grant retryable. */
   grantParkHappiness(grant: BigNumber): boolean {
     this.requireCurrent();

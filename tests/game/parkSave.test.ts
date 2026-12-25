@@ -313,3 +313,15 @@ test('malformed or newer staged saves are rejected without changing stored data'
     assert.equal(storage.getItem(RESCUE_SAVE_KEY), raw);
   }
 });
+
+test('the developer build raises parts in order for free and stops at a finished park', () => {
+  const storage = new MemoryStorage(), save = new RescueSave(storage);
+  assert.throws(() => save.addDebugParkPart(2), /not under construction/);
+  for (const attraction of parkAttractions) for (let part = 1; part <= attraction.parts.length; part++) {
+    save.addDebugParkPart(attraction.id);
+    assert.equal(new RescueSave(storage).parkParts(attraction.id), part, 'each part is a readable save');
+  }
+  assert.equal(save.gems.toSaveString(), '0');
+  assert.deepEqual(save.parkUnlocked, parkAttractions.map(a => a.id));
+  assert.throws(() => save.addDebugParkPart(7), /not under construction/);
+});

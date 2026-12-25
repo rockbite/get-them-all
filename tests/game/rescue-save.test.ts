@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { BigNumber } from '../../src/game-data/BigNumber';
 import { rescueLayouts, rescueMaximumReward } from '../../src/game/minigame/RescueLayout';
+import { RescuePuzzle } from '../../src/game/minigame/RescuePuzzle';
 import { accountEpochKey } from '../../src/storage/accountEpoch';
 import { RESCUE_SAVE_KEY, RescueSave } from '../../src/storage/RescueSave';
 import { playerSaveKey, SAVE_KEY } from '../../src/storage/playerSaveScope';
@@ -298,4 +299,17 @@ test('stale windows and reset sessions cannot grant debug gems over newer state'
   assert.throws(() => beforeReset.addDebugGems(), /account has changed/);
   assert.equal(storage.getItem(RESCUE_SAVE_KEY), null);
   assert.equal(new RescueSave(storage).gems.compareTo(BigNumber.ZERO), 0);
+});
+
+test('the developer win settles every board as an ordinary full rescue', () => {
+  const save = new RescueSave(new MemoryStorage());
+  for (const level of rescueLayouts) {
+    const puzzle = new RescuePuzzle(level);
+    puzzle.debugRescueAll();
+    assert.equal(puzzle.finished, true);
+    assert.equal(puzzle.lost, 0);
+    assert.equal(save.settle(level.id, puzzle.reward, true), true);
+    assert.equal(save.status(level.id), 'completed');
+  }
+  assert.equal(save.gems.compareTo(new BigNumber('124')), 0);
 });

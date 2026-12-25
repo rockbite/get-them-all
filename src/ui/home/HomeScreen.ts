@@ -163,6 +163,8 @@ export class HomeScreen {
   setParkDebugPopulation(count: number | null) { this.build.setDebugPopulation(count); }
   focusPark(id: number) { this.build.debugFocus(id); }
   advancePark(seconds: number) { this.build.debugAdvance(seconds); }
+  get currentTab() { return this.tab; }
+  debugBuildPart(grant: (id: number) => void) { return this.build.debugBuildPart(grant); }
 
   /** A puzzle closes by navigation; its board and crowd never enter the Build scene. */
   returnFromRescue() {

@@ -206,6 +206,15 @@ export class RescuePuzzle {
     for (const wheel of this.wheels) { wheel.drive.reset(); wheel.angularSpeed = 0; }
   }
 
+  /** Developer shortcut: everyone still inside reaches the exit at once. */
+  debugRescueAll() {
+    for (const actor of this.survivors) if (actor.state === 'walking') {
+      actor.state = 'rescued'; actor.area = 'exit'; actor.moving = false;
+      this.rescued++; this.reward.add(this.rewardPerSurvivor);
+    }
+    this.stopDoors();
+  }
+
   finish() {
     for (const actor of this.survivors) if (actor.state === 'walking') { actor.state = 'lost'; actor.moving = false; this.lost++; }
     this.stopDoors();
