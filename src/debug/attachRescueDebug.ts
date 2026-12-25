@@ -79,23 +79,11 @@ export function attachRescueDebug(options: DebugOptions) {
         if (args.length) throw Error('Use glass-door on its own.');
         debug.close(); mini.open(glassDoorTrial.id, undefined, undefined, glassDoorTrial);
       } });
-    registry.register({ name: 'glass-intro', args: '', help: 'Watch the glass door introduction on its test board. Keeps levels and gems.',
-      button: { label: 'Glass door intro' }, execute(args) {
-        if (args.length) throw Error('Use glass-intro on its own.');
+    registry.register({ name: 'reset-glass-door', args: '', help: 'Show the glass door introduction again. Keeps levels and gems.',
+      button: { label: 'Reset glass door' }, execute(args, context) {
+        if (args.length) throw Error('Use reset-glass-door on its own.');
         progress.resetGlassDoorIntro();
-        debug.close(); mini.open(glassDoorTrial.id, undefined, undefined, glassDoorTrial);
-      } });
-    registry.register({ name: 'reset-door-intro', args: '', help: 'Show the wooden door introduction again. Keeps levels and gems.',
-      button: { label: 'Reset door intro' }, execute(args, context) {
-        if (args.length) throw Error('Use reset-door-intro on its own.');
-        progress.resetWoodenDoorIntro();
-        context.print('The door introduction plays the next time you open level 11.');
-      } });
-    registry.register({ name: 'reset-vip-intro', args: '', help: 'Show the VIP introduction again. Keeps levels and gems.',
-      button: { label: 'Reset VIP intro' }, execute(args, context) {
-        if (args.length) throw Error('Use reset-vip-intro on its own.');
-        progress.resetVipIntro();
-        context.print('The VIP introduction plays the next time you open a VIP level, such as level 21.');
+        context.print('The glass door introduction plays the next time you open level 27.');
       } });
     registry.register({ name: 'solve', args: '', help: 'Replay the stored solution through the real puzzle simulation.', execute(_args, context) {
       debug.close(); context.print(JSON.stringify(solve()));

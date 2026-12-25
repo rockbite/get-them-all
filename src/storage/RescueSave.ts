@@ -260,29 +260,11 @@ export class RescueSave {
     this.commit(next);
   }
 
-  /** Development shortcut: the wooden door introduction plays again; levels and gems stay. */
-  resetWoodenDoorIntro() {
-    this.requireCurrent();
-    if (this.needsWoodenDoorIntro) return;
-    const next = this.copy();
-    delete next.data.tutorials.woodenDoorIntroSeen;
-    this.commit(next);
-  }
-
   recordVipIntro() {
     this.requireCurrent();
     if (!this.needsVipIntro) return;
     const next = this.copy();
     next.data.tutorials.vipIntroSeen = true;
-    this.commit(next);
-  }
-
-  /** Development shortcut: the VIP introduction plays again; levels and gems stay. */
-  resetVipIntro() {
-    this.requireCurrent();
-    if (this.needsVipIntro) return;
-    const next = this.copy();
-    delete next.data.tutorials.vipIntroSeen;
     this.commit(next);
   }
 
