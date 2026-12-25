@@ -1,8 +1,8 @@
-import type { RescueLayout } from '../game/minigame/RescueLayout';
+import type { RescueLayout } from '../../../src/game/minigame/RescueLayout';
 
 const mouth = Math.cos(.4) * 2.5, half = Math.sin(.4) * 2.5;
 
-/** A development board for the glass door. It is not a level: it saves nothing and pays no gems. */
+/** A small board for testing the glass door. It is not a level. */
 export const glassDoorTrial: RescueLayout = {
   id: 99, bounds: [-3.4, -17, 3.4, 7.8],
   wheels: [

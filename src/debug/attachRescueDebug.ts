@@ -8,7 +8,6 @@ import type { HudKit } from '../ui/HudKit';
 import type { RescueMiniGame } from '../ui/minigame/RescueMiniGame';
 import { rescueTimerDelay } from '../game/minigame/RescuePuzzle';
 import { rescueLayout, rescueLayouts } from '../game/minigame/RescueLayout';
-import { glassDoorTrial } from './glassDoorTrial';
 import { attachRescueConsole } from './attachRescueConsole';
 import solutions from '../../tools/puzzles/solutions.json';
 import { BigNumber } from '../game-data/BigNumber';
@@ -74,11 +73,6 @@ export function attachRescueDebug(options: DebugOptions) {
         throw Error(`Use try 1 through ${rescueLayouts.length}.`);
       debug.close(); mini.open(id, undefined, undefined, rescueLayout(id));
     } });
-    registry.register({ name: 'glass-door', args: '', help: 'Play the glass door test board. Saves nothing.',
-      button: { label: 'Glass door test' }, execute(args) {
-        if (args.length) throw Error('Use glass-door on its own.');
-        debug.close(); mini.open(glassDoorTrial.id, undefined, undefined, glassDoorTrial);
-      } });
     registry.register({ name: 'reset-glass-door', args: '', help: 'Show the glass door introduction again. Keeps levels and gems.',
       button: { label: 'Reset glass door' }, execute(args, context) {
         if (args.length) throw Error('Use reset-glass-door on its own.');

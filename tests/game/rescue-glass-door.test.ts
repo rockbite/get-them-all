@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import catalog from '../../src/game/data/minigames.json';
 import solutions from '../../tools/puzzles/solutions.json';
-import { glassDoorTrial } from '../../src/debug/glassDoorTrial';
+import { glassDoorTrial } from './fixtures/glassDoorTrial';
 import { validateRescueLayout, type RescueLayout } from '../../src/game/minigame/RescueLayout';
 import { rescueGlassCloseDelay } from '../../src/game/minigame/RescueGlassDoor';
 import { RescuePuzzle } from '../../src/game/minigame/RescuePuzzle';
