@@ -1,11 +1,12 @@
-import { RescuePuzzle } from '../../src/game/minigame/RescuePuzzle';
+import { RescuePuzzle, rescueTimerDelay } from '../../src/game/minigame/RescuePuzzle';
 import type { RescueLayout } from '../../src/game/minigame/RescueLayout';
 
 /** Acceptance uses the real continuous traffic/collision rules, not only the discrete abstraction. */
 export function replaySolution(layout: RescueLayout, solution: readonly (readonly number[])[], dt = 1 / 60, settleSeconds = 6) {
   const puzzle = new RescuePuzzle(layout);
-  const wait = () => { for (let i = 0; i < settleSeconds / dt && !puzzle.lost; i++) puzzle.update(dt); };
-  wait();
+  const wait = (seconds = settleSeconds) => { for (let i = 0; i < seconds / dt && !puzzle.lost; i++) puzzle.update(dt); };
+  // The timers would start by themselves after this delay.
+  wait(Math.min(settleSeconds, rescueTimerDelay));
   for (const [wheel, direction] of solution) {
     if (puzzle.finished || puzzle.lost) break;
     // Wheel -1 taps a glass door; the second number is that door's index.

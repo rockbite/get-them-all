@@ -3,7 +3,7 @@ import test from 'node:test';
 import { BigNumber } from '../../src/game-data/BigNumber';
 import { rescueLayout, rescueLayouts, rescueMaximumReward, rescueMinimumReward, validateRescueLayout,
   type RescueLayout } from '../../src/game/minigame/RescueLayout';
-import { RescuePuzzle } from '../../src/game/minigame/RescuePuzzle';
+import { RescuePuzzle, rescueTimerDelay } from '../../src/game/minigame/RescuePuzzle';
 import { rescueFlowPaths } from '../../src/game/minigame/RescueFlowPaths';
 import { rescueWallPaths } from '../../src/game/minigame/RescueWallPaths';
 import { referenceSettings } from '../../src/game/settings';
@@ -78,13 +78,15 @@ test('people sharing a compartment get off at their own exit and never block eac
   }
 });
 
-test('the red-hat reward waits for the first turn, then drops by steps to its floor at any frame rate', () => {
+test('the red-hat reward starts one second into an untouched attempt or at the first touch, then drops by steps to its floor at any frame rate', () => {
   const { seconds } = rescueLayout(vips).vipReward!;
   for (const dt of [1 / 30, 1 / 60, 1 / 120]) {
     const puzzle = new RescuePuzzle(rescueLayout(vips)), reward = puzzle.vipReward!;
-    wait(puzzle, 60, dt);
+    wait(puzzle, rescueTimerDelay, dt);
     amount(reward.amount, 5); assert.equal(reward.fill, 1);
-    turn(puzzle, 3, 1, dt); turn(puzzle, 3, -1, dt);
+    const touched = new RescuePuzzle(rescueLayout(vips));
+    touched.beginDrag(3); wait(touched, .5, dt);
+    assert.ok(Math.abs(touched.vipReward!.age - .5) <= dt * 1.5);
     const seen: string[] = [reward.amount.toIntegerString()];
     let last = 0;
     for (let i = 0; i < 6 * seconds / dt; i++) {
@@ -126,7 +128,7 @@ test('every VIP level can pay its full reward, and its red hats can leave before
   for (const layout of levels) {
     const puzzle = new RescuePuzzle(layout);
     let others = -1;
-    wait(puzzle, 2);
+    wait(puzzle, rescueTimerDelay);
     for (const [wheel, direction] of solution(layout.id)) {
       if (puzzle.finished) break;
       turn(puzzle, wheel, direction); wait(puzzle, 1.5);

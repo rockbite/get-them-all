@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { rescueLayout, validateRescueLayout } from '../../src/game/minigame/RescueLayout';
-import { RescuePuzzle } from '../../src/game/minigame/RescuePuzzle';
+import { RescuePuzzle, rescueTimerDelay } from '../../src/game/minigame/RescuePuzzle';
 import { rescueWallPaths } from '../../src/game/minigame/RescueWallPaths';
 import { RescueWoodenDoorDemo, woodenDoorDemoZ } from '../../src/game/minigame/RescueWoodenDoorDemo';
 import { referenceSettings } from '../../src/game/settings';
@@ -22,20 +22,33 @@ function turn(puzzle: RescuePuzzle, wheel: number, direction: number, dt = 1 / 6
   puzzle.endDrag();
 }
 
-test('the wooden door waits for the first turn, then breaks after its authored seconds at any frame rate', () => {
+test('the wooden door starts one second into an untouched attempt and breaks after its authored seconds at any frame rate', () => {
   for (const dt of [1 / 30, 1 / 60, 1 / 120]) for (const seconds of [10, 4]) {
     const layout = structuredClone(rescueLayout(11));
     layout.rooms[0].woodenDoor!.seconds = seconds;
     const puzzle = new RescuePuzzle(layout), [door] = puzzle.woodenDoors;
-    wait(puzzle, 30, dt);
-    assert.equal(door.remaining, seconds, 'studying the board costs no time');
+    wait(puzzle, rescueTimerDelay, dt);
+    assert.equal(door.remaining, seconds, 'the first second is free');
     assert.equal(puzzle.lost, 0);
-    turn(puzzle, 2, -1, dt);
-    assert.equal(puzzle.moveCount, 1);
-    let elapsed = door.age;
+    let elapsed = 0;
     while (!door.broken) { puzzle.update(dt); elapsed += dt; assert.ok(elapsed < seconds + .1); }
     assert.ok(Math.abs(elapsed - seconds) <= dt * 1.5);
+    assert.equal(puzzle.moveCount, 0, 'nobody touched a door');
   }
+});
+
+test('touching any door starts the timers at once, before it turns, and a new attempt waits again', () => {
+  const puzzle = new RescuePuzzle(rescueLayout(11)), [door] = puzzle.woodenDoors;
+  wait(puzzle, .2);
+  assert.equal(door.age, 0);
+  assert.ok(puzzle.beginDrag(2)); wait(puzzle, .5);
+  assert.equal(puzzle.moveCount, 0);
+  assert.ok(Math.abs(door.age - .5) < .02);
+  puzzle.endDrag(); wait(puzzle, .5);
+  assert.ok(Math.abs(door.age - 1) < .03, 'letting go does not stop them');
+  const replayed = new RescuePuzzle(rescueLayout(11));
+  wait(replayed, .9);
+  assert.equal(replayed.woodenDoors[0].age, 0);
 });
 
 test('zombies stay in their den until the break, then reach a survivor who was left behind', () => {

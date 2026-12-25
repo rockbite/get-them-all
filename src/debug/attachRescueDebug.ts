@@ -6,6 +6,7 @@ import type { RescueView } from '../engine/RescueView';
 import type { RescueSave } from '../storage/RescueSave';
 import type { HudKit } from '../ui/HudKit';
 import type { RescueMiniGame } from '../ui/minigame/RescueMiniGame';
+import { rescueTimerDelay } from '../game/minigame/RescuePuzzle';
 import { rescueLayout, rescueLayouts } from '../game/minigame/RescueLayout';
 import { glassDoorTrial } from './glassDoorTrial';
 import { attachRescueConsole } from './attachRescueConsole';
@@ -35,8 +36,10 @@ export function attachRescueDebug(options: DebugOptions) {
     const solution = solutions.find(row => row.id === puzzle.layout.id);
     if (!solution) throw Error('No recorded solution for this puzzle.');
     const dt = 1 / 60;
-    const wait = () => { for (let i = 0; i < Math.min(6, solution.settleSeconds) / dt && !puzzle.lost; i++) puzzle.update(dt); };
-    wait();
+    const settle = Math.min(6, solution.settleSeconds);
+    const wait = (seconds = settle) => { for (let i = 0; i < seconds / dt && !puzzle.lost; i++) puzzle.update(dt); };
+    // The timers would start by themselves after this delay.
+    wait(Math.min(settle, rescueTimerDelay));
     for (const [wheel, direction] of solution.solution) {
       if (puzzle.finished || puzzle.lost) break;
       if (wheel === -1) { puzzle.openGlassDoor(direction); wait(); continue; }

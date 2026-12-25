@@ -14,7 +14,7 @@ export interface RescueWheelLayout {
 }
 /** A timed barricade between a closed zombie den and this room. */
 export interface RescueWoodenDoorLayout {
-  /** Seconds from the first door turn until the planks give way. */
+  /** Seconds from the start of the timers until the planks give way. */
   seconds: number;
   /** Neck between the den and the room; overlaps both by a body width so people can walk through. */
   passage: readonly number[];

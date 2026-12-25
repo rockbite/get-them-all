@@ -15,6 +15,8 @@ import { RescueVipReward } from './RescueVipReward';
 
 // Count a drag once the door itself has turned one detent (22.5°) from the grip point.
 const moveThreshold = 2 * Math.PI / 16;
+/** Seconds a fresh attempt waits before its timers start by themselves; touching a door starts them at once. */
+export const rescueTimerDelay = 1;
 
 export type RescueState = 'walking' | 'rescued' | 'lost';
 export type RescueArea = 'people' | 'zombies' | 'holding' | 'den' | 'wheel' | 'exit';
@@ -83,7 +85,9 @@ export class RescuePuzzle {
   private draggingWheel = -1;
   private dragStartAngle = 0;
   private dragCounted = false;
+  /** The wooden doors and the VIP reward are counting down. */
   private started = false;
+  private untouched = 0;
   moveCount = 0;
   rescued = 0;
   lost = 0;
@@ -172,6 +176,7 @@ export class RescuePuzzle {
   beginDrag(wheel: number) {
     if (this.draggingWheel >= 0 || this.finished || !Number.isInteger(wheel) || wheel < 0 || wheel >= this.wheels.length) return false;
     this.draggingWheel = wheel;
+    this.started = true;
     this.dragStartAngle = this.wheels[wheel].angle;
     this.dragCounted = false;
     return true;
@@ -190,7 +195,7 @@ export class RescuePuzzle {
     this.draggingWheel = -1;
   }
 
-  /** Lets people through as well, from now on. It is a move like any other, so it also starts the wooden timers. */
+  /** Lets people through as well, from now on. It is a touch like any other, so it also starts the timers. */
   openGlassDoor(index: number) {
     const door = this.glassDoors[index];
     if (!door || door.opened || this.finished) return false;
@@ -229,8 +234,8 @@ export class RescuePuzzle {
         actor.celebration = Math.max(0, actor.celebration - dt * 1.3);
       }
       this.encounters.advance(dt);
-      // Studying the board is free: the planks start to give way with the first turn.
-      if (!this.started) for (const wheel of this.wheels) if (Math.abs(wheel.angle) > .05) { this.started = true; break; }
+      // Introductions and menus pause this clock, so the player always gets the whole delay on an open board.
+      if (!this.started) this.started = (this.untouched += dt) > rescueTimerDelay + 1e-6;
       if (this.started && !this.finished) this.vipReward?.advance(dt);
       for (const door of this.woodenDoors) if (door.advance(dt, this.started && !this.finished)) {
         this.traffic.openWoodenDoor(door.room);

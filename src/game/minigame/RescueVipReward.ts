@@ -1,7 +1,7 @@
 import { BigNumber } from '../../game-data/BigNumber';
 import type { RescueVipRewardLayout } from './RescueLayout';
 
-/** What one red-hat person is worth now. It drops one step at a time from the first door turn. */
+/** What one red-hat person is worth now. It drops one step at a time from the start of the timers. */
 export class RescueVipReward {
   readonly amount = new BigNumber();
   private readonly most: BigNumber;

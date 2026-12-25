@@ -1,6 +1,6 @@
 import type { RescueActor } from './RescuePuzzle';
 
-/** A visible countdown: the planks weaken from the first turn, then let the den into the room. */
+/** A visible countdown: the planks weaken once the timers start, then let the den into the room. */
 export class RescueWoodenDoor {
   age = 0;
   /** Seconds since the planks gave way, for the burst animation. */
