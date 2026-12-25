@@ -5,12 +5,15 @@ import { ParkSimulation } from '../../game/park/ParkSimulation';
 import type { SceneSettings } from '../../game/settings';
 import { pulse } from '../../platform/native/GameHaptics';
 import type { WebGPURenderer } from 'three/webgpu';
+import type { Sprite } from 'pixi.js';
 import type { HudKit } from '../HudKit';
 import { BuildScreen } from './BuildScreen';
 import type { HomeFrame } from './HomeLayout';
 import type { HomeCallbacks, HomeModel } from './HomeModel';
 import { ParkInput } from './park/ParkInput';
 import { ParkWorld } from './park/ParkWorld';
+import { ParkConstructionFx } from './park/ParkConstructionFx';
+import { ParkHappinessFx } from './park/ParkHappinessFx';
 
 /** Durable economy, continuous visitor simulation, 3D presentation and Pixi controls meet here. */
 export class HomeBuild {
@@ -18,6 +21,11 @@ export class HomeBuild {
   readonly scene: ParkWorld;
   readonly simulation: ParkSimulation;
   private readonly gestures: ParkInput;
+  private readonly happinessFx: ParkHappinessFx;
+  private readonly constructionFx: ParkConstructionFx;
+  private readonly markerPoint = { x: 0, y: 0, visible: false };
+  private stageRevision = -1;
+  private finalPart = false;
   private readonly pending = new BigNumber();
   private readonly reward = new BigNumber();
   private readonly events = new AbortController();
@@ -28,32 +36,39 @@ export class HomeBuild {
   private soundClock = 0;
   private blocked = false;
   private wasVisible = false;
+  private modalShown = false;
   private debugPopulation: number | null = null;
   private frame?: HomeFrame;
   get root() { return this.screen.root; }
 
   constructor(kit: HudKit, host: HTMLElement, private readonly model: HomeModel,
-    private readonly callbacks: HomeCallbacks, settings: SceneSettings) {
-    this.simulation = new ParkSimulation({ onInteraction: id => {
-      this.scene.reward(id);
-      if (this.soundClock <= 0) { playSound('gemCollect'); this.soundClock = .6; }
+    private readonly callbacks: HomeCallbacks, settings: SceneSettings, rescue: () => void) {
+    this.simulation = new ParkSimulation({ onInteraction: (id, visitorId) => {
+      this.happinessFx.emit(id, this.simulation.visitors[visitorId]);
     } }, settings);
     this.scene = new ParkWorld(settings, this.simulation.gate);
     this.screen = new BuildScreen(kit, model, {
-      build: id => this.start(id),
-      focusGate: () => this.scene.focusGate(),
+      build: (id, part) => this.start(id, part),
+      rescue,
       focusNext: () => {
         const next = parkAttractions.find(ride => !model.parkUnlocked.includes(ride.id));
         if (next) this.scene.focusAttraction(next.id);
       },
     });
+    const headHeight = .335 * settings.legLength + .565 * settings.bodyHeight + .45 * settings.headSize;
+    this.happinessFx = new ParkHappinessFx(kit, this.scene.view, headHeight, () => {
+      if (this.soundClock <= 0) { playSound('gemCollect'); this.soundClock = .18; }
+    });
+    this.constructionFx = new ParkConstructionFx(kit, this.scene.view);
+    this.root.addChildAt(this.happinessFx.root, 1);
+    this.root.addChildAt(this.constructionFx.root, 2);
     this.gestures = new ParkInput(host, this.screen.surface, this.scene, {
-      active: () => this.root.visible && !!this.root.parent?.visible,
+      active: () => this.root.visible && !!this.root.parent?.visible && !this.screen.modalOpen,
       rotate: (delta, seconds) => !this.blocked && this.simulation.rotateGate(delta, seconds),
-      attraction: id => this.scene.focusAttraction(id),
+      attraction: id => { this.scene.focusAttraction(id); this.screen.openConstruction(id); },
     });
     document.addEventListener('visibilitychange', () => {
-      if (document.hidden) this.checkpoint();
+      if (document.hidden) { this.checkpoint(); this.happinessFx.clear(); }
     }, { signal: this.events.signal });
     this.sync();
   }
@@ -65,11 +80,13 @@ export class HomeBuild {
     this.resizeWorld();
   }
 
+  setHappinessTarget(icon?: Sprite) { this.happinessFx.setTarget(icon); }
+
   private resizeWorld() {
     const frame = this.frame;
     if (!frame) return;
-    const dock = this.model.parkUnlocked.length < parkAttractions.length || this.blocked;
-    this.scene.resize(390, frame.height, frame.contentTop, frame.navigationY - (dock ? 110 : 8));
+    const bottom = this.screen.modalOpen ? Math.max(frame.contentTop + 80, frame.height - frame.bottom - 484) : frame.navigationY - 12;
+    this.scene.resize(390, frame.height, frame.contentTop, bottom);
   }
 
   private sync() {
@@ -78,6 +95,10 @@ export class HomeBuild {
       this.savedPopulation = population;
       this.simulation.setPopulation(this.savedPopulation);
     }
+    if (!this.construction && this.stageRevision !== this.model.revision) {
+      this.stageRevision = this.model.revision;
+      this.scene.setProgress(parkAttractions.map(a => this.model.parkParts(a.id)), this.finalPart);
+    }
     if (!this.construction && this.savedCount !== this.model.parkUnlocked.length) {
       this.savedCount = this.model.parkUnlocked.length;
       this.simulation.setOperational(this.model.parkUnlocked);
@@ -85,15 +106,18 @@ export class HomeBuild {
     }
   }
 
-  private start(id: number) {
+  private start(id: number, part: string) {
     if (this.construction > 0) return;
     try {
       this.flush();
       this.blocked = false;
       this.screen.setSaveError(false);
-      if (!id || !this.callbacks.unlockParkAttraction(id)) return;
-      this.construction = 2.4;
-      this.scene.animateUnlock(id);
+      if (!id || !this.callbacks.buildParkPart(id, part)) return;
+      this.construction = 1.6;
+      const a = parkAttractions[id - 1], count = this.model.parkParts(id);
+      this.finalPart = count === a.parts.length;
+      this.scene.animatePart(id, count);
+      this.constructionFx.emit(a.position.x, a.position.z, this.finalPart);
       this.scene.focusAttraction(id);
       this.screen.setSceneBusy(true);
       playSound('upgrade'); pulse('soft', .4);
@@ -128,14 +152,23 @@ export class HomeBuild {
     const visible = this.root.visible && !!this.root.parent?.visible;
     if (this.wasVisible && !visible) this.checkpoint();
     this.wasVisible = visible;
-    if (!visible) { this.gestures.cancel(); return; }
+    if (!visible) { this.gestures.cancel(); this.screen.closePopup(); this.happinessFx.clear(); this.constructionFx.clear(); return; }
     this.sync();
+    if (this.modalShown !== this.screen.modalOpen) {
+      this.modalShown = this.screen.modalOpen; this.resizeWorld();
+    }
     // A failed income save pauses visitors, but must not strand a paid reveal behind a disabled retry.
     if (this.construction > 0) {
       this.construction = Math.max(0, this.construction - dt);
       if (!this.construction) {
         this.sync(); this.screen.setSceneBusy(false);
-        playSound('slotReveal'); pulse('crisp', .3);
+        if (this.finalPart) {
+          playSound('slotReveal'); pulse('crisp', .6);
+          this.screen.constructionComplete();
+          const next = parkAttractions.find(a => !this.model.parkUnlocked.includes(a.id));
+          if (next) this.scene.focusAttraction(next.id);
+        }
+        this.finalPart = false;
       }
     }
     if (!this.blocked) {
@@ -144,6 +177,13 @@ export class HomeBuild {
       if (this.saveClock >= 1) this.checkpoint();
     }
     this.scene.update(dt, this.simulation);
+    this.happinessFx.update(dt);
+    this.constructionFx.update(dt);
+    const next = parkAttractions[this.screen.upcomingId - 1];
+    if (next) {
+      this.scene.project(next.position.x, .8, next.position.z, this.markerPoint);
+      this.screen.placeMarker(this.markerPoint.x, this.markerPoint.y, this.markerPoint.visible);
+    } else this.screen.placeMarker(0, 0, false);
     this.screen.update(dt);
   }
 
@@ -157,7 +197,8 @@ export class HomeBuild {
 
   inspect() {
     return { ...this.screen.inspect(), happiness: this.model.happiness.toSaveString(),
-      pendingHappiness: this.pending.toSaveString(), simulation: this.simulation.inspect(), scene: this.scene.inspect() };
+      pendingHappiness: this.pending.toSaveString(), simulation: this.simulation.inspect(), scene: this.scene.inspect(),
+      happinessFx: this.happinessFx.inspect() };
   }
 
   setDebugPopulation(count: number | null) {
@@ -187,6 +228,6 @@ export class HomeBuild {
   destroy() {
     this.checkpoint();
     this.events.abort(); this.gestures.destroy();
-    this.scene.destroy(); this.simulation.destroy(); this.screen.destroy();
+    this.happinessFx.destroy(); this.constructionFx.destroy(); this.scene.destroy(); this.simulation.destroy(); this.screen.destroy();
   }
 }

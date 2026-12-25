@@ -1,12 +1,567 @@
 {
-  "layout": { "start": { "x": -2.4, "z": 4.8 }, "gate": { "x": 4.2, "z": 3.2 }, "returnX": 4.2, "dividerX": 2, "gateRadius": 2, "walkingSpeed": 1.8, "visitorRadius": 0.21 },
+  "layout": {
+    "start": {
+      "x": -2.4,
+      "z": 4.8
+    },
+    "gate": {
+      "x": 4.2,
+      "z": 3.2
+    },
+    "returnX": 4.2,
+    "gateRadius": 2,
+    "walkingSpeed": 1.8,
+    "visitorRadius": 0.21
+  },
   "attractions": [
-    { "id": 1, "key": "trampoline", "title": "Trampoline", "position": { "x": -2.4, "z": 0 }, "footprint": { "width": 4.4, "depth": 3.8 }, "entry": { "x": -2.65, "z": 1.25 }, "exit": { "x": -2.65, "z": -1.25 }, "queue": { "origin": { "x": -1.1, "z": 2.6 }, "columns": 3, "rows": 4, "spacing": 0.96 }, "capacity": 6, "interactionDuration": 5, "happiness": "1", "cost": "12", "currency": "gems" },
-    { "id": 2, "key": "slide", "title": "Slide", "position": { "x": -2, "z": -5.5 }, "footprint": { "width": 3.2, "depth": 3.7 }, "entry": { "x": -0.65, "z": 2.2 }, "exit": { "x": 0.65, "z": 2.2 }, "queue": { "origin": { "x": -2.5, "z": 2.5 }, "columns": 3, "rows": 3, "spacing": 0.96 }, "capacity": 3, "interactionDuration": 6.5, "happiness": "2", "cost": "30", "currency": "happiness" },
-    { "id": 3, "key": "teacups", "title": "Teacups", "position": { "x": -2.7, "z": -10.2 }, "footprint": { "width": 4.3, "depth": 4.3 }, "entry": { "x": -2.65, "z": 1.3 }, "exit": { "x": -2.65, "z": -1.3 }, "queue": { "origin": { "x": -3, "z": 1.7 }, "columns": 4, "rows": 3, "spacing": 0.96 }, "capacity": 6, "interactionDuration": 8, "happiness": "3", "cost": "80", "currency": "happiness" },
-    { "id": 4, "key": "ferris", "title": "Ferris wheel", "position": { "x": -3, "z": -16.8 }, "footprint": { "width": 6, "depth": 6.3 }, "entry": { "x": -0.6, "z": 3.7 }, "exit": { "x": 0.7, "z": 3.7 }, "queue": { "origin": { "x": -3.7, "z": 3.8 }, "columns": 4, "rows": 3, "spacing": 0.96 }, "capacity": 6, "interactionDuration": 24, "happiness": "5", "cost": "180", "currency": "happiness" },
-    { "id": 5, "key": "bumper", "title": "Bumper cars", "position": { "x": -2.5, "z": -24 }, "footprint": { "width": 5.2, "depth": 4.8 }, "entry": { "x": -3.1, "z": 1.5 }, "exit": { "x": -3.1, "z": -1.5 }, "queue": { "origin": { "x": -3.45, "z": 1.8 }, "columns": 4, "rows": 3, "spacing": 0.96 }, "capacity": 4, "interactionDuration": 9, "happiness": "7", "cost": "360", "currency": "happiness" },
-    { "id": 6, "key": "swings", "title": "Swings", "position": { "x": -2.6, "z": -29.5 }, "footprint": { "width": 3.6, "depth": 3.8 }, "entry": { "x": -2.3, "z": 1.4 }, "exit": { "x": -2.3, "z": -1.4 }, "queue": { "origin": { "x": -2.7, "z": 1.8 }, "columns": 3, "rows": 3, "spacing": 0.96 }, "capacity": 2, "interactionDuration": 7, "happiness": "9", "cost": "650", "currency": "happiness" },
-    { "id": 7, "key": "stage", "title": "Music stage", "position": { "x": -2.1, "z": -34.8 }, "footprint": { "width": 4.7, "depth": 3.5 }, "entry": { "x": -2.85, "z": 1.2 }, "exit": { "x": -2.85, "z": -1.2 }, "queue": { "origin": { "x": -3.2, "z": 1.6 }, "columns": 4, "rows": 3, "spacing": 0.96 }, "capacity": 8, "interactionDuration": 6, "happiness": "12", "cost": "1000", "currency": "happiness" }
+    {
+      "id": 1,
+      "key": "slide",
+      "title": "Slide",
+      "position": {
+        "x": -2.4,
+        "z": 0
+      },
+      "footprint": {
+        "width": 3.2,
+        "depth": 3.7
+      },
+      "entry": {
+        "x": -0.65,
+        "z": 2.2
+      },
+      "exit": {
+        "x": 0.65,
+        "z": 2.2
+      },
+      "queue": {
+        "origin": {
+          "x": -2.5,
+          "z": 2.5
+        },
+        "columns": 3,
+        "rows": 3,
+        "spacing": 0.96
+      },
+      "capacity": 3,
+      "interactionDuration": 6.5,
+      "happiness": "2",
+      "cost": "12",
+      "currency": "gems",
+      "parts": [
+        {
+          "id": "supports",
+          "title": "Supports and stairs",
+          "cost": "6",
+          "requiresPopulation": 0,
+          "visuals": [
+            "supports"
+          ],
+          "preview": "park-slide-supports"
+        },
+        {
+          "id": "ramp",
+          "title": "Slide ramp",
+          "cost": "6",
+          "requiresPopulation": 0,
+          "visuals": [
+            "ramp"
+          ],
+          "preview": "park-slide-ramp"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "key": "trampoline",
+      "title": "Trampoline",
+      "position": {
+        "x": -2.4,
+        "z": -5.5
+      },
+      "footprint": {
+        "width": 4.4,
+        "depth": 3.8
+      },
+      "entry": {
+        "x": -2.65,
+        "z": 1.25
+      },
+      "exit": {
+        "x": -2.65,
+        "z": -1.25
+      },
+      "queue": {
+        "origin": {
+          "x": -1.1,
+          "z": 2.6
+        },
+        "columns": 3,
+        "rows": 4,
+        "spacing": 0.96
+      },
+      "capacity": 6,
+      "interactionDuration": 5,
+      "happiness": "1",
+      "cost": "30",
+      "currency": "gems",
+      "parts": [
+        {
+          "id": "base",
+          "title": "Foundation",
+          "cost": "8",
+          "requiresPopulation": 0,
+          "visuals": [
+            "base"
+          ],
+          "preview": "park-trampoline-base"
+        },
+        {
+          "id": "cushions",
+          "title": "Bounce cushions",
+          "cost": "10",
+          "requiresPopulation": 0,
+          "visuals": [
+            "cushions"
+          ],
+          "preview": "park-trampoline-cushions"
+        },
+        {
+          "id": "rim",
+          "title": "Safety rim",
+          "cost": "12",
+          "requiresPopulation": 0,
+          "visuals": [
+            "rim"
+          ],
+          "preview": "park-trampoline-rim"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "key": "teacups",
+      "title": "Teacups",
+      "position": {
+        "x": -2.7,
+        "z": -10.2
+      },
+      "footprint": {
+        "width": 4.3,
+        "depth": 4.3
+      },
+      "entry": {
+        "x": -2.65,
+        "z": 1.3
+      },
+      "exit": {
+        "x": -2.65,
+        "z": -1.3
+      },
+      "queue": {
+        "origin": {
+          "x": -3,
+          "z": 1.7
+        },
+        "columns": 4,
+        "rows": 3,
+        "spacing": 0.96
+      },
+      "capacity": 6,
+      "interactionDuration": 8,
+      "happiness": "3",
+      "cost": "80",
+      "currency": "gems",
+      "parts": [
+        {
+          "id": "base",
+          "title": "Turntable",
+          "cost": "15",
+          "requiresPopulation": 0,
+          "visuals": [
+            "base"
+          ],
+          "preview": "park-teacups-base"
+        },
+        {
+          "id": "cup1",
+          "title": "First cup",
+          "cost": "20",
+          "requiresPopulation": 0,
+          "visuals": [
+            "cup1"
+          ],
+          "preview": "park-teacups-cup1"
+        },
+        {
+          "id": "cup2",
+          "title": "Second cup",
+          "cost": "20",
+          "requiresPopulation": 0,
+          "visuals": [
+            "cup2"
+          ],
+          "preview": "park-teacups-cup2"
+        },
+        {
+          "id": "cup3",
+          "title": "Final cup",
+          "cost": "25",
+          "requiresPopulation": 0,
+          "visuals": [
+            "cup3"
+          ],
+          "preview": "park-teacups-cup3"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "key": "ferris",
+      "title": "Ferris wheel",
+      "position": {
+        "x": -3,
+        "z": -16.8
+      },
+      "footprint": {
+        "width": 6,
+        "depth": 6.3
+      },
+      "entry": {
+        "x": -0.6,
+        "z": 3.7
+      },
+      "exit": {
+        "x": 0.7,
+        "z": 3.7
+      },
+      "queue": {
+        "origin": {
+          "x": -3.7,
+          "z": 3.8
+        },
+        "columns": 4,
+        "rows": 3,
+        "spacing": 0.96
+      },
+      "capacity": 6,
+      "interactionDuration": 24,
+      "happiness": "5",
+      "cost": "180",
+      "currency": "gems",
+      "parts": [
+        {
+          "id": "supports",
+          "title": "Support frame",
+          "cost": "25",
+          "requiresPopulation": 0,
+          "visuals": [
+            "supports"
+          ],
+          "preview": "park-ferris-supports"
+        },
+        {
+          "id": "axle",
+          "title": "Axle",
+          "cost": "30",
+          "requiresPopulation": 0,
+          "visuals": [
+            "axle"
+          ],
+          "preview": "park-ferris-axle"
+        },
+        {
+          "id": "wheel",
+          "title": "Wheel",
+          "cost": "45",
+          "requiresPopulation": 0,
+          "visuals": [
+            "wheel"
+          ],
+          "preview": "park-ferris-wheel"
+        },
+        {
+          "id": "cabins",
+          "title": "Cabins",
+          "cost": "50",
+          "requiresPopulation": 0,
+          "visuals": [
+            "cabins"
+          ],
+          "preview": "park-ferris-cabins"
+        },
+        {
+          "id": "platform",
+          "title": "Boarding platform",
+          "cost": "30",
+          "requiresPopulation": 0,
+          "visuals": [
+            "platform"
+          ],
+          "preview": "park-ferris-platform"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "key": "bumper",
+      "title": "Bumper cars",
+      "position": {
+        "x": -2.5,
+        "z": -24
+      },
+      "footprint": {
+        "width": 5.2,
+        "depth": 4.8
+      },
+      "entry": {
+        "x": -3.1,
+        "z": 1.5
+      },
+      "exit": {
+        "x": -3.1,
+        "z": -1.5
+      },
+      "queue": {
+        "origin": {
+          "x": -3.45,
+          "z": 1.8
+        },
+        "columns": 4,
+        "rows": 3,
+        "spacing": 0.96
+      },
+      "capacity": 4,
+      "interactionDuration": 9,
+      "happiness": "7",
+      "cost": "360",
+      "currency": "gems",
+      "parts": [
+        {
+          "id": "arena",
+          "title": "Arena",
+          "cost": "60",
+          "requiresPopulation": 0,
+          "visuals": [
+            "arena"
+          ],
+          "preview": "park-bumper-arena"
+        },
+        {
+          "id": "car1",
+          "title": "First car",
+          "cost": "75",
+          "requiresPopulation": 0,
+          "visuals": [
+            "car1"
+          ],
+          "preview": "park-bumper-car1"
+        },
+        {
+          "id": "car2",
+          "title": "Second car",
+          "cost": "75",
+          "requiresPopulation": 0,
+          "visuals": [
+            "car2"
+          ],
+          "preview": "park-bumper-car2"
+        },
+        {
+          "id": "car3",
+          "title": "Third car",
+          "cost": "75",
+          "requiresPopulation": 0,
+          "visuals": [
+            "car3"
+          ],
+          "preview": "park-bumper-car3"
+        },
+        {
+          "id": "car4",
+          "title": "Fourth car",
+          "cost": "75",
+          "requiresPopulation": 0,
+          "visuals": [
+            "car4"
+          ],
+          "preview": "park-bumper-car4"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "key": "swings",
+      "title": "Swings",
+      "position": {
+        "x": -2.6,
+        "z": -29.5
+      },
+      "footprint": {
+        "width": 3.6,
+        "depth": 3.8
+      },
+      "entry": {
+        "x": -2.3,
+        "z": 1.4
+      },
+      "exit": {
+        "x": -2.3,
+        "z": -1.4
+      },
+      "queue": {
+        "origin": {
+          "x": -2.7,
+          "z": 1.8
+        },
+        "columns": 3,
+        "rows": 3,
+        "spacing": 0.96
+      },
+      "capacity": 2,
+      "interactionDuration": 7,
+      "happiness": "9",
+      "cost": "650",
+      "currency": "gems",
+      "parts": [
+        {
+          "id": "supports",
+          "title": "Support frame",
+          "cost": "100",
+          "requiresPopulation": 0,
+          "visuals": [
+            "supports"
+          ],
+          "preview": "park-swings-supports"
+        },
+        {
+          "id": "beam",
+          "title": "Crossbar",
+          "cost": "120",
+          "requiresPopulation": 0,
+          "visuals": [
+            "beam"
+          ],
+          "preview": "park-swings-beam"
+        },
+        {
+          "id": "chains",
+          "title": "Chains",
+          "cost": "130",
+          "requiresPopulation": 0,
+          "visuals": [
+            "chains"
+          ],
+          "preview": "park-swings-chains"
+        },
+        {
+          "id": "seats",
+          "title": "Seats",
+          "cost": "150",
+          "requiresPopulation": 0,
+          "visuals": [
+            "seats"
+          ],
+          "preview": "park-swings-seats"
+        },
+        {
+          "id": "mats",
+          "title": "Safety mats",
+          "cost": "150",
+          "requiresPopulation": 0,
+          "visuals": [
+            "mats"
+          ],
+          "preview": "park-swings-mats"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "key": "stage",
+      "title": "Music stage",
+      "position": {
+        "x": -2.1,
+        "z": -34.8
+      },
+      "footprint": {
+        "width": 4.7,
+        "depth": 3.5
+      },
+      "entry": {
+        "x": -2.85,
+        "z": 1.2
+      },
+      "exit": {
+        "x": -2.85,
+        "z": -1.2
+      },
+      "queue": {
+        "origin": {
+          "x": -3.2,
+          "z": 1.6
+        },
+        "columns": 4,
+        "rows": 3,
+        "spacing": 0.96
+      },
+      "capacity": 8,
+      "interactionDuration": 6,
+      "happiness": "12",
+      "cost": "1000",
+      "currency": "gems",
+      "parts": [
+        {
+          "id": "deck",
+          "title": "Stage floor",
+          "cost": "150",
+          "requiresPopulation": 0,
+          "visuals": [
+            "deck"
+          ],
+          "preview": "park-stage-deck"
+        },
+        {
+          "id": "backdrop",
+          "title": "Backdrop",
+          "cost": "200",
+          "requiresPopulation": 0,
+          "visuals": [
+            "backdrop"
+          ],
+          "preview": "park-stage-backdrop"
+        },
+        {
+          "id": "speaker1",
+          "title": "Left speaker",
+          "cost": "200",
+          "requiresPopulation": 0,
+          "visuals": [
+            "speaker1"
+          ],
+          "preview": "park-stage-speaker1"
+        },
+        {
+          "id": "speaker2",
+          "title": "Right speaker",
+          "cost": "200",
+          "requiresPopulation": 0,
+          "visuals": [
+            "speaker2"
+          ],
+          "preview": "park-stage-speaker2"
+        },
+        {
+          "id": "emblem",
+          "title": "Final decoration",
+          "cost": "250",
+          "requiresPopulation": 0,
+          "visuals": [
+            "emblem"
+          ],
+          "preview": "park-stage-emblem"
+        }
+      ]
+    }
   ]
 }

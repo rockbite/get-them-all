@@ -7,7 +7,7 @@ export const rescueMarker = 'home:rescue';
 export const buildMarker = 'home:build';
 export const levelMarker = (id: number) => `${rescueMarker}:${id}`;
 
-/** The next playable board propagates attention from its widget to the Rescue tab. */
+/** The next playable board propagates attention from its widget to the Rescue map. */
 export function homeMarkerProviders(model: HomeModel): GameMarkerProvider[] {
   return [
     { id: buildMarker, evaluate: () => ({ count: Number(buildActionAvailable(model)) }) },
@@ -20,5 +20,7 @@ export function homeMarkerProviders(model: HomeModel): GameMarkerProvider[] {
 
 export function buildActionAvailable(model: HomeModel) {
   const next = parkAttractions.find(ride => !model.parkUnlocked.includes(ride.id));
-  return !!next && (next.currency === 'gems' ? model.gems : model.happiness).compareTo(next.cost) >= 0;
+  const part = next?.parts[model.parkParts(next.id)];
+  return !!next && !!part && model.parkPopulation >= part.requiresPopulation
+    && (next.currency === 'gems' ? model.gems : model.happiness).compareTo(part.cost) >= 0;
 }

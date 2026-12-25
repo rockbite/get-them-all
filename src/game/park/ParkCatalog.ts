@@ -3,6 +3,14 @@ import source from '../data/park.json';
 
 export type ParkAttractionKey = 'trampoline' | 'slide' | 'teacups' | 'ferris' | 'bumper' | 'swings' | 'stage';
 export interface ParkPoint { x: number; z: number }
+export interface ParkConstructionPart {
+  readonly id: string;
+  readonly title: string;
+  readonly cost: BigNumber;
+  readonly requiresPopulation: number;
+  readonly visuals: readonly string[];
+  readonly preview: string;
+}
 export interface ParkAttraction {
   readonly id: number;
   readonly key: ParkAttractionKey;
@@ -17,6 +25,7 @@ export interface ParkAttraction {
   readonly reward: BigNumber;
   readonly cost: BigNumber;
   readonly currency: 'gems' | 'happiness';
+  readonly parts: readonly ParkConstructionPart[];
 }
 
 const keys: readonly ParkAttractionKey[] = ['trampoline', 'slide', 'teacups', 'ferris', 'bumper', 'swings', 'stage'];
@@ -30,8 +39,22 @@ export const parkAttractions: readonly ParkAttraction[] = Object.freeze(source.a
     || !Number.isInteger(row.capacity) || row.capacity < 1 || row.interactionDuration <= 0
     || !/^[1-9]\d*$/.test(row.happiness) || !/^(0|[1-9]\d*)$/.test(row.cost)
     || row.currency !== 'gems' && row.currency !== 'happiness') throw Error('Invalid park attraction config: ' + row.id);
+  const ids = new Set<string>(), visuals = new Set<string>(), total = new BigNumber();
+  if (!row.parts.length) throw Error('Park attraction needs construction parts');
+  const parts = row.parts.map(part => {
+    if (!part.id || ids.has(part.id) || !part.title.trim() || !/^[1-9]\d*$/.test(part.cost)
+      || !Number.isSafeInteger(part.requiresPopulation) || part.requiresPopulation < 0 || !part.preview
+      || !part.visuals.length || part.visuals.some(key => !key || visuals.has(key)))
+      throw Error('Invalid park construction part: ' + row.key);
+    ids.add(part.id);
+    for (const key of part.visuals) visuals.add(key);
+    const cost = new BigNumber(part.cost); total.add(cost);
+    return Object.freeze({ ...part, cost, visuals: Object.freeze([...part.visuals]) });
+  });
+  const cost = new BigNumber(row.cost);
+  if (total.compareTo(cost) !== 0) throw Error('Park part costs must equal attraction cost: ' + row.key);
   return Object.freeze({ ...row, key: row.key as ParkAttractionKey, currency: row.currency as 'gems' | 'happiness',
-    reward: new BigNumber(row.happiness), cost: new BigNumber(row.cost) });
+    parts: Object.freeze(parts), reward: new BigNumber(row.happiness), cost });
 }));
 
 export const parkLayout = Object.freeze(source.layout);

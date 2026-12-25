@@ -23,7 +23,7 @@ async function fixture(t: TestContext, covered = false) {
   const progress = new RescueSave(storage), state: PuzzleAnalyticsState = { pending: [] };
   let sequence = 0;
   const events: AnalyticsEvents = {
-    capture: (name, params = {}) => ({ name, params: structuredClone(params), time: 123456,
+    capture: (name, params = {}) => ({ name, params: structuredClone(params), time: 123456 + sequence * 100,
       eventClientId: String(++sequence) }),
     deliver: () => false,
   };
@@ -54,6 +54,13 @@ async function fixture(t: TestContext, covered = false) {
     rows: () => state.pending.map(row => row.params),
     ends: () => state.pending.filter(row => row.params.action === 'end').map(row => row.params),
     uncover() { covered = false; },
+    reopen() {
+      assert.equal(flow.root.visible, false, 'a completed session returned to the park');
+      flow.root.visible = true; flow.screen = 'playing'; flow.puzzle = new RescuePuzzle();
+      flow.best = new RescueBestReward(); progress.best(1, flow.best.amount);
+      flow.analytics = new PuzzleAnalytics(events, state,
+        () => storage.setItem(analyticsKey, JSON.stringify(state)), 1, progress.completedCount);
+    },
   };
 }
 
@@ -98,8 +105,8 @@ test('free replay ends the current attempt before retry starts and only improvem
   f.flow.update(.4); f.score(5, 1); f.flow.replay();
   f.flow.update(.6); f.score(3, 9); f.flow.update(.1);
   assert.equal(f.flow.currentScreen, 'result');
-  f.flow.replay(); f.flow.update(.5); f.score(8, 4); f.flow.update(.1);
-  f.flow.replay(); f.flow.update(.8); f.score(8, 4); f.flow.update(.1);
+  f.reopen(); f.flow.update(.5); f.score(8, 4); f.flow.update(.1);
+  f.reopen(); f.flow.update(.8); f.score(8, 4); f.flow.update(.1);
   f.flow.dismiss();
   assert.deepEqual(f.ends().map(row => [row.outcome, row.duration_sec, row.gems_granted]),
     [['restart', .4, '0'], ['completed', .6, '5'], ['completed', .5, '3'], ['completed', .8, '0']]);
@@ -111,7 +118,7 @@ test('free replay ends the current attempt before retry starts and only improvem
   assert.ok(f.state.pending.every((row, i, all) => !i || row.time > all[i - 1].time));
   assert.equal(f.progress.gems.compareTo(new BigNumber('8')), 0);
   assert.equal(f.progress.status(2), 'locked');
-  assert.deepEqual(f.flights, ['8e0']);
+  assert.deepEqual(f.flights, ['5e0', '3e0']);
 });
 
 test('checkpoint, completion and exit count every durable gem once in analytics and reward presentation', async t => {
@@ -139,7 +146,7 @@ test('checkpoint grants belong to the attempt before replay and remain in the vi
   f.flow.update(.2); f.score(5, 0); f.flow.checkpoint(); f.flow.replay();
   assert.deepEqual(f.ends().map(row => [row.outcome, row.gems_granted]), [['restart', '5']]);
   f.flow.update(.3); f.score(8, 4); f.flow.update(.1);
-  f.flow.replay(); f.flow.update(.2); f.score(7, 5); f.flow.update(.1); f.flow.dismiss();
+  f.reopen(); f.flow.update(.2); f.score(7, 5); f.flow.update(.1); f.flow.dismiss();
   assert.deepEqual(f.ends().map(row => [row.outcome, row.gems_granted]),
     [['restart', '5'], ['completed', '3'], ['completed', '0']]);
   assert.deepEqual(f.flights, ['8e0']);

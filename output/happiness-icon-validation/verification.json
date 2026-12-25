@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-25",
+  "selectedOption": 1,
+  "checks": {
+    "build": "passed (includes assets:pack and TypeScript)",
+    "asset": "Selected source bytes match option 1; 144×144 baked image exactly matches packed atlas frame; old heart alias absent",
+    "browser": "Passed in isolated Chromium save at 390×844 and 320×568; no page errors",
+    "states": [
+      "Happiness balance",
+      "first construction gem price",
+      "disabled Happiness price",
+      "enabled Happiness price",
+      "floating rewards after real attraction interactions",
+      "Rescue gem balance",
+      "navigation and reload"
+    ],
+    "viewport": "No document overflow at 320×568",
+    "rendering": "Existing 64-instance FX pool retained; one scene pass; 27 scene draws without rewards and 28 with rewards",
+    "audio": "Existing interaction feedback retained; no separate listening pass"
+  },
+  "screenshots": [
+    "smile-gem-price.png",
+    "smile-happiness-price.png",
+    "smile-enabled-price.png",
+    "smile-floating-rewards.png",
+    "smile-small-portrait.png",
+    "rescue-gems-preserved.png"
+  ]
+}

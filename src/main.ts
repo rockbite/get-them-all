@@ -20,6 +20,7 @@ export async function boot(host: HTMLElement, splash: LoadingSplash) {
   const storage = localStorage;
   await startLocalization(storage);
   const services = createAppServices(storage);
+  const firstLaunch = storage.getItem(RESCUE_SAVE_KEY) === null;
   const progress = new RescueSave(storage);
   const activity = new AbortController();
   bindHapticPreference(() => services.device.vibration, activity.signal);
@@ -69,7 +70,7 @@ export async function boot(host: HTMLElement, splash: LoadingSplash) {
     };
     home = new HomeScreen(kit, host, view.ui.stage, progress,
       { openLevel, setProfileName: name => progress.setProfileName(name),
-        unlockParkAttraction: id => progress.unlockParkAttraction(id), grantParkHappiness: amount => { progress.grantParkHappiness(amount); } },
+        buildParkPart: (id, part) => progress.buildParkPart(id, part), grantParkHappiness: amount => { progress.grantParkHappiness(amount); } },
       { device: services.device, renderer: view.ui.renderer, applyDisplay, settings });
     mini = new RescueMiniGame(kit, host, view.ui.stage, view.world, settings, progress, progress, () => home?.update(0));
     if (import.meta.env.DEV || import.meta.env.VITE_DEBUG === 'true') {
@@ -95,7 +96,7 @@ export async function boot(host: HTMLElement, splash: LoadingSplash) {
       sound?.updateRotation(mini?.active ? mini.angularSpeed : home?.angularSpeed ?? 0, !!mini?.active || !!home?.root.visible, !!debug?.open);
     }, () => mini?.active ? mini.render(view.renderer) : home?.render(view.renderer) ?? false, now => debug?.frame(now));
     splash.finish();
-    if (progress.needsBuildIntro) {
+    if (firstLaunch) {
       progress.recordBuildIntro();
       openLevel(1);
     }

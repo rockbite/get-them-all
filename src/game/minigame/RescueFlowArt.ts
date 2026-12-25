@@ -43,7 +43,7 @@ export class RescueFlowArt {
 }
 
 /** Solid arrow heads and stems, baked once along each straight corridor segment. */
-function flowArrows(path: RescueFlowPath) {
+export function flowArrows(path: Pick<RescueFlowPath, 'points'>, horizontalInset = .34) {
   const positions: number[] = [], indices: number[] = [];
   for (let i = 1; i < path.points.length; i++) {
     const a = path.points[i - 1], b = path.points[i], dx = b[0] - a[0], dz = b[1] - a[1];
@@ -58,7 +58,7 @@ function flowArrows(path: RescueFlowPath) {
     for (let j = 0; j < count; j++) {
       const along = (start + span / 2 + (j - (count - 1) / 2) * 1.45) / length, x = a[0] + dx * along;
       // The near wall occludes the middle of a horizontal floor strip in the shared camera.
-      const z = a[1] + dz * along - (Math.abs(ux) > .99 ? .34 : 0);
+      const z = a[1] + dz * along - (Math.abs(ux) > .99 ? horizontalInset : 0);
       const at = positions.length / 3;
       const shape = [[-.13, -.42], [.13, -.42], [.13, -.06], [.36, -.06], [0, .4], [-.36, -.06], [-.13, -.06]];
       for (const [side, forward] of shape) positions.push(x + uz * side + ux * forward, 0, z - ux * side + uz * forward);

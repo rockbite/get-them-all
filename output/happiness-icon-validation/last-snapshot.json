@@ -1,0 +1,287 @@
+{
+  "active": false,
+  "screen": "playing",
+  "level": 1,
+  "rescued": 0,
+  "lost": 0,
+  "total": 12,
+  "moves": 0,
+  "angles": [
+    0,
+    0
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "status": "available"
+    },
+    {
+      "id": 2,
+      "status": "locked"
+    },
+    {
+      "id": 3,
+      "status": "locked"
+    },
+    {
+      "id": 4,
+      "status": "locked"
+    },
+    {
+      "id": 5,
+      "status": "locked"
+    },
+    {
+      "id": 6,
+      "status": "locked"
+    },
+    {
+      "id": 7,
+      "status": "locked"
+    },
+    {
+      "id": 8,
+      "status": "locked"
+    },
+    {
+      "id": 9,
+      "status": "locked"
+    },
+    {
+      "id": 10,
+      "status": "locked"
+    }
+  ],
+  "gems": "3.8e1",
+  "labels": [
+    "Slide",
+    "Slide",
+    "Build",
+    "Build",
+    "30",
+    "30",
+    "Gate",
+    "Gate",
+    "512",
+    "512",
+    "Build",
+    "Build",
+    "Rescue",
+    "Rescue"
+  ],
+  "stats": {
+    "calls": 2,
+    "frameCalls": 1,
+    "drawCalls": 24,
+    "triangles": 56470,
+    "points": 0,
+    "lines": 0,
+    "timestamp": 0,
+    "walkers": 0
+  },
+  "map": {
+    "offset": 1230.75,
+    "maxOffset": 1230.75,
+    "height": 449.25,
+    "cacheBuilds": 0,
+    "visibleLevels": [
+      1,
+      2,
+      3
+    ],
+    "levels": [
+      {
+        "id": 1,
+        "x": 286,
+        "y": 540.25,
+        "best": 0,
+        "total": 12
+      },
+      {
+        "id": 2,
+        "x": 92,
+        "y": 380.25,
+        "total": 12
+      },
+      {
+        "id": 3,
+        "x": 286,
+        "y": 220.25,
+        "total": 12
+      },
+      {
+        "id": 4,
+        "x": 92,
+        "y": 60.25,
+        "total": 12
+      },
+      {
+        "id": 5,
+        "x": 286,
+        "y": -99.75,
+        "total": 12
+      },
+      {
+        "id": 6,
+        "x": 92,
+        "y": -259.75,
+        "total": 12
+      },
+      {
+        "id": 7,
+        "x": 286,
+        "y": -419.75,
+        "total": 16
+      },
+      {
+        "id": 8,
+        "x": 92,
+        "y": -579.75,
+        "total": 12
+      },
+      {
+        "id": 9,
+        "x": 286,
+        "y": -739.75,
+        "total": 12
+      },
+      {
+        "id": 10,
+        "x": 92,
+        "y": -899.75,
+        "total": 12
+      }
+    ]
+  },
+  "build": {
+    "tab": "build",
+    "visible": true,
+    "unlocked": [
+      1
+    ],
+    "population": 0,
+    "busy": false,
+    "saveError": false,
+    "action": {
+      "label": "Build Slide: 30 Happiness",
+      "enabled": true,
+      "bounds": {
+        "x": 34.46153846153846,
+        "y": 449.025641025641,
+        "width": 251.0769230769231,
+        "height": 39.38461538461536
+      }
+    },
+    "happiness": "5.119999999999998e2",
+    "pendingHappiness": "0",
+    "simulation": {
+      "population": 0,
+      "operational": [
+        1
+      ],
+      "phases": {},
+      "interactions": 0,
+      "loops": 0,
+      "gateQueue": 0,
+      "gatePasses": 0,
+      "gateInFlight": 0,
+      "gateAngle": 0.12,
+      "gateSpeed": 0,
+      "returnConnection": {
+        "x": 4.2,
+        "z": -2.7750000000000004
+      },
+      "pendingHappiness": "0",
+      "revision": 1,
+      "rides": [
+        {
+          "id": 1,
+          "operational": true,
+          "occupied": 0,
+          "capacity": 6,
+          "queued": 0,
+          "phase": "loading",
+          "progress": 0
+        },
+        {
+          "id": 2,
+          "operational": false,
+          "occupied": 0,
+          "capacity": 3,
+          "queued": 0,
+          "phase": "loading",
+          "progress": 0
+        },
+        {
+          "id": 3,
+          "operational": false,
+          "occupied": 0,
+          "capacity": 6,
+          "queued": 0,
+          "phase": "loading",
+          "progress": 0
+        },
+        {
+          "id": 4,
+          "operational": false,
+          "occupied": 0,
+          "capacity": 6,
+          "queued": 0,
+          "phase": "loading",
+          "progress": 0
+        },
+        {
+          "id": 5,
+          "operational": false,
+          "occupied": 0,
+          "capacity": 4,
+          "queued": 0,
+          "phase": "loading",
+          "progress": 0
+        },
+        {
+          "id": 6,
+          "operational": false,
+          "occupied": 0,
+          "capacity": 2,
+          "queued": 0,
+          "phase": "loading",
+          "progress": 0
+        },
+        {
+          "id": 7,
+          "operational": false,
+          "occupied": 0,
+          "capacity": 8,
+          "queued": 0,
+          "phase": "loading",
+          "progress": 0
+        }
+      ]
+    },
+    "scene": {
+      "camera": {
+        "x": -0.5,
+        "z": -1.5,
+        "worldWidth": 12.6,
+        "elevation": 54.58736188894043,
+        "yaw": 18,
+        "bounds": {
+          "minX": -12.910894825010674,
+          "maxX": 13.552374432695622,
+          "minZ": -20.970141943898795,
+          "maxZ": 19.022096709079662
+        }
+      },
+      "visiblePeople": 0,
+      "busy": false,
+      "scenePasses": 1,
+      "lastSceneDraws": 24,
+      "renderedFrames": 2
+    }
+  },
+  "buffer": {
+    "width": 640,
+    "height": 1136
+  }
+}

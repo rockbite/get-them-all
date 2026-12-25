@@ -147,6 +147,7 @@ export class Gate {
   }
   private initialized = false;
   private facadeLength = FACADE_LENGTH;
+  private facadeLengths?: readonly [number, number];
   private shadowX = 1;
   private shadowZ = 0;
 
@@ -201,12 +202,13 @@ export class Gate {
   private drawWalls() {
     // Trim the two visual wall runs for travel. Collision keeps the full facade.
     const left = this.walls[2], right = this.walls[3];
-    const length = left.length;
-    left.length = right.length = Math.min(length, this.travelReach);
-    const bound = this.radius + left.length + this.height + this.values.wallThickness.value + 1;
+    const leftLength = left.length, rightLength = right.length;
+    left.length = Math.min(leftLength, this.travelReach);
+    right.length = Math.min(rightLength, this.travelReach);
+    const bound = this.radius + Math.max(left.length, right.length) + this.height + this.values.wallThickness.value + 1;
     this.wallShape.reshape(bound);
     this.wallLobe.reshape(bound, this.height * .47);
-    left.length = right.length = length;
+    left.length = leftLength; right.length = rightLength;
     this.surround.needsUpdate = this.wallShadow.needsUpdate = true;
   }
 
@@ -322,6 +324,14 @@ export class Gate {
     if (this.values.wallLength.target === FACADE_LENGTH) this.reshape(true, false);
   }
 
+  /** Embedded doors can continue one facade into a wall while leaving the other side short. */
+  setFacadeLengths(left: number, right: number) {
+    if (!Number.isFinite(left) || !Number.isFinite(right) || left < .2 || right < .2)
+      throw Error('Invalid gate facade lengths');
+    this.facadeLengths = [left, right];
+    this.reshape(true, false);
+  }
+
   private placeShadows() {
     const height = this.values.wallHeight.value;
     this.wallShadow.position.set(this.shadowX * height * .046, .006, this.shadowZ * height * .046);
@@ -365,7 +375,7 @@ export class Gate {
       const joint = arcMiddle + Math.max(-arcHalfSpan, Math.min(arcHalfSpan, delta));
       straight.x = startRadius * Math.cos(joint);
       straight.z = startRadius * Math.sin(joint);
-      straight.length = length;
+      straight.length = this.facadeLengths?.[i] ?? length;
       straight.height = height * (.965 + .26 * this.facadeTier.value);
       straight.thickness = thickness * 1.24;
       straight.bevel = .045;

@@ -12,12 +12,15 @@ export class ParkCamera {
   private height = 844;
   private top = 70;
   private bottom = 680;
-  private span = 12;
-  private x = .7;
+  private span = 12.6;
+  private x = -.5;
   private z = -1.5;
   private targetX = this.x;
   private targetZ = this.z;
-  private readonly elevation = 66 * Math.PI / 180;
+  private readonly elevation = Math.asin(.815);
+  private readonly yaw = 18 * Math.PI / 180;
+  private readonly sinYaw = Math.sin(this.yaw);
+  private readonly cosYaw = Math.cos(this.yaw);
   private readonly raycaster = new Raycaster();
   private readonly plane = new Plane(new Vector3(0, 1, 0));
   private readonly rayPoint = new Vector2();
@@ -25,7 +28,12 @@ export class ParkCamera {
   private readonly a = { x: 0, z: 0 };
   private readonly b = { x: 0, z: 0 };
   private dirty = true;
-  private readonly parkEnd = Math.min(...parkAttractions.map(a => a.position.z - a.footprint.depth / 2 - 1.4));
+  private parkEnd = Math.min(...parkAttractions.map(a => a.position.z - a.footprint.depth / 2 - 1.4));
+
+  setParkEnd(end: number) {
+    this.parkEnd = end;
+    this.z = this.clampZ(this.z); this.targetZ = this.clampZ(this.targetZ); this.dirty = true;
+  }
 
   resize(width: number, height: number, top: number, bottom: number) {
     this.width = width; this.height = height; this.top = top; this.bottom = bottom;
@@ -44,22 +52,29 @@ export class ParkCamera {
     this.dirty = false;
     const height = this.span * this.height / this.width;
     const offset = ((this.top + this.bottom) / 2 - this.height / 2) * this.span / this.width;
-    const aimZ = this.z - offset / Math.sin(this.elevation);
-    this.camera.position.set(this.x, 46 * Math.sin(this.elevation), aimZ + 46 * Math.cos(this.elevation));
-    this.camera.lookAt(this.x, 0, aimZ);
+    const shift = offset / Math.sin(this.elevation);
+    const aimX = this.x - shift * this.sinYaw, aimZ = this.z - shift * this.cosYaw;
+    const reach = 46 * Math.cos(this.elevation);
+    this.camera.position.set(aimX + reach * this.sinYaw, 46 * Math.sin(this.elevation), aimZ + reach * this.cosYaw);
+    this.camera.lookAt(aimX, 0, aimZ);
     this.camera.left = -this.span / 2; this.camera.right = this.span / 2;
     this.camera.top = height / 2; this.camera.bottom = -height / 2;
     this.camera.updateProjectionMatrix(); this.camera.updateMatrixWorld();
-    this.screenToGround(0, 0, this.a); this.screenToGround(this.width, this.height, this.b);
-    this.bounds.minX = Math.min(this.a.x, this.b.x) - 3;
-    this.bounds.maxX = Math.max(this.a.x, this.b.x) + 3;
-    this.bounds.minZ = Math.min(this.a.z, this.b.z) - 7;
-    this.bounds.maxZ = Math.max(this.a.z, this.b.z) + 3;
+    this.bounds.minX = this.bounds.minZ = Infinity;
+    this.bounds.maxX = this.bounds.maxZ = -Infinity;
+    for (let corner = 0; corner < 4; corner++) {
+      this.screenToGround(corner & 1 ? this.width : 0, corner & 2 ? this.height : 0, this.a);
+      this.bounds.minX = Math.min(this.bounds.minX, this.a.x - 3);
+      this.bounds.maxX = Math.max(this.bounds.maxX, this.a.x + 3);
+      this.bounds.minZ = Math.min(this.bounds.minZ, this.a.z - 7);
+      this.bounds.maxZ = Math.max(this.bounds.maxZ, this.a.z + 3);
+    }
   }
 
   pan(dx: number, dy: number) {
-    this.x = Math.max(-5, Math.min(5, this.x - dx * this.span / this.width));
-    this.z = this.clampZ(this.z - dy * this.span / this.width / Math.sin(this.elevation));
+    const across = dx * this.span / this.width, down = dy * this.span / this.width / Math.sin(this.elevation);
+    this.x = Math.max(-5, Math.min(5, this.x - across * this.cosYaw - down * this.sinYaw));
+    this.z = this.clampZ(this.z + across * this.sinYaw - down * this.cosYaw);
     this.targetX = this.x; this.targetZ = this.z;
     this.dirty = true; this.update(0);
   }
@@ -80,7 +95,7 @@ export class ParkCamera {
   private clampZ(z: number) {
     // At the upper world edge, put the final crossover near the top safe area, not at viewport center.
     const toTop = ((this.top + this.bottom) / 2 - this.top - 24) * this.span / this.width / Math.sin(this.elevation);
-    const minimum = this.parkEnd + toTop;
+    const minimum = Math.min(-1.5, this.parkEnd + toTop * this.cosYaw - this.span / 2 * this.sinYaw);
     return Math.max(minimum, Math.min(6, z));
   }
 
@@ -109,5 +124,6 @@ export class ParkCamera {
     return out;
   }
 
-  inspect() { return { x: this.x, z: this.z, worldWidth: this.span, elevation: 66, bounds: { ...this.bounds } }; }
+  inspect() { return { x: this.x, z: this.z, worldWidth: this.span,
+    elevation: this.elevation * 180 / Math.PI, yaw: this.yaw * 180 / Math.PI, bounds: { ...this.bounds } }; }
 }

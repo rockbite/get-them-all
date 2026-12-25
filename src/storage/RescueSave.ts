@@ -110,13 +110,17 @@ export class RescueSave {
     this.payload = readSave(this.raw);
     this.balance = BigNumber.fromSaveString(this.payload.data.gems);
     this.happinessBalance = BigNumber.fromSaveString(this.payload.data.park.happiness);
-    this.unlockedAttractions = Object.freeze([...this.payload.data.park.unlocked]);
+    this.unlockedAttractions = this.completedAttractions();
     this.refreshPopulation();
   }
 
   get gems() { return this.balance; }
   get happiness() { return this.happinessBalance; }
   get parkUnlocked() { return this.unlockedAttractions; }
+  parkParts(id: number) { return this.payload.data.park.parts[parkAttraction(id).key] ?? 0; }
+  private completedAttractions() {
+    return Object.freeze(parkAttractions.filter(a => this.parkParts(a.id) === a.parts.length).map(a => a.id));
+  }
   get parkPopulation() { return this.rescuedPopulation; }
   get profileName() { return this.payload.data.profile.name; }
   get needsRescueIntro() { return this.payload.data.tutorials.rescueIntroViews < 2; }
@@ -255,14 +259,17 @@ export class RescueSave {
     return true;
   }
 
-  /** A single transaction pays the authored currency and opens the attraction before its reveal. */
-  unlockParkAttraction(id: number): boolean {
+  /** Expected part prevents repeated/stale input from buying another stage. Debit and stage commit together. */
+  buildParkPart(id: number, expectedPart: string): boolean {
     this.requireCurrent();
-    const attraction = parkAttraction(id), count = this.payload.data.park.unlocked.length;
-    if (this.payload.data.park.unlocked.includes(id)) return false;
-    if (parkAttractions[count]?.id !== id) throw Error('Park attraction is locked');
+    const attraction = parkAttraction(id), count = this.parkParts(id);
+    const part = attraction.parts[count];
+    if (!part || part.id !== expectedPart) return false;
+    const nextAttraction = parkAttractions.find(a => this.parkParts(a.id) < a.parts.length);
+    if (nextAttraction?.id !== id) throw Error('Park attraction is locked');
+    if (this.parkPopulation < part.requiresPopulation) return false;
     const wallet = BigNumber.pool(attraction.currency === 'gems' ? this.gems : this.happiness);
-    const cost = BigNumber.pool(attraction.cost);
+    const cost = BigNumber.pool(part.cost);
     try {
       const affordable = wallet.compareTo(cost);
       if (affordable < 0) return false;
@@ -270,7 +277,7 @@ export class RescueSave {
       const remaining = affordable === 0 ? '0' : wallet.sub(cost).toSaveString();
       if (attraction.currency === 'gems') next.data.gems = remaining;
       else next.data.park.happiness = remaining;
-      next.data.park.unlocked.push(id);
+      next.data.park.parts[attraction.key] = count + 1;
       this.commit(next);
       return true;
     } finally { wallet.free(); cost.free(); }
@@ -331,7 +338,7 @@ export class RescueSave {
     this.payload = next;
     this.balance = BigNumber.fromSaveString(next.data.gems);
     this.happinessBalance = BigNumber.fromSaveString(next.data.park.happiness);
-    this.unlockedAttractions = Object.freeze([...next.data.park.unlocked]);
+    this.unlockedAttractions = this.completedAttractions();
     this.refreshPopulation();
     this.revision++;
   }

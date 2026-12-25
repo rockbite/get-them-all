@@ -31,7 +31,7 @@ test('one attraction pays once per visit and the manual gate stops the next loop
   assert.equal(sim.visitors[0].interactions, 1);
   assert.equal(sim.visitors[0].loopCount, 0);
   const reward = new BigNumber(); sim.consumeHappiness(reward);
-  assert.equal(reward.toNativeInt(), 1);
+  assert.equal(reward.compareTo(parkAttractions[0].reward), 0);
   advance(sim, 40); sim.consumeHappiness(reward);
   assert.equal(reward.toNativeInt(), 0);
   for (let i = 0; i < 3000 && sim.visitors[0].loopCount === 0; i++) {

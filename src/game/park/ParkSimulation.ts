@@ -19,7 +19,7 @@ export class ParkSimulation {
     queue: new Int32Array(0), queueCount: 0, stationSlot: 0, stationary: true,
   }));
   readonly operationalIds: number[] = [];
-  readonly navigation = new ParkNavigation();
+  readonly navigation: ParkNavigation;
   private readonly spacing = new ParkCrowdSpacing();
   readonly gate: ParkGate;
   get gateAngle() { return this.gate.door.angle; }
@@ -34,6 +34,7 @@ export class ParkSimulation {
 
   constructor(private readonly callbacks: ParkSimulationCallbacks = {}, settings?: SceneSettings) {
     this.gate = new ParkGate(settings);
+    this.navigation = new ParkNavigation(this.gate.divider, this.gate.rightWall);
   }
 
   setPopulation(count: number) {

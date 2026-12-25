@@ -129,7 +129,7 @@ test('large authored gem rewards remain BigNumber amounts through persistence an
   assert.equal(first.compareTo(new BigNumber('5000000000000000000000000000000')), 0);
 });
 
-test('the puzzle UI buffers flyouts and replay progress, paying only on results or confirmed exit', async t => {
+test('the puzzle UI buffers retries and settles each session before returning to the park', async t => {
   const f = analyticsFixture(undefined, false);
   t.after(() => { f.controls.failingSave = false; f.game.destroy(); });
   const { RescueMiniGame } = await import('../../src/ui/minigame/RescueMiniGame');
@@ -166,7 +166,8 @@ test('the puzzle UI buffers flyouts and replay progress, paying only on results 
   flow.puzzle.reward.set(new BigNumber('3'));
   flow.finish();
   assert.equal(f.persisted().gems, '5e0', 'completion pays the buffered best even after a worse retry');
-  flow.startAttempt();
+  assert.equal(flow.root.visible, false);
+  flow.root.visible = true; flow.startAttempt();
   flow.puzzle.reward.set(new BigNumber('8'));
   f.controls.failingSave = true;
   assert.throws(() => flow.finish(), /quota/);
@@ -177,12 +178,13 @@ test('the puzzle UI buffers flyouts and replay progress, paying only on results 
   flow.finish();
   flow.finish();
   assert.equal(f.persisted().gems, '8e0', 'improvement pays only three extra gems, once');
-  flow.startAttempt();
+  assert.equal(flow.root.visible, false);
+  flow.root.visible = true; flow.startAttempt();
   flow.puzzle.reward.set(new BigNumber('10'));
   flow.showExit();
   flow.resume();
   assert.equal(f.persisted().gems, '8e0', 'the exit preview does not grant the improvement');
-  assert.deepEqual(flights, [], 'campaign flyouts wait until the puzzle closes, across completions and retries');
+  assert.deepEqual(flights, ['5e0', '3e0'], 'each completed session returns and presents only its new credit');
   let closed = 0;
   flow.onClose = () => { closed++; };
   flow.showExit();
@@ -192,7 +194,7 @@ test('the puzzle UI buffers flyouts and replay progress, paying only on results 
   assert.equal(flow.root.visible, true);
   assert.equal(closed, 0);
   assert.equal(f.persisted().gems, '8e0');
-  assert.deepEqual(flights, [], 'a failed claim cannot start a flyout');
+  assert.deepEqual(flights, ['5e0', '3e0'], 'a failed claim cannot start another flyout');
   f.controls.failingSave = false;
   flow.confirmExit();
   assert.equal(closed, 1);
@@ -201,7 +203,8 @@ test('the puzzle UI buffers flyouts and replay progress, paying only on results 
   assert.equal(closed, 1);
   assert.equal(f.persisted().gems, '1e1');
   assert.equal(flow.best.amount.compareTo(new BigNumber('10')), 0);
-  assert.deepEqual(flights, ['1e1'], 'all newly credited gems fly once after returning to the campaign');
+  assert.deepEqual(flights.map(value => BigNumber.fromSaveString(value).toIntegerString()), ['5', '3', '2'],
+    'each visit presents only its improvement after returning');
 });
 
 test('a historical paid best above a later catalog cap can be closed without paying again', t => {
@@ -213,7 +216,7 @@ test('a historical paid best above a later catalog cap can be closed without pay
   assert.deepEqual(f.persisted().puzzleRewards, { 1: '2e1' });
 });
 
-test('automatic completion pays after the final gem flyout and Continue cannot pay twice', async t => {
+test('automatic completion pays after the final gem flyout, returns immediately and cannot pay twice', async t => {
   const f = analyticsFixture(undefined, false);
   t.after(() => f.game.destroy());
   const { RescueMiniGame } = await import('../../src/ui/minigame/RescueMiniGame');
@@ -239,7 +242,8 @@ test('automatic completion pays after the final gem flyout and Continue cannot p
   flow.update(1 / 60);
   assert.equal(flow.screen, 'result');
   assert.equal(f.persisted().gems, '1.2e1');
-  assert.deepEqual(flights, [], 'a completed puzzle still owns the screen');
+  assert.equal(flow.root.visible, false, 'a completed puzzle automatically returns to the park');
+  assert.deepEqual(flights, ['1.2e1']);
   flow.dismiss();
   assert.equal(flow.root.visible, false);
   assert.equal(f.persisted().gems, '1.2e1');

@@ -1,0 +1,24 @@
+[
+  {
+    "reducedMotion": false,
+    "mergedAmount": "+2",
+    "visitorOrigin": [
+      2,
+      4.2,
+      4
+    ],
+    "arrivalCallbacks": 1,
+    "cleanup": "passed"
+  },
+  {
+    "reducedMotion": true,
+    "mergedAmount": "+2",
+    "visitorOrigin": [
+      2,
+      4.2,
+      4
+    ],
+    "arrivalCallbacks": 1,
+    "cleanup": "passed"
+  }
+]

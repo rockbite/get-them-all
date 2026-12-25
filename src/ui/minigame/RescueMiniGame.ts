@@ -186,7 +186,7 @@ export class RescueMiniGame {
   }
 
   private replay() {
-    if (this.screen !== 'playing' && this.screen !== 'result') return;
+    if (!this.active || this.screen !== 'playing' && this.screen !== 'result') return;
     this.analytics?.retryTap(this.screen);
     this.startAttempt();
   }
@@ -216,13 +216,14 @@ export class RescueMiniGame {
   }
 
   private finish() {
+    if (!this.active) return;
     this.claimReward();
     this.drag.cancel();
     this.exitButton.clear();
     this.puzzle.finish();
     this.screen = 'result';
     if (!this.puzzle.lost) playSound('finish');
-    this.redraw();
+    this.dismiss();
   }
 
   private claimReward() {

@@ -1,5 +1,6 @@
 // Retained HUD atlas artwork; no vector drawing or canvas rasterization at runtime.
-import { writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { PNG } from 'pngjs';
 import { blur } from './bake-clay.mjs';
 
@@ -28,17 +29,51 @@ function bake(name, inside, color) {
   }
   writeFileSync(new URL('../assets/raw/hud/' + name + '.png', import.meta.url), PNG.sync.write(image));
 }
-bake('park-heart', (px, py) => {
-  const x = (px - 72) / 51, y = (78 - py) / 51;
-  return (x * x + y * y - 1) ** 3 - x * x * y ** 3 <= 0;
-}, (x, y, inside) => {
-  const edge = !inside(x - 2, y) || !inside(x + 2, y) || !inside(x, y + 2);
-  const shine = Math.exp(-((x - 43) ** 2 / 900 + (y - 28) ** 2 / 450)) * 34;
-  return [Math.min(255, 253 - y * .10 + shine), 112 - y * .38 + shine, 158 - y * .26 + shine].map(c => c * (edge ? .9 : 1));
-});
+// Preserve the selected generated artwork; only trim transparent padding and downsample for the HUD.
+function bakeHappiness() {
+  const source = PNG.sync.read(readFileSync(new URL('../assets/raw/park/happiness-smile.png', import.meta.url)));
+  let left = source.width, top = source.height, right = -1, bottom = -1;
+  for (let y = 0; y < source.height; y++) for (let x = 0; x < source.width; x++) {
+    if (source.data[(y * source.width + x) * 4 + 3] <= 1) continue;
+    left = Math.min(left, x); right = Math.max(right, x);
+    top = Math.min(top, y); bottom = Math.max(bottom, y);
+  }
+  if (right < left) throw Error('Empty Happiness artwork');
+  const step = Math.max(right - left + 1, bottom - top + 1) / (size - 16);
+  const originX = (left + right + 1 - size * step) / 2;
+  const originY = (top + bottom + 1 - size * step) / 2;
+  const image = new PNG({ width: size, height: size });
+  // Premultiplied area sampling keeps the original alpha without dark fringes.
+  for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) {
+    const x0 = originX + x * step, x1 = x0 + step, y0 = originY + y * step, y1 = y0 + step;
+    let red = 0, green = 0, blue = 0, alpha = 0;
+    for (let sy = Math.max(0, Math.floor(y0)); sy < Math.min(source.height, Math.ceil(y1)); sy++) {
+      for (let sx = Math.max(0, Math.floor(x0)); sx < Math.min(source.width, Math.ceil(x1)); sx++) {
+        const weight = (Math.min(x1, sx + 1) - Math.max(x0, sx)) * (Math.min(y1, sy + 1) - Math.max(y0, sy));
+        const at = (sy * source.width + sx) * 4, a = source.data[at + 3] * weight;
+        alpha += a; red += source.data[at] * a; green += source.data[at + 1] * a; blue += source.data[at + 2] * a;
+      }
+    }
+    const at = (y * size + x) * 4;
+    image.data[at] = alpha ? Math.round(red / alpha) : 0;
+    image.data[at + 1] = alpha ? Math.round(green / alpha) : 0;
+    image.data[at + 2] = alpha ? Math.round(blue / alpha) : 0;
+    image.data[at + 3] = Math.round(alpha / (step * step));
+  }
+  writeFileSync(new URL('../assets/raw/hud/park-happiness.png', import.meta.url), PNG.sync.write(image));
+}
+bakeHappiness();
 bake('park-gate', (x, y) => rounded(x, y, 14, 57, 130, 87, 9) || rounded(x, y, 57, 14, 87, 130, 9),
   (x, y) => {
     const hub = Math.hypot(x - 72, y - 72) < 23;
     const shine = Math.max(0, 14 - y * .12);
     return hub ? [255, 157 + shine, 32] : [255 - y * .05, 145 - y * .2 + shine, 14];
   });
+
+// A hammer marker, baked into the same atlas as all park HUD art.
+bake('park-build', (x, y) => {
+  const dx = x - 72, dy = y - 72;
+  const u = 72 + dx * .76 + dy * .65, v = 72 - dx * .65 + dy * .76;
+  return rounded(u, v, 61, 37, 83, 132, 9) || rounded(u, v, 29, 18, 115, 56, 10);
+}, (_x, y) => [255 - y * .07, 246 - y * .2, 224 - y * .22]);
+execFileSync(process.execPath, ['--import', 'tsx', new URL('./bake-park-previews.ts', import.meta.url).pathname], { stdio: 'inherit' });

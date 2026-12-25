@@ -11,7 +11,7 @@
     "lint": "tsc --noEmit",
     "build": "npm run lint && vite build",
     "preview": "vite preview --host 127.0.0.1 --port 5193 --strictPort",
-    "assets:pack": "node --import tsx tools/pack-rescue-map.ts && node tools/pack-train.mjs && node tools/pack-hud.mjs",
+    "assets:pack": "node tools/bake-park-icons.mjs && node --import tsx tools/pack-rescue-map.ts && node tools/pack-train.mjs && node tools/pack-hud.mjs",
     "vfx:pack": "node tools/pack-nixie.mjs",
     "prebuild": "npm run assets:pack && npm run vfx:pack",
     "predev": "npm run assets:pack && npm run vfx:pack",
