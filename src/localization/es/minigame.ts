@@ -1,5 +1,6 @@
 export default {
   "Drag the doors. People and zombies follow the arrows.": "Arrastra las puertas. Las personas y los zombis siguen las flechas.",
+  "Tap the glass door to let people through.": "Toca la puerta de cristal para dejar pasar a las personas.",
   "Replay": "Repetir",
   "Puzzle lab": "Laboratorio de puzles",
   "Difficulty {level}/10": "Dificultad {level}/10",
@@ -18,6 +19,10 @@ export default {
   "Every survivor carries a gem.": "Cada superviviente lleva una gema.",
   "Keep zombies away from survivors. Turn the doors to rescue them and collect their gems.": "Mantén a los zombis lejos de los supervivientes. Gira las puertas para rescatarlos y recoger sus gemas.",
   "Got it": "Entendido",
+  "People in a color leave by the exit of the same color.": "Las personas de color salen por la salida de su mismo color.",
+  "Red hats leave by the VIP exit. Save them sooner for more gems.": "Los de sombrero rojo salen por la salida VIP. Cuanto antes los salves, más gemas dan.",
+  "Wooden door": "Puerta de madera",
+  "Wooden doors break when time runs out. Move survivors away before zombies get in.": "Las puertas de madera se rompen cuando se acaba el tiempo. Aleja a los supervivientes antes de que entren los zombis.",
   "Rescue run": "Misión de rescate",
   "Bonus level": "Nivel de bonificación",
   "Reward per survivor: {amount}": "Premio por superviviente: {amount}",

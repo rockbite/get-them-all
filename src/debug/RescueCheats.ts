@@ -21,7 +21,7 @@ export function registerRescueCheats(registry: CheatCommandRegistry, open: (id: 
     },
   });
   if (browse) registry.register({
-    name: 'puzzles', args: '', help: 'Open the ten-puzzle playtest browser.',
+    name: 'puzzles', args: '', help: 'Open the puzzle playtest browser.',
     button: { label: t('Puzzle lab') },
     execute(args, context) {
       if (args.length) {
@@ -31,7 +31,7 @@ export function registerRescueCheats(registry: CheatCommandRegistry, open: (id: 
     },
   });
   if (feedback) registry.register({
-    name: 'puzzlefeedback', args: '', help: 'Print local ratings for the ten-puzzle catalog.',
+    name: 'puzzlefeedback', args: '', help: 'Print local ratings for the puzzle catalog.',
     execute(args, context) {
       if (args.length) { context.print('Use puzzlefeedback on its own.', 'error'); return; }
       context.print(JSON.stringify(feedback(), null, 2));

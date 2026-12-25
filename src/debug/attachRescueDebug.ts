@@ -6,7 +6,8 @@ import type { RescueView } from '../engine/RescueView';
 import type { RescueSave } from '../storage/RescueSave';
 import type { HudKit } from '../ui/HudKit';
 import type { RescueMiniGame } from '../ui/minigame/RescueMiniGame';
-import { rescueLayouts } from '../game/minigame/RescueLayout';
+import { rescueLayout, rescueLayouts } from '../game/minigame/RescueLayout';
+import { glassDoorTrial } from './glassDoorTrial';
 import { attachRescueConsole } from './attachRescueConsole';
 import solutions from '../../tools/puzzles/solutions.json';
 import { BigNumber } from '../game-data/BigNumber';
@@ -34,10 +35,11 @@ export function attachRescueDebug(options: DebugOptions) {
     const solution = solutions.find(row => row.id === puzzle.layout.id);
     if (!solution) throw Error('No recorded solution for this puzzle.');
     const dt = 1 / 60;
-    const wait = () => { for (let i = 0; i < 360 && !puzzle.lost; i++) puzzle.update(dt); };
+    const wait = () => { for (let i = 0; i < Math.min(6, solution.settleSeconds) / dt && !puzzle.lost; i++) puzzle.update(dt); };
     wait();
     for (const [wheel, direction] of solution.solution) {
       if (puzzle.finished || puzzle.lost) break;
+      if (wheel === -1) { puzzle.openGlassDoor(direction); wait(); continue; }
       const target = puzzle.wheels[wheel].angle + direction * Math.PI / 2;
       if (!puzzle.beginDrag(wheel)) break;
       for (let i = 0; i < 240 && Math.abs(target - puzzle.wheels[wheel].angle) > 1e-8 && !puzzle.lost; i++) {
@@ -57,12 +59,23 @@ export function attachRescueDebug(options: DebugOptions) {
         playSound('gemCollect');
         context.print(`Added 50 gems. Balance: ${formatRings(progress.gems)} gems.`);
       } });
-    registry.register({ name: 'puzzle', args: '<1-10>', help: 'Open an unlocked Rescue puzzle.', execute(args) {
+    registry.register({ name: 'puzzle', args: `<1-${rescueLayouts.length}>`, help: 'Open an unlocked Rescue puzzle.', execute(args) {
       const id = Number(args[0]);
-      if (!Number.isInteger(id) || id < 1 || id > rescueLayouts.length) throw Error('Use puzzle 1 through 10.');
+      if (!Number.isInteger(id) || id < 1 || id > rescueLayouts.length) throw Error(`Use puzzle 1 through ${rescueLayouts.length}.`);
       if (progress.status(id) === 'locked') throw Error('Complete the previous puzzle first.');
       debug.close(); options.openLevel(id);
     } });
+    registry.register({ name: 'try', args: `<1-${rescueLayouts.length}>`, help: 'Play any Rescue puzzle, locked or not. Saves nothing.', execute(args) {
+      const id = Number(args[0]);
+      if (args.length !== 1 || !Number.isInteger(id) || id < 1 || id > rescueLayouts.length)
+        throw Error(`Use try 1 through ${rescueLayouts.length}.`);
+      debug.close(); mini.open(id, undefined, undefined, rescueLayout(id));
+    } });
+    registry.register({ name: 'glass-door', args: '', help: 'Play the glass door test board. Saves nothing.',
+      button: { label: 'Glass door test' }, execute(args) {
+        if (args.length) throw Error('Use glass-door on its own.');
+        debug.close(); mini.open(glassDoorTrial.id, undefined, undefined, glassDoorTrial);
+      } });
     registry.register({ name: 'solve', args: '', help: 'Replay the stored solution through the real puzzle simulation.', execute(_args, context) {
       debug.close(); context.print(JSON.stringify(solve()));
     } });

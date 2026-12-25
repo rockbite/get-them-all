@@ -1,5 +1,7 @@
 import { Container, Point } from 'pixi.js';
 import { playResourceSound } from '../../audio/ResourceSound';
+import { formatRings } from '../../game-data/formatAmount';
+import { rescueMaximumReward } from '../../game/minigame/RescueLayout';
 import type { RescuePuzzle } from '../../game/minigame/RescuePuzzle';
 import type { RescueScene } from '../../game/minigame/RescueScene';
 import { localeRevision, t } from '../../localization';
@@ -69,14 +71,15 @@ export class RescueExitButton {
     if (this.saved === puzzle.rescued && this.total === puzzle.survivors.length && this.language === language) return;
     this.saved = puzzle.rescued; this.total = puzzle.survivors.length; this.language = language;
     this.title.text = t('Exit');
-    this.count.text = t('{saved}/{total}', { saved: this.saved, total: this.total });
+    const gems = { saved: formatRings(puzzle.reward), total: formatRings(rescueMaximumReward(puzzle.layout)) };
+    this.count.text = t('{saved}/{total}', gems);
     this.content.scale.set(1);
     this.gem.scale.set(this.gemScale);
     const width = placeInline([this.title, this.gem, this.count], 0, 23, 10, .5);
     this.gem.x += this.gem.width / 2; this.gem.anchor.set(.5);
     this.content.scale.set(Math.min(1, 216 / width));
     this.content.x = 120;
-    this.controls.label = t('Exit with {saved}/{total} gems', { saved: this.saved, total: this.total });
+    this.controls.label = t('Exit with {saved}/{total} gems', gems);
     this.input.begin(); this.input.set('rescue-exit', this.region, this.controls); this.input.end();
   }
 
@@ -89,7 +92,7 @@ export class RescueExitButton {
       if (this.reduced.matches) { playResourceSound('gems', 'collect'); this.pulse = 1; }
       else {
         scene.projectPerson(person.x, person.z, this.point);
-        this.flights[i].start(this.point.x, this.point.y, 0, 1, this.flightScale, false, 0, 'gems');
+        this.flights[i].start(this.point.x, this.point.y, 0, 1, this.flightScale * (person.group === 'vip' ? 1.5 : 1), false, 0, 'gems');
       }
     }
     this.flightsRoot.toLocal(this.zero, this.gem, this.point);

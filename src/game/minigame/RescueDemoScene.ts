@@ -1,15 +1,40 @@
-import { Light, OrthographicCamera, Scene, Vector3, Vector4, type WebGPURenderer } from 'three/webgpu';
-import { artBatches, createSceneArt } from '../batch/SceneArt';
+import { Light, OrthographicCamera, Scene, type Group, Vector3, Vector4, type WebGPURenderer } from 'three/webgpu';
+import { artBatches, createSceneArt, type SceneArt } from '../batch/SceneArt';
 import type { SceneSettings } from '../settings';
 import type { RescueContext } from './RescueContext';
-import { RescueCrowd } from './RescueCrowd';
+import { RescueCrowd, type RescueCrowdActor } from './RescueCrowd';
 import { RescueDemo } from './RescueDemo';
 import { RescueGateArt } from './RescueGateArt';
 
+/** Any short scripted lesson; it never advances a real puzzle. */
+export interface RescueDemoCast { readonly actors: RescueCrowdActor[]; readonly time: number; readonly complete: boolean; reset(): void }
+export interface RescueDemoStage {
+  root: Group;
+  /** Ground point (x, z) the camera faces. */
+  lookAt: readonly [number, number];
+  pose(): void;
+  frame(camera: OrthographicCamera): void;
+  destroy(): void;
+}
+
+/** The original revolving-door lesson. */
+export function revolvingDoorStage(art: SceneArt, settings: SceneSettings, demo: RescueDemo): RescueDemoStage {
+  const gate = new RescueGateArt(art, settings, demo.gate);
+  return {
+    root: gate.root, lookAt: [-.8, 0],
+    pose: () => gate.pose(demo.angle),
+    frame(camera) {
+      const focus = Math.abs(demo.angle) / (Math.PI / 2);
+      camera.position.x = -.8 + 1.9 * focus;
+      camera.zoom = 1 + .55 * focus;
+    },
+    destroy: () => gate.destroy(),
+  };
+}
+
 /** Like manager portraits, reuse the warmed renderer and copy a small frame into a Pixi texture.
  * One extra scene pass at 30 Hz only while the intro moves; no second GPU context or postprocess. */
-export class RescueDemoScene {
-  readonly demo = new RescueDemo();
+export class RescueDemoScene<Demo extends RescueDemoCast> {
   readonly canvas = document.createElement('canvas');
   private readonly context = this.canvas.getContext('2d')!;
   private readonly scene = new Scene();
@@ -17,38 +42,45 @@ export class RescueDemoScene {
   private readonly viewport = new Vector4();
   private readonly projected = new Vector3();
   private readonly batches;
-  private readonly gate;
+  private readonly stage: RescueDemoStage;
   private readonly crowd;
   private drawnAt = -1;
   private cameraTime = -1;
   onDraw?: () => void;
 
-  constructor(world: RescueContext, settings: SceneSettings) {
+  constructor(world: RescueContext, settings: SceneSettings, readonly demo: Demo,
+    stage: (art: SceneArt, settings: SceneSettings, demo: Demo) => RescueDemoStage) {
     this.canvas.width = 600; this.canvas.height = 420;
     this.context.globalCompositeOperation = 'copy';
     const art = createSceneArt(world.art.output);
     this.batches = artBatches(art);
     for (const child of world.scene.children) if (child instanceof Light) this.scene.add(child.clone());
-    this.gate = new RescueGateArt(art, settings, this.demo.gate);
-    this.scene.add(this.gate.root);
+    this.stage = stage(art, settings, demo);
+    this.scene.add(this.stage.root);
     for (const batch of this.batches) { batch.build(); this.scene.add(batch.mesh); }
     this.crowd = new RescueCrowd(settings, world.art.output, this.demo.actors);
     this.scene.add(this.crowd.batch.root);
-    // Match the campaign elevation while presenting the chase left-to-right.
+    // Match the campaign elevation.
     world.camera.updateMatrixWorld();
     const e = world.camera.matrixWorld.elements;
-    this.camera.position.set(-.8, Math.abs(e[9]) * 20, Math.hypot(e[8], e[10]) * 20);
-    this.camera.lookAt(-.8, .2, 0);
+    const [x, z] = this.stage.lookAt;
+    this.camera.position.set(x, Math.abs(e[9]) * 20, z + Math.hypot(e[8], e[10]) * 20);
+    this.camera.lookAt(x, .2, z);
     this.camera.updateMatrixWorld();
   }
 
   reset() { this.demo.reset(); this.drawnAt = -1; }
-  showProtection() { this.demo.showProtection(); this.drawnAt = -1; }
+  /** The next render redraws even though the lesson's clock has not moved. */
+  invalidate() { this.drawnAt = this.cameraTime = -1; }
 
   projectPerson(index: number, target: { x: number; y: number }) {
-    this.frame();
     const actor = this.demo.actors[index];
-    this.projected.set(actor.x, 1.45, actor.z).project(this.camera);
+    this.project(actor.x, 1.45, actor.z, target);
+  }
+
+  project(x: number, y: number, z: number, target: { x: number; y: number }) {
+    this.frame();
+    this.projected.set(x, y, z).project(this.camera);
     target.x = (this.projected.x + 1) * 150;
     target.y = (1 - this.projected.y) * 105;
   }
@@ -56,9 +88,7 @@ export class RescueDemoScene {
   private frame() {
     if (this.cameraTime === this.demo.time) return;
     this.cameraTime = this.demo.time;
-    const focus = Math.abs(this.demo.angle) / (Math.PI / 2);
-    this.camera.position.x = -.8 + 1.9 * focus;
-    this.camera.zoom = 1 + .55 * focus;
+    this.stage.frame(this.camera);
     this.camera.updateProjectionMatrix(); this.camera.updateMatrixWorld();
   }
 
@@ -66,7 +96,7 @@ export class RescueDemoScene {
     if (this.drawnAt >= 0 && this.demo.time - this.drawnAt < 1 / 30 && !this.demo.complete) return;
     if (this.drawnAt === this.demo.time) return;
     this.frame();
-    this.gate.pose(this.demo.angle); this.crowd.pose(this.demo.actors);
+    this.stage.pose(); this.crowd.pose(this.demo.actors);
     renderer.getViewport(this.viewport);
     const buffer = renderer.domElement, ratio = renderer.getPixelRatio();
     const fit = Math.min(1, buffer.width / this.canvas.width, buffer.height / this.canvas.height);
@@ -87,7 +117,7 @@ export class RescueDemoScene {
   }
 
   destroy() {
-    this.crowd.destroy(); this.gate.destroy();
+    this.crowd.destroy(); this.stage.destroy();
     for (const batch of this.batches) batch.dispose();
     this.scene.clear(); this.onDraw = undefined;
   }

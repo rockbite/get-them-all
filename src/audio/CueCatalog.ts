@@ -1,7 +1,7 @@
 export const cueIds = ['button', 'tab', 'open', 'close', 'upgrade', 'maxUpgrade', 'managerUpgrade', 'slotReveal', 'slotReady', 'short', 'finish',
   'ringFlyout', 'coins', 'cashDrop', 'cashCollect', 'gemDrop', 'gemCollect', 'blueCashDrop', 'blueCashCollect',
   'managerCardDrop', 'managerCardCollect', 'stationCardDrop', 'stationCardCollect', 'boxDrop', 'boxCollect',
-  'ticketDrop', 'ticketCollect', 'boxRustle', 'boxFlap', 'boxSettle', 'rewardLift', 'questClaim', 'confetti', 'completionConfetti'] as const;
+  'ticketDrop', 'ticketCollect', 'boxRustle', 'boxFlap', 'boxSettle', 'rewardLift', 'questClaim', 'confetti', 'completionConfetti', 'woodCrack', 'woodBreak', 'glassSlide'] as const;
 export type Cue = typeof cueIds[number];
 
 export interface SynthTone {
@@ -101,5 +101,15 @@ export const cues: Readonly<Record<Cue, SynthCue>> = {
     air(2400, 850, 115, .022, 150), air(6500, 3000, 55, .008, 230),
     air(3900, 1300, 180, .012, 360), air(5100, 2300, 80, .006, 480),
     air(2400, 650, 310, .007, 620),
+  ] },
+  woodCrack: { label: 'Wooden door · crack', intervalMs: 110, variations: [-2, 0, 2], tones: [
+    tone(210, 105, 60, .035, 0, 'triangle'), air(1700, 520, 55, .03, 6),
+  ] },
+  woodBreak: { label: 'Wooden door · break', tones: [
+    tone(170, 62, 190, .06, 0, 'triangle'), air(2300, 380, 210, .06), air(1300, 300, 130, .03, 110),
+    tone(320, 150, 60, .024, 130, 'triangle'), tone(260, 120, 70, .018, 230, 'triangle'),
+  ] },
+  glassSlide: { label: 'Glass door · slide', intervalMs: 200, tones: [
+    air(900, 2600, 240, .026), tone(988, 990, 90, .012, 30), tone(1319, 1320, 150, .012, 120),
   ] },
 };

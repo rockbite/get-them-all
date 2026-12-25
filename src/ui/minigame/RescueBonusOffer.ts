@@ -1,7 +1,8 @@
 import { Container, Sprite, Texture } from 'pixi.js';
 import type { WebGPURenderer } from 'three/webgpu';
 import { formatRings } from '../../game-data/formatAmount';
-import { RescueDemoScene } from '../../game/minigame/RescueDemoScene';
+import { RescueDemo } from '../../game/minigame/RescueDemo';
+import { RescueDemoScene, revolvingDoorStage } from '../../game/minigame/RescueDemoScene';
 import { rescueMaximumReward, type RescueLayout } from '../../game/minigame/RescueLayout';
 import type { SceneSettings } from '../../game/settings';
 import type { World } from '../../game/World';
@@ -12,7 +13,7 @@ import { HudKit, ink, muted, placeInline, type ClayColor } from '../HudKit';
 /** A campaign invitation. Selection completes once, after the modal has released input. */
 export class RescueBonusOffer {
   readonly dialog: HudDialog;
-  private readonly scene: RescueDemoScene;
+  private readonly scene: RescueDemoScene<RescueDemo>;
   private readonly live: Texture;
   private readonly title;
   private readonly reward = new Container({ eventMode: 'none' });
@@ -29,7 +30,7 @@ export class RescueBonusOffer {
   private onChoice?: (play: boolean) => boolean | void;
 
   constructor(kit: HudKit, world: World, settings: SceneSettings) {
-    this.scene = new RescueDemoScene(world, settings);
+    this.scene = new RescueDemoScene(world, settings, new RescueDemo(), revolvingDoorStage);
     this.live = Texture.from(this.scene.canvas);
     this.scene.onDraw = () => this.live.source.update();
     this.dialog = new HudDialog(kit, 'Bonus level offer', .45, () => this.choose(false), () => {
@@ -73,7 +74,7 @@ export class RescueBonusOffer {
     if (this.active) return false;
     this.playBonus = play; this.nextLevel = next; this.selected = undefined;
     this.maximum = formatRings(rescueMaximumReward(layout));
-    this.scene.showProtection();
+    this.scene.demo.showProtection(); this.scene.invalidate();
     this.refreshCopy();
     const root = this.dialog.root;
     root.parent?.setChildIndex(root, root.parent.children.length - 1);

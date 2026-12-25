@@ -14,11 +14,11 @@ import { solveTopology, scoreDifficulty } from '../../tools/puzzles/solver';
 import { replaySolution } from '../../tools/puzzles/replay';
 import proofs from '../../tools/puzzles/solutions.json';
 
-test('only the selected ten puzzles are playable, with the requested renumbering', () => {
-  assert.deepEqual(rescueLayouts.map(layout => layout.id), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
+test('only the selected puzzles and the special-mechanic levels are playable, with the requested renumbering', () => {
+  assert.deepEqual(rescueLayouts.map(layout => layout.id), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]);
   assert.deepEqual(proofs.slice(0, 9).map(proof => proof.previousId), [1, 4, 91, 101, 102, 103, 104, 105, 106]);
   for (const layout of rescueLayouts) validateRescueLayout(layout);
-  for (const id of [0, 11, 91, 100, 101, 102, 103, 104, 105, 106, 1.5, NaN])
+  for (const id of [0, 18, 91, 100, 101, 102, 103, 104, 105, 106, 1.5, NaN])
     assert.throws(() => rescueLayout(id), /Unknown rescue puzzle/);
 });
 
@@ -43,10 +43,10 @@ test('puzzles 1–3 retain their selected layouts and rescue solutions, with fou
   }
 });
 
-test('all ten puzzles mark every source, connecting corridor and rescue exit with arrows', () => {
+test('all puzzles mark every source, connecting corridor and rescue exit with arrows', () => {
   for (const layout of rescueLayouts) {
     const paths = rescueFlowPaths(layout);
-    assert.equal(paths.length, layout.rooms.length + 1, `Puzzle ${layout.id}`);
+    assert.equal(paths.length, layout.rooms.length + 1 + (layout.exits?.length ?? 0), `Puzzle ${layout.id}`);
     for (const path of paths) {
       if (path.fromWheel >= 0) {
         const wheel = layout.wheels[path.fromWheel];
@@ -112,22 +112,22 @@ test('ratings cover the new catalog and remain atomic when saving fails', () => 
   fail = true;
   assert.throws(() => feedback.set(1, 'right'), /quota/);
   assert.equal(feedback.get(1), 'easy');
-  assert.throws(() => feedback.set(11, 'easy'), /Unknown rescue puzzle/);
+  assert.throws(() => feedback.set(18, 'easy'), /Unknown rescue puzzle/);
   values.set(playerSaveKey('rescue-puzzle-feedback'), '{broken');
   assert.throws(() => new RescuePuzzleFeedback(storage));
 });
 
-test('Puzzle lab is the only puzzle shortcut, while commands retain all ten playable IDs', () => {
+test('Puzzle lab is the only puzzle shortcut, while commands retain all playable IDs', () => {
   const registry = new CheatCommandRegistry(), opened: number[] = [], messages: string[] = [];
   let browsed = 0;
   const context = { print: (message: string) => messages.push(message), resetSave() {}, toggleFpsOverlay: () => false };
   registerRescueCheats(registry, id => opened.push(id), () => browsed++, () => [{ id: 4, rating: 'easy' }]);
   assert.deepEqual(registry.list().filter(command => command.button).map(command => command.name),
     ['puzzles']);
-  for (let id = 1; id <= 10; id++) registry.execute(`mini${id}`, [], context);
-  assert.deepEqual(opened, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
+  for (let id = 1; id <= 17; id++) registry.execute(`mini${id}`, [], context);
+  assert.deepEqual(opened, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]);
   registry.execute('mini', ['10'], context); assert.equal(opened.at(-1), 10);
-  registry.execute('mini', ['101'], context); assert.equal(opened.length, 11);
+  registry.execute('mini', ['101'], context); assert.equal(opened.length, 18);
   registry.execute('puzzles', [], context); assert.equal(browsed, 1);
   registry.execute('puzzles', ['10'], context); assert.equal(browsed, 1);
   assert.equal(messages.length, 2);

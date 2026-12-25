@@ -30,7 +30,7 @@ test('every puzzle corridor produces visible arrow geometry and supports selecti
     const puzzle = new RescuePuzzle(layout), art = createSceneArt(TSL.vec4(1));
     const flow = new RescueFlowArt(art, puzzle);
     try {
-      assert.equal(flow.root.children.length, layout.rooms.length + 1);
+      assert.equal(flow.root.children.length, layout.rooms.length + 1 + (layout.exits?.length ?? 0));
       for (const part of flow.root.children) {
         assert.ok(part instanceof DecalPart);
         assert.ok(part.geometry.getAttribute('position').count > 0, `Empty arrows in puzzle ${layout.id}`);

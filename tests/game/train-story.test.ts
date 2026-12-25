@@ -239,5 +239,5 @@ test('interleaved puzzle earnings fund the story without rounding dust blocking 
   }
   assert.equal(save.buildCompleted, trainQuests.length);
   assert.equal(save.buildPending, null);
-  assert.equal(save.gems.toSaveString(), '0', 'the approved chapter spends the finite reward budget exactly');
+  assert.equal(save.gems.compareTo(new BigNumber('100')), 0, 'the first ten puzzles pay for the chapter exactly; later levels are extra');
 });

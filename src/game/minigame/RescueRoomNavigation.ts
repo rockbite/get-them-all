@@ -10,7 +10,7 @@ export class RescueRoomNavigation {
   x = 0;
   z = 0;
 
-  constructor(private readonly room: RescueRoomLayout) {
+  constructor(private readonly room: Pick<RescueRoomLayout, 'floor' | 'corners'>) {
     this.corners = room.corners ?? [];
     const n = this.corners.length;
     this.distances = new Float64Array(n * n).fill(Infinity);

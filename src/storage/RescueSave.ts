@@ -1,5 +1,5 @@
 import { BigNumber } from '../game-data/BigNumber';
-import { rescueLayout, rescueLayouts, rescueMaximumReward } from '../game/minigame/RescueLayout';
+import { rescueLayout, rescueLayouts, rescueMaximumReward, rescueMinimumReward, rescueSurvivorCount, type RescueLayout } from '../game/minigame/RescueLayout';
 import { trainQuest, trainQuestCost, trainQuests } from '../game/build/TrainQuests';
 import { parkAttraction, parkAttractions } from '../game/park/ParkCatalog';
 import { validName } from '../lte/contract/publicProfile';
@@ -10,7 +10,8 @@ import { freshParkProgress, readParkProgress, type ParkProgress } from './parkSa
 export const RESCUE_SAVE_KEY = playerSaveKey('rescue');
 export type RescueLevelStatus = 'locked' | 'available' | 'completed';
 
-interface LevelProgress { best: string; completed: boolean }
+/** `rescued` is stored only where rewards change with time, so gems alone cannot tell how many people were saved. */
+interface LevelProgress { best: string; completed: boolean; rescued?: number }
 interface BuildProgress { completed: number; pending: number | null; introSeen: boolean }
 interface RescueSavePayload {
   version: 1;
@@ -19,7 +20,7 @@ interface RescueSavePayload {
     profile: { name: string };
     gems: string;
     puzzles: Record<string, LevelProgress>;
-    tutorials: { rescueIntroViews: number };
+    tutorials: { rescueIntroViews: number; woodenDoorIntroSeen?: true };
     build: BuildProgress;
     park: ParkProgress;
   };
@@ -43,6 +44,14 @@ function amount(value: unknown) {
   if (value.startsWith('-') || parsed.toSaveString() !== value)
     throw Error('Invalid saved Rescue amount');
   return parsed;
+}
+
+/** The VIP level was first playable as level 14. Its result there becomes the same number of ordinary rescues. */
+function withoutTimedReward(layout: RescueLayout, progress: Record<string, unknown>) {
+  const { rescued, ...rest } = progress;
+  if (layout.id !== 14 || layout.vipReward || typeof rescued !== 'number') return progress;
+  if (!Number.isInteger(rescued) || rescued < 0 || rescued > rescueSurvivorCount(layout)) throw Error('Invalid saved Rescue progress');
+  return { ...rest, best: new BigNumber(layout.rewardPerSurvivor).mul(new BigNumber(String(rescued))).toSaveString() };
 }
 
 function readBuild(value: unknown): BuildProgress {
@@ -69,15 +78,22 @@ function readSave(raw: string | null): RescueSavePayload {
   const views = tutorials.rescueIntroViews;
   if (typeof views !== 'number' || !Number.isInteger(views) || views < 0 || views > 2)
     throw Error('Invalid saved Rescue tutorial progress');
+  // Absent in saves from before level 11.
+  const doorSeen = tutorials.woodenDoorIntroSeen;
+  if (doorSeen !== undefined && doorSeen !== true) throw Error('Invalid saved Rescue tutorial progress');
   amount(data.gems);
   const puzzles: Record<string, LevelProgress> = {};
   for (const [key, value] of Object.entries(record(data.puzzles))) {
     if (!/^[1-9]\d*$/.test(key)) throw Error('Invalid saved Rescue level');
-    const layout = rescueLayout(Number(key)), progress = record(value), best = amount(progress.best);
+    const layout = rescueLayout(Number(key)), progress = withoutTimedReward(layout, record(value)), best = amount(progress.best);
     const maximum = rescueMaximumReward(layout);
     if (typeof progress.completed !== 'boolean' || best.compareTo(maximum) > 0
-      || progress.completed && best.compareTo(maximum) !== 0) throw Error('Invalid saved Rescue progress');
-    puzzles[key] = { best: progress.best as string, completed: progress.completed };
+      || progress.completed && best.compareTo(rescueMinimumReward(layout)) < 0) throw Error('Invalid saved Rescue progress');
+    const { rescued } = progress, total = rescueSurvivorCount(layout);
+    if (layout.vipReward ? typeof rescued !== 'number' || !Number.isInteger(rescued) || rescued < 0 || rescued > total
+      || progress.completed && rescued !== total : rescued !== undefined) throw Error('Invalid saved Rescue progress');
+    puzzles[key] = { best: progress.best as string, completed: progress.completed,
+      ...(typeof rescued === 'number' ? { rescued } : {}) };
   }
   let reachable = true;
   for (const layout of rescueLayouts) {
@@ -87,7 +103,7 @@ function readSave(raw: string | null): RescueSavePayload {
   }
   return { version: 1, updatedAtMs: saved.updatedAtMs, data: {
     profile: { name: profile.name }, gems: data.gems as string, puzzles,
-    tutorials: { rescueIntroViews: views },
+    tutorials: { rescueIntroViews: views, ...(doorSeen ? { woodenDoorIntroSeen: doorSeen } : {}) },
     build: readBuild(data.build),
     park: readParkProgress(data.park),
   } };
@@ -120,6 +136,7 @@ export class RescueSave {
   get parkPopulation() { return this.rescuedPopulation; }
   get profileName() { return this.payload.data.profile.name; }
   get needsRescueIntro() { return this.payload.data.tutorials.rescueIntroViews < 2; }
+  get needsWoodenDoorIntro() { return !this.payload.data.tutorials.woodenDoorIntroSeen; }
   get buildCompleted() { return this.payload.data.build.completed; }
   get buildPending() { return this.payload.data.build.pending; }
   get needsBuildIntro() { return !this.payload.data.build.introSeen; }
@@ -150,6 +167,7 @@ export class RescueSave {
   bestRescued(id: number): number | undefined {
     const layout = rescueLayout(id), saved = this.payload.data.puzzles[id];
     if (!saved) return undefined;
+    if (saved.rescued !== undefined) return saved.rescued;
     const count = BigNumber.pool(), reward = BigNumber.pool();
     try {
       this.best(id, count);
@@ -159,24 +177,29 @@ export class RescueSave {
   }
 
   /** A visit's best pays only its improvement. Only an actual full rescue marks completion. */
-  settle(id: number, total: BigNumber, completed: boolean) {
+  settle(id: number, total: BigNumber, completed: boolean, rescued?: number) {
     this.requireCurrent();
-    const maximum = rescueMaximumReward(rescueLayout(id));
+    const layout = rescueLayout(id), maximum = rescueMaximumReward(layout), people = rescueSurvivorCount(layout);
     if (this.status(id) === 'locked') throw Error('Rescue level is locked');
     const savedTotal = total.toSaveString();
     amount(savedTotal);
     if (typeof completed !== 'boolean' || total.compareTo(maximum) > 0
-      || completed && total.compareTo(maximum) !== 0) throw Error('Invalid Rescue result');
+      || completed && total.compareTo(rescueMinimumReward(layout)) < 0) throw Error('Invalid Rescue result');
+    const count = !layout.vipReward ? undefined : completed ? people : rescued;
+    if (layout.vipReward && (count === undefined || !Number.isInteger(count) || count < 0 || count > people))
+      throw Error('Invalid Rescue result');
     const previous = this.best(id, BigNumber.pool()), extra = BigNumber.pool(), wallet = BigNumber.pool();
     try {
       const paid = total.compareTo(previous) > 0;
       const old = this.payload.data.puzzles[id];
       // Remember a first zero-rescue attempt so the map can distinguish it from an unplayed level.
-      if (old && !paid && (!completed || old.completed)) return false;
+      const saved = count === undefined ? undefined : Math.max(count, old?.rescued ?? 0);
+      if (old && !paid && (!completed || old.completed) && saved === old.rescued) return false;
       extra.set(total).sub(previous);
       const next = this.copy();
       next.data.puzzles[id] = {
         best: paid ? savedTotal : previous.toSaveString(), completed: completed || !!old?.completed,
+        ...(saved === undefined ? {} : { rescued: saved }),
       };
       if (paid) next.data.gems = wallet.set(this.gems).add(extra).toSaveString();
       this.commit(next);
@@ -210,6 +233,14 @@ export class RescueSave {
     if (!this.needsRescueIntro) return;
     const next = this.copy();
     next.data.tutorials.rescueIntroViews++;
+    this.commit(next);
+  }
+
+  recordWoodenDoorIntro() {
+    this.requireCurrent();
+    if (!this.needsWoodenDoorIntro) return;
+    const next = this.copy();
+    next.data.tutorials.woodenDoorIntroSeen = true;
     this.commit(next);
   }
 

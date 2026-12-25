@@ -1,5 +1,6 @@
 export default {
   "Drag the doors. People and zombies follow the arrows.": "Քաշիր դռները։ Մարդիկ և զոմբիները հետևում են սլաքներին։",
+  "Tap the glass door to let people through.": "Հպիր ապակե դռանը, որ մարդիկ անցնեն։",
   "Replay": "Կրկնել",
   "Puzzle lab": "Գլուխկոտրուկների փորձարկում",
   "Difficulty {level}/10": "Բարդություն՝ {level}/10",
@@ -18,6 +19,10 @@ export default {
   "Every survivor carries a gem.": "Յուրաքանչյուր մարդ գոհար ունի։",
   "Keep zombies away from survivors. Turn the doors to rescue them and collect their gems.": "Զոմբիներին հեռու պահիր մարդկանցից։ Պտտիր դռները՝ մարդկանց փրկելու և նրանց գոհարները հավաքելու համար։",
   "Got it": "Հասկացա",
+  "People in a color leave by the exit of the same color.": "Գունավոր մարդիկ դուրս են գալիս իրենց գույնի ելքով։",
+  "Red hats leave by the VIP exit. Save them sooner for more gems.": "Կարմիր գլխարկով մարդիկ դուրս են գալիս VIP ելքով։ Որքան շուտ փրկես, այնքան շատ գոհար կստանաս։",
+  "Wooden door": "Փայտե դուռ",
+  "Wooden doors break when time runs out. Move survivors away before zombies get in.": "Փայտե դռները կոտրվում են, երբ ժամանակը սպառվում է։ Մարդկանց հեռացրու, քանի դեռ զոմբիները ներս չեն մտել։",
   "Rescue run": "Փրկարարական խաղ",
   "Bonus level": "Բոնուսային մակարդակ",
   "Reward per survivor: {amount}": "Պարգև յուրաքանչյուր փրկվածի համար՝ {amount}",

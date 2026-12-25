@@ -8,6 +8,8 @@ export function replaySolution(layout: RescueLayout, solution: readonly (readonl
   wait();
   for (const [wheel, direction] of solution) {
     if (puzzle.finished || puzzle.lost) break;
+    // Wheel -1 taps a glass door; the second number is that door's index.
+    if (wheel === -1) { puzzle.openGlassDoor(direction); wait(); continue; }
     const target = puzzle.wheels[wheel].angle + direction * Math.PI / 2;
     if (!puzzle.beginDrag(wheel)) break;
     for (let step = 0; step < 240 && Math.abs(target - puzzle.wheels[wheel].angle) > 1e-8 && !puzzle.lost; step++) {

@@ -297,6 +297,18 @@
       "gain": 1,
       "semitones": 0
     },
+    "woodCrack": {
+      "gain": 1,
+      "semitones": 0
+    },
+    "woodBreak": {
+      "gain": 1,
+      "semitones": 0
+    },
+    "glassSlide": {
+      "gain": 1,
+      "semitones": 0
+    },
     "balloonFan": {
       "gain": 0,
       "semitones": 0
