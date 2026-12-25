@@ -3,11 +3,14 @@ import test from 'node:test';
 import { BigNumber } from '../../src/game-data/BigNumber';
 import { rescueLayout, rescueLayouts, rescueMaximumReward } from '../../src/game/minigame/RescueLayout';
 
+/** Every person pays one gem, except red hats at up to five. */
+const rewards: Record<number, string> = { 7: '16', 21: '28', 22: '28', 23: '28', 24: '48', 25: '48' };
+
 test('the bonus invitation advertises every available gem in the authored puzzles', () => {
   for (const layout of rescueLayouts) {
     const maximum = rescueMaximumReward(layout);
     assert.ok(maximum instanceof BigNumber);
-    assert.equal(maximum.compareTo(new BigNumber(layout.id === 7 ? '16' : layout.id === 22 ? '28' : '12')), 0, `Puzzle ${layout.id}`);
+    assert.equal(maximum.compareTo(new BigNumber(rewards[layout.id] ?? '12')), 0, `Puzzle ${layout.id}`);
   }
 });
 

@@ -11,7 +11,7 @@ import { RESCUE_SAVE_KEY, RescueSave } from '../../src/storage/RescueSave';
 import { replaySolution } from '../../tools/puzzles/replay';
 import proofs from '../../tools/puzzles/solutions.json';
 
-const colors = 21, vips = 22;
+const colors = 26, vips = 21;
 const solution = (id: number) => proofs.find(proof => proof.id === id)!.solution;
 const wait = (puzzle: RescuePuzzle, seconds: number, dt = 1 / 60) => {
   for (let i = 0; i < Math.round(seconds / dt); i++) puzzle.update(dt);
@@ -27,8 +27,8 @@ function turn(puzzle: RescuePuzzle, wheel: number, direction: number, dt = 1 / 6
 }
 const amount = (value: BigNumber, expected: number) => assert.equal(value.compareTo(new BigNumber(String(expected))), 0, `${value.toSaveString()} is not ${expected}`);
 
-test('both two-exit levels are full rescues at different frame rates, with every group at its own exit', () => {
-  for (const id of [colors, vips]) for (const dt of [1 / 30, 1 / 60, 1 / 120]) {
+test('all two-exit levels are full rescues at different frame rates, with every group at its own exit', () => {
+  for (const id of rescueLayouts.filter(layout => layout.exits).map(layout => layout.id)) for (const dt of [1 / 30, 1 / 60, 1 / 120]) {
     assert.ok(replaySolution(rescueLayout(id), solution(id), dt, 2).passed, `${id} ${dt}`);
     const puzzle = new RescuePuzzle(rescueLayout(id));
     wait(puzzle, 2, dt);
@@ -120,6 +120,26 @@ test('saving the red hats sooner pays more for the same full rescue', () => {
     assert.equal(rescueMaximumReward(layout).compareTo(rescueMinimumReward(layout)), 0);
 });
 
+test('every VIP level can pay its full reward, and its red hats can leave before the others', () => {
+  const levels = rescueLayouts.filter(layout => layout.vipReward);
+  assert.deepEqual(levels.map(layout => layout.id), [21, 22, 23, 24, 25]);
+  for (const layout of levels) {
+    const puzzle = new RescuePuzzle(layout);
+    let others = -1;
+    wait(puzzle, 2);
+    for (const [wheel, direction] of solution(layout.id)) {
+      if (puzzle.finished) break;
+      turn(puzzle, wheel, direction); wait(puzzle, 1.5);
+      if (others < 0 && puzzle.survivors.every(person => person.group !== 'vip' || person.state === 'rescued'))
+        others = puzzle.survivors.filter(person => person.state !== 'rescued').length;
+    }
+    wait(puzzle, 3);
+    assert.equal(puzzle.rescued, puzzle.survivors.length);
+    assert.ok(others > 0, `Puzzle ${layout.id}`);
+    assert.equal(puzzle.reward.compareTo(rescueMaximumReward(layout)), 0, `Puzzle ${layout.id} ${puzzle.reward.toIntegerString()}`);
+  }
+});
+
 test('reserved routes are marked for their group, and both exits have open walls', () => {
   for (const id of [colors, vips]) {
     const layout = rescueLayout(id), { group } = layout.exits![0], paths = rescueFlowPaths(layout);
@@ -179,7 +199,7 @@ test('levels 1 to 20 use no colored groups, extra exits or timed rewards', () =>
   }
 });
 
-test('results from when the VIP level was level 14 or 17 become ordinary rescues', () => {
+test('results saved before the VIP levels moved keep their rescues', () => {
   const load = (last: object, id = 14) => {
     const values = new Map<string, string>();
     const storage = { get length() { return values.size; }, key: (i: number) => [...values.keys()][i] ?? null,
@@ -198,6 +218,11 @@ test('results from when the VIP level was level 14 or 17 become ordinary rescues
   assert.equal(save.status(17), 'completed'); assert.equal(save.bestRescued(17), 12); assert.equal(save.status(18), 'available');
   save = load({ best: '2e1', completed: false, rescued: 4 });
   assert.equal(save.status(14), 'available'); assert.equal(save.bestRescued(14), 4);
+  // The two-color level was briefly level 21, which is now a VIP level.
+  save = load({ best: '1.2e1', completed: true }, 21);
+  assert.equal(save.status(21), 'completed'); assert.equal(save.bestRescued(21), 12); assert.equal(save.status(22), 'available');
+  save = load({ best: '5e0', completed: false }, 21);
+  assert.equal(save.status(21), 'available'); assert.equal(save.bestRescued(21), 5);
   assert.throws(() => load({ best: '2e1', completed: false, rescued: 99 }), /Invalid saved Rescue progress/);
   assert.throws(() => load({ best: '2e1', completed: false }), /Invalid saved Rescue progress/);
 });

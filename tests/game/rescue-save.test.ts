@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { BigNumber } from '../../src/game-data/BigNumber';
-import { rescueLayouts, rescueMaximumReward } from '../../src/game/minigame/RescueLayout';
+import { rescueLayouts, rescueMaximumReward, rescueSurvivorCount } from '../../src/game/minigame/RescueLayout';
 import { accountEpochKey } from '../../src/storage/accountEpoch';
 import { RESCUE_SAVE_KEY, RescueSave } from '../../src/storage/RescueSave';
 import { playerSaveKey, SAVE_KEY } from '../../src/storage/playerSaveScope';
@@ -41,9 +41,9 @@ test('first run exposes only level one and all full rescues persist their sequen
     assert.equal(save.completedCount, level.id);
     assert.equal(save.gems.compareTo(total), 0);
   }
-  assert.equal(save.completedCount, 22);
-  assert.equal(save.gems.compareTo(new BigNumber('284')), 0);
-  assert.equal(storage.writes, 22, 'one atomic write per result');
+  assert.equal(save.completedCount, 26);
+  assert.equal(save.gems.compareTo(new BigNumber('436')), 0);
+  assert.equal(storage.writes, 26, 'one atomic write per result');
 });
 
 test('partial exits and replays grant only the improvement and never unlock the next level', () => {
@@ -82,10 +82,10 @@ test('best rescued distinguishes unplayed and zero-rescue attempts, survives rel
   save.settle(1, new BigNumber('3'), false);
   assert.equal(new RescueSave(storage).bestRescued(1), 10);
   for (const level of rescueLayouts) {
-    save.settle(level.id, rescueMaximumReward(level), true, level.id === 7 ? 16 : 12);
-    assert.equal(save.bestRescued(level.id), level.id === 7 ? 16 : 12);
+    save.settle(level.id, rescueMaximumReward(level), true, rescueSurvivorCount(level));
+    assert.equal(save.bestRescued(level.id), rescueSurvivorCount(level));
   }
-  assert.equal(save.gems.toNativeInt(), 284);
+  assert.equal(save.gems.toNativeInt(), 436);
 });
 
 test('completion is an explicit full-rescue result, independent of whether more gems are paid', () => {
@@ -141,7 +141,7 @@ test('profile and the original two introduction views survive reload', () => {
 
 test('invalid results, unknown levels and locked levels cannot affect persistence', () => {
   const storage = new MemoryStorage(), save = new RescueSave(storage);
-  for (const id of [0, 23, NaN, 1.5]) {
+  for (const id of [0, 27, NaN, 1.5]) {
     assert.throws(() => save.status(id));
     assert.throws(() => save.settle(id, new BigNumber('1'), false));
   }

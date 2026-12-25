@@ -46,11 +46,18 @@ function amount(value: unknown) {
   return parsed;
 }
 
-/** The VIP level was first playable as level 14, then 17. A result there becomes the same number of ordinary rescues. */
-function withoutTimedReward(layout: RescueLayout, progress: Record<string, unknown>) {
-  const { rescued, ...rest } = progress;
-  if (layout.vipReward || typeof rescued !== 'number') return progress;
-  if (!Number.isInteger(rescued) || rescued < 0 || rescued > rescueSurvivorCount(layout)) throw Error('Invalid saved Rescue progress');
+/** The VIP and two-color levels moved between numbers while levels were added. A result saved under a number that now
+ * belongs to the other kind of level keeps its rescued people. */
+function matchRewardKind(layout: RescueLayout, progress: Record<string, unknown>) {
+  const { rescued, ...rest } = progress, total = rescueSurvivorCount(layout);
+  if (layout.vipReward) {
+    if (rescued !== undefined) return progress;
+    const people = amount(progress.best).toNativeInt();
+    if (people > total || progress.completed && people !== total) throw Error('Invalid saved Rescue progress');
+    return { ...rest, rescued: people, ...(progress.completed ? { best: rescueMinimumReward(layout).toSaveString() } : {}) };
+  }
+  if (typeof rescued !== 'number') return progress;
+  if (!Number.isInteger(rescued) || rescued < 0 || rescued > total) throw Error('Invalid saved Rescue progress');
   return { ...rest, best: new BigNumber(layout.rewardPerSurvivor).mul(new BigNumber(String(rescued))).toSaveString() };
 }
 
@@ -85,7 +92,7 @@ function readSave(raw: string | null): RescueSavePayload {
   const puzzles: Record<string, LevelProgress> = {};
   for (const [key, value] of Object.entries(record(data.puzzles))) {
     if (!/^[1-9]\d*$/.test(key)) throw Error('Invalid saved Rescue level');
-    const layout = rescueLayout(Number(key)), progress = withoutTimedReward(layout, record(value)), best = amount(progress.best);
+    const layout = rescueLayout(Number(key)), progress = matchRewardKind(layout, record(value)), best = amount(progress.best);
     const maximum = rescueMaximumReward(layout);
     if (typeof progress.completed !== 'boolean' || best.compareTo(maximum) > 0
       || progress.completed && best.compareTo(rescueMinimumReward(layout)) < 0) throw Error('Invalid saved Rescue progress');
