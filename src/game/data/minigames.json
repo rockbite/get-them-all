@@ -6043,7 +6043,7 @@
       "rewardPerSurvivor": "1",
       "vipReward": {
         "most": "5",
-        "least": "2",
+        "least": "0",
         "step": "1",
         "seconds": 15
       }
@@ -6339,7 +6339,7 @@
       "rewardPerSurvivor": "1",
       "vipReward": {
         "most": "5",
-        "least": "2",
+        "least": "0",
         "step": "1",
         "seconds": 20
       }
@@ -6656,7 +6656,7 @@
       "rewardPerSurvivor": "1",
       "vipReward": {
         "most": "5",
-        "least": "2",
+        "least": "0",
         "step": "1",
         "seconds": 25
       }
@@ -6991,7 +6991,7 @@
       "rewardPerSurvivor": "1",
       "vipReward": {
         "most": "5",
-        "least": "2",
+        "least": "0",
         "step": "1",
         "seconds": 25
       }
@@ -7288,7 +7288,7 @@
       "rewardPerSurvivor": "1",
       "vipReward": {
         "most": "5",
-        "least": "2",
+        "least": "0",
         "step": "1",
         "seconds": 25
       }

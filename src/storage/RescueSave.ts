@@ -20,7 +20,7 @@ interface RescueSavePayload {
     profile: { name: string };
     gems: string;
     puzzles: Record<string, LevelProgress>;
-    tutorials: { rescueIntroViews: number; woodenDoorIntroSeen?: true };
+    tutorials: { rescueIntroViews: number; woodenDoorIntroSeen?: true; vipIntroSeen?: true };
     build: BuildProgress;
     park: ParkProgress;
   };
@@ -88,6 +88,9 @@ function readSave(raw: string | null): RescueSavePayload {
   // Absent in saves from before level 11.
   const doorSeen = tutorials.woodenDoorIntroSeen;
   if (doorSeen !== undefined && doorSeen !== true) throw Error('Invalid saved Rescue tutorial progress');
+  // Absent in saves from before level 21 explained its red hats.
+  const vipSeen = tutorials.vipIntroSeen;
+  if (vipSeen !== undefined && vipSeen !== true) throw Error('Invalid saved Rescue tutorial progress');
   amount(data.gems);
   const puzzles: Record<string, LevelProgress> = {};
   for (const [key, value] of Object.entries(record(data.puzzles))) {
@@ -110,7 +113,8 @@ function readSave(raw: string | null): RescueSavePayload {
   }
   return { version: 1, updatedAtMs: saved.updatedAtMs, data: {
     profile: { name: profile.name }, gems: data.gems as string, puzzles,
-    tutorials: { rescueIntroViews: views, ...(doorSeen ? { woodenDoorIntroSeen: doorSeen } : {}) },
+    tutorials: { rescueIntroViews: views, ...(doorSeen ? { woodenDoorIntroSeen: doorSeen } : {}),
+      ...(vipSeen ? { vipIntroSeen: vipSeen } : {}) },
     build: readBuild(data.build),
     park: readParkProgress(data.park),
   } };
@@ -144,6 +148,7 @@ export class RescueSave {
   get profileName() { return this.payload.data.profile.name; }
   get needsRescueIntro() { return this.payload.data.tutorials.rescueIntroViews < 2; }
   get needsWoodenDoorIntro() { return !this.payload.data.tutorials.woodenDoorIntroSeen; }
+  get needsVipIntro() { return !this.payload.data.tutorials.vipIntroSeen; }
   get buildCompleted() { return this.payload.data.build.completed; }
   get buildPending() { return this.payload.data.build.pending; }
   get needsBuildIntro() { return !this.payload.data.build.introSeen; }
@@ -257,6 +262,23 @@ export class RescueSave {
     if (this.needsWoodenDoorIntro) return;
     const next = this.copy();
     delete next.data.tutorials.woodenDoorIntroSeen;
+    this.commit(next);
+  }
+
+  recordVipIntro() {
+    this.requireCurrent();
+    if (!this.needsVipIntro) return;
+    const next = this.copy();
+    next.data.tutorials.vipIntroSeen = true;
+    this.commit(next);
+  }
+
+  /** Development shortcut: the VIP introduction plays again; levels and gems stay. */
+  resetVipIntro() {
+    this.requireCurrent();
+    if (this.needsVipIntro) return;
+    const next = this.copy();
+    delete next.data.tutorials.vipIntroSeen;
     this.commit(next);
   }
 

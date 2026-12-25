@@ -20,6 +20,7 @@ import { RescueResultContent } from './RescueResultContent';
 import { RescueDoorCountdown } from './RescueDoorCountdown';
 import { RescueVipBadge } from './RescueVipBadge';
 import { RescueIntroDialog } from './RescueIntroDialog';
+import { VipIntroDialog } from './VipIntroDialog';
 import { WoodenDoorIntroDialog } from './WoodenDoorIntroDialog';
 
 type Screen = 'playing' | 'result' | 'exit';
@@ -34,6 +35,8 @@ export interface RescueIntroProgress {
   recordRescueIntro(): void;
   readonly needsWoodenDoorIntro: boolean;
   recordWoodenDoorIntro(): void;
+  readonly needsVipIntro: boolean;
+  recordVipIntro(): void;
 }
 
 /** Buffer rescued gems across attempts; credit the standalone wallet on completion or exit. */
@@ -55,6 +58,7 @@ export class RescueMiniGame {
   private readonly resultContent: RescueResultContent;
   private intro?: RescueIntroDialog;
   private doorIntro?: WoodenDoorIntroDialog;
+  private vipIntro?: VipIntroDialog;
   private readonly countdowns: RescueDoorCountdown[] = [];
   private readonly countdownRoot = new Container({ eventMode: 'none' });
   private readonly vipBadge: RescueVipBadge;
@@ -115,6 +119,7 @@ export class RescueMiniGame {
   render(renderer: WebGPURenderer) {
     this.intro?.render(renderer);
     this.doorIntro?.render(renderer);
+    this.vipIntro?.render(renderer);
     this.scene.render(renderer);
     return true;
   }
@@ -152,7 +157,7 @@ export class RescueMiniGame {
       stage.setChildIndex(this.root, stage.children.length - 1);
     }
     this.root.visible = true;
-    this.modal.showModal(!this.needsDoorIntro && !this.tutorial.needsRescueIntro);
+    this.modal.showModal(!this.needsDoorIntro && !this.needsVipIntro && !this.tutorial.needsRescueIntro);
     this.screen = 'playing';
     this.width = 0;
     this.layout();
@@ -163,6 +168,9 @@ export class RescueMiniGame {
 
   /** A wooden-door level explains its door before anything else. */
   private get needsDoorIntro() { return this.puzzle.woodenDoors.length > 0 && this.tutorial.needsWoodenDoorIntro; }
+
+  /** The first level that rewards quick VIP rescues explains them. */
+  private get needsVipIntro() { return !!this.puzzle.layout.vipReward && this.tutorial.needsVipIntro; }
 
   private resetCountdowns() {
     while (this.countdowns.length < this.puzzle.woodenDoors.length)
@@ -180,13 +188,19 @@ export class RescueMiniGame {
   }
 
   private showIntro() {
-    let intro: RescueIntroDialog | WoodenDoorIntroDialog;
+    let intro: RescueIntroDialog | WoodenDoorIntroDialog | VipIntroDialog;
     if (this.needsDoorIntro) {
       if (!this.doorIntro) {
         this.doorIntro = new WoodenDoorIntroDialog(this.kit, this.world, this.settings, () => this.tutorial.recordWoodenDoorIntro());
         this.root.addChild(this.doorIntro.dialog.root);
       }
       intro = this.doorIntro;
+    } else if (this.needsVipIntro) {
+      if (!this.vipIntro) {
+        this.vipIntro = new VipIntroDialog(this.kit, this.world, this.settings, () => this.tutorial.recordVipIntro());
+        this.root.addChild(this.vipIntro.dialog.root);
+      }
+      intro = this.vipIntro;
     } else if (this.tutorial.needsRescueIntro) {
       if (!this.intro) {
         this.intro = new RescueIntroDialog(this.kit, this.world, this.settings, () => this.tutorial.recordRescueIntro());
@@ -205,6 +219,7 @@ export class RescueMiniGame {
     this.analytics = undefined;
     this.intro?.close();
     this.doorIntro?.close();
+    this.vipIntro?.close();
     this.drag.cancel();
     this.exitButton.clear();
     this.root.visible = false;
@@ -309,6 +324,7 @@ export class RescueMiniGame {
     if (!this.active) return;
     this.intro?.update(dt, this.viewHeight, this.top, this.bottom);
     this.doorIntro?.update(dt, this.viewHeight, this.top, this.bottom);
+    this.vipIntro?.update(dt, this.viewHeight, this.top, this.bottom);
     if (!dt) this.drag.cancel();
     this.drag.update(this.screen === 'playing');
     this.glass.update(this.screen === 'playing');
@@ -450,6 +466,7 @@ export class RescueMiniGame {
     this.resultContent.destroy();
     this.intro?.destroy();
     this.doorIntro?.destroy();
+    this.vipIntro?.destroy();
     this.modal.destroy(); this.input.destroy(); this.panelInput.destroy();
     this.scene.destroy(); this.root.destroy({ children: true });
   }

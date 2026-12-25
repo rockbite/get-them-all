@@ -11,6 +11,7 @@ import { RingMesh } from '../RingMesh';
 export class RescueVipBadge {
   readonly root = new Container({ label: 'VIP reward', eventMode: 'none', visible: false });
   private readonly ring = new RingMesh('progress', 6);
+  private readonly gem;
   private readonly amount;
   private shown = '';
   private pulse = 0;
@@ -18,7 +19,7 @@ export class RescueVipBadge {
   constructor(kit: HudKit, parent: Container) {
     kit.label(this.root, 'VIP', 0, -42, 17, rescueGroups.vip, 'black', .5);
     this.root.addChild(this.ring);
-    kit.icon(this.root, 'gem', 0, -8, 20, 0xffffff);
+    this.gem = kit.icon(this.root, 'gem', 0, -8, 20, 0xffffff);
     this.amount = kit.label(this.root, '', 0, 12, 20, ink, 'black', .5);
     parent.addChild(this.root);
   }
@@ -34,13 +35,20 @@ export class RescueVipBadge {
     // Once every red hat is safe or lost, the clock has nothing left to count.
     this.root.visible = playing && !!reward && puzzle.survivors.some(person => person.group === 'vip' && person.state === 'walking');
     if (!reward || !this.root.visible) return;
-    const amount = formatRings(reward.amount);
+    this.show(dt, formatRings(reward.amount), reward.fill);
+  }
+
+  /** Also used by the introduction, so the player meets the very same badge on the board. */
+  show(dt: number, amount: string, fill: number) {
     if (amount !== this.shown) {
-      if (this.shown) { this.pulse = 1; playSound('short'); }
+      if (this.shown) playSound('short');
+      this.pulse = 1;
       this.shown = amount; this.amount.text = amount;
+      // Out of time: nothing left to win.
+      this.gem.alpha = this.amount.alpha = amount === '0' ? .35 : 1;
     }
     this.pulse = Math.max(0, this.pulse - dt / .35);
     this.amount.scale.set(1 + .5 * this.pulse ** 2);
-    this.ring.fill = reward.fill;
+    this.ring.fill = fill;
   }
 }

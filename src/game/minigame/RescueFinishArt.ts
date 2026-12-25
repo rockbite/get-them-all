@@ -19,7 +19,7 @@ export class RescueFinishArt {
   private readonly idle: Color;
   private readonly bright: Color;
 
-  constructor(art: SceneArt, settings: SceneSettings, layout: RescueLayout, private readonly exit: RescueExit) {
+  constructor(art: SceneArt, settings: SceneSettings, layout: Pick<RescueLayout, 'safeRadius'>, private readonly exit: RescueExit) {
     const radius = layout.safeRadius, own = exit.group && rescueGroups[exit.group];
     const base = own ?? 0x508bd0, light = (share: number) => new Color(base).lerp(new Color(0xffffff), share);
     this.idle = new Color(base);
@@ -85,6 +85,11 @@ export class RescueFinishArt {
   pose(puzzle: RescuePuzzle) {
     let pulse = 0;
     for (const person of puzzle.survivors) if (person.room === this.exit.room) pulse = Math.max(pulse, Math.sin(person.celebration * Math.PI));
+    this.glow(pulse);
+  }
+
+  /** Light the lamps, ring and floor, from 0 to 1. */
+  glow(pulse: number) {
     this.halo.opacity = pulse * .5;
     this.boundary.opacity = .8 + pulse * .2;
     this.signal.color.copy(this.idle).lerp(this.bright, pulse);

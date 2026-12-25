@@ -87,7 +87,7 @@ test('the red-hat reward waits for the first turn, then drops by steps to its fl
     turn(puzzle, 3, 1, dt); turn(puzzle, 3, -1, dt);
     const seen: string[] = [reward.amount.toIntegerString()];
     let last = 0;
-    for (let i = 0; i < 4 * seconds / dt; i++) {
+    for (let i = 0; i < 6 * seconds / dt; i++) {
       puzzle.update(dt);
       const now = reward.amount.toIntegerString();
       if (now === seen.at(-1)) continue;
@@ -95,8 +95,8 @@ test('the red-hat reward waits for the first turn, then drops by steps to its fl
       assert.ok(Math.abs(reward.age - (seen.length - 1) * seconds) <= dt * 1.5);
       last = reward.age;
     }
-    assert.deepEqual(seen, ['5', '4', '3', '2']);
-    assert.ok(last <= 3 * seconds + dt * 1.5);
+    assert.deepEqual(seen, ['5', '4', '3', '2', '1', '0']);
+    assert.ok(last <= 5 * seconds + dt * 1.5);
     assert.equal(reward.fill, 0);
   }
 });
@@ -115,7 +115,7 @@ test('saving the red hats sooner pays more for the same full rescue', () => {
   assert.equal(early.compareTo(rescueMaximumReward(rescueLayout(vips))), 0);
   assert.ok(late.compareTo(early) < 0);
   assert.ok(late.compareTo(rescueMinimumReward(rescueLayout(vips))) >= 0);
-  amount(rescueMaximumReward(rescueLayout(vips)), 28); amount(rescueMinimumReward(rescueLayout(vips)), 16);
+  amount(rescueMaximumReward(rescueLayout(vips)), 28); amount(rescueMinimumReward(rescueLayout(vips)), 8);
   for (const layout of rescueLayouts) if (!layout.vipReward)
     assert.equal(rescueMaximumReward(layout).compareTo(rescueMinimumReward(layout)), 0);
 });
@@ -180,7 +180,7 @@ test('saves keep the rescued count apart from timed gems', () => {
   assert.equal(save.bestRescued(vips), 4, 'four early red hats are worth twenty gems, not twenty people');
   assert.equal(save.settle(vips, new BigNumber('8'), false, 8), false);
   assert.equal(save.bestRescued(vips), 8, 'more people for fewer gems still counts');
-  assert.throws(() => save.settle(vips, new BigNumber('15'), true, 12), /Invalid Rescue result/);
+  assert.throws(() => save.settle(vips, new BigNumber('7'), true, 12), /Invalid Rescue result/);
   assert.equal(save.settle(vips, new BigNumber('20'), true, 12), false);
   save = new RescueSave(storage);
   assert.equal(save.status(vips), 'completed'); assert.equal(save.bestRescued(vips), 12);

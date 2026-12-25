@@ -317,3 +317,22 @@ test('the wooden door briefing is remembered once and older saves still see it',
   assert.equal(save.needsRescueIntro, true, 'the first introduction keeps its own count');
   assert.equal(save.status(1), 'completed'); assert.equal(save.gems.toSaveString(), gems);
 });
+
+test('the VIP briefing is remembered on its own, and saves from before it still load and see it', () => {
+  const storage = new MemoryStorage();
+  let save = new RescueSave(storage);
+  save.recordWoodenDoorIntro();
+  save = new RescueSave(storage);
+  assert.equal(save.needsVipIntro, true);
+  save.recordVipIntro();
+  save = new RescueSave(storage);
+  assert.equal(save.needsVipIntro, false);
+  assert.equal(save.needsWoodenDoorIntro, false);
+  save.settle(1, rescueMaximumReward(rescueLayouts[0]), true);
+  const gems = save.gems.toSaveString();
+  save.resetVipIntro();
+  save = new RescueSave(storage);
+  assert.equal(save.needsVipIntro, true);
+  assert.equal(save.needsWoodenDoorIntro, false, 'the door introduction keeps its own flag');
+  assert.equal(save.status(1), 'completed'); assert.equal(save.gems.toSaveString(), gems);
+});

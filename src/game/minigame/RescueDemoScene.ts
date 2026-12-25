@@ -49,7 +49,10 @@ export class RescueDemoScene<Demo extends RescueDemoCast> {
   onDraw?: () => void;
 
   constructor(world: RescueContext, settings: SceneSettings, readonly demo: Demo,
-    stage: (art: SceneArt, settings: SceneSettings, demo: Demo) => RescueDemoStage) {
+    stage: (art: SceneArt, settings: SceneSettings, demo: Demo) => RescueDemoStage,
+    /** `interval`: seconds between redraws; a moving camera needs every frame so its overlays stay attached.
+     * `feather`: canvas pixels over which the picture's edges melt into the panel. */
+    private readonly look: { interval: number; feather: number } = { interval: 1 / 30, feather: 0 }) {
     this.canvas.width = 600; this.canvas.height = 420;
     this.context.globalCompositeOperation = 'copy';
     const art = createSceneArt(world.art.output);
@@ -93,7 +96,7 @@ export class RescueDemoScene<Demo extends RescueDemoCast> {
   }
 
   render(renderer: WebGPURenderer) {
-    if (this.drawnAt >= 0 && this.demo.time - this.drawnAt < 1 / 30 && !this.demo.complete) return;
+    if (this.drawnAt >= 0 && this.demo.time - this.drawnAt < this.look.interval && !this.demo.complete) return;
     if (this.drawnAt === this.demo.time) return;
     this.frame();
     this.stage.pose(); this.crowd.pose(this.demo.actors);
@@ -108,12 +111,24 @@ export class RescueDemoScene<Demo extends RescueDemoCast> {
       renderer.setClearAlpha(0);
       renderer.render(this.scene, this.camera);
       this.context.drawImage(buffer, x, y, width, height, 0, 0, 600, 420);
+      if (this.look.feather) this.softenEdges(this.look.feather);
       this.drawnAt = this.demo.time;
       this.onDraw?.();
     } finally {
       renderer.setClearAlpha(alpha);
       renderer.setViewport(this.viewport);
     }
+  }
+
+  private softenEdges(extent: number) {
+    const { context } = this, { width, height } = this.canvas;
+    context.globalCompositeOperation = 'destination-out';
+    for (const [x0, y0, x1, y1] of [[0, 0, extent, 0], [width, 0, width - extent, 0], [0, 0, 0, extent], [0, height, 0, height - extent]]) {
+      const fade = context.createLinearGradient(x0, y0, x1, y1);
+      fade.addColorStop(0, '#000'); fade.addColorStop(1, '#0000');
+      context.fillStyle = fade; context.fillRect(0, 0, width, height);
+    }
+    context.globalCompositeOperation = 'copy';
   }
 
   destroy() {
