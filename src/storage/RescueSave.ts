@@ -46,10 +46,10 @@ function amount(value: unknown) {
   return parsed;
 }
 
-/** The VIP level was first playable as level 14. Its result there becomes the same number of ordinary rescues. */
+/** The VIP level was first playable as level 14, then 17. A result there becomes the same number of ordinary rescues. */
 function withoutTimedReward(layout: RescueLayout, progress: Record<string, unknown>) {
   const { rescued, ...rest } = progress;
-  if (layout.id !== 14 || layout.vipReward || typeof rescued !== 'number') return progress;
+  if (layout.vipReward || typeof rescued !== 'number') return progress;
   if (!Number.isInteger(rescued) || rescued < 0 || rescued > rescueSurvivorCount(layout)) throw Error('Invalid saved Rescue progress');
   return { ...rest, best: new BigNumber(layout.rewardPerSurvivor).mul(new BigNumber(String(rescued))).toSaveString() };
 }

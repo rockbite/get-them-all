@@ -11,7 +11,7 @@ import { RESCUE_SAVE_KEY, RescueSave } from '../../src/storage/RescueSave';
 import { replaySolution } from '../../tools/puzzles/replay';
 import proofs from '../../tools/puzzles/solutions.json';
 
-const colors = 16, vips = 17;
+const colors = 21, vips = 22;
 const solution = (id: number) => proofs.find(proof => proof.id === id)!.solution;
 const wait = (puzzle: RescuePuzzle, seconds: number, dt = 1 / 60) => {
   for (let i = 0; i < Math.round(seconds / dt); i++) puzzle.update(dt);
@@ -172,28 +172,30 @@ test('saves keep the rescued count apart from timed gems', () => {
   assert.throws(() => new RescueSave(storage), /Invalid saved Rescue progress/);
 });
 
-test('levels 1 to 15 use no colored groups, extra exits or timed rewards', () => {
-  for (const layout of rescueLayouts) if (layout.id <= 15) {
+test('levels 1 to 20 use no colored groups, extra exits or timed rewards', () => {
+  for (const layout of rescueLayouts) if (layout.id <= 20) {
     assert.equal(layout.exits, undefined); assert.equal(layout.vipReward, undefined);
     assert.ok([...layout.rooms, ...layout.wheelPassengers ?? []].every(item => !item.group), `Puzzle ${layout.id}`);
   }
 });
 
-test('results from when the VIP level was level 14 become ordinary rescues', () => {
-  const load = (last: object) => {
+test('results from when the VIP level was level 14 or 17 become ordinary rescues', () => {
+  const load = (last: object, id = 14) => {
     const values = new Map<string, string>();
     const storage = { get length() { return values.size; }, key: (i: number) => [...values.keys()][i] ?? null,
       getItem: (key: string) => values.get(key) ?? null, setItem: (key: string, value: string) => { values.set(key, value); },
       removeItem: (key: string) => { values.delete(key); }, clear: () => values.clear() } as Storage;
     const save = new RescueSave(storage);
-    for (const layout of rescueLayouts) if (layout.id < 14) save.settle(layout.id, rescueMaximumReward(layout), true);
+    for (const layout of rescueLayouts) if (layout.id < id) save.settle(layout.id, rescueMaximumReward(layout), true);
     const raw = JSON.parse(values.get(RESCUE_SAVE_KEY)!);
-    raw.data.puzzles[14] = last;
+    raw.data.puzzles[id] = last;
     values.set(RESCUE_SAVE_KEY, JSON.stringify(raw));
     return new RescueSave(storage);
   };
   let save = load({ best: '2.8e1', completed: true, rescued: 12 });
   assert.equal(save.status(14), 'completed'); assert.equal(save.bestRescued(14), 12); assert.equal(save.status(15), 'available');
+  save = load({ best: '2.8e1', completed: true, rescued: 12 }, 17);
+  assert.equal(save.status(17), 'completed'); assert.equal(save.bestRescued(17), 12); assert.equal(save.status(18), 'available');
   save = load({ best: '2e1', completed: false, rescued: 4 });
   assert.equal(save.status(14), 'available'); assert.equal(save.bestRescued(14), 4);
   assert.throws(() => load({ best: '2e1', completed: false, rescued: 99 }), /Invalid saved Rescue progress/);

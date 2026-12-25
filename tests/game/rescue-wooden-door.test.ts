@@ -64,10 +64,13 @@ test('level 11 is a full rescue at different frame rates, and its order matters'
   assert.ok(replaySolution(rescueLayout(11), proof.solution, 1 / 60, 12).lost > 0, 'dawdling lets the zombies in');
 });
 
-test('levels 12 to 15 are full rescues at different paces with two wooden doors each, and waiting loses', () => {
-  for (const id of [12, 13, 14, 15]) {
+/** Break times of the levels that don't use two 10-second doors. */
+const woodenSeconds: Record<number, number[]> = { 14: [20, 10], 16: [10, 10, 20], 18: [20, 10], 20: [20, 10] };
+
+test('levels 12 to 20 are full rescues at different paces with their wooden doors, and waiting loses', () => {
+  for (const id of [12, 13, 14, 15, 16, 17, 18, 19, 20]) {
     const layout = rescueLayout(id), { solution } = proofs.find(item => item.id === id)!;
-    assert.deepEqual(new RescuePuzzle(layout).woodenDoors.map(door => door.seconds), id === 14 ? [20, 10] : [10, 10]);
+    assert.deepEqual(new RescuePuzzle(layout).woodenDoors.map(door => door.seconds), woodenSeconds[id] ?? [10, 10]);
     assert.ok(layout.rooms.every(room => !room.glassDoor));
     for (const dt of [1 / 30, 1 / 60, 1 / 120]) for (const settle of [1.5, 3])
       assert.ok(replaySolution(layout, solution, dt, settle).passed, `${id} ${dt} ${settle}`);

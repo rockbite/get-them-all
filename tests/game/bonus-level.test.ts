@@ -41,7 +41,7 @@ test('an activated puzzle artifact enables the next unaccepted puzzle after any 
   assert.equal(bonusPuzzleAfterLevel(2, []), undefined, 'preparation alone does not activate a mutation');
   activate();
   const accepted: number[] = [];
-  for (let id = 1; id <= 17; id++) {
+  for (let id = 1; id <= 22; id++) {
     for (const level of eligibleLevels) {
       const puzzle = bonusPuzzleAfterLevel(level, accepted);
       assert.equal(puzzle, id, `campaign level ${level}`);
@@ -50,7 +50,7 @@ test('an activated puzzle artifact enables the next unaccepted puzzle after any 
     accepted.push(id);
   }
   for (const level of eligibleLevels) assert.equal(bonusPuzzleAfterLevel(level, accepted), undefined);
-  for (const level of eligibleLevels) assert.equal(bonusPuzzleAfterLevel(level, [17]), undefined, 'the final puzzle ends legacy sequences too');
+  for (const level of eligibleLevels) assert.equal(bonusPuzzleAfterLevel(level, [22]), undefined, 'the final puzzle ends legacy sequences too');
   for (const level of unassignedLevels) assert.equal(bonusPuzzleAfterLevel(level, []), undefined);
   (await prepareBalanceLaunch(undefined))();
   for (const level of eligibleLevels) assert.equal(bonusPuzzleAfterLevel(level, []), undefined);
@@ -100,12 +100,12 @@ test('all acceptances end offers permanently, including delayed starts beyond ca
   const f = analyticsFixture(undefined, false);
   t.after(() => f.game.destroy());
   const bonus = new BonusPuzzles(f.game.inventory);
-  for (let id = 1; id <= 17; id++) {
+  for (let id = 1; id <= 22; id++) {
     assert.equal(bonus.afterLevel(20 + id), id);
     assert.equal(bonus.accept(id, 20 + id), true);
   }
   for (const level of eligibleLevels) assert.equal(bonus.afterLevel(level), undefined);
-  assert.equal(bonus.accept(17, 37), false);
+  assert.equal(bonus.accept(22, 37), false);
   f.game.destroy();
   assert.equal(new BonusPuzzles(f.reload(false).inventory).afterLevel(100), undefined);
 });
