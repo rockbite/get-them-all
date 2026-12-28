@@ -48,8 +48,8 @@ test('energy pays for the angle turned, in either direction, and shows whole uni
   assert.equal(Math.abs(energy.spend(quarter)), 0);
 });
 
-test('only level 31 has an energy budget, and its budget must be a positive whole number', () => {
-  for (const layout of rescueLayouts) assert.equal(!!new RescuePuzzle(layout).energy, layout.id === 31, `Puzzle ${layout.id}`);
+test('only levels 31 to 36 have an energy budget, and a budget must be a positive whole number', () => {
+  for (const layout of rescueLayouts) assert.equal(!!new RescuePuzzle(layout).energy, layout.id >= 31, `Puzzle ${layout.id}`);
   for (const energy of [0, -1, 1.5, NaN]) assert.throws(() => validateRescueLayout({ ...level, energy }));
 });
 
@@ -60,6 +60,17 @@ test('the stored solution rescues everyone with two energy to spare', () => {
   assert.equal(puzzle.rescued, 16); assert.equal(puzzle.lost, 0); assert.equal(puzzle.stranded, false);
   assert.ok(Math.abs(puzzle.energy!.remaining - (level.energy! - proof.solution.length)) < 1e-6);
   assert.equal(puzzle.energy!.units, 2);
+});
+
+test('every energy level leaves two units after its best known plan', () => {
+  for (const { id, solution } of proofs.filter(row => row.id >= 31)) {
+    const puzzle = new RescuePuzzle(rescueLayout(id));
+    settle(puzzle, 1);
+    for (const [wheel, direction] of solution) { assert.ok(turn(puzzle, wheel, direction * quarter), `Puzzle ${id}`); settle(puzzle, 3); }
+    settle(puzzle, 4);
+    assert.equal(puzzle.rescued, puzzle.survivors.length, `Puzzle ${id}`);
+    assert.equal(puzzle.energy!.units, 2, `Puzzle ${id}`);
+  }
 });
 
 test('spending the last unit on the last rescue still counts as a win', () => {

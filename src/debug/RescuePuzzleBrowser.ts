@@ -69,7 +69,7 @@ export class RescuePuzzleBrowser {
     this.dialog.closeButton(309, 28, t('Close'), () => this.dialog.close());
     const layouts = rescueLayouts;
     layouts.forEach((layout, i) => this.button(`puzzle-${layout.id}`, t('Puzzle {id}', { id: layout.id }),
-      24 + i % 3 * 100, 70 + Math.floor(i / 3) * 43, 92, 36, 'blue', () => this.launch(layout.id)));
+      24 + i % 4 * 75, 70 + Math.floor(i / 4) * 43, 67, 36, 'blue', () => this.launch(layout.id)));
     this.button('random', t('Random puzzle'), 24, 295, 292, 44, 'yellow', () => {
       const choices = layouts.filter(layout => layout.id !== this.last);
       this.launch(choices[Math.floor(Math.random() * choices.length)].id);

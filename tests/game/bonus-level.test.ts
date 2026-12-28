@@ -105,7 +105,7 @@ test('accepting every puzzle end offers permanently, including delayed starts be
     assert.equal(bonus.accept(id, 20 + id), true);
   }
   for (const level of eligibleLevels) assert.equal(bonus.afterLevel(level), undefined);
-  assert.equal(bonus.accept(31, 62), false);
+  assert.equal(bonus.accept(36, 72), false);
   f.game.destroy();
   assert.equal(new BonusPuzzles(f.reload(false).inventory).afterLevel(100), undefined);
 });

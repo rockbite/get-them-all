@@ -42,9 +42,9 @@ test('first run exposes only level one and all full rescues persist their sequen
     assert.equal(save.completedCount, index + 1);
     assert.equal(save.gems.compareTo(total), 0);
   }
-  assert.equal(save.completedCount, 11);
-  assert.equal(save.gems.compareTo(new BigNumber('140')), 0);
-  assert.equal(storage.writes, 11, 'one atomic write per result');
+  assert.equal(save.completedCount, 16);
+  assert.equal(save.gems.compareTo(new BigNumber('220')), 0);
+  assert.equal(storage.writes, 16, 'one atomic write per result');
 });
 
 test('partial exits and replays grant only the improvement and never unlock the next level', () => {
@@ -84,9 +84,9 @@ test('best rescued distinguishes unplayed and zero-rescue attempts, survives rel
   assert.equal(new RescueSave(storage).bestRescued(1), 10);
   for (const level of rescueLayouts) {
     save.settle(level.id, rescueMaximumReward(level), true);
-    assert.equal(save.bestRescued(level.id), level.id === 7 || level.id === 31 ? 16 : 12);
+    assert.equal(save.bestRescued(level.id), level.id === 7 || level.id >= 31 ? 16 : 12);
   }
-  assert.equal(save.gems.toNativeInt(), 140);
+  assert.equal(save.gems.toNativeInt(), 220);
 });
 
 test('completion is an explicit full-rescue result, independent of whether more gems are paid', () => {
@@ -311,5 +311,5 @@ test('the developer win settles every board as an ordinary full rescue', () => {
     assert.equal(save.settle(level.id, puzzle.reward, true), true);
     assert.equal(save.status(level.id), 'completed');
   }
-  assert.equal(save.gems.compareTo(new BigNumber('140')), 0);
+  assert.equal(save.gems.compareTo(new BigNumber('220')), 0);
 });
