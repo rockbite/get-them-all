@@ -23,6 +23,7 @@ export class ParkInput {
     playWheelTick(speed, accent); pulseWheel(speed, accent);
   });
   private pinch = 0;
+  get touched() { return this.fingers[0].id >= 0; }
 
   constructor(private readonly host: HTMLElement, private readonly surface: Container,
     private readonly world: ParkWorld, private readonly callbacks: Callbacks) {

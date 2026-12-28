@@ -1,0 +1,33 @@
+{
+  "tool": "Built-in image_gen",
+  "status": "Option 1 selected and integrated into Happiness balance, build prices, and floating rewards.",
+  "options": [
+    {
+      "number": 1,
+      "name": "Classic smile",
+      "detail": "Expression: two simple dark round open dot eyes and a bold upward-curving closed-mouth smile. Calm, friendly, universally recognizable smile emoji. No cheeks or blush. Simplicity is the defining feature.",
+      "prompt": "Use case: stylized-concept. Asset type: replacement Happiness currency HUD icon for the mobile park game Get Them Out. Create ONE polished yellow smile emoji icon as a standalone cutout on true transparent background. Front facing, perfectly round, warm golden yellow, smooth softly inflated toy/clay finish, gentle upper-left highlight and restrained amber shading along lower edge. Dark chocolate facial features, thick clean shapes legible at 24 pixels. The game's HUD is warm ivory with charcoal brown text and rounded orange toy attractions. Minimal mobile game art, charming and professional, neither photorealistic nor heavily glossy. Center the face with a small transparent margin; silhouette fills about 80 percent of the square. No lettering, numbers, caption, borders, coin rim, sparkles, extra objects, or detached ground shadow.\nExpression: two simple dark round open dot eyes and a bold upward-curving closed-mouth smile. Calm, friendly, universally recognizable smile emoji. No cheeks or blush. Simplicity is the defining feature.",
+      "file": "01-classic-smile.png",
+      "source": "/Users/haykkirakosyan/.codex/generated_images/01a2ac2f-3964-7630-9a49-7481a215d687/exec-cb73b101-eca8-464c-80d6-29ad5cce3461.png"
+    },
+    {
+      "number": 2,
+      "name": "Rosy smile",
+      "detail": "Expression: two joyful closed eyes shaped like soft upward arches, a wide friendly upward-curving closed-mouth smile, and two small soft coral pink cheeks. Cute, warm, contented smiling emoji. No teeth or open mouth. Rounded thick strokes.",
+      "prompt": "Use case: stylized-concept. Asset type: replacement Happiness currency HUD icon for the mobile park game Get Them Out. Create ONE polished yellow smile emoji icon as a standalone cutout on true transparent background. Front facing, perfectly round, warm golden yellow, smooth softly inflated toy/clay finish, gentle upper-left highlight and restrained amber shading along lower edge. Dark chocolate facial features, thick clean shapes legible at 24 pixels. The game's HUD is warm ivory with charcoal brown text and rounded orange toy attractions. Minimal mobile game art, charming and professional, neither photorealistic nor heavily glossy. Center the face with a small transparent margin; silhouette fills about 80 percent of the square. No lettering, numbers, caption, borders, coin rim, sparkles, extra objects, or detached ground shadow.\nExpression: two joyful closed eyes shaped like soft upward arches, a wide friendly upward-curving closed-mouth smile, and two small soft coral pink cheeks. Cute, warm, contented smiling emoji. No teeth or open mouth. Rounded thick strokes.",
+      "file": "02-rosy-smile.png",
+      "source": "/Users/haykkirakosyan/.codex/generated_images/01a2ac2f-3964-7630-9a49-7481a215d687/exec-0dac5a92-564e-4045-8dd2-811477afd00f.png"
+    },
+    {
+      "number": 3,
+      "name": "Happy grin",
+      "detail": "Expression: two small open dark oval eyes and a large joyful open smiling mouth with a single clean ivory upper-teeth shape and a tiny warm coral tongue at the bottom. Beaming, energetic emoji. Make the grin broad and friendly with rounded corners. No cheek blush.",
+      "prompt": "Use case: stylized-concept. Asset type: replacement Happiness currency HUD icon for the mobile park game Get Them Out. Create ONE polished yellow smile emoji icon as a standalone cutout on true transparent background. Front facing, perfectly round, warm golden yellow, smooth softly inflated toy/clay finish, gentle upper-left highlight and restrained amber shading along lower edge. Dark chocolate facial features, thick clean shapes legible at 24 pixels. The game's HUD is warm ivory with charcoal brown text and rounded orange toy attractions. Minimal mobile game art, charming and professional, neither photorealistic nor heavily glossy. Center the face with a small transparent margin; silhouette fills about 80 percent of the square. No lettering, numbers, caption, borders, coin rim, sparkles, extra objects, or detached ground shadow.\nExpression: two small open dark oval eyes and a large joyful open smiling mouth with a single clean ivory upper-teeth shape and a tiny warm coral tongue at the bottom. Beaming, energetic emoji. Make the grin broad and friendly with rounded corners. No cheek blush.",
+      "file": "03-happy-grin.png",
+      "source": "/Users/haykkirakosyan/.codex/generated_images/01a2ac2f-3964-7630-9a49-7481a215d687/exec-5a0a38a0-1e80-40b9-92be-0e57c18f1229.png"
+    }
+  ],
+  "selectedOption": 1,
+  "sourceAsset": "assets/raw/park/happiness-smile.png",
+  "hudAsset": "assets/raw/hud/park-happiness.png"
+}

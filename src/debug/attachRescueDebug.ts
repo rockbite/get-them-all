@@ -7,7 +7,7 @@ import type { RescueSave } from '../storage/RescueSave';
 import type { HudKit } from '../ui/HudKit';
 import type { RescueMiniGame } from '../ui/minigame/RescueMiniGame';
 import { rescueTimerDelay } from '../game/minigame/RescuePuzzle';
-import { rescueLayouts } from '../game/minigame/RescueLayout';
+import { rescueLayouts, rescueMaximumReward } from '../game/minigame/RescueLayout';
 import { attachRescueConsole } from './attachRescueConsole';
 import solutions from '../../tools/puzzles/solutions.json';
 import { BigNumber } from '../game-data/BigNumber';
@@ -22,6 +22,8 @@ interface DebugOptions {
   parkPopulation(count: number | null): void;
   parkFocus(id: number): void;
   parkStep(seconds: number): void;
+  homeTab(): 'build' | 'rescue';
+  buildParkPart(): { title: string; part: number; total: number };
   reset(): void;
 }
 
@@ -83,6 +85,24 @@ export function attachRescueDebug(options: DebugOptions) {
         if (args.length) throw Error('Use reset-vip on its own.');
         progress.resetVipIntro();
         context.print('The VIP introduction plays the next time you open a VIP level, such as level 21.');
+      } });
+    registry.register({ name: 'win', args: '', help: 'Complete the current stage: the open puzzle, the next puzzle on the Rescue map, or the next attraction part in the park (free).',
+      button: { label: 'Win stage' }, execute(args, context) {
+        if (args.length) throw Error('Use win without arguments.');
+        if (mini.active) {
+          const id = mini.currentPuzzle.layout.id;
+          mini.debugWin();
+          context.print(`Puzzle ${id} won.`);
+        } else if (options.homeTab() === 'rescue') {
+          const level = rescueLayouts.find(layout => progress.status(layout.id) === 'available');
+          if (!level) throw Error('Every puzzle is already complete.');
+          progress.settle(level.id, rescueMaximumReward(level), true);
+          context.print(`Puzzle ${level.id} won.`);
+        } else {
+          const built = options.buildParkPart();
+          context.print(`${built.title}: part ${built.part} of ${built.total} built.`);
+        }
+        debug.close();
       } });
     registry.register({ name: 'solve', args: '', help: 'Replay the stored solution through the real puzzle simulation.', execute(_args, context) {
       debug.close(); context.print(JSON.stringify(solve()));

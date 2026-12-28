@@ -13,6 +13,7 @@ page.on('pageerror', e => errors.push(String(e)));
 const output = resolve('output/park-validation');
 mkdirSync(output, { recursive: true });
 await page.goto('http://127.0.0.1:5193/?webgl=1');
+await page.waitForFunction(() => !!window.__GET_THEM_OUT__);
 console.log('READY');
 for await (const line of createInterface({ input: process.stdin })) {
   if (!line.trim()) continue;
@@ -35,13 +36,16 @@ for await (const line of createInterface({ input: process.stdin })) {
     } else if (c.action === 'wheel') { await page.mouse.move(c.x ?? 195, c.y ?? 300); await page.mouse.wheel(c.dx ?? 0, c.dy); }
     else if (c.action === 'key') await page.keyboard.press(c.key);
     else if (c.action === 'console') {
+      await page.keyboard.press('Escape');
+      await page.waitForTimeout(250);
       await page.keyboard.press('Backquote');
-      const input = page.locator('input:visible').last();
+      const input = page.locator('input[aria-label="Command"]:enabled');
       await input.fill(c.command); await input.press('Enter');
-      if (await input.isVisible() && await input.isEnabled()) await page.keyboard.press('Backquote');
+      await page.keyboard.press('Escape');
+      await page.waitForTimeout(250);
     } else if (c.action === 'evaluate') result = await page.evaluate(c.source);
     else if (c.action === 'resize') await page.setViewportSize({ width: c.width, height: c.height });
-    else if (c.action === 'reload') await page.reload();
+    else if (c.action === 'reload') { await page.reload(); await page.waitForFunction(() => !!window.__GET_THEM_OUT__); }
     else if (c.action === 'wait') await page.waitForTimeout(Math.min(10000, c.ms));
     else if (c.action === 'quit') { await context.close(); break; }
     else throw Error('Unknown browser command');

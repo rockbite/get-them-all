@@ -15,7 +15,7 @@ export interface HomeModel extends BuildModel {
 
 export interface HomeCallbacks {
   openLevel(id: number): void;
-  unlockParkAttraction(id: number): boolean;
+  buildParkPart(id: number, part: string): boolean;
   grantParkHappiness(amount: BigNumber): void;
   setProfileName?(name: string): void;
 }

@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-25T08:15:17.175Z",
+  "result": "unchanged",
+  "source": "/Users/haykkirakosyan/StudioProjects/everybody-through",
+  "baseline": "docs/source-baseline.json",
+  "scope": "Git HEAD, porcelain status and SHA-256 of tracked working-tree file bytes; ignored files and Git internals are excluded.",
+  "head": {
+    "expected": "4d8b1a81569c0b711d8dfded3ceb544a20f5c1ce",
+    "actual": "4d8b1a81569c0b711d8dfded3ceb544a20f5c1ce",
+    "matches": true
+  },
+  "status": {
+    "expected": " M .idea/misc.xml\n",
+    "actual": " M .idea/misc.xml\n",
+    "matches": true
+  },
+  "trackedFiles": {
+    "expected": 5877,
+    "current": 5877,
+    "matched": 5877,
+    "added": [],
+    "deleted": [],
+    "changed": [],
+    "unreadable": []
+  },
+  "untrackedFiles": []
+}

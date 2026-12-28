@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { BigNumber } from '../../src/game-data/BigNumber';
 import { rescueLayouts, rescueMaximumReward, rescueSurvivorCount } from '../../src/game/minigame/RescueLayout';
+import { RescuePuzzle } from '../../src/game/minigame/RescuePuzzle';
 import { accountEpochKey } from '../../src/storage/accountEpoch';
 import { RESCUE_SAVE_KEY, RescueSave } from '../../src/storage/RescueSave';
 import { playerSaveKey, SAVE_KEY } from '../../src/storage/playerSaveScope';
@@ -359,4 +360,19 @@ test('the VIP briefing is remembered on its own, and saves from before it still 
   assert.equal(save.needsVipIntro, true);
   assert.equal(save.needsWoodenDoorIntro, false, 'the door introduction keeps its own flag');
   assert.equal(save.status(1), 'completed'); assert.equal(save.gems.toSaveString(), gems);
+});
+
+test('the developer win settles every board as an ordinary full rescue', () => {
+  const save = new RescueSave(new MemoryStorage());
+  const expected = new BigNumber();
+  for (const level of rescueLayouts) {
+    const puzzle = new RescuePuzzle(level);
+    puzzle.debugRescueAll();
+    assert.equal(puzzle.finished, true);
+    assert.equal(puzzle.lost, 0);
+    assert.equal(save.settle(level.id, puzzle.reward, true), true);
+    assert.equal(save.status(level.id), 'completed');
+    expected.add(rescueMaximumReward(level));
+  }
+  assert.equal(save.gems.compareTo(expected), 0);
 });

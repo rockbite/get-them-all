@@ -22,8 +22,10 @@ export class ParkCrowd {
   private readonly falls: ParkGateFalls;
   private clock = 0;
   visibleCount = 0;
+  private readonly centre: number;
 
   constructor(private readonly settings: SceneSettings, private readonly output: Node) {
+    this.centre = (.335 * settings.legLength + .565 * settings.bodyHeight + .45 * settings.headSize - .104) / 2;
     this.standing = this.make(false); this.seated = this.make(true);
     this.falls = new ParkGateFalls(this.atlas, settings, output);
     this.root.add(this.falls.batch.root);
@@ -36,7 +38,7 @@ export class ParkCrowd {
     const p = TSL.attribute('personPlacement', 'vec4'), g = TSL.attribute('personGait', 'vec4');
     const r = TSL.attribute('parkPose', 'vec4');
     const batch = new CrowdBatch(this.atlas, 'game', TSL.vec4(p.xy, p.z.sin(), p.z.cos()), g.xyz,
-      false, TSL.float(1), undefined, p.w, TSL.float(.012), undefined, undefined, undefined, r);
+      false, TSL.float(1), undefined, p.w, g.w.add(.012), undefined, undefined, undefined, r);
     batch.bindStreams(placement, gait); batch.bindAttribute('parkPose', pose); batch.apply(this.settings);
     if (sitting) {
       // Bend both original leg pieces at their authored hip; the original model/material remain shared per batch.
@@ -79,19 +81,32 @@ export class ParkCrowd {
       if (person.x < b.minX || person.x > b.maxX || person.z < b.minZ || person.z > b.maxZ) continue;
       const seated = person.animation === 'sit' || person.animation === 'slide';
       const target = seated ? this.seated : this.standing, index = target.count++;
-      let lift = person.y, pitch = 0, arms = seated ? -.7 : 0;
-      const phase = person.phase === 'gate' ? person.animationTime : (this.clock * 6.1 + person.id * 1.73) % (Math.PI * 2);
-      if (person.animation === 'jump') arms = -1.9 + Math.sin(person.animationTime * 4) * .35;
-      else if (person.animation === 'cheer') arms = -2.4 + Math.sin(phase) * .35;
-      else if (person.animation === 'slide') { pitch = -.18; arms = -.9; }
-      else if (person.animation === 'idle' || person.phase === 'queue' || person.phase === 'gateQueue') {
+      const riding = person.phase === 'riding', onGround = !riding && person.phase !== 'gate' && person.y < .02;
+      let lift = person.y, pitch = person.pitch, arms = person.arms, yaw = person.yaw;
+      const phase = person.phase === 'gate' ? person.animationTime : (this.clock * 8.2 + person.id * 1.73) % (Math.PI * 2);
+      if (onGround && person.joy > 0) {
+        // Fresh off a ride: skip along with both hands in the air.
+        const glee = Math.min(1, person.joy * 1.4), beat = this.clock * 7.4 + person.id * 1.9;
+        lift += Math.abs(Math.sin(beat)) * (person.walking ? .17 : .3) * glee;
+        arms = (-2.45 + Math.sin(beat * 2) * .35) * glee;
+      } else if (onGround && !person.walking) {
         lift += Math.sin(this.clock * 2 + person.id * 1.1) * .009;
+        // Waiting is lively too: people look around, and now and then somebody hops to see the ride.
+        yaw += Math.sin(this.clock * .7 + person.id * 2.3) * .32;
+        const mood = (this.clock * .23 + person.id * .619) % 1;
+        if (mood < .11) { const t = mood / .11; lift += Math.abs(Math.sin(t * Math.PI * 2)) * .24; arms = -2.5 * Math.sin(t * Math.PI); }
+      }
+      let x = person.x, z = person.z;
+      if (pitch) {
+        // The shader leans around the feet. Shift the person so flips and leans turn around the body instead.
+        const h = this.centre, s = Math.sin(pitch) * h;
+        lift += h * (1 - Math.cos(pitch)); x += s * Math.sin(yaw); z += s * Math.cos(yaw);
       }
       // Park motion stores +Z heading; the reused Rescue walker faces local -Z.
-      target.placement.setXYZW(index, person.x, person.z, person.yaw + Math.PI, lift);
+      target.placement.setXYZW(index, x, z, yaw + Math.PI, lift);
       sampleWalk(target.gait, index, phase, person.phase === 'gate' ? person.gateGaitSpeed ?? 0
-        : person.walking || person.animation === 'walk' ? 1.05 : 0);
-      target.gait.setW(index, 1);
+        : person.walking || person.animation === 'walk' ? 1.25 : 0);
+      target.gait.setW(index, person.floor);
       target.pose.setXYZW(index, pitch, arms, 1, 0);
     }
     this.submit(this.standing); this.submit(this.seated);

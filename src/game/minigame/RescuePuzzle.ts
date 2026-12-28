@@ -197,7 +197,7 @@ export class RescuePuzzle {
       const { center } = this.exits[-1 - actor.room];
       if (Math.hypot(actor.x - center[0], actor.z - center[1]) < this.layout.safeRadius - .15) {
         actor.state = 'rescued'; this.rescued++;
-        this.reward.add(actor.group === 'vip' ? this.vipReward!.amount : this.rewardPerSurvivor);
+        this.reward.add(this.rewardFor(actor));
         actor.celebration = 1;
       }
     }
@@ -240,9 +240,22 @@ export class RescuePuzzle {
     }
   }
 
+  private rewardFor(actor: RescueActor) {
+    return actor.group === 'vip' ? this.vipReward!.amount : this.rewardPerSurvivor;
+  }
+
   private stopDoors() {
     this.draggingWheel = -1;
     for (const wheel of this.wheels) { wheel.drive.reset(); wheel.angularSpeed = 0; }
+  }
+
+  /** Developer shortcut: everyone still inside reaches the exit at once. */
+  debugRescueAll() {
+    for (const actor of this.survivors) if (actor.state === 'walking') {
+      actor.state = 'rescued'; actor.area = 'exit'; actor.moving = false;
+      this.rescued++; this.reward.add(this.rewardFor(actor));
+    }
+    this.stopDoors();
   }
 
   finish() {

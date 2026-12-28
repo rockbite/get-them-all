@@ -9,10 +9,21 @@ import type { ParkVisitor } from './ParkTypes';
 export const parkGateYaw = ENTRY_ANGLE + Math.PI / 2;
 const c = Math.cos(parkGateYaw), s = Math.sin(parkGateYaw);
 
+export interface ParkDivider {
+  x: number; endZ: number; height: number; thickness: number; bevel: number;
+  jointX: number; jointZ: number;
+}
+
+export interface ParkWall {
+  x: number; z: number; endX: number; endZ: number; thickness: number;
+}
+
 /** Park routing hands actual bodies to Everybody Through's unchanged door/crowd simulation. */
 export class ParkGate {
   readonly door = new Gate();
   readonly traffic = new DoorTraffic();
+  readonly divider: Readonly<ParkDivider>;
+  readonly rightWall: Readonly<ParkWall>;
   passes = 0;
   private readonly pivot: number;
 
@@ -23,6 +34,24 @@ export class ParkGate {
     const base = { ...settings, radius: parkLayout.gateRadius, offsetX: 0, offsetZ: 0, wallLength: .25 };
     this.door.apply(base);
     this.door.setUpgrades({ gear: 0, motor: 0, blade: 0, size: 0, flywheel: 0 }, base, true);
+    // Continue the source facade past the widest park camera view on the right.
+    this.door.setFacadeLengths(1.25, 32);
+    // Continue the actual left facade joint: art and navigation share this physical attachment.
+    const wall = this.door.contact.movementLayout().walls[2];
+    const x = wall.x + Math.cos(wall.angle) * (wall.length - wall.bevel);
+    const z = wall.z + Math.sin(wall.angle) * (wall.length - wall.bevel);
+    this.divider = { x: parkLayout.gate.x + c * x + s * z,
+      endZ: parkLayout.gate.z - s * x + c * z + wall.thickness / 2,
+      jointX: parkLayout.gate.x + c * wall.x + s * wall.z,
+      jointZ: parkLayout.gate.z - s * wall.x + c * wall.z,
+      height: wall.height, thickness: wall.thickness, bevel: wall.bevel };
+    const right = this.door.contact.movementLayout().walls[3];
+    const endX = right.x + Math.cos(right.angle) * right.length;
+    const endZ = right.z + Math.sin(right.angle) * right.length;
+    this.rightWall = { x: parkLayout.gate.x + c * right.x + s * right.z,
+      z: parkLayout.gate.z - s * right.x + c * right.z,
+      endX: parkLayout.gate.x + c * endX + s * endZ,
+      endZ: parkLayout.gate.z - s * endX + c * endZ, thickness: right.thickness };
     this.traffic.onAdmission = () => { this.passes++; };
   }
 
