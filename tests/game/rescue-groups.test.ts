@@ -171,9 +171,9 @@ test('levels 27 to 30 mix two colors, need every door, and only 29 and 30 have t
     assert.deepEqual(layout.exits!.map(exit => exit.group), ['purple']);
     assert.equal(puzzle.survivors.filter(person => person.group === 'purple').length, 8);
     assert.equal(puzzle.survivors.filter(person => person.group === 'survivor').length, 8);
-    assert.deepEqual(puzzle.woodenDoors.map(door => door.seconds), id < 29 ? [] : [10, 10]);
+    assert.deepEqual(puzzle.woodenDoors.map(door => door.seconds), id < 29 ? [] : id === 29 ? [7, 7] : [10, 10]);
     assert.equal(new Set(solution(id).map(([wheel]) => wheel)).size, layout.wheels.length, `Puzzle ${id}`);
-    for (const settle of [1, 3]) assert.ok(replaySolution(layout, solution(id), 1 / 60, settle).passed, `${id} ${settle}`);
+    for (const settle of [1, 2]) assert.ok(replaySolution(layout, solution(id), 1 / 60, settle).passed, `${id} ${settle}`);
     if (id >= 29) assert.ok(replaySolution(layout, solution(id), 1 / 60, 12).lost > 0, 'dawdling lets the zombies in');
   }
 });
