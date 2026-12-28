@@ -1,4 +1,11 @@
 export default {
+  "Door energy": "Դռների էներգիան",
+  "The more you turn a door, the more energy you spend.": "Որքան շատ ես պտտում դուռը, այնքան շատ էներգիա ես ծախսում։",
+  "One turn can move two groups.": "Մեկ պտույտը կարող է տեղափոխել երկու խումբ։",
+  "Run out of energy and the doors stop. Plan your turns!": "Եթե էներգիան վերջանա, դռները կկանգնեն։ Պլանավորիր պտույտները։",
+  "Every turn uses energy. Get everyone out before it runs out.": "Ամեն պտույտ էներգիա է ծախսում։ Դուրս բեր բոլորին, քանի դեռ այն չի վերջացել։",
+  "Out of energy!": "Էներգիան վերջացավ",
+  "Find a way with fewer turns.": "Գտիր ավելի քիչ պտույտներով լուծում։",
   "Drag the doors. People and zombies follow the arrows.": "Քաշիր դռները։ Մարդիկ և զոմբիները հետևում են սլաքներին։",
   "Replay": "Կրկնել",
   "Puzzle lab": "Գլուխկոտրուկների փորձարկում",

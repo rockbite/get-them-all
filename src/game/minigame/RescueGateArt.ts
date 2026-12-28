@@ -6,6 +6,8 @@ import type { SceneSettings } from '../settings';
 import type { RescueWheelLayout } from './RescuePuzzle';
 import { rescueMouthHalfAngle } from './RescueTraffic';
 
+const unpowered = new Color(0xa9a29a);
+
 /** Stock revolving-door geometry and paint, with room-specific openings in its white surround. */
 export class RescueGateArt {
   readonly root = new Group();
@@ -14,6 +16,8 @@ export class RescueGateArt {
   private readonly paint;
   private readonly base: Color;
   private readonly pressedColor: Color;
+  private pressed = false;
+  private charge = 1;
   private readonly geometries: { dispose(): void }[] = [];
 
   constructor(art: SceneArt, settings: SceneSettings, layout: RescueWheelLayout, drawSurround = true) {
@@ -68,6 +72,12 @@ export class RescueGateArt {
   }
 
   pose(angle: number) { this.rotor.rotation.y = this.rotorShadow.rotation.y = -angle; }
-  press(down: boolean) { this.paint.color.copy(down ? this.pressedColor : this.base); }
+  press(down: boolean) { this.pressed = down; this.repaint(); }
+  /** 1 is the ordinary door; at 0 it has lost its power and its colour. */
+  power(charge: number) {
+    if (charge === this.charge) return;
+    this.charge = charge; this.repaint();
+  }
+  private repaint() { this.paint.color.copy(this.pressed ? this.pressedColor : this.base).lerp(unpowered, 1 - this.charge); }
   destroy() { for (const geometry of this.geometries) geometry.dispose(); this.root.clear(); }
 }

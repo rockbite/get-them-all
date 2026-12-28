@@ -38,6 +38,8 @@ export interface RescueLayout {
   walkSpeed: number;
   /** Optional authored shaft limit, independent of campaign door upgrades. */
   maxAngularSpeed?: number;
+  /** Quarter turns all doors can make together before they lose power; unlimited when absent. */
+  energy?: number;
   rewardPerSurvivor: string;
 }
 
@@ -86,6 +88,7 @@ export function validateRescueLayout(d: RescueLayout) {
     || !d.wheels.some(rescueExitWheel)
     || ![d.safeRadius, d.walkSpeed].every(n => Number.isFinite(n) && n > 0)
     || d.maxAngularSpeed !== undefined && (!Number.isFinite(d.maxAngularSpeed) || d.maxAngularSpeed <= 0)
+    || d.energy !== undefined && (!Number.isInteger(d.energy) || d.energy < 1)
     || !/^\d+(\.\d+)?$/.test(d.rewardPerSurvivor)) throw Error('Invalid revolving rescue layout');
   for (let i = 0; i < d.wheels.length; i++) {
     const wheel = d.wheels[i];

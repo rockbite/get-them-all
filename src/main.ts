@@ -100,10 +100,13 @@ export async function boot(host: HTMLElement, splash: LoadingSplash) {
       sound?.updateRotation(mini?.active ? mini.angularSpeed : home?.angularSpeed ?? 0, !!mini?.active || !!home?.root.visible, !!debug?.open);
     }, () => mini?.active ? mini.render(view.renderer) : home?.render(view.renderer) ?? false, now => debug?.frame(now));
     splash.finish();
+    // Development link such as ?try=31: plays that level at once and saves no result.
+    const trialLevel = import.meta.env.DEV ? Number(new URLSearchParams(location.search).get('try')) : 0;
     if (firstLaunch) {
       progress.recordBuildIntro();
-      openLevel(1);
+      if (!trialLevel) openLevel(1);
     }
+    if (trialLevel) mini.open(trialLevel, undefined, undefined, true);
     import.meta.hot?.dispose(dispose);
   } catch (error) {
     dispose();

@@ -1,4 +1,11 @@
 export default {
+  "Door energy": "Energía de las puertas",
+  "The more you turn a door, the more energy you spend.": "Cuanto más giras una puerta, más energía gastas.",
+  "One turn can move two groups.": "Un solo giro puede mover a dos grupos.",
+  "Run out of energy and the doors stop. Plan your turns!": "Si se acaba la energía, las puertas se paran. ¡Planifica tus giros!",
+  "Every turn uses energy. Get everyone out before it runs out.": "Cada giro gasta energía. Saca a todos antes de que se acabe.",
+  "Out of energy!": "¡Sin energía!",
+  "Find a way with fewer turns.": "Busca una forma con menos giros.",
   "Drag the doors. People and zombies follow the arrows.": "Arrastra las puertas. Las personas y los zombis siguen las flechas.",
   "Replay": "Repetir",
   "Puzzle lab": "Laboratorio de puzles",
