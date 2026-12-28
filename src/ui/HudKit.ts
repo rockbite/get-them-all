@@ -20,7 +20,7 @@ export const captionedTile = { size: 56, captionY: 60, height: 69 } as const;
 // These white atlas glyphs also appear in slots that otherwise show full-colour artwork.
 const itemGlyphs = new Set(['event-trade', 'lock']);
 // Full-colour artwork that replaced white glyphs. A tint meant for the old glyph does not apply to it.
-const colourIcons = new Set(['automate', 'balloon-offer', 'blade', 'boost-video', 'bus', 'drum', 'ears', 'ferry', 'flywheel',
+const colourIcons = new Set(['automate', 'balloon-offer', 'blade', 'boost-video', 'bus', 'drum', 'ears', 'energy', 'ferry', 'flywheel',
   'gear', 'group', 'guide', 'idol', 'metro', 'motor', 'people', 'plane', 'promo', 'rewarded-video', 'robot', 'runner', 'size',
   'skate', 'star-orange', 'station-renovations', 'ticket', 'time-forward', 'train',
   'train-engine', 'train-coach', 'train-crane', 'train-station', 'train-bridge', 'train-bridge-span',

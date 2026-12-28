@@ -132,8 +132,8 @@ export class RescueMapScreen {
   inspect() {
     return { offset: this.scroll.offset, maxOffset: this.scroll.max, height: this.scroll.height,
       cacheBuilds: this.cacheBuilds, visibleLevels: this.stops.filter(s => this.input.get('rescue-level-' + s.id)?.visible).map(s => s.id),
-      levels: this.stops.map(s => ({ id: s.id, x: s.x, y: this.root.y + this.scroll.root.y + s.y - this.scroll.offset,
-        best: this.model.bestRescued(s.id), total: rescueSurvivorCount(rescueLayouts[s.id - 1]) })) };
+      levels: this.stops.map((s, i) => ({ id: s.id, x: s.x, y: this.root.y + this.scroll.root.y + s.y - this.scroll.offset,
+        best: this.model.bestRescued(s.id), total: rescueSurvivorCount(rescueLayouts[i]) })) };
   }
   destroy() {
     this.input.destroy(); this.scroll.destroy(); this.source.destroy({ children: true });

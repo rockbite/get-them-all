@@ -52,7 +52,7 @@ for (const proof of solutions) {
 }
 
 test('new route boards expose connected walls, shared arrow routes and individual cheat commands', () => {
-  assert.deepEqual(solutions.map(proof => proof.id), [5, 6, 7, 8, 9, 10]);
+  assert.deepEqual(solutions.map(proof => proof.id), [5, 6, 7, 8, 9, 10, 31]);
   const registry = new CheatCommandRegistry(), opened: number[] = [];
   registerRescueCheats(registry, id => opened.push(id));
   const context = { print() {}, resetSave() {}, toggleFpsOverlay: () => false };
@@ -60,7 +60,8 @@ test('new route boards expose connected walls, shared arrow routes and individua
   for (const { id } of solutions) {
     const layout = rescueLayout(id), paths = rescueWallPaths(layout, referenceSettings);
     assert.equal(paths.filter(path => !path.closed).length, 1, 'Only the finish has open wall ends');
-    assert.ok(paths.some(path => path.closed), 'Loop islands must have a complete boundary');
+    // Level 31 is a plain cross of corridors without islands.
+    if (id !== 31) assert.ok(paths.some(path => path.closed), 'Loop islands must have a complete boundary');
     connections.add(JSON.stringify(layout.wheels.map(wheel => wheel.outlets!.map(outlet =>
       outlet.room === -1 ? -1 : layout.rooms[outlet.room].wheel))));
     const arrows = rescueFlowPaths(layout);
@@ -76,6 +77,6 @@ test('new route boards expose connected walls, shared arrow routes and individua
     }
     registry.execute(`mini${id}`, [], context);
   }
-  assert.equal(connections.size, 6, 'The new boards change connections, not just crowd counts');
-  assert.deepEqual(opened, [5, 6, 7, 8, 9, 10]);
+  assert.equal(connections.size, 7, 'The new boards change connections, not just crowd counts');
+  assert.deepEqual(opened, [5, 6, 7, 8, 9, 10, 31]);
 });

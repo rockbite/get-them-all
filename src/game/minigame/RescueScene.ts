@@ -13,6 +13,12 @@ import { rescueWallPaths } from './RescueWallPaths';
 import { rescueWallGeometry } from './RescueWallGeometry';
 import { RescueFlowArt } from './RescueFlowArt';
 
+/** Doors that lose power flicker twice before their colour goes out. */
+function doorCharge(emptyFor: number) {
+  if (emptyFor >= .6) return 0;
+  return (1 - emptyFor / .6) * (Math.sin(emptyFor * 32) < -.2 ? .35 : 1);
+}
+
 export interface RescueWheelRegion { x: number; y: number; rx: number; ry: number; }
 
 /** Uses the campaign camera, floor, lighting, retained art batches and instanced walker geometry. */
@@ -133,7 +139,11 @@ export class RescueScene {
   }
 
   pose(puzzle: RescuePuzzle) {
-    for (let i = 0; i < this.wheels.length; i++) this.wheels[i].pose(puzzle.wheels[i].angle);
+    const charge = puzzle.energy ? doorCharge(puzzle.energy.emptyFor) : 1;
+    for (let i = 0; i < this.wheels.length; i++) {
+      this.wheels[i].pose(puzzle.wheels[i].angle);
+      this.wheels[i].power(charge);
+    }
     this.crowd.pose(puzzle.actors);
     this.finish.pose(puzzle);
     this.flow.pose(puzzle);

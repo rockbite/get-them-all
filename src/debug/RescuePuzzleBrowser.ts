@@ -6,7 +6,7 @@ import { hudBottomInset } from '../ui/hudBottomInset';
 import { HudKit, ink, muted, type ClayColor } from '../ui/HudKit';
 import { RescuePuzzleFeedback, type RescueRating } from './RescuePuzzleFeedback';
 
-/** A single Pixi page for the ten selected puzzles and device-local playtest ratings. */
+/** A single Pixi page for the rescue puzzles and device-local playtest ratings. */
 export class RescuePuzzleBrowser {
   readonly dialog: HudDialog;
   readonly feedback = new RescuePuzzleFeedback(localStorage);
@@ -69,7 +69,7 @@ export class RescuePuzzleBrowser {
     this.dialog.closeButton(309, 28, t('Close'), () => this.dialog.close());
     const layouts = rescueLayouts;
     layouts.forEach((layout, i) => this.button(`puzzle-${layout.id}`, t('Puzzle {id}', { id: layout.id }),
-      24 + i % 2 * 150, 70 + Math.floor(i / 2) * 43, 142, 36, 'blue', () => this.launch(layout.id)));
+      24 + i % 3 * 100, 70 + Math.floor(i / 3) * 43, 92, 36, 'blue', () => this.launch(layout.id)));
     this.button('random', t('Random puzzle'), 24, 295, 292, 44, 'yellow', () => {
       const choices = layouts.filter(layout => layout.id !== this.last);
       this.launch(choices[Math.floor(Math.random() * choices.length)].id);

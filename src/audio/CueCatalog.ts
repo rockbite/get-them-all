@@ -1,7 +1,7 @@
 export const cueIds = ['button', 'tab', 'open', 'close', 'upgrade', 'maxUpgrade', 'managerUpgrade', 'slotReveal', 'slotReady', 'short', 'finish',
   'ringFlyout', 'coins', 'cashDrop', 'cashCollect', 'gemDrop', 'gemCollect', 'blueCashDrop', 'blueCashCollect',
   'managerCardDrop', 'managerCardCollect', 'stationCardDrop', 'stationCardCollect', 'boxDrop', 'boxCollect',
-  'ticketDrop', 'ticketCollect', 'boxRustle', 'boxFlap', 'boxSettle', 'rewardLift', 'questClaim', 'confetti', 'completionConfetti'] as const;
+  'ticketDrop', 'ticketCollect', 'boxRustle', 'boxFlap', 'boxSettle', 'rewardLift', 'questClaim', 'confetti', 'completionConfetti', 'energyLow', 'energyOut'] as const;
 export type Cue = typeof cueIds[number];
 
 export interface SynthTone {
@@ -91,6 +91,12 @@ export const cues: Readonly<Record<Cue, SynthCue>> = {
   boxSettle: { label: 'Box · settle', tones: [tone(196, 130.81, 65, .019, 0, 'triangle'), air(850, 350, 50, .024)] },
   rewardLift: { label: 'Box · item reveal chime', tones: [
     tone(523.25, 523.25, 245, .024), tone(1046.5, 1046.5, 104, .007),
+  ] },
+  energyLow: { label: 'Door energy · low', intervalMs: 200, tones: [
+    tone(740, 740, 70, .03, 0, 'triangle'), tone(587.33, 587.33, 110, .026, 95, 'triangle'),
+  ] },
+  energyOut: { label: 'Door energy · power down', tones: [
+    tone(440, 82.41, 620, .042, 0, 'triangle'), tone(220, 55, 700, .026, 30), air(900, 180, 420, .012, 60),
   ] },
   confetti: { label: 'Confetti sparkle', intervalMs: 240, tones: [
     air(4800, 1800, 95, .006, 80), air(2800, 900, 190, .004, 125),

@@ -21,7 +21,7 @@ The opening shows the broken train and waiting characters on a plain background.
 
 The eight quests cost **12, 8, 10, 10, 22, 24, 16 and 22 gems**: 124 total, matching all available rewards from the ten preserved puzzles. Saving more people still earns more gems. Build never requires a rescued-person count, workers or passenger capacity. Purchases atomically save the gem debit and pending quest, then save completion before animation. An interrupted pending quest resumes automatically on opening Build without another charge. See the [train story implementation notes](docs/train-story.md) for the quest list, progression and art pipeline.
 
-Drag or scroll the Rescue road to reach all ten gates. Played levels show their best rescued count; level 7 has 16 people and the other levels have 12. Mouse wheel, touch dragging, arrow keys, Page Up/Down and Home/End move the map. The current available gate is brought into view when progression advances.
+Drag or scroll the Rescue road to reach all gates. Played levels show their best rescued count; levels 7 and 31 have 16 people and the other levels have 12. On level 31 every quarter turn of a door costs one energy, and the attempt ends when the energy is gone. In development, `?try=31` opens a level at once without saving a result. Mouse wheel, touch dragging, arrow keys, Page Up/Down and Home/End move the map. The current available gate is brought into view when progression advances.
 
 Settings include sound, music, haptics, quality, frame rate and all original languages. The local profile supports a saved player name. Progress and settings use independent Get Them Out storage keys.
 

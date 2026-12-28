@@ -19,7 +19,7 @@ interface RescueSavePayload {
     profile: { name: string };
     gems: string;
     puzzles: Record<string, LevelProgress>;
-    tutorials: { rescueIntroViews: number };
+    tutorials: { rescueIntroViews: number; energyIntroSeen?: true };
     build: BuildProgress;
     park: ParkProgress;
   };
@@ -69,6 +69,9 @@ function readSave(raw: string | null): RescueSavePayload {
   const views = tutorials.rescueIntroViews;
   if (typeof views !== 'number' || !Number.isInteger(views) || views < 0 || views > 2)
     throw Error('Invalid saved Rescue tutorial progress');
+  // Absent in saves from before doors could cost energy.
+  const energySeen = tutorials.energyIntroSeen;
+  if (energySeen !== undefined && energySeen !== true) throw Error('Invalid saved Rescue tutorial progress');
   amount(data.gems);
   const puzzles: Record<string, LevelProgress> = {};
   for (const [key, value] of Object.entries(record(data.puzzles))) {
@@ -87,7 +90,7 @@ function readSave(raw: string | null): RescueSavePayload {
   }
   return { version: 1, updatedAtMs: saved.updatedAtMs, data: {
     profile: { name: profile.name }, gems: data.gems as string, puzzles,
-    tutorials: { rescueIntroViews: views },
+    tutorials: { rescueIntroViews: views, ...(energySeen ? { energyIntroSeen: energySeen } : {}) },
     build: readBuild(data.build),
     park: readParkProgress(data.park),
   } };
@@ -124,6 +127,7 @@ export class RescueSave {
   get parkPopulation() { return this.rescuedPopulation; }
   get profileName() { return this.payload.data.profile.name; }
   get needsRescueIntro() { return this.payload.data.tutorials.rescueIntroViews < 2; }
+  get needsEnergyIntro() { return !this.payload.data.tutorials.energyIntroSeen; }
   get buildCompleted() { return this.payload.data.build.completed; }
   get buildPending() { return this.payload.data.build.pending; }
   get needsBuildIntro() { return !this.payload.data.build.introSeen; }
@@ -214,6 +218,23 @@ export class RescueSave {
     if (!this.needsRescueIntro) return;
     const next = this.copy();
     next.data.tutorials.rescueIntroViews++;
+    this.commit(next);
+  }
+
+  recordEnergyIntro() {
+    this.requireCurrent();
+    if (!this.needsEnergyIntro) return;
+    const next = this.copy();
+    next.data.tutorials.energyIntroSeen = true;
+    this.commit(next);
+  }
+
+  /** Development shortcut: the energy introduction plays again; levels and gems stay. */
+  resetEnergyIntro() {
+    this.requireCurrent();
+    if (this.needsEnergyIntro) return;
+    const next = this.copy();
+    delete next.data.tutorials.energyIntroSeen;
     this.commit(next);
   }
 
