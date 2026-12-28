@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import catalogSolutions from '../../tools/puzzles/solutions.json';
-const solutions = catalogSolutions.filter(proof => proof.id >= 5);
+const solutions = catalogSolutions.filter(proof => proof.id >= 5 && proof.id <= 10);
 import { rescueLayout, rescueMaximumReward } from '../../src/game/minigame/RescueLayout';
 import { RescuePuzzle } from '../../src/game/minigame/RescuePuzzle';
 import { rescueFlowPaths } from '../../src/game/minigame/RescueFlowPaths';

@@ -1,5 +1,6 @@
-import type { RescueLayout } from './RescueLayout';
-import { rescueExitWheel } from './RescueRoutes';
+import { rescueGroupNames, type RescueGroup } from './RescueGroups';
+import { rescueGroupCount, type RescueLayout } from './RescueLayout';
+import { rescueAdmission, rescueExitDoors } from './RescueRoutes';
 
 export interface RescueFlowPath {
   room: number;
@@ -9,6 +10,8 @@ export interface RescueFlowPath {
   toWheel: number;
   toPort: number;
   points: readonly (readonly number[])[];
+  /** Set when only one special group can use this way on a level with several exits. */
+  group?: RescueGroup;
 }
 
 /** The arrows use the same corridor connections as traffic, including the original southbound routes. */
@@ -35,10 +38,17 @@ export function rescueFlowPaths(layout: RescueLayout): RescueFlowPath[] {
         return Math.abs(ax * bz - az * bx) > .00001 || ax * bx + az * bz < 0;
       }) });
   });
-  layout.wheels.forEach((wheel, i) => {
-    if (rescueExitWheel(wheel)) paths.push({ room: -1, fromWheel: i,
-      fromPort: 2, toWheel: -1, toPort: -1,
-      points: [mouth(i, 2), [layout.exit[0], layout.exit[1] - layout.safeRadius + .25]] });
-  });
+  for (const { wheel, exit } of rescueExitDoors(layout)) paths.push({ room: exit.room, fromWheel: wheel,
+    fromPort: 2, toWheel: -1, toPort: -1,
+    points: [mouth(wheel, 2), [exit.center[0], exit.center[1] - layout.safeRadius + .25]] });
+  if (layout.exits) {
+    const admits = rescueAdmission(layout), present = rescueGroupNames.filter(name => rescueGroupCount(layout, group => group === name));
+    for (const path of paths) {
+      const room = layout.rooms[path.room];
+      const users = path.fromWheel >= 0 ? present.filter(name => admits(path.fromWheel, path.fromPort, name))
+        : room.kind === 'zombies' ? [] : [room.group ?? 'survivor'];
+      if (users.length === 1 && users[0] !== 'survivor') path.group = users[0];
+    }
+  }
   return paths;
 }

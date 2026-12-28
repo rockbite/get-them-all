@@ -1,8 +1,8 @@
 import { BarrierRun } from '../gate/BarrierGeometry';
 import type { SceneSettings } from '../settings';
-import type { RescueLayout } from './RescueLayout';
+import { rescueRoomFloor, type RescueLayout } from './RescueLayout';
 import { rescueMouthHalfAngle } from './RescueTraffic';
-import { rescueExitWheel, rescueRoomMouths } from './RescueRoutes';
+import { rescueExitDoors, rescueRoomMouths } from './RescueRoutes';
 
 /** Boundary of the same room-floor union used by movement, with physical door mouths cut out. */
 export function rescueRoomWalls(layout: RescueLayout, settings: SceneSettings) {
@@ -16,18 +16,18 @@ export function rescueRoomWalls(layout: RescueLayout, settings: SceneSettings) {
   };
   for (let index = 0; index < layout.rooms.length; index++) {
     const room = layout.rooms[index];
-    const mouths = rescueRoomMouths(layout, index);
+    const floor = rescueRoomFloor(room), mouths = rescueRoomMouths(layout, index);
     const openings = mouths.map(({ wheel: i, port }) => {
       const wheel = layout.wheels[i], angle = port * Math.PI / 2;
       const edge = Math.cos(rescueMouthHalfAngle) * wheel.radius, half = Math.sin(rescueMouthHalfAngle) * wheel.radius;
       return { x: wheel.center[0] + Math.sin(angle) * edge, z: wheel.center[1] - Math.cos(angle) * edge, half, vertical: port % 2 !== 0 };
     });
-    const xs = [...new Set(room.floor.flatMap(r => [r[0], r[2]]))];
-    const zs = [...new Set(room.floor.flatMap(r => [r[1], r[3]]))];
+    const xs = [...new Set(floor.flatMap(r => [r[0], r[2]]))];
+    const zs = [...new Set(floor.flatMap(r => [r[1], r[3]]))];
     for (const mouth of openings) (mouth.vertical ? zs : xs).push((mouth.vertical ? mouth.z : mouth.x) - mouth.half,
       (mouth.vertical ? mouth.z : mouth.x) + mouth.half);
     xs.sort((a, b) => a - b); zs.sort((a, b) => a - b);
-    const inside = (x: number, z: number) => room.floor.some(r => x > r[0] && x < r[2] && z > r[1] && z < r[3]);
+    const inside = (x: number, z: number) => floor.some(r => x > r[0] && x < r[2] && z > r[1] && z < r[3]);
     const wall = (x: number, z: number, ex: number, ez: number) => {
       const cx = (x + ex) / 2, cz = (z + ez) / 2, vertical = x === ex;
       if (openings.some(m => m.vertical === vertical && Math.abs((vertical ? cx - m.x : cz - m.z)) < .0001
@@ -43,10 +43,11 @@ export function rescueRoomWalls(layout: RescueLayout, settings: SceneSettings) {
       if (!inside(cx, ez + .00001)) wall(x, ez, ex, ez);
     }
   }
-  for (const wheel of layout.wheels) if (rescueExitWheel(wheel)) {
+  for (const { wheel: index, exit } of rescueExitDoors(layout)) {
+    const wheel = layout.wheels[index];
     const half = Math.sin(rescueMouthHalfAngle) * wheel.radius, edge = Math.cos(rescueMouthHalfAngle) * wheel.radius;
     for (const side of [-1, 1]) add(wheel.center[0] + side * half, wheel.center[1] + edge,
-      layout.exit[0] + side * half, layout.exit[1] - layout.safeRadius - .15);
+      exit.center[0] + side * half, exit.center[1] - layout.safeRadius - .15);
   }
   // Merge grid edges before baking so a continuous wall has no bevel seams at rectangle joins.
   runs.sort((a, b) => a.angle - b.angle

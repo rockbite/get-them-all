@@ -6,6 +6,7 @@ import type { RescueView } from '../engine/RescueView';
 import type { RescueSave } from '../storage/RescueSave';
 import type { HudKit } from '../ui/HudKit';
 import type { RescueMiniGame } from '../ui/minigame/RescueMiniGame';
+import { rescueTimerDelay } from '../game/minigame/RescuePuzzle';
 import { rescueLayouts, rescueMaximumReward } from '../game/minigame/RescueLayout';
 import { attachRescueConsole } from './attachRescueConsole';
 import solutions from '../../tools/puzzles/solutions.json';
@@ -36,8 +37,10 @@ export function attachRescueDebug(options: DebugOptions) {
     const solution = solutions.find(row => row.id === puzzle.layout.id);
     if (!solution) throw Error('No recorded solution for this puzzle.');
     const dt = 1 / 60;
-    const wait = () => { for (let i = 0; i < 360 && !puzzle.lost; i++) puzzle.update(dt); };
-    wait();
+    const settle = Math.min(6, solution.settleSeconds);
+    const wait = (seconds = settle) => { for (let i = 0; i < seconds / dt && !puzzle.lost; i++) puzzle.update(dt); };
+    // The timers would start by themselves after this delay.
+    wait(Math.min(settle, rescueTimerDelay));
     for (const [wheel, direction] of solution.solution) {
       if (puzzle.finished || puzzle.lost) break;
       const target = puzzle.wheels[wheel].angle + direction * Math.PI / 2;
@@ -59,12 +62,30 @@ export function attachRescueDebug(options: DebugOptions) {
         playSound('gemCollect');
         context.print(`Added 50 gems. Balance: ${formatRings(progress.gems)} gems.`);
       } });
-    registry.register({ name: 'puzzle', args: '<1-10>', help: 'Open an unlocked Rescue puzzle.', execute(args) {
+    registry.register({ name: 'puzzle', args: `<1-${rescueLayouts.length}>`, help: 'Open an unlocked Rescue puzzle.', execute(args) {
       const id = Number(args[0]);
-      if (!Number.isInteger(id) || id < 1 || id > rescueLayouts.length) throw Error('Use puzzle 1 through 10.');
+      if (!Number.isInteger(id) || id < 1 || id > rescueLayouts.length) throw Error(`Use puzzle 1 through ${rescueLayouts.length}.`);
       if (progress.status(id) === 'locked') throw Error('Complete the previous puzzle first.');
       debug.close(); options.openLevel(id);
     } });
+    registry.register({ name: 'try', args: `<1-${rescueLayouts.length}>`, help: 'Play any Rescue puzzle, locked or not. Saves nothing.', execute(args) {
+      const id = Number(args[0]);
+      if (args.length !== 1 || !Number.isInteger(id) || id < 1 || id > rescueLayouts.length)
+        throw Error(`Use try 1 through ${rescueLayouts.length}.`);
+      debug.close(); mini.open(id, undefined, undefined, true);
+    } });
+    registry.register({ name: 'reset-wooden-door', args: '', help: 'Show the wooden door introduction again. Keeps levels and gems.',
+      button: { label: 'Reset wooden door' }, execute(args, context) {
+        if (args.length) throw Error('Use reset-wooden-door on its own.');
+        progress.resetWoodenDoorIntro();
+        context.print('The wooden door introduction plays the next time you open level 11.');
+      } });
+    registry.register({ name: 'reset-vip', args: '', help: 'Show the VIP introduction again. Keeps levels and gems.',
+      button: { label: 'Reset VIP' }, execute(args, context) {
+        if (args.length) throw Error('Use reset-vip on its own.');
+        progress.resetVipIntro();
+        context.print('The VIP introduction plays the next time you open a VIP level, such as level 21.');
+      } });
     registry.register({ name: 'win', args: '', help: 'Complete the current stage: the open puzzle, the next puzzle on the Rescue map, or the next attraction part in the park (free).',
       button: { label: 'Win stage' }, execute(args, context) {
         if (args.length) throw Error('Use win without arguments.');

@@ -27,3 +27,8 @@ export function sampleWalk(target: InstancedBufferAttribute, index: number, phas
     weight,
   );
 }
+
+/** The same up-and-down step as the walker shader, for things a walker wears. */
+export function walkBob(phase: number, speed: number) {
+  return Math.min(1, speed / FULL_STRIDE_SPEED) * .04 * Math.abs(Math.cos(phase));
+}

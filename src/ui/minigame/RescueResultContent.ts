@@ -1,6 +1,7 @@
 import { Container } from 'pixi.js';
 import { BigNumber } from '../../game-data/BigNumber';
 import { formatRings } from '../../game-data/formatAmount';
+import { rescueMaximumReward } from '../../game/minigame/RescueLayout';
 import type { RescueBestReward, RescuePuzzle } from '../../game/minigame/RescuePuzzle';
 import { t } from '../../localization';
 import type { GameLabel } from '../GameLabel';
@@ -42,13 +43,16 @@ export class RescueResultContent {
 
   show(puzzle: RescuePuzzle, best: RescueBestReward, cssScale: number, mode: 'result' | 'exit' = 'result') {
     if (this.puzzle !== puzzle) { this.puzzle = puzzle; this.elapsed = 0; }
-    this.target = puzzle.rescued / puzzle.survivors.length;
-    this.maximum.set(puzzle.survivors.length).mul(puzzle.rewardPerSurvivor);
+    this.maximum.set(rescueMaximumReward(puzzle.layout));
     this.missing.set(this.maximum).sub(puzzle.reward);
+    // Red-hat rewards shrink with time, so a full rescue can still fall short of every gem.
+    const complete = puzzle.reward.compareTo(this.maximum) >= 0;
+    this.target = puzzle.layout.vipReward ? new BigNumber().set(puzzle.reward).div(this.maximum).mul(new BigNumber('1000')).toNativeInt() / 1000
+      : puzzle.rescued / puzzle.survivors.length;
     this.label(this.title, mode === 'exit' ? t('Exit') : t(puzzle.lost ? 'Rescue complete' : 'All survivors rescued!'), 302);
     this.label(this.attempt, t('This attempt'), 290);
     this.label(this.count, t('{saved}/{total}', { saved: formatRings(puzzle.reward), total: formatRings(this.maximum) }), 110);
-    this.label(this.missed, puzzle.rescued < puzzle.survivors.length
+    this.label(this.missed, !complete
       ? t('Gems missed: {amount}', { amount: formatRings(this.missing) }) : t('All gems collected!'), 294);
     const bestReward = puzzle.reward.compareTo(best.amount) > 0 ? puzzle.reward : best.amount;
     this.label(this.best, t('Best: {amount}/{total}', { amount: formatRings(bestReward), total: formatRings(this.maximum) }), 290);

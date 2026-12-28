@@ -1,6 +1,7 @@
-import { BufferGeometry, Float32BufferAttribute, Group } from 'three/webgpu';
+import { BufferGeometry, Color, Float32BufferAttribute, Group } from 'three/webgpu';
 import type { SceneArt } from '../batch/SceneArt';
 import type { RescuePuzzle } from './RescuePuzzle';
+import { rescueGroups } from './RescueGroups';
 import { rescueDeparturePort } from './RescueRoutes';
 import { rescueFlowPaths, type RescueFlowPath } from './RescueFlowPaths';
 
@@ -13,16 +14,18 @@ export class RescueFlowArt {
   constructor(art: SceneArt, puzzle: RescuePuzzle) {
     this.paths = rescueFlowPaths(puzzle.layout).map(path => {
       const part = art.ground.part(flowArrows(path), 2);
-      part.color.set(0x8d9693); part.opacity = .42; part.position.y = .028;
+      const own = path.group && rescueGroups[path.group];
+      const idle = new Color(own ?? 0x8d9693), busy = own === undefined ? new Color(0x6c929b) : new Color(own);
+      part.color.copy(idle); part.opacity = .42; part.position.y = .028;
       this.root.add(part);
-      return { path, part };
+      return { path, part, idle, busy };
     });
   }
 
   select(wheel: number) { this.selected = wheel; }
 
   pose(puzzle: RescuePuzzle) {
-    for (const { path, part } of this.paths) {
+    for (const { path, part, idle, busy } of this.paths) {
       let departing = false;
       if (path.fromWheel === this.selected && this.selected >= 0) {
         const wheel = puzzle.wheels[this.selected], layout = puzzle.layout.wheels[this.selected];
@@ -35,7 +38,7 @@ export class RescueFlowArt {
         }
       }
       part.opacity = this.selected < 0 ? .42 : departing ? .75 : path.fromWheel === this.selected ? .5 : .27;
-      part.color.set(departing ? 0x6c929b : 0x8d9693);
+      part.color.copy(departing ? busy : idle);
     }
   }
 

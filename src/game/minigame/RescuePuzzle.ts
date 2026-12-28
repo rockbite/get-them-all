@@ -7,15 +7,22 @@ export type { RescueLayout, RescueWheelLayout } from './RescueLayout';
 import { referenceSettings } from '../settings';
 import { RescueTraffic } from './RescueTraffic';
 import { RescueEncounters } from './RescueEncounters';
+import { RescueWoodenDoor } from './RescueWoodenDoor';
+import type { RescueGroup } from './RescueGroups';
+import { rescueExits } from './RescueRoutes';
+import { RescueVipReward } from './RescueVipReward';
 
 // Count a drag once the door itself has turned one detent (22.5°) from the grip point.
 const moveThreshold = 2 * Math.PI / 16;
+/** Seconds a fresh attempt waits before its timers start by themselves; touching a door starts them at once. */
+export const rescueTimerDelay = 1;
 
 export type RescueState = 'walking' | 'rescued' | 'lost';
-export type RescueArea = 'people' | 'zombies' | 'holding' | 'wheel' | 'exit';
-type RescueMotion = 'queue' | 'entering' | 'riding' | 'walking' | 'hunt' | 'safe' | 'attacking' | 'bitten';
+export type RescueArea = 'people' | 'zombies' | 'holding' | 'den' | 'wheel' | 'exit';
+type RescueMotion = 'queue' | 'entering' | 'riding' | 'walking' | 'hunt' | 'safe' | 'attacking' | 'bitten' | 'pounding';
 export interface RescueActor {
   readonly zombie: boolean;
+  readonly group: RescueGroup;
   area: RescueArea;
   /** Physical room identity; several rooms can have the same purpose. */
   room: number;
@@ -23,6 +30,8 @@ export interface RescueActor {
   resumeMotion: RescueMotion;
   partner?: RescueActor;
   encounterAge: number;
+  /** Came through a broken wooden door: hunts this room, then follows its arrows like everyone else. */
+  breached: boolean;
   wheel: number;
   pocket: number;
   slot: number;
@@ -63,13 +72,20 @@ export class RescuePuzzle {
   readonly zombies: RescueActor[] = [];
   readonly actors: RescueActor[] = [];
   readonly wheels: RescueWheel[];
+  readonly woodenDoors: RescueWoodenDoor[] = [];
   readonly reward = new BigNumber();
   readonly rewardPerSurvivor: BigNumber;
+  /** Present on levels with red-hat people. */
+  readonly vipReward?: RescueVipReward;
+  private readonly exits;
   private readonly traffic: RescueTraffic;
   private readonly encounters: RescueEncounters;
   private draggingWheel = -1;
   private dragStartAngle = 0;
   private dragCounted = false;
+  /** The wooden doors and the VIP reward are counting down. */
+  private started = false;
+  private untouched = 0;
   moveCount = 0;
   rescued = 0;
   lost = 0;
@@ -81,11 +97,21 @@ export class RescuePuzzle {
     this.validate();
     this.wheels = layout.wheels.map(() => ({ angle: 0, previousAngle: 0, angularSpeed: 0, drive: new HandCrankDrive() }));
     this.rewardPerSurvivor = new BigNumber(layout.rewardPerSurvivor);
+    if (layout.vipReward) this.vipReward = new RescueVipReward(layout.vipReward);
+    this.exits = rescueExits(layout);
     layout.rooms.forEach((room, i) => this.spawn(room, i));
     for (const group of layout.wheelPassengers ?? []) this.spawn({
-      kind: group.kind, wheel: group.wheel, port: group.pocket, spawn: layout.wheels[group.wheel].center,
+      kind: group.kind, group: group.group, wheel: group.wheel, port: group.pocket, spawn: layout.wheels[group.wheel].center,
       count: group.count, columns: 2, wheelCount: group.count,
     }, -1);
+    layout.rooms.forEach((room, i) => {
+      if (!room.woodenDoor) return;
+      const { spawn, count, columns, seconds } = room.woodenDoor, first = this.zombies.length;
+      this.spawn({ kind: 'zombies', wheel: room.wheel, port: room.port, spawn, count, columns }, i);
+      const zombies = this.zombies.slice(first);
+      for (const zombie of zombies) { zombie.area = 'den'; zombie.motion = 'pounding'; zombie.yaw = Math.PI; }
+      this.woodenDoors.push(new RescueWoodenDoor(i, seconds, zombies));
+    });
     this.traffic = new RescueTraffic(this, wingThickness, wallThickness);
     this.encounters = new RescueEncounters(this);
   }
@@ -95,15 +121,15 @@ export class RescuePuzzle {
     if (![this.crank.gearRatio, this.crank.rating].every(n => Number.isFinite(n) && n > 0)) throw Error('Invalid rescue crank');
   }
 
-  private spawn(room: Pick<RescueRoomLayout, 'kind' | 'wheel' | 'port' | 'spawn' | 'count' | 'columns' | 'wheelCount'>, roomIndex: number) {
+  private spawn(room: Pick<RescueRoomLayout, 'kind' | 'group' | 'wheel' | 'port' | 'spawn' | 'count' | 'columns' | 'wheelCount'>, roomIndex: number) {
     const zombie = room.kind === 'zombies';
     const [centerX, centerZ] = room.spawn, columns = room.columns;
     for (let i = 0; i < room.count; i++) {
       const rowLane = zombie && !this.layout.wheels[room.wheel].outlets
         ? Number(Math.floor(i / columns) > 0) : Number(i % columns >= columns / 2);
       const lane = room.port === 3 ? 1 - rowLane : rowLane;
-      const actor: RescueActor = { zombie, area: room.kind, room: roomIndex, motion: 'queue', wheel: -1, pocket: -1, slot: i, lane, queueRank: 0,
-        resumeMotion: 'queue', encounterAge: 0,
+      const actor: RescueActor = { zombie, group: room.group ?? 'survivor', area: room.kind, room: roomIndex, motion: 'queue', wheel: -1, pocket: -1, slot: i, lane, queueRank: 0,
+        resumeMotion: 'queue', encounterAge: 0, breached: false,
         queueWheel: room.wheel, queuePort: room.port,
         port: 0, radial: 0, across: 0, previousX: 0, previousZ: 0, poseVx: 0, poseVz: 0, gaitSpeed: 0,
         x: centerX + (i % columns - (columns - 1) / 2) * .72,
@@ -145,6 +171,7 @@ export class RescuePuzzle {
   beginDrag(wheel: number) {
     if (this.draggingWheel >= 0 || this.finished || !Number.isInteger(wheel) || wheel < 0 || wheel >= this.wheels.length) return false;
     this.draggingWheel = wheel;
+    this.started = true;
     this.dragStartAngle = this.wheels[wheel].angle;
     this.dragCounted = false;
     return true;
@@ -166,8 +193,11 @@ export class RescuePuzzle {
   private resolve() {
     for (const actor of this.survivors) {
       if (actor.state !== 'walking' || actor.motion === 'bitten') continue;
-      if (actor.area === 'exit' && Math.hypot(actor.x - this.layout.exit[0], actor.z - this.layout.exit[1]) < this.layout.safeRadius - .15) {
-        actor.state = 'rescued'; this.rescued++; this.reward.add(this.rewardPerSurvivor);
+      if (actor.area !== 'exit') continue;
+      const { center } = this.exits[-1 - actor.room];
+      if (Math.hypot(actor.x - center[0], actor.z - center[1]) < this.layout.safeRadius - .15) {
+        actor.state = 'rescued'; this.rescued++;
+        this.reward.add(this.rewardFor(actor));
         actor.celebration = 1;
       }
     }
@@ -184,6 +214,15 @@ export class RescuePuzzle {
         actor.celebration = Math.max(0, actor.celebration - dt * 1.3);
       }
       this.encounters.advance(dt);
+      // Introductions and menus pause this clock, so the player always gets the whole delay on an open board.
+      if (!this.started) this.started = (this.untouched += dt) > rescueTimerDelay + 1e-6;
+      if (this.started && !this.finished) this.vipReward?.advance(dt);
+      for (const door of this.woodenDoors) if (door.advance(dt, this.started && !this.finished)) {
+        this.traffic.openWoodenDoor(door.room);
+        for (const zombie of door.zombies) {
+          zombie.area = this.layout.rooms[door.room].kind; zombie.motion = 'hunt'; zombie.breached = true;
+        }
+      }
       for (const wheel of this.wheels) {
         wheel.previousAngle = wheel.angle;
         // Only sampled drag input turns a puzzle door, with no flywheel buildup or coasting.
@@ -201,6 +240,10 @@ export class RescuePuzzle {
     }
   }
 
+  private rewardFor(actor: RescueActor) {
+    return actor.group === 'vip' ? this.vipReward!.amount : this.rewardPerSurvivor;
+  }
+
   private stopDoors() {
     this.draggingWheel = -1;
     for (const wheel of this.wheels) { wheel.drive.reset(); wheel.angularSpeed = 0; }
@@ -210,7 +253,7 @@ export class RescuePuzzle {
   debugRescueAll() {
     for (const actor of this.survivors) if (actor.state === 'walking') {
       actor.state = 'rescued'; actor.area = 'exit'; actor.moving = false;
-      this.rescued++; this.reward.add(this.rewardPerSurvivor);
+      this.rescued++; this.reward.add(this.rewardFor(actor));
     }
     this.stopDoors();
   }
@@ -224,7 +267,10 @@ export class RescuePuzzle {
 /** Retrying can improve the displayed prize, never accumulate the same rescue twice. */
 export class RescueBestReward {
   readonly amount = new BigNumber();
+  /** Most people saved in one attempt; with timed rewards this is not always the best-paid one. */
+  rescued = 0;
   record(puzzle: RescuePuzzle) {
+    this.rescued = Math.max(this.rescued, puzzle.rescued);
     if (puzzle.reward.compareTo(this.amount) > 0) this.amount.set(puzzle.reward);
   }
 }

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { BigNumber } from '../../src/game-data/BigNumber';
-import { rescueLayouts, rescueMaximumReward } from '../../src/game/minigame/RescueLayout';
+import { rescueLayouts, rescueMaximumReward, rescueSurvivorCount } from '../../src/game/minigame/RescueLayout';
 import { RescuePuzzle } from '../../src/game/minigame/RescuePuzzle';
 import { accountEpochKey } from '../../src/storage/accountEpoch';
 import { RESCUE_SAVE_KEY, RescueSave } from '../../src/storage/RescueSave';
@@ -23,7 +23,7 @@ class MemoryStorage implements Storage {
   clear() { this.values.clear(); }
 }
 
-test('first run exposes only level one and all ten full rescues persist their sequential unlocks', () => {
+test('first run exposes only level one and all full rescues persist their sequential unlocks', () => {
   const storage = new MemoryStorage(), total = new BigNumber();
   let save = new RescueSave(storage);
   assert.equal(storage.length, 0, 'reading first run does not write or adopt campaign data');
@@ -42,9 +42,9 @@ test('first run exposes only level one and all ten full rescues persist their se
     assert.equal(save.completedCount, level.id);
     assert.equal(save.gems.compareTo(total), 0);
   }
-  assert.equal(save.completedCount, 10);
-  assert.equal(save.gems.compareTo(new BigNumber('124')), 0);
-  assert.equal(storage.writes, 10, 'one atomic write per result');
+  assert.equal(save.completedCount, 30);
+  assert.equal(save.gems.compareTo(new BigNumber('504')), 0);
+  assert.equal(storage.writes, 30, 'one atomic write per result');
 });
 
 test('partial exits and replays grant only the improvement and never unlock the next level', () => {
@@ -83,10 +83,10 @@ test('best rescued distinguishes unplayed and zero-rescue attempts, survives rel
   save.settle(1, new BigNumber('3'), false);
   assert.equal(new RescueSave(storage).bestRescued(1), 10);
   for (const level of rescueLayouts) {
-    save.settle(level.id, rescueMaximumReward(level), true);
-    assert.equal(save.bestRescued(level.id), level.id === 7 ? 16 : 12);
+    save.settle(level.id, rescueMaximumReward(level), true, rescueSurvivorCount(level));
+    assert.equal(save.bestRescued(level.id), rescueSurvivorCount(level));
   }
-  assert.equal(save.gems.toNativeInt(), 124);
+  assert.equal(save.gems.toNativeInt(), 504);
 });
 
 test('completion is an explicit full-rescue result, independent of whether more gems are paid', () => {
@@ -142,7 +142,7 @@ test('profile and the original two introduction views survive reload', () => {
 
 test('invalid results, unknown levels and locked levels cannot affect persistence', () => {
   const storage = new MemoryStorage(), save = new RescueSave(storage);
-  for (const id of [0, 11, NaN, 1.5]) {
+  for (const id of [0, 31, NaN, 1.5]) {
     assert.throws(() => save.status(id));
     assert.throws(() => save.settle(id, new BigNumber('1'), false));
   }
@@ -165,7 +165,7 @@ test('corrupt and future saves surface an error without replacing the saved evid
     saved => { saved.data.gems = 'lots'; },
     saved => { saved.data.gems = '-1e0'; },
     saved => { saved.data.puzzles = []; },
-    saved => { saved.data.puzzles[11] = { best: '1e0', completed: false }; },
+    saved => { saved.data.puzzles[16] = { best: '1e0', completed: false }; },
     saved => { saved.data.puzzles[1] = { best: '1.3e1', completed: false }; },
     saved => { saved.data.puzzles[1] = { best: '1e0', completed: true }; },
     saved => { saved.data.puzzles[2] = { best: '1.2e1', completed: true }; },
@@ -301,8 +301,70 @@ test('stale windows and reset sessions cannot grant debug gems over newer state'
   assert.equal(new RescueSave(storage).gems.compareTo(BigNumber.ZERO), 0);
 });
 
+test('the wooden door briefing is remembered once and older saves still see it', () => {
+  const storage = new MemoryStorage();
+  let save = new RescueSave(storage);
+  save.recordRescueIntro();
+  save = new RescueSave(storage);
+  assert.equal(save.needsWoodenDoorIntro, true);
+  save.recordWoodenDoorIntro();
+  save = new RescueSave(storage);
+  assert.equal(save.needsWoodenDoorIntro, false);
+  save.settle(1, rescueMaximumReward(rescueLayouts[0]), true);
+  const gems = save.gems.toSaveString();
+  save.resetWoodenDoorIntro();
+  save = new RescueSave(storage);
+  assert.equal(save.needsWoodenDoorIntro, true);
+  assert.equal(save.needsRescueIntro, true, 'the first introduction keeps its own count');
+  assert.equal(save.status(1), 'completed'); assert.equal(save.gems.toSaveString(), gems);
+});
+
+test('a result of the removed level 27 does not count for the present one, and its gems stay', () => {
+  const storage = new MemoryStorage();
+  let save = new RescueSave(storage);
+  for (const level of rescueLayouts) if (level.id < 27) save.settle(level.id, rescueMaximumReward(level), true, rescueSurvivorCount(level));
+  const saved = JSON.parse(storage.getItem(RESCUE_SAVE_KEY)!);
+  saved.data.gems = '4.52e2';
+  // A full rescue had twelve people; an unfinished one is recognized by the introduction every player of that level saw.
+  for (const [result, tutorials] of [[{ best: '1.2e1', completed: true }, {}], [{ best: '1.2e1', completed: true }, { glassDoorIntroSeen: true }],
+    [{ best: '8e0', completed: false }, { glassDoorIntroSeen: true }]] as const) {
+    const old = structuredClone(saved);
+    old.data.puzzles[27] = result; Object.assign(old.data.tutorials, tutorials);
+    storage.setItem(RESCUE_SAVE_KEY, JSON.stringify(old));
+    save = new RescueSave(storage);
+    assert.equal(save.completedCount, 26); assert.equal(save.gems.compareTo(new BigNumber('452')), 0);
+    assert.equal(save.status(27), 'available'); assert.equal(save.bestRescued(27), undefined);
+    save.settle(27, new BigNumber('8'), false);
+    save = new RescueSave(storage);
+    assert.equal(save.bestRescued(27), 8, 'a new result stays'); assert.equal(save.gems.compareTo(new BigNumber('460')), 0);
+    save.settle(27, new BigNumber('16'), true);
+    save = new RescueSave(storage);
+    assert.equal(save.status(27), 'completed'); assert.equal(save.status(28), 'available');
+  }
+});
+
+test('the VIP briefing is remembered on its own, and saves from before it still load and see it', () => {
+  const storage = new MemoryStorage();
+  let save = new RescueSave(storage);
+  save.recordWoodenDoorIntro();
+  save = new RescueSave(storage);
+  assert.equal(save.needsVipIntro, true);
+  save.recordVipIntro();
+  save = new RescueSave(storage);
+  assert.equal(save.needsVipIntro, false);
+  assert.equal(save.needsWoodenDoorIntro, false);
+  save.settle(1, rescueMaximumReward(rescueLayouts[0]), true);
+  const gems = save.gems.toSaveString();
+  save.resetVipIntro();
+  save = new RescueSave(storage);
+  assert.equal(save.needsVipIntro, true);
+  assert.equal(save.needsWoodenDoorIntro, false, 'the door introduction keeps its own flag');
+  assert.equal(save.status(1), 'completed'); assert.equal(save.gems.toSaveString(), gems);
+});
+
 test('the developer win settles every board as an ordinary full rescue', () => {
   const save = new RescueSave(new MemoryStorage());
+  const expected = new BigNumber();
   for (const level of rescueLayouts) {
     const puzzle = new RescuePuzzle(level);
     puzzle.debugRescueAll();
@@ -310,6 +372,7 @@ test('the developer win settles every board as an ordinary full rescue', () => {
     assert.equal(puzzle.lost, 0);
     assert.equal(save.settle(level.id, puzzle.reward, true), true);
     assert.equal(save.status(level.id), 'completed');
+    expected.add(rescueMaximumReward(level));
   }
-  assert.equal(save.gems.compareTo(new BigNumber('124')), 0);
+  assert.equal(save.gems.compareTo(expected), 0);
 });

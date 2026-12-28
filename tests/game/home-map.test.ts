@@ -9,6 +9,7 @@ import type { HudKit } from '../../src/ui/HudKit';
 import type { HomeModel, RescueLevelStatus } from '../../src/ui/home/HomeModel';
 import { homeMarkerProviders, levelMarker, rescueMarker } from '../../src/ui/home/homeMarkers';
 import { RescueMapScreen } from '../../src/ui/home/RescueMapScreen';
+import { rescueRoadHeight, rescueRoadResolution } from '../../src/ui/home/RescueRoadLayout';
 import { homeFrame } from '../../src/ui/home/HomeLayout';
 import { rescueLayouts, rescueSurvivorCount } from '../../src/game/minigame/RescueLayout';
 
@@ -76,7 +77,7 @@ test('map redraws replace badge subscriptions, move attention to the next level,
   try {
     assert.equal(markers.state(rescueMarker).count, 1);
     assert.equal(badge.visible, true);
-    for (let completed = 0; completed <= 10; completed++) {
+    for (let completed = 0; completed <= 30; completed++) {
       state.completed = completed;
       state.revision++;
       map.refresh();
@@ -84,13 +85,13 @@ test('map redraws replace badge subscriptions, move attention to the next level,
       markers.requestRefresh();
       await Promise.resolve();
       const rows = markers.inspect();
-      for (let id = 1; id <= 10; id++) {
+      for (let id = 1; id <= 30; id++) {
         assert.equal(rows.find(row => row.id === levelMarker(id))!.registrations, 1,
           'each redraw retains exactly one badge subscriber per level');
         assert.equal(markers.state(levelMarker(id)).count, Number(id === completed + 1));
       }
-      assert.equal(markers.state(rescueMarker).count, Number(completed < 10));
-      assert.equal(badge.visible, completed < 10);
+      assert.equal(markers.state(rescueMarker).count, Number(completed < 30));
+      assert.equal(badge.visible, completed < 30);
     }
     map.destroy();
     tab.destroy({ children: true });
@@ -122,7 +123,7 @@ test('scrolling reaches every gate while clipped targets stay above the safe-are
       const reached = new Set<number>();
       for (let offset = 0; offset <= map.scroll.max + 50; offset += 50) {
         map.scroll.scrollTo(offset);
-        for (let id = 1; id <= 10; id++) {
+        for (let id = 1; id <= 30; id++) {
           if (!target(id).visible) continue;
           reached.add(id);
           const bounds = target(id).getBounds();
@@ -131,7 +132,7 @@ test('scrolling reaches every gate while clipped targets stay above the safe-are
           assert.ok(bounds.maxY <= frame.navigationY * frame.pixelsPerUnit + 1e-6);
         }
       }
-      assert.equal(reached.size, 10);
+      assert.equal(reached.size, 30);
     }
   } finally {
     if (original) Object.defineProperty(globalThis, 'getComputedStyle', original);
@@ -158,4 +159,8 @@ test('scrolling reuses the map cache and hidden offscreen hit targets cannot ope
     map.scroll.scrollTo(-100);
     assert.equal(map.scroll.offset, 0);
   } finally { map.destroy(); markers.dispose(); }
+});
+
+test('the whole road fits one texture on GPUs limited to 8192 pixels', () => {
+  assert.ok(rescueRoadHeight * rescueRoadResolution <= 8192 && rescueRoadResolution >= 1.5, `${rescueRoadResolution}`);
 });
