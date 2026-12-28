@@ -64,6 +64,12 @@ function matchRewardKind(layout: RescueLayout, progress: Record<string, unknown>
   return { ...rest, best: new BigNumber(layout.rewardPerSurvivor).mul(new BigNumber(String(rescued))).toSaveString() };
 }
 
+/** The removed level 27 had twelve people and always opened with an introduction of its own, which marked the save. */
+function playedRemovedLevel(progress: Record<string, unknown>, tutorials: Record<string, unknown>) {
+  return tutorials.glassDoorIntroSeen !== undefined
+    || progress.completed === true && amount(progress.best).toNativeInt() === 12;
+}
+
 function readBuild(value: unknown): BuildProgress {
   // Existing Rescue-only saves gain a fresh train without forcing the new first-run sequence.
   if (value === undefined) return { completed: 0, pending: null, introSeen: true };
@@ -98,8 +104,8 @@ function readSave(raw: string | null): RescueSavePayload {
   const puzzles: Record<string, LevelProgress> = {};
   for (const [key, value] of Object.entries(record(data.puzzles))) {
     if (!/^[1-9]\d*$/.test(key)) throw Error('Invalid saved Rescue level');
-    // Level 27 was removed. Its gems stay in the balance.
-    if (key === '27') continue;
+    // An earlier level 27 was removed. Its result does not count for the present one; its gems stay in the balance.
+    if (key === '27' && playedRemovedLevel(record(value), tutorials)) continue;
     const layout = rescueLayout(Number(key)), progress = matchRewardKind(layout, record(value)), best = amount(progress.best);
     const maximum = rescueMaximumReward(layout);
     if (typeof progress.completed !== 'boolean' || best.compareTo(maximum) > 0

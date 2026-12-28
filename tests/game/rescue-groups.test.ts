@@ -165,6 +165,32 @@ test('level 26 mixes its two colors in shared doors, then gives each its own pat
   assert.ok([...purple].filter(door => !plain.has(door)).length >= 2);
 });
 
+test('levels 27 to 30 mix two colors, need every door, and only 29 and 30 have timed walls', () => {
+  for (const id of [27, 28, 29, 30]) {
+    const layout = rescueLayout(id), puzzle = new RescuePuzzle(layout);
+    assert.deepEqual(layout.exits!.map(exit => exit.group), ['purple']);
+    assert.equal(puzzle.survivors.filter(person => person.group === 'purple').length, 8);
+    assert.equal(puzzle.survivors.filter(person => person.group === 'survivor').length, 8);
+    assert.deepEqual(puzzle.woodenDoors.map(door => door.seconds), id < 29 ? [] : [10, 10]);
+    assert.equal(new Set(solution(id).map(([wheel]) => wheel)).size, layout.wheels.length, `Puzzle ${id}`);
+    for (const settle of [1, 3]) assert.ok(replaySolution(layout, solution(id), 1 / 60, settle).passed, `${id} ${settle}`);
+    if (id >= 29) assert.ok(replaySolution(layout, solution(id), 1 / 60, 12).lost > 0, 'dawdling lets the zombies in');
+  }
+});
+
+test('levels 27 to 30 punish a wrong door at most steps of the solution', () => {
+  for (const id of [27, 28, 29, 30]) {
+    const layout = rescueLayout(id), moves = solution(id);
+    let risky = 0;
+    moves.forEach(([wheel, direction], step) => {
+      const wrong = layout.wheels.flatMap((_, other) => [-1, 1].map(turn => [other, turn]))
+        .filter(([other, turn]) => other !== wheel || turn !== direction);
+      if (wrong.some(move => replaySolution(layout, [...moves.slice(0, step), move], 1 / 30, 1.6).lost > 0)) risky++;
+    });
+    assert.ok(risky >= moves.length * .7, `Puzzle ${id}: ${risky} of ${moves.length}`);
+  }
+});
+
 test('malformed groups, exits and rewards are rejected', () => {
   const broken = (change: (layout: any) => void) => {
     const layout = structuredClone(rescueLayout(vips)) as any;
