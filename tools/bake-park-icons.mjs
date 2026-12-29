@@ -4,6 +4,8 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { PNG } from 'pngjs';
 import { blur } from './bake-clay.mjs';
+import { bakeBuildProgress } from './bake-build-progress.mjs';
+import { bakeRescueSafeZone } from './bake-rescue-safe-zone.mjs';
 
 const size = 144, samples = 4;
 const rounded = (x, y, left, top, right, bottom, r) => {
@@ -31,15 +33,15 @@ function bake(name, inside, color) {
   writeFileSync(new URL('../assets/raw/hud/' + name + '.png', import.meta.url), PNG.sync.write(image));
 }
 // Preserve the selected generated artwork; only trim transparent padding and downsample for the HUD.
-function bakeHappiness() {
-  const source = PNG.sync.read(readFileSync(new URL('../assets/raw/park/happiness-smile.png', import.meta.url)));
+function bakeGeneratedIcon(file, alias, trimAlpha = 1) {
+  const source = PNG.sync.read(readFileSync(new URL('../assets/raw/' + file, import.meta.url)));
   let left = source.width, top = source.height, right = -1, bottom = -1;
   for (let y = 0; y < source.height; y++) for (let x = 0; x < source.width; x++) {
-    if (source.data[(y * source.width + x) * 4 + 3] <= 1) continue;
+    if (source.data[(y * source.width + x) * 4 + 3] <= trimAlpha) continue;
     left = Math.min(left, x); right = Math.max(right, x);
     top = Math.min(top, y); bottom = Math.max(bottom, y);
   }
-  if (right < left) throw Error('Empty Happiness artwork');
+  if (right < left) throw Error('Empty ' + alias + ' artwork');
   const step = Math.max(right - left + 1, bottom - top + 1) / (size - 16);
   const originX = (left + right + 1 - size * step) / 2;
   const originY = (top + bottom + 1 - size * step) / 2;
@@ -61,9 +63,13 @@ function bakeHappiness() {
     image.data[at + 2] = alpha ? Math.round(blue / alpha) : 0;
     image.data[at + 3] = Math.round(alpha / (step * step));
   }
-  writeFileSync(new URL('../assets/raw/hud/park-happiness.png', import.meta.url), PNG.sync.write(image));
+  writeFileSync(new URL('../assets/raw/hud/' + alias + '.png', import.meta.url), PNG.sync.write(image));
 }
-bakeHappiness();
+bakeGeneratedIcon('park/happiness-smile.png', 'park-happiness');
+// Ignore nearly transparent export speckles when finding the ticket's visible bounds.
+bakeGeneratedIcon('rescue/ticket-runner.png', 'rescue-ticket', 8);
+bakeBuildProgress();
+bakeRescueSafeZone();
 bake('park-gate', (x, y) => rounded(x, y, 14, 57, 130, 87, 9) || rounded(x, y, 57, 14, 87, 130, 9),
   (x, y) => {
     const hub = Math.hypot(x - 72, y - 72) < 23;

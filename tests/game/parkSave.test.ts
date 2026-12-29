@@ -30,6 +30,7 @@ function buildRide(save: RescueSave, id: number) {
 function fundedPark() {
   const storage = new MemoryStorage(), save = new RescueSave(storage);
   save.settle(1, rescueMaximumReward(rescueLayouts[0]), true);
+  save.settle(2, new BigNumber('4'), false);
   assert.equal(buildRide(save, parkAttractions[0].id), true);
   return { storage, save };
 }
@@ -91,13 +92,14 @@ test('Rescue-only and interrupted train saves migrate without treating old purch
 test('first attraction costs gems and commits the debit and unlock in one write', () => {
   const storage = new MemoryStorage(), save = new RescueSave(storage), first = parkAttractions[0];
   assert.equal(first.currency, 'gems');
-  assert.equal(first.cost.toNativeInt(), 12);
+  assert.equal(first.cost.toNativeInt(), 16);
   save.grantParkHappiness(new BigNumber('100'));
   const writes = storage.writes, revision = save.revision;
   assert.equal(buildRide(save, first.id), false, 'Happiness cannot pay the first gem price');
   assert.equal(storage.writes, writes);
   assert.equal(save.revision, revision);
   save.settle(1, rescueMaximumReward(rescueLayouts[0]), true);
+  save.settle(2, new BigNumber('4'), false);
   const before = storage.writes;
   assert.equal(buildRide(save, first.id), true);
   assert.equal(storage.writes, before + first.parts.length);
@@ -107,7 +109,7 @@ test('first attraction costs gems and commits the debit and unlock in one write'
   const restored = new RescueSave(storage);
   assert.deepEqual(restored.parkUnlocked, [first.id]);
   assert.equal(restored.gems.toSaveString(), '0');
-  assert.equal(restored.parkPopulation, 12);
+  assert.equal(restored.parkPopulation, 16);
   assert.equal(buildRide(save, first.id), false);
   assert.equal(storage.writes, before + first.parts.length, 'repeated unlocks never charge again');
 });
@@ -167,7 +169,7 @@ test('population follows cumulative best rescues and ignores retries, spending, 
 
 test('failed unlocks and reward writes leave wallets, unlocks, population and revision unchanged', () => {
   const { storage, save } = fundedPark(), attraction = parkAttractions[1];
-  save.addDebugGems();
+  while (save.gems.compareTo(attraction.cost) < 0) save.addDebugGems();
   const before = storage.getItem(RESCUE_SAVE_KEY), happiness = save.happiness, gems = save.gems;
   const unlocks = save.parkUnlocked, population = save.parkPopulation, revision = save.revision;
   const grant = new BigNumber('17'), encoded = grant.toSaveString(), used = BigNumber.poolStats().used;
@@ -251,22 +253,26 @@ test('reset clears park progress and invalidates old park sessions', () => {
 test('stages charge once, restore partial structures, and unlock only after the final part', () => {
   const storage = new MemoryStorage(), save = new RescueSave(storage), slide = parkAttractions[0];
   assert.equal(slide.key, 'slide');
-  assert.deepEqual(parkAttractions.map(a => a.parts.length), [2, 3, 4, 5, 5, 5, 5]);
+  assert.deepEqual(parkAttractions.map(a => a.parts.length), [2, 4, 3, 5, 5, 5, 5]);
   save.settle(1, rescueMaximumReward(rescueLayouts[0]), true);
   const writes = storage.writes;
   assert.equal(save.buildParkPart(slide.id, slide.parts[1].id), false, 'cannot skip the first part');
   assert.equal(save.buildParkPart(slide.id, slide.parts[0].id), true);
   assert.equal(storage.writes, writes + 1);
-  assert.equal(save.gems.compareTo(new BigNumber('6')), 0);
+  assert.equal(save.gems.compareTo(new BigNumber('8')), 0);
   assert.equal(save.parkParts(1), 1);
   assert.deepEqual(save.parkUnlocked, []);
   assert.equal(save.buildParkPart(slide.id, slide.parts[0].id), false, 'stale tap cannot purchase the next part');
   const restored = new RescueSave(storage);
   assert.equal(restored.parkParts(1), 1);
   assert.deepEqual(restored.parkUnlocked, []);
+  const beforeShortfall = storage.writes;
+  assert.equal(restored.buildParkPart(1, slide.parts[1].id), false, 'the ramp needs another 4 gems');
+  assert.equal(storage.writes, beforeShortfall);
+  restored.settle(2, new BigNumber('4'), false);
   storage.fail = true;
   assert.throws(() => restored.buildParkPart(1, slide.parts[1].id), /quota/);
-  assert.equal(restored.gems.compareTo(new BigNumber('6')), 0);
+  assert.equal(restored.gems.compareTo(new BigNumber('12')), 0);
   assert.equal(restored.parkParts(1), 1);
   storage.fail = false;
   assert.equal(restored.buildParkPart(1, slide.parts[1].id), true);
@@ -287,13 +293,41 @@ test('old one-purchase parks preserve attraction identity after Slide moves firs
     assert.equal(storage.getItem(RESCUE_SAVE_KEY), raw);
     assert.equal(restored.gems.toNativeInt(), 50);
     assert.equal(restored.happiness.toNativeInt(), 9);
-    const expected = count === 1 ? [2] : Array.from({ length: count }, (_, i) => i + 1);
+    const legacyKeys = ['trampoline', 'slide', 'teacups', 'ferris', 'bumper', 'swings', 'stage'].slice(0, count);
+    const expected = parkAttractions.filter(a => legacyKeys.includes(a.key)).map(a => a.id);
     assert.deepEqual(restored.parkUnlocked, expected);
     if (count === 1) {
       assert.equal(restored.parkParts(1), 0);
-      assert.equal(restored.parkParts(2), 3);
+      assert.equal(restored.parkParts(3), 3);
       assert.equal(restored.buildParkPart(1, 'supports'), true);
-      assert.equal(new RescueSave(storage).parkParts(2), 3);
+      assert.equal(new RescueSave(storage).parkParts(3), 3);
+    }
+  }
+});
+
+test('the teacup/trampoline swap retains partial paid construction through further purchases and reloads', () => {
+  for (const trampolineParts of [1, 2, 3]) {
+    const { storage, save } = fundedPark();
+    for (let i = 0; i < 4; i++) save.addDebugGems();
+    const payload = JSON.parse(storage.getItem(RESCUE_SAVE_KEY)!);
+    payload.data.park.parts = { slide: 2, trampoline: trampolineParts };
+    storage.setItem(RESCUE_SAVE_KEY, JSON.stringify(payload));
+    const before = storage.getItem(RESCUE_SAVE_KEY), writes = storage.writes;
+    let restored = new RescueSave(storage);
+    assert.equal(storage.getItem(RESCUE_SAVE_KEY), before);
+    assert.equal(storage.writes, writes, 'loading does not charge, refund or write');
+    assert.equal(restored.parkParts(3), trampolineParts);
+    const wallet = new BigNumber().set(restored.gems), teacups = parkAttractions[1];
+    for (const part of teacups.parts) {
+      assert.equal(restored.buildParkPart(teacups.id, part.id), true);
+      restored = new RescueSave(storage);
+      assert.equal(restored.parkParts(3), trampolineParts, 'a saved trampoline is never reset');
+    }
+    assert.equal(wallet.sub(restored.gems).compareTo(teacups.cost), 0);
+    if (trampolineParts < 3) {
+      const trampoline = parkAttractions[2];
+      assert.equal(restored.buildParkPart(trampoline.id, trampoline.parts[trampolineParts].id), true);
+      assert.equal(new RescueSave(storage).parkParts(3), trampolineParts + 1);
     }
   }
 });

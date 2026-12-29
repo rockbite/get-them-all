@@ -1,0 +1,69 @@
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - import "./tools/audio-mix" without a file extension (vite.config.ts:2:32). Add the file extension
+  - import "./CueCatalog" without a file extension (src/audio/CueMixSettings.ts:1:24). Add the file extension
+  - import "./MusicBlocks" without a file extension (src/audio/MusicSettings.ts:1:80). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 1104 modules transformed.
+rendering chunks...
+computing gzip size...
+../../../../private/tmp/gto-crank-decoy-final/index.html                                       1.95 kB │ gzip:   0.64 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/master-limiter.worklet-CXpDCUP3.js        5.42 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/logo-B2jGa-ZW.webp                        7.09 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/intro-DUEHRGlE.mp4                       71.53 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/index-DHSZt8Vt.css                        1.42 kB │ gzip:   0.62 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/webworkerAll-BPBpd5U0.js                  0.05 kB │ gzip:   0.06 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/web-GNwLxOMG.js                           0.12 kB │ gzip:   0.12 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/getTextureBatchBindGroup-CCXfkCDv.js      0.34 kB │ gzip:   0.26 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/rolldown-runtime-XKyaHtl9.js              0.72 kB │ gzip:   0.42 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/web-CM_KgaUW.js                           0.84 kB │ gzip:   0.40 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/RescuePlaytest-DtPN_ejS.js                0.96 kB │ gzip:   0.59 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/Cache-4agDQcrK.js                         1.10 kB │ gzip:   0.55 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/StartupScreen-D1A9eY1L.js                 2.49 kB │ gzip:   1.18 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/constants-FDmoybNx.js                     3.19 kB │ gzip:   1.12 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/StoreUpdateDialog-b6I2uiOT.js             3.45 kB │ gzip:   1.86 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/CrashReporting-BKdfSSLe.js                5.35 kB │ gzip:   2.20 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/canvasUtils-B0PSHfo5.js                   6.19 kB │ gzip:   2.08 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/dist-C5suvwuS.js                          7.74 kB │ gzip:   3.08 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/localization-CmxuhzGj.js                  8.56 kB │ gzip:   3.90 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/getTexelRangeRects-DuP1RPCf.js           11.44 kB │ gzip:   3.01 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/DOMPipe-CF6jTswa.js                      14.71 kB │ gzip:   4.61 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/init-B9WgPEe9.js                         15.40 kB │ gzip:   4.73 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/GCManagedHash-A0eQtRYS.js                19.32 kB │ gzip:   6.28 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/init-9KYE-SX2.js                         23.78 kB │ gzip:   8.21 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/HudKit-Bv3p--nA.js                       26.89 kB │ gzip:   9.99 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/CanvasRenderer-DLtcoUhg.js               27.32 kB │ gzip:   8.00 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/browserAll-DcWs6Tdi.js                   29.03 kB │ gzip:   7.26 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/BitmapFont-Bjw4aRnr.js                   33.48 kB │ gzip:  11.17 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/Filter-nrYm8ZNQ.js                       42.29 kB │ gzip:  12.11 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/RescueLayout-CiOVrwCZ.js                 51.33 kB │ gzip:   8.42 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/RenderTargetSystem-B6e2BD3v.js           59.86 kB │ gzip:  16.82 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/WebGPURenderer-XmoyBG4X.js               60.79 kB │ gzip:  17.41 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/GraphicsContext-BaiRqju6.js              62.27 kB │ gzip:  20.81 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/index-OAvsrWDj.js                        71.50 kB │ gzip:  24.25 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/CanvasPool-UaVMO-2h.js                   74.33 kB │ gzip:  24.19 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/WebGLRenderer-CFj6Imtl.js                76.05 kB │ gzip:  20.83 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/zh-CPjw6Th3.js                           85.77 kB │ gzip:  35.68 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/tr-Tymyh9EP.js                           90.41 kB │ gzip:  32.21 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/de-BDJJl4b1.js                           90.75 kB │ gzip:  32.30 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/pt-BR-6yhc3ARz.js                        90.94 kB │ gzip:  31.87 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/spanish-Bc5czlgM.js                      91.30 kB │ gzip:  31.94 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/it-DnLSeArH.js                           91.37 kB │ gzip:  31.62 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/fr-DF2yd2Jq.js                           93.86 kB │ gzip:  32.32 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/pl-pGDtJUUw.js                           94.05 kB │ gzip:  33.80 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/ko-CszdL76N.js                           95.42 kB │ gzip:  35.82 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/ja-C0XYvEee.js                          102.14 kB │ gzip:  36.85 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/attachRescueDebug-B8b_dazp.js           106.05 kB │ gzip:  23.99 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/ar-XJ818sbd.js                          115.67 kB │ gzip:  36.77 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/armenian-HNEMtGeO.js                    123.51 kB │ gzip:  38.17 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/ru-BMutYPl8.js                          124.17 kB │ gzip:  39.75 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/uk-CEirCcCg.js                          124.63 kB │ gzip:  39.58 kB
+../../../../private/tmp/gto-crank-decoy-final/assets/main-Q_l52DBM.js                      1,685.58 kB │ gzip: 459.54 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 813ms

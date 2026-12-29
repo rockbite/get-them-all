@@ -1,0 +1,44 @@
+[
+  {
+    "driverSpeed": 0.35,
+    "receiverSpeed": 1.2,
+    "rescued": 0,
+    "lost": 1,
+    "passed": false
+  },
+  {
+    "driverSpeed": 0.5,
+    "receiverSpeed": 1.2,
+    "rescued": 12,
+    "lost": 0,
+    "passed": true
+  },
+  {
+    "driverSpeed": 0.6,
+    "receiverSpeed": 1.2,
+    "rescued": 12,
+    "lost": 0,
+    "passed": true
+  },
+  {
+    "driverSpeed": 1.2,
+    "receiverSpeed": 0.35,
+    "rescued": 0,
+    "lost": 1,
+    "passed": false
+  },
+  {
+    "driverSpeed": 1.2,
+    "receiverSpeed": 0.5,
+    "rescued": 12,
+    "lost": 0,
+    "passed": true
+  },
+  {
+    "driverSpeed": 1.2,
+    "receiverSpeed": 0.6,
+    "rescued": 12,
+    "lost": 0,
+    "passed": true
+  }
+]

@@ -1,0 +1,13 @@
+import { build } from 'esbuild';
+import { readFile, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+const folder=path.dirname(fileURLToPath(import.meta.url));
+const result=await build({entryPoints:[path.join(folder,'src/app.mjs')],bundle:true,write:false,format:'iife',platform:'browser',target:['es2022'],minify:true,legalComments:'inline'});
+const css=await readFile(path.join(folder,'src/style.css'),'utf8');
+const font=(await readFile(path.resolve(folder,'../../public/assets/fonts/asap.woff2'))).toString('base64');
+const licenses=await Promise.all([readFile(path.resolve(folder,'../../node_modules/three/LICENSE'),'utf8'),readFile(path.resolve(folder,'../../public/assets/fonts/LICENSE-Asap.txt'),'utf8')]);
+const script=result.outputFiles[0].text.replace(/<\/script/gi,'<\\/script');
+const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5efe6"><meta name="description" content="Get Them Out: ten playable puzzle mechanic concepts, research and design recommendations."><title>Same Wheel, New Thinking — Get Them Out Puzzle Lab</title><style>@font-face{font-family:Asap;src:url(data:font/woff2;base64,${font}) format('woff2');font-style:normal;font-weight:100 900;font-display:swap}${css}</style></head><body><div id="app"></div><noscript>This interactive presentation requires JavaScript. All code and assets are included in this file.</noscript><script>${script}</script></body></html>`;
+await writeFile(path.join(folder,'index.html'),html+'\n<!-- Third-party notices\n'+licenses.join('\n\n')+'\n-->');
+console.log(`Built offline presentation: ${Math.round(Buffer.byteLength(html)/1024)} KB`);

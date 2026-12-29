@@ -1,0 +1,11 @@
+{
+  "width": 2048,
+  "height": 4015,
+  "textureCap": 4096,
+  "aliases": 558,
+  "uniqueFrames": 542,
+  "sourceAndGutterPixelsIdentical": true,
+  "framesDoNotOverlap": true,
+  "sourceScaleUnchanged": "2",
+  "atlas": "hud-75cb61decab7.png"
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="540" viewBox="0 0 500 540"><rect width="500" height="540" fill="#f6e9d8"/><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#8d816e"/></marker></defs>
+<rect x="230.52908288456746" y="126.05304970014427" width="38.941834230865055" height="47.89390059971147" fill="#e0cbb0"/>
+<rect x="156.05304970014427" y="200.52908288456746" width="47.89390059971148" height="38.94183423086506" fill="#e0cbb0"/>
+<rect x="90.52908288456746" y="266.05304970014424" width="38.94183423086506" height="113.41786741528827" fill="#e0cbb0"/>
+<rect x="90.52908288456746" y="340.52908288456746" width="113.41786741528828" height="38.941834230865055" fill="#e0cbb0"/>
+<rect x="296.05304970014424" y="340.52908288456746" width="113.41786741528828" height="38.941834230865055" fill="#e0cbb0"/>
+<rect x="370.52908288456746" y="266.05304970014424" width="38.94183423086506" height="113.41786741528827" fill="#e0cbb0"/>
+<rect x="370.52908288456746" y="60.529082884567515" width="38.94183423086506" height="113.41786741528824" fill="#e0cbb0"/>
+<rect x="296.05304970014424" y="60.529082884567515" width="113.41786741528828" height="38.94183423086503" fill="#e0cbb0"/>
+<rect x="230.52908288456746" y="266.05304970014424" width="38.941834230865055" height="47.89390059971148" fill="#e0cbb0"/>
+<rect x="296.05304970014424" y="200.52908288456746" width="47.89390059971148" height="38.94183423086506" fill="#e0cbb0"/>
+<polyline points="250,143 250,157" fill="none" stroke="#8d816e" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="187,220.00000000000003 173,220" fill="none" stroke="#8d816e" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="110,283 110,360 187,360" fill="none" stroke="#8d816e" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="313,360 390,360 390,283" fill="none" stroke="#8d816e" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="390,157 390,80 313,80" fill="none" stroke="#8d816e" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="250,283 250,297" fill="none" stroke="#8d816e" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="327,220.00000000000003 313,220" fill="none" stroke="#8d816e" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="250,423 250,441" fill="none" stroke="#8d816e" stroke-width="3" marker-end="url(#arrow)"/>
+<circle cx="250" cy="80" r="50" fill="#fff3df" stroke="#d8b995" stroke-width="3"/><text x="250" y="88" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold">A</text>
+<circle cx="110" cy="220" r="50" fill="#fff3df" stroke="#d8b995" stroke-width="3"/><text x="110" y="228" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold">B</text>
+<circle cx="250" cy="220" r="50" fill="#fff3df" stroke="#d8b995" stroke-width="3"/><text x="250" y="228" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold">C</text>
+<circle cx="390" cy="220" r="50" fill="#fff3df" stroke="#d8b995" stroke-width="3"/><text x="390" y="228" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold">D</text>
+<circle cx="250" cy="360" r="50" fill="#fff3df" stroke="#d8b995" stroke-width="3"/><text x="250" y="368" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold">E</text>
+<text x="250" y="525" font-family="sans-serif" font-size="18" text-anchor="middle">Puzzle 15 · Cross Circuit · A/E and B/C</text></svg>

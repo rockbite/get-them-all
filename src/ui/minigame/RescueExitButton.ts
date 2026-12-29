@@ -7,11 +7,13 @@ import { HudKit, ink, placeInline } from '../HudKit';
 import { HudInput } from '../HudInput';
 import { RewardFlight } from '../rewards/RewardFlight';
 
-/** A retained result button and one pooled gem flight per survivor. */
+/** A shared reward/exit card and one pooled gem flight per survivor. */
 export class RescueExitButton {
   readonly root = new Container({ label: 'Rescue exit and gems' });
-  private readonly button = this.root.addChild(new Container());
+  private readonly card = this.root.addChild(new Container({ label: 'Rescue exit card' }));
+  private readonly button = this.card.addChild(new Container());
   private readonly content = this.button.addChild(new Container({ eventMode: 'none' }));
+  private readonly reward = this.card.addChild(new Container({ eventMode: 'none' }));
   private readonly flightsRoot = this.root.addChild(new Container({ eventMode: 'none' }));
   private readonly input = new HudInput(this.button);
   private readonly plate;
@@ -33,11 +35,17 @@ export class RescueExitButton {
   private pulse = 0;
 
   constructor(kit: HudKit, capacity: number, exit: () => void) {
+    const background = kit.panel(this.card, 'panel', 0, 0, 340, 140);
+    background.scale.set(.8);
+    background.eventMode = 'none';
+    this.card.setChildIndex(background, 0);
+    this.button.position.set(16, 48);
+    this.reward.position.set(136, 24);
     this.plate = kit.clay(this.button, 'blue', 0, 0, 240, 50);
     this.button.setChildIndex(this.plate, 0);
-    this.title = kit.label(this.content, '', 0, 0, 19, ink, true);
-    this.gem = kit.icon(this.content, 'gem', 0, 0, 27, 0xffffff);
-    this.count = kit.label(this.content, '', 0, 0, 20, ink, true);
+    this.title = kit.label(this.content, '', 120, 23, 26, ink, true, .5);
+    this.gem = kit.icon(this.reward, 'gem', 0, 0, 27, 0xffffff);
+    this.count = kit.label(this.reward, '', 0, 0, 20, ink, true);
     this.gemScale = this.gem.scale.x;
     this.flights = Array.from({ length: capacity }, () => new RewardFlight(kit.icon(this.flightsRoot, 'gem', 0, 0, 24, 0xffffff)));
     this.flightScale = this.flights[0].sprite.scale.x;
@@ -54,7 +62,9 @@ export class RescueExitButton {
     return false;
   }
 
-  layout(y: number) { this.button.position.set(75, y); }
+  layout(y: number) {
+    this.card.position.set(59, y - 48);
+  }
 
   clear() {
     for (const flight of this.flights) flight.clear();
@@ -70,12 +80,13 @@ export class RescueExitButton {
     this.saved = puzzle.rescued; this.total = puzzle.survivors.length; this.language = language;
     this.title.text = t('Exit');
     this.count.text = t('{saved}/{total}', { saved: this.saved, total: this.total });
-    this.content.scale.set(1);
+    this.title.scale.set(1);
+    this.title.scale.set(Math.min(1, 216 / Math.max(1, this.title.width)));
+    this.reward.scale.set(1);
     this.gem.scale.set(this.gemScale);
-    const width = placeInline([this.title, this.gem, this.count], 0, 23, 10, .5);
+    const width = placeInline([this.gem, this.count], 0, 0, 10, .5);
     this.gem.x += this.gem.width / 2; this.gem.anchor.set(.5);
-    this.content.scale.set(Math.min(1, 216 / width));
-    this.content.x = 120;
+    this.reward.scale.set(Math.min(1, 216 / width));
     this.controls.label = t('Exit with {saved}/{total} gems', { saved: this.saved, total: this.total });
     this.input.begin(); this.input.set('rescue-exit', this.region, this.controls); this.input.end();
   }

@@ -14,10 +14,17 @@ import { loadHudKit } from './ui/HudKit';
 import type { LoadingSplash } from './ui/LoadingSplash';
 import { HomeScreen } from './ui/home/HomeScreen';
 import { RescueMiniGame } from './ui/minigame/RescueMiniGame';
+import { RescueTicketDialog } from './ui/minigame/RescueTicketDialog';
 import type { attachRescueDebug } from './debug/attachRescueDebug';
 
 export async function boot(host: HTMLElement, splash: LoadingSplash) {
-  const storage = localStorage;
+  let storage: Storage = localStorage;
+  let playtestId: number | undefined;
+  if (import.meta.env.DEV || import.meta.env.VITE_DEBUG === 'true') {
+    const { createRescuePlaytest } = await import('./debug/RescuePlaytest');
+    const playtest = createRescuePlaytest(location.search, storage);
+    if (playtest) { storage = playtest.storage; playtestId = playtest.id; }
+  }
   await startLocalization(storage);
   const services = createAppServices(storage);
   const firstLaunch = storage.getItem(RESCUE_SAVE_KEY) === null;
@@ -29,6 +36,7 @@ export async function boot(host: HTMLElement, splash: LoadingSplash) {
   const view = new RescueView(host, settings, backend);
   let mini: RescueMiniGame | undefined;
   let home: HomeScreen | undefined;
+  let tickets: RescueTicketDialog | undefined;
   let debug: ReturnType<typeof attachRescueDebug> | undefined;
   let resetting = false;
   const musicState = { progress: 0, playing: false, interrupted: false };
@@ -55,7 +63,7 @@ export async function boot(host: HTMLElement, splash: LoadingSplash) {
   }, { signal: activity.signal });
 
   const dispose = () => {
-    debug?.destroy(); mini?.destroy(); home?.destroy();
+    debug?.destroy(); tickets?.destroy(); mini?.destroy(); home?.destroy();
     activity.abort(); services.dispose(); view.destroy();
   };
   try {
@@ -63,16 +71,19 @@ export async function boot(host: HTMLElement, splash: LoadingSplash) {
     const [, kit] = await Promise.all([view.init(), loadHudKit()]);
     splash.advance(.8);
     applyDisplay();
+    tickets = new RescueTicketDialog(kit, host, view.ui.stage, progress);
     const openLevel = (id: number) => {
       if (progress.status(id) === 'locked' || mini?.active) return;
       home?.checkpoint();
-      mini!.open(id, () => home?.returnFromRescue(), services.createPuzzleAnalytics(id, progress.completedCount));
+      mini!.open(id, earnedReward => home?.returnFromRescue(earnedReward), services.createPuzzleAnalytics(id, progress.completedCount));
     };
     home = new HomeScreen(kit, host, view.ui.stage, progress,
-      { openLevel, setProfileName: name => progress.setProfileName(name),
+      { openLevel, openTickets: () => tickets!.open(), setProfileName: name => progress.setProfileName(name),
+        completeParkArrival: () => progress.completeParkArrival(),
         buildParkPart: (id, part) => progress.buildParkPart(id, part), grantParkHappiness: amount => { progress.grantParkHappiness(amount); } },
       { device: services.device, renderer: view.ui.renderer, applyDisplay, settings });
-    mini = new RescueMiniGame(kit, host, view.ui.stage, view.world, settings, progress, progress, () => home?.update(0));
+    mini = new RescueMiniGame(kit, host, view.ui.stage, view.world, settings, progress, progress,
+      () => home?.update(0), id => tickets!.tryEnter(id));
     if (import.meta.env.DEV || import.meta.env.VITE_DEBUG === 'true') {
       const { attachRescueDebug } = await import('./debug/attachRescueDebug');
       debug = attachRescueDebug({ host, stage: view.ui.stage, kit, mini, view, progress, openLevel,
@@ -94,13 +105,15 @@ export async function boot(host: HTMLElement, splash: LoadingSplash) {
         } });
     }
     view.start(dt => {
+      tickets?.update(dt);
       home?.update(debug?.open ? 0 : dt);
       mini?.update(debug?.open ? 0 : dt);
       sound?.refreshVolume();
       sound?.updateRotation(mini?.active ? mini.angularSpeed : home?.angularSpeed ?? 0, !!mini?.active || !!home?.root.visible, !!debug?.open);
     }, () => mini?.active ? mini.render(view.renderer) : home?.render(view.renderer) ?? false, now => debug?.frame(now));
     splash.finish();
-    if (firstLaunch) {
+    if (playtestId !== undefined) openLevel(playtestId);
+    else if (firstLaunch) {
       progress.recordBuildIntro();
       openLevel(1);
     }

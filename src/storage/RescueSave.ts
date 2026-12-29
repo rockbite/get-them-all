@@ -6,29 +6,38 @@ import { validName } from '../lte/contract/publicProfile';
 import { AccountEpoch } from './accountEpoch';
 import { clearPlayerSave, playerSaveKey, SAVE_KEY } from './playerSaveScope';
 import { freshParkProgress, readParkProgress, type ParkProgress } from './parkSave';
+import { ParkBuildTutorial, type ParkBuildTutorialStep } from '../tutorial/ParkBuildTutorial';
+import { freshRescueTickets, readRescueTickets, regenerateRescueTickets, spendRescueTicket,
+  type RescueTickets } from './rescueTickets';
 
 export const RESCUE_SAVE_KEY = playerSaveKey('rescue');
 export type RescueLevelStatus = 'locked' | 'available' | 'completed';
 
 interface LevelProgress { best: string; completed: boolean }
+const retiredPuzzleKeys: Readonly<Record<number, string>> = { 17: 'delayed-drive', 18: 'crank-decoy' };
 interface BuildProgress { completed: number; pending: number | null; introSeen: boolean }
 interface RescueSavePayload {
-  version: 1;
+  version: 2;
   updatedAtMs: number;
   data: {
     profile: { name: string };
     gems: string;
+    tickets: RescueTickets;
     puzzles: Record<string, LevelProgress>;
-    tutorials: { rescueIntroViews: number };
+    debugAllPuzzlesUnlocked: boolean;
+    retiredPuzzles: Record<string, LevelProgress>;
+    tutorials: { rescueIntroViews: number; parkBuild: ParkBuildTutorialStep };
     build: BuildProgress;
     park: ParkProgress;
   };
 }
 
-const freshSave = (): RescueSavePayload => ({ version: 1, updatedAtMs: 0, data: {
-  profile: { name: '' }, gems: '0', puzzles: {}, tutorials: { rescueIntroViews: 0 },
+const freshSave = (): RescueSavePayload => ({ version: 2, updatedAtMs: 0, data: {
+  profile: { name: '' }, gems: '0', puzzles: {}, debugAllPuzzlesUnlocked: false,
+  retiredPuzzles: {}, tutorials: { rescueIntroViews: 0, parkBuild: 'waiting' },
   build: { completed: 0, pending: null, introSeen: false },
   park: freshParkProgress(),
+  tickets: freshRescueTickets(),
 } });
 
 function record(value: unknown): Record<string, unknown> {
@@ -43,6 +52,13 @@ function amount(value: unknown) {
   if (value.startsWith('-') || parsed.toSaveString() !== value)
     throw Error('Invalid saved Rescue amount');
   return parsed;
+}
+
+function readLevelProgress(value: unknown, maximum: BigNumber): LevelProgress {
+  const progress = record(value), best = amount(progress.best);
+  if (typeof progress.completed !== 'boolean' || best.compareTo(maximum) > 0
+    || progress.completed && best.compareTo(maximum) !== 0) throw Error('Invalid saved Rescue progress');
+  return { best: progress.best as string, completed: progress.completed };
 }
 
 function readBuild(value: unknown): BuildProgress {
@@ -60,7 +76,7 @@ function readBuild(value: unknown): BuildProgress {
 function readSave(raw: string | null): RescueSavePayload {
   if (raw === null) return freshSave();
   const saved = record(JSON.parse(raw));
-  if (saved.version !== 1) throw Error('Unsupported Rescue save version');
+  if (saved.version !== 1 && saved.version !== 2) throw Error('Unsupported Rescue save version');
   if (typeof saved.updatedAtMs !== 'number' || !Number.isSafeInteger(saved.updatedAtMs) || saved.updatedAtMs < 0)
     throw Error('Invalid Rescue save timestamp');
   const data = record(saved.data), profile = record(data.profile), tutorials = record(data.tutorials);
@@ -70,26 +86,43 @@ function readSave(raw: string | null): RescueSavePayload {
   if (typeof views !== 'number' || !Number.isInteger(views) || views < 0 || views > 2)
     throw Error('Invalid saved Rescue tutorial progress');
   amount(data.gems);
+  const debugAllPuzzlesUnlocked = data.debugAllPuzzlesUnlocked === undefined ? false : data.debugAllPuzzlesUnlocked;
+  if (typeof debugAllPuzzlesUnlocked !== 'boolean') throw Error('Invalid saved Rescue debug unlock');
   const puzzles: Record<string, LevelProgress> = {};
+  const retiredPuzzles: Record<string, LevelProgress> = {};
+  // Both removed experiments paid one gem per survivor, with twelve survivors each.
+  const retiredMaximum = new BigNumber('12');
+  if (saved.version === 2) for (const [key, value] of Object.entries(record(data.retiredPuzzles))) {
+    if (!Object.values(retiredPuzzleKeys).includes(key)) throw Error('Invalid retired Rescue level');
+    retiredPuzzles[key] = readLevelProgress(value, retiredMaximum);
+  }
   for (const [key, value] of Object.entries(record(data.puzzles))) {
     if (!/^[1-9]\d*$/.test(key)) throw Error('Invalid saved Rescue level');
-    const layout = rescueLayout(Number(key)), progress = record(value), best = amount(progress.best);
-    const maximum = rescueMaximumReward(layout);
-    if (typeof progress.completed !== 'boolean' || best.compareTo(maximum) > 0
-      || progress.completed && best.compareTo(maximum) !== 0) throw Error('Invalid saved Rescue progress');
-    puzzles[key] = { best: progress.best as string, completed: progress.completed };
+    const retiredKey = saved.version === 1 ? retiredPuzzleKeys[Number(key)] : undefined;
+    if (retiredKey) retiredPuzzles[retiredKey] = readLevelProgress(value, retiredMaximum);
+    else puzzles[key] = readLevelProgress(value, rescueMaximumReward(rescueLayout(Number(key))));
   }
   let reachable = true;
   for (const layout of rescueLayouts) {
     const progress = puzzles[layout.id];
-    if (!reachable && progress) throw Error('Invalid saved Rescue unlock sequence');
+    if (!debugAllPuzzlesUnlocked && !reachable && progress) throw Error('Invalid saved Rescue unlock sequence');
     if (!progress?.completed) reachable = false;
   }
-  return { version: 1, updatedAtMs: saved.updatedAtMs, data: {
-    profile: { name: profile.name }, gems: data.gems as string, puzzles,
-    tutorials: { rescueIntroViews: views },
+  // Validate the historical unlock order separately from any future appended boards.
+  let retiredReachable = rescueLayouts.filter(layout => layout.id <= 16).every(layout => puzzles[layout.id]?.completed);
+  for (const key of Object.values(retiredPuzzleKeys)) {
+    const progress = retiredPuzzles[key];
+    if (!retiredReachable && progress) throw Error('Invalid saved Rescue unlock sequence');
+    if (!progress?.completed) retiredReachable = false;
+  }
+  const park = readParkProgress(data.park);
+  return { version: 2, updatedAtMs: saved.updatedAtMs, data: {
+    profile: { name: profile.name }, gems: data.gems as string, puzzles, retiredPuzzles, debugAllPuzzlesUnlocked,
+    tickets: readRescueTickets(data.tickets),
+    tutorials: { rescueIntroViews: views,
+      parkBuild: ParkBuildTutorial.read(tutorials.parkBuild, (park.parts[ParkBuildTutorial.attraction.key] ?? 0) > 0) },
     build: readBuild(data.build),
-    park: readParkProgress(data.park),
+    park,
   } };
 }
 
@@ -98,23 +131,50 @@ export class RescueSave {
   revision = 0;
   private balance: BigNumber;
   private happinessBalance: BigNumber;
+  private ticketBalance: BigNumber;
   private unlockedAttractions: readonly number[];
   private rescuedPopulation = 0;
   private payload: RescueSavePayload;
   private raw: string | null;
   private epoch: AccountEpoch;
 
-  constructor(private readonly storage: Storage) {
+  constructor(private readonly storage: Storage, private readonly clock = Date.now) {
     this.epoch = new AccountEpoch(storage);
     this.raw = storage.getItem(RESCUE_SAVE_KEY);
     this.payload = readSave(this.raw);
     this.balance = BigNumber.fromSaveString(this.payload.data.gems);
+    this.ticketBalance = BigNumber.fromSaveString(this.payload.data.tickets.amount);
     this.happinessBalance = BigNumber.fromSaveString(this.payload.data.park.happiness);
     this.unlockedAttractions = this.completedAttractions();
     this.refreshPopulation();
   }
 
   get gems() { return this.balance; }
+  get tickets() { return this.ticketBalance; }
+  private ticketNow() { return Math.max(this.clock(), this.payload.updatedAtMs); }
+  ticketSeconds() {
+    const next = this.payload.data.tickets.nextAtMs;
+    return next ? Math.max(0, Math.ceil((next - this.ticketNow()) / 1000)) : 0;
+  }
+
+  refreshTickets() {
+    const nextAt = this.payload.data.tickets.nextAtMs, now = this.ticketNow();
+    if (!nextAt || now < nextAt) return;
+    this.requireCurrent();
+    const next = this.copy();
+    regenerateRescueTickets(next.data.tickets, now);
+    this.commit(next);
+  }
+
+  /** Entry and retries charge before gameplay starts. Failed writes never spend in memory. */
+  consumeRescueTicket(id: number): boolean {
+    this.requireCurrent();
+    if (this.status(id) === 'locked') return false;
+    const next = this.copy();
+    if (!spendRescueTicket(next.data.tickets, this.ticketNow())) return false;
+    this.commit(next);
+    return true;
+  }
   get happiness() { return this.happinessBalance; }
   get parkUnlocked() { return this.unlockedAttractions; }
   parkParts(id: number) { return this.payload.data.park.parts[parkAttraction(id).key] ?? 0; }
@@ -124,6 +184,7 @@ export class RescueSave {
   get parkPopulation() { return this.rescuedPopulation; }
   get profileName() { return this.payload.data.profile.name; }
   get needsRescueIntro() { return this.payload.data.tutorials.rescueIntroViews < 2; }
+  get parkBuildTutorial() { return this.payload.data.tutorials.parkBuild; }
   get buildCompleted() { return this.payload.data.build.completed; }
   get buildPending() { return this.payload.data.build.pending; }
   get needsBuildIntro() { return !this.payload.data.build.introSeen; }
@@ -136,6 +197,7 @@ export class RescueSave {
   status(id: number): RescueLevelStatus {
     rescueLayout(id);
     if (this.payload.data.puzzles[id]?.completed) return 'completed';
+    if (this.payload.data.debugAllPuzzlesUnlocked) return 'available';
     for (const layout of rescueLayouts) {
       if (layout.id === id) return 'available';
       if (!this.payload.data.puzzles[layout.id]?.completed) return 'locked';
@@ -175,17 +237,29 @@ export class RescueSave {
     try {
       const paid = total.compareTo(previous) > 0;
       const old = this.payload.data.puzzles[id];
+      wallet.set(this.gems);
+      if (paid) wallet.add(extra.set(total).sub(previous));
+      const parkBuild = ParkBuildTutorial.afterRescue(this.parkBuildTutorial, wallet);
       // Remember a first zero-rescue attempt so the map can distinguish it from an unplayed level.
-      if (old && !paid && (!completed || old.completed)) return false;
-      extra.set(total).sub(previous);
+      if (old && !paid && (!completed || old.completed) && parkBuild === this.parkBuildTutorial) return false;
       const next = this.copy();
       next.data.puzzles[id] = {
         best: paid ? savedTotal : previous.toSaveString(), completed: completed || !!old?.completed,
       };
-      if (paid) next.data.gems = wallet.set(this.gems).add(extra).toSaveString();
+      if (paid) next.data.gems = wallet.toSaveString();
+      next.data.tutorials.parkBuild = parkBuild;
       this.commit(next);
       return paid;
     } finally { previous.free(); extra.free(); wallet.free(); }
+  }
+
+  /** Developer access override; preserves earned results and persists before the map refreshes. */
+  unlockAllDebugPuzzles() {
+    this.requireCurrent();
+    if (this.payload.data.debugAllPuzzlesUnlocked) return;
+    const next = this.copy();
+    next.data.debugAllPuzzlesUnlocked = true;
+    this.commit(next);
   }
 
   /** Fixed developer-console grant; uses the same durable wallet transaction as gameplay. */
@@ -214,6 +288,15 @@ export class RescueSave {
     if (!this.needsRescueIntro) return;
     const next = this.copy();
     next.data.tutorials.rescueIntroViews++;
+    this.commit(next);
+  }
+
+  /** Reveal the build hand only after the first rescued crowd has visibly arrived. */
+  completeParkArrival() {
+    this.requireCurrent();
+    if (this.parkBuildTutorial !== 'arriving') return;
+    const next = this.copy();
+    next.data.tutorials.parkBuild = 'ready';
     this.commit(next);
   }
 
@@ -278,6 +361,7 @@ export class RescueSave {
       if (attraction.currency === 'gems') next.data.gems = remaining;
       else next.data.park.happiness = remaining;
       next.data.park.parts[attraction.key] = count + 1;
+      if (id === ParkBuildTutorial.attraction.id) next.data.tutorials.parkBuild = 'complete';
       this.commit(next);
       return true;
     } finally { wallet.free(); cost.free(); }
@@ -291,6 +375,7 @@ export class RescueSave {
       throw Error('Park attraction is not under construction');
     const next = this.copy();
     next.data.park.parts[attraction.key] = this.parkParts(id) + 1;
+    if (id === ParkBuildTutorial.attraction.id) next.data.tutorials.parkBuild = 'complete';
     this.commit(next);
   }
 
@@ -315,6 +400,8 @@ export class RescueSave {
   private refreshPopulation() {
     let population = 0;
     for (const layout of rescueLayouts) population += this.bestRescued(layout.id) ?? 0;
+    for (const progress of Object.values(this.payload.data.retiredPuzzles))
+      population += BigNumber.fromSaveString(progress.best).round().toNativeInt();
     this.rescuedPopulation = population;
   }
 
@@ -326,6 +413,7 @@ export class RescueSave {
     this.raw = null;
     this.payload = freshSave();
     this.balance = new BigNumber();
+    this.ticketBalance = BigNumber.fromSaveString(this.payload.data.tickets.amount);
     this.happinessBalance = new BigNumber();
     this.unlockedAttractions = Object.freeze([]);
     this.rescuedPopulation = 0;
@@ -342,12 +430,13 @@ export class RescueSave {
 
   private commit(next: RescueSavePayload) {
     this.requireCurrent();
-    next.updatedAtMs = Date.now();
+    next.updatedAtMs = Math.max(this.clock(), this.payload.updatedAtMs);
     const raw = JSON.stringify(next);
     this.storage.setItem(RESCUE_SAVE_KEY, raw);
     this.raw = raw;
     this.payload = next;
     this.balance = BigNumber.fromSaveString(next.data.gems);
+    this.ticketBalance = BigNumber.fromSaveString(next.data.tickets.amount);
     this.happinessBalance = BigNumber.fromSaveString(next.data.park.happiness);
     this.unlockedAttractions = this.completedAttractions();
     this.refreshPopulation();

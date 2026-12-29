@@ -1,0 +1,172 @@
+WAIT CHECKS [{"wait":3,"passed":false,"rescued":0,"lost":1},{"wait":4,"passed":true,"rescued":16,"lost":0},{"wait":8,"passed":true,"rescued":16,"lost":0},{"wait":60,"passed":true,"rescued":16,"lost":0}]
+{
+  "id": 16,
+  "people": 16,
+  "zombies": 12,
+  "pairs": [
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "shortestSettledQuarterTurns": 21,
+  "earliestSettledRescue": 7,
+  "matrix": [
+    {
+      "fps": 30,
+      "speed": 0.7,
+      "passed": true,
+      "rescued": 16,
+      "lost": 0
+    },
+    {
+      "fps": 30,
+      "speed": 1.2,
+      "passed": true,
+      "rescued": 16,
+      "lost": 0
+    },
+    {
+      "fps": 30,
+      "speed": 2.25,
+      "passed": true,
+      "rescued": 16,
+      "lost": 0
+    },
+    {
+      "fps": 60,
+      "speed": 0.7,
+      "passed": true,
+      "rescued": 16,
+      "lost": 0
+    },
+    {
+      "fps": 60,
+      "speed": 1.2,
+      "passed": true,
+      "rescued": 16,
+      "lost": 0
+    },
+    {
+      "fps": 60,
+      "speed": 2.25,
+      "passed": true,
+      "rescued": 16,
+      "lost": 0
+    },
+    {
+      "fps": 120,
+      "speed": 0.7,
+      "passed": true,
+      "rescued": 16,
+      "lost": 0
+    },
+    {
+      "fps": 120,
+      "speed": 1.2,
+      "passed": true,
+      "rescued": 16,
+      "lost": 0
+    },
+    {
+      "fps": 120,
+      "speed": 2.25,
+      "passed": true,
+      "rescued": 16,
+      "lost": 0
+    }
+  ],
+  "waits": [
+    {
+      "wait": 3,
+      "passed": false,
+      "rescued": 0,
+      "lost": 1
+    },
+    {
+      "wait": 4,
+      "passed": true,
+      "rescued": 16,
+      "lost": 0
+    },
+    {
+      "wait": 8,
+      "passed": true,
+      "rescued": 16,
+      "lost": 0
+    },
+    {
+      "wait": 60,
+      "passed": true,
+      "rescued": 16,
+      "lost": 0
+    }
+  ],
+  "mirrored": {
+    "passed": true,
+    "rescued": 16,
+    "lost": 0
+  },
+  "omittedControls": [
+    {
+      "omit": 0,
+      "exhausted": 1,
+      "capped": false,
+      "depthCapped": false,
+      "rejected": 2,
+      "tested": 4
+    },
+    {
+      "omit": 1,
+      "exhausted": 6,
+      "capped": false,
+      "depthCapped": false,
+      "rejected": 4,
+      "tested": 24
+    },
+    {
+      "omit": 4,
+      "exhausted": 3138,
+      "capped": false,
+      "depthCapped": false,
+      "rejected": 4111,
+      "tested": 12552
+    }
+  ],
+  "failures": [
+    {
+      "name": "omit-transfer-3",
+      "changedTurn": 3,
+      "safePrefixTurns": 12,
+      "firstLossTurn": 13,
+      "delay": 10,
+      "safePrefixLost": 0,
+      "safePrefixBitten": 0
+    },
+    {
+      "name": "reverse-transfer-11",
+      "changedTurn": 11,
+      "safePrefixTurns": 17,
+      "firstLossTurn": 18,
+      "delay": 7,
+      "safePrefixLost": 0,
+      "safePrefixBitten": 0
+    },
+    {
+      "name": "omit-transfer-6",
+      "changedTurn": 6,
+      "safePrefixTurns": 12,
+      "firstLossTurn": 13,
+      "delay": 7,
+      "safePrefixLost": 0,
+      "safePrefixBitten": 0
+    }
+  ],
+  "fixedCyclingWins": 0,
+  "fixedCyclingProbes": 48,
+  "modelCaveat": "Settled quarter-turn model; not arbitrary continuous input or measured human difficulty."
+}

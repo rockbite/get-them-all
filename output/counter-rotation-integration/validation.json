@@ -1,0 +1,50 @@
+{
+  "gameSuite": {
+    "passed": 1141,
+    "failed": 0
+  },
+  "mapTextureFollowup": {
+    "passed": 6,
+    "failed": 0
+  },
+  "puzzleProofs": 13,
+  "productionBuild": "passed",
+  "typecheck": "passed",
+  "hudLocales": 15,
+  "catalogIntegrity": {
+    "existing12Unchanged": true,
+    "existingProofsUnchanged": true,
+    "approvedCandidatePreserved": true,
+    "newId": 13,
+    "pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        4
+      ]
+    ]
+  },
+  "browserAcceptance": {
+    "touchRescue": true,
+    "reward": true,
+    "oldSaveRecordsUnchanged": true,
+    "savedComplete": true,
+    "releaseStopsBoth": true,
+    "exitResume": true,
+    "returnsToPark": true,
+    "persists": true,
+    "noReplayPayout": true,
+    "smallScreenFits": true,
+    "oldLevelNoCouplingHud": true,
+    "devServer": true,
+    "consoleClean": true
+  },
+  "browserScreens": [
+    "390×844 campaign touch playthrough",
+    "375×667 English and Armenian",
+    "1440×1000 existing Puzzle 12 and actual dev Puzzle 13"
+  ]
+}

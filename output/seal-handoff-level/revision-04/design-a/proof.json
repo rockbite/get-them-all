@@ -1,0 +1,613 @@
+{
+  "bounds": [
+    -8.6,
+    -21.1,
+    10.1,
+    7.8
+  ],
+  "width": 18.7,
+  "height": 28.900000000000002,
+  "rotations": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "centers": [
+    [
+      0,
+      -18
+    ],
+    [
+      7,
+      -18
+    ],
+    [
+      0,
+      -9
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      7,
+      0
+    ]
+  ],
+  "paths": [
+    [
+      [
+        0,
+        -15.697347514992787
+      ],
+      [
+        0,
+        -11.302652485007213
+      ]
+    ],
+    [
+      [
+        2.3026524850072128,
+        -18
+      ],
+      [
+        4.697347514992787,
+        -18
+      ]
+    ],
+    [
+      [
+        7,
+        -15.697347514992787
+      ],
+      [
+        7,
+        -9
+      ],
+      [
+        2.3026524850072128,
+        -9
+      ]
+    ],
+    [
+      [
+        -2.3026524850072128,
+        -9
+      ],
+      [
+        -3.8,
+        -9
+      ],
+      [
+        -3.8,
+        -3.3
+      ],
+      [
+        0,
+        -3.3
+      ],
+      [
+        0,
+        -2.3026524850072128
+      ]
+    ],
+    [
+      [
+        2.3026524850072128,
+        0
+      ],
+      [
+        4.697347514992787,
+        0
+      ]
+    ],
+    [
+      [
+        7,
+        -2.3026524850072128
+      ],
+      [
+        7,
+        -5.7
+      ],
+      [
+        0,
+        -5.7
+      ],
+      [
+        0,
+        -6.697347514992787
+      ]
+    ],
+    [
+      [
+        -2.3026524850072128,
+        0
+      ],
+      [
+        -7,
+        0
+      ],
+      [
+        -7,
+        -18
+      ],
+      [
+        -2.3026524850072128,
+        -18
+      ]
+    ]
+  ],
+  "results": [
+    {
+      "wait": 3,
+      "fps": 30,
+      "speed": 0.7,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 96.8,
+      "unfinished": []
+    },
+    {
+      "wait": 3,
+      "fps": 30,
+      "speed": 1.2,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 79.4,
+      "unfinished": []
+    },
+    {
+      "wait": 3,
+      "fps": 30,
+      "speed": 2.25,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 67.633,
+      "unfinished": []
+    },
+    {
+      "wait": 3,
+      "fps": 60,
+      "speed": 0.7,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 96.483,
+      "unfinished": []
+    },
+    {
+      "wait": 3,
+      "fps": 60,
+      "speed": 1.2,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 79.1,
+      "unfinished": []
+    },
+    {
+      "wait": 3,
+      "fps": 60,
+      "speed": 2.25,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 67.617,
+      "unfinished": []
+    },
+    {
+      "wait": 3,
+      "fps": 120,
+      "speed": 0.7,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 96.475,
+      "unfinished": []
+    },
+    {
+      "wait": 3,
+      "fps": 120,
+      "speed": 1.2,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 79.1,
+      "unfinished": []
+    },
+    {
+      "wait": 3,
+      "fps": 120,
+      "speed": 2.25,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 67.608,
+      "unfinished": []
+    },
+    {
+      "wait": 5,
+      "fps": 30,
+      "speed": 0.7,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 132.8,
+      "unfinished": []
+    },
+    {
+      "wait": 5,
+      "fps": 30,
+      "speed": 1.2,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 115.4,
+      "unfinished": []
+    },
+    {
+      "wait": 5,
+      "fps": 30,
+      "speed": 2.25,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 103.633,
+      "unfinished": []
+    },
+    {
+      "wait": 5,
+      "fps": 60,
+      "speed": 0.7,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 132.483,
+      "unfinished": []
+    },
+    {
+      "wait": 5,
+      "fps": 60,
+      "speed": 1.2,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 115.1,
+      "unfinished": []
+    },
+    {
+      "wait": 5,
+      "fps": 60,
+      "speed": 2.25,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 103.617,
+      "unfinished": []
+    },
+    {
+      "wait": 5,
+      "fps": 120,
+      "speed": 0.7,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 132.475,
+      "unfinished": []
+    },
+    {
+      "wait": 5,
+      "fps": 120,
+      "speed": 1.2,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 115.1,
+      "unfinished": []
+    },
+    {
+      "wait": 5,
+      "fps": 120,
+      "speed": 2.25,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 103.608,
+      "unfinished": []
+    },
+    {
+      "wait": 8,
+      "fps": 30,
+      "speed": 0.7,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 186.8,
+      "unfinished": []
+    },
+    {
+      "wait": 8,
+      "fps": 30,
+      "speed": 1.2,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 169.4,
+      "unfinished": []
+    },
+    {
+      "wait": 8,
+      "fps": 30,
+      "speed": 2.25,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 157.633,
+      "unfinished": []
+    },
+    {
+      "wait": 8,
+      "fps": 60,
+      "speed": 0.7,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 186.483,
+      "unfinished": []
+    },
+    {
+      "wait": 8,
+      "fps": 60,
+      "speed": 1.2,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 169.1,
+      "unfinished": []
+    },
+    {
+      "wait": 8,
+      "fps": 60,
+      "speed": 2.25,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 157.617,
+      "unfinished": []
+    },
+    {
+      "wait": 8,
+      "fps": 120,
+      "speed": 0.7,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 186.475,
+      "unfinished": []
+    },
+    {
+      "wait": 8,
+      "fps": 120,
+      "speed": 1.2,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 169.1,
+      "unfinished": []
+    },
+    {
+      "wait": 8,
+      "fps": 120,
+      "speed": 2.25,
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 157.608,
+      "unfinished": []
+    }
+  ],
+  "failures": {
+    "wrong-first-source-turn": {
+      "rescued": 0,
+      "lost": 1,
+      "elapsed": 47.25,
+      "unfinished": [
+        {
+          "area": "wheel",
+          "wheel": 0,
+          "room": -1,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 0,
+          "room": -1,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 0,
+          "room": -1,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 0,
+          "room": -1,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 0,
+          "room": -1,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 0,
+          "room": -1,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 0,
+          "room": -1,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 3,
+          "room": 3,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 3,
+          "room": 3,
+          "motion": "entering"
+        },
+        {
+          "area": "wheel",
+          "wheel": 3,
+          "room": 3,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 3,
+          "room": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    "wrong-second-source-turn": {
+      "rescued": 0,
+      "lost": 1,
+      "elapsed": 47.25,
+      "unfinished": [
+        {
+          "area": "wheel",
+          "wheel": 0,
+          "room": -1,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 0,
+          "room": -1,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 0,
+          "room": -1,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 2,
+          "room": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 2,
+          "room": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 2,
+          "room": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 2,
+          "room": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 3,
+          "room": 3,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 3,
+          "room": 3,
+          "motion": "entering"
+        },
+        {
+          "area": "wheel",
+          "wheel": 3,
+          "room": 3,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 3,
+          "room": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    "wrong-return-direction": {
+      "rescued": 0,
+      "lost": 1,
+      "elapsed": 57.9,
+      "unfinished": [
+        {
+          "area": "wheel",
+          "wheel": 3,
+          "room": 3,
+          "motion": "riding"
+        },
+        {
+          "area": "holding",
+          "wheel": 2,
+          "room": 3,
+          "motion": "queue"
+        },
+        {
+          "area": "wheel",
+          "wheel": 3,
+          "room": 3,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "wheel": 3,
+          "room": 3,
+          "motion": "riding"
+        },
+        {
+          "area": "holding",
+          "wheel": 2,
+          "room": 3,
+          "motion": "queue"
+        },
+        {
+          "area": "holding",
+          "wheel": 2,
+          "room": 3,
+          "motion": "queue"
+        },
+        {
+          "area": "wheel",
+          "wheel": 3,
+          "room": 3,
+          "motion": "riding"
+        },
+        {
+          "area": "holding",
+          "wheel": 2,
+          "room": 3,
+          "motion": "queue"
+        },
+        {
+          "area": "wheel",
+          "wheel": 4,
+          "room": 4,
+          "motion": "entering"
+        },
+        {
+          "area": "holding",
+          "wheel": 3,
+          "room": 4,
+          "motion": "walking"
+        },
+        {
+          "area": "holding",
+          "wheel": 3,
+          "room": 4,
+          "motion": "queue"
+        }
+      ]
+    }
+  },
+  "idle120": {
+    "rescued": 0,
+    "lost": 0
+  }
+}

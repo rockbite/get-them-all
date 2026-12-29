@@ -1,0 +1,4 @@
+#include "corew.h"
+int main(){Board b;int id,E;scanf("%d %d %d %d",&id,&b.W,&b.xw,&E);for(int i=0;i<E;i++){Edge e;scanf("%d %d %d %d",&e.ow,&e.op,&e.iw,&e.ip);b.e.push_back(e);}for(int i=0;i<b.W;i++)scanf("%d",&b.pair[i]);for(int i=0;i<b.W;i++)for(int j=0;j<4;j++)scanf("%d",&b.init[i][j]);b.build();
+ for(int q=1;q>=0;q--){Sim m(b);m.quarter=q;auto act=m.actions();int A=act.size(),wins=0,pat=0,best=99;for(int L=1;L<=6;L++){long N=1;for(int i=0;i<L;i++)N*=A;for(long n=0;n<N;n++){int a[6];long x=n;for(int i=0;i<L;i++){a[i]=act[x%A];x/=A;}pat++;St s;m.start(s);int all=m.people(s);for(int k=0;k<120;k++){int y=a[k%L];if(!m.move(s,y/2,y&1?1:-1))break;int p=m.people(s);best=min(best,p);if(!p){wins++;break;}}}}
+ printf("%s A=%d patterns %d wins %d fewest groups left %d\n",q?"quarter":"45",A,pat,wins,best);}}

@@ -1,5 +1,5 @@
 import { ExtrudeGeometry, Group, Quaternion, Shape, SphereGeometry, Vector3 } from 'three/webgpu';
-import { chairs, ferris, ferrisPivot, plotTop } from '../../../game/park/ParkRideShapes';
+import { chairAnchor, chairPositions, chairs, chairSeat, ferris, ferrisPivot, plotTop } from '../../../game/park/ParkRideShapes';
 import { ParkMaterials, ParkShapeBatch, parkColors as C } from './ParkGeometry';
 import { rideModel, type RideModel } from './ParkRideModels';
 
@@ -13,8 +13,8 @@ export function ferrisModel(materials: ParkMaterials, capacity: number): RideMod
   const deck = new ParkShapeBatch(materials), hub = new Vector3(0, ferris.hubY, ferris.hubZ);
   const back = new Vector3(0, 0, -.34).applyQuaternion(leaned).add(hub);
   for (const side of [-1, 1]) legs.join(() => {
-    legs.tube([[side * 1.72, plotTop + .12, -1.0], [side * .1, back.y, back.z]], .21, C.ivory);
-    legs.box(1.0, .26, .9, C.cream, side * 1.74, plotTop + .1, -1.0, .12);
+    legs.tube([[side * 2.3, plotTop + .12, -1.0], [side * .1, back.y, back.z]], .21, C.ivory);
+    legs.box(1.0, .26, .9, C.cream, side * 2.3, plotTop + .1, -1.0, .12);
   });
   legs.tube([[0, plotTop + .12, -2.1], [0, back.y - .1, back.z - .12]], .19, C.ivory);
   legs.box(.95, .26, .72, C.cream, 0, plotTop + .1, -1.98, .12);
@@ -75,15 +75,21 @@ function canopyWedge(from: number, to: number, radius: number, rise: number) {
 /** Chairs swing out from a striped carousel top. */
 export function swingsModel(materials: ParkMaterials, capacity: number): RideModel {
   const mast = new ParkShapeBatch(materials), crown = new ParkShapeBatch(materials), pad = new ParkShapeBatch(materials);
+  const positions = chairPositions(capacity), spot = { x: 0, y: 0, z: 0, yaw: 0 };
   mast.lathe([[0, 0], [.72, 0], [.78, .12], [.7, .26], [.44, .34], [0, .34]], C.orange, 0, plotTop - .02, 0);
   mast.lathe([[.5, 0], [.42, .4], [.37, 1.6], [.38, 2.6], [0, 2.62]], C.ivory, 0, plotTop + .24, 0);
   mast.ring(.41, .1, C.bright, 0, plotTop + 1.0, 0, true);
-  const wedges = 10;
+  const wedges = 10, radius = chairs.ring + .36;
   for (let i = 0; i < wedges; i++)
-    crown.add(canopyWedge(i / wedges * Math.PI * 2, (i + 1) / wedges * Math.PI * 2, 1.86, .95), i % 2 ? C.ivory : C.coral, 0, .06, 0);
+    crown.add(canopyWedge(i / wedges * Math.PI * 2, (i + 1) / wedges * Math.PI * 2, radius, 1.25), i % 2 ? C.ivory : C.coral, 0, .06, 0);
   crown.join(() => {
-    crown.cylinder(1.78, .16, C.butter, 0, .02, 0, 1.83); crown.cylinder(.46, .34, C.orange, 0, -.18, 0);
-    crown.ball(.28, C.butter, 0, 1.16, 0);
+    crown.cylinder(radius - .08, .16, C.butter, 0, .02, 0, radius - .03); crown.cylinder(.46, .34, C.orange, 0, -.18, 0);
+    crown.ball(.28, C.butter, 0, 1.46, 0);
+    for (let i = 0; i < positions; i++) {
+      const a = i * Math.PI * 2 / positions, s = Math.sin(a), c = Math.cos(a);
+      const inner = chairs.ring - chairs.pairSpacing / 2, outer = chairs.ring + chairs.pairSpacing / 2;
+      crown.bar(s * inner, 0, c * inner, s * outer, 0, c * outer, .06, C.cream);
+    }
   });
   const crownGroup = crown.finish(); crownGroup.position.y = chairs.height;
   const chains: Group[] = [], seats: Group[] = [];
@@ -91,18 +97,20 @@ export function swingsModel(materials: ParkMaterials, capacity: number): RideMod
     const chain = new ParkShapeBatch(materials), seat = new ParkShapeBatch(materials);
     chain.join(() => { for (const z of [-.2, .2]) chain.bar(z, 0, 0, z, -chairs.chain, 0, .03, C.cream); });
     seat.join(() => {
-      const color = i % 2 ? C.butter : C.orange;
+      const color = i % positions % 2 ? C.butter : C.orange;
       seat.box(.54, .14, .46, color, 0, 0, 0, .07); seat.box(.14, .4, .46, color, -.24, .18, 0, .07);
     });
-    const hanger = chain.finish(), chair = seat.finish(), a = i * Math.PI * 2 / capacity;
-    hanger.position.set(Math.sin(a) * chairs.ring, chairs.height, Math.cos(a) * chairs.ring); hanger.rotation.order = 'YXZ'; hanger.rotation.y = a;
-    chair.position.set(Math.sin(a) * chairs.ring, chairs.height - chairs.chain, Math.cos(a) * chairs.ring); chair.rotation.y = a;
+    const hanger = chain.finish(), chair = seat.finish();
+    chairAnchor(i, capacity, 0, spot);
+    hanger.position.set(spot.x, spot.y, spot.z); hanger.rotation.order = 'YXZ'; hanger.rotation.y = spot.yaw;
+    chairSeat(i, capacity, 0, spot);
+    chair.position.set(spot.x, spot.y, spot.z); chair.rotation.y = spot.yaw;
     chains.push(hanger); seats.push(chair);
   }
-  for (let i = 0; i < capacity; i++) {
-    const a = (i + .5) * Math.PI * 2 / capacity;
-    pad.add(new ExtrudeGeometry(new Shape().absellipse(0, 0, .34, .34, 0, Math.PI * 2, false, 0), { depth: .05, bevelEnabled: false, curveSegments: 14 })
-      .rotateX(-Math.PI / 2), i % 2 ? C.butter : C.rose, Math.sin(a) * 1.92, plotTop - .015, Math.cos(a) * 1.92);
+  for (let i = 0; i < positions; i++) {
+    const a = i * Math.PI * 2 / positions;
+    pad.add(new ExtrudeGeometry(new Shape().absellipse(0, 0, .34, .74, 0, Math.PI * 2, false, 0), { depth: .05, bevelEnabled: false, curveSegments: 14 })
+      .rotateX(-Math.PI / 2).rotateY(a), i % 2 ? C.butter : C.rose, Math.sin(a) * chairs.ring, plotTop - .015, Math.cos(a) * chairs.ring);
   }
   return rideModel({ supports: [mast.finish()], beam: [crownGroup], chains, seats, mats: [pad.finish()] }, [crownGroup, ...chains, ...seats]);
 }

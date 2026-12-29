@@ -1,0 +1,19 @@
+{
+  "active": false,
+  "screen": "playing",
+  "labels": [
+    "Rescue",
+    "Build",
+    "0",
+    "5/5",
+    "Full",
+    "Rescue tickets",
+    "Each Rescue attempt costs 1 ticket.",
+    "Restore 1 ticket every 30 minutes.",
+    "Close"
+  ],
+  "tickets": {
+    "amount": "5e0",
+    "nextAtMs": 0
+  }
+}

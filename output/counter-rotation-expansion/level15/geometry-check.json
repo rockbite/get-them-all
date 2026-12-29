@@ -1,0 +1,22 @@
+{
+  "geometryUnchanged": true,
+  "id": 15,
+  "pairs": [
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "wheelCount": 5,
+  "logicalLaneColumns": [
+    -7,
+    0,
+    7
+  ],
+  "people": 12,
+  "zombies": 12
+}

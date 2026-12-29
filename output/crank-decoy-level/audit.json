@@ -1,0 +1,4288 @@
+{
+  "matrix": [
+    {
+      "hz": 30,
+      "speed": 0.7,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 30,
+      "speed": 1.2,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 30,
+      "speed": 2.25,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 0.7,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 1.2,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 2.25,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 0.7,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 1.2,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 2.25,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    }
+  ],
+  "waits": [
+    {
+      "wait": 4,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "wait": 6,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "wait": 12,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "wait": 60,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    }
+  ],
+  "slow": [
+    {
+      "speed": 0.25,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "speed": 0.35,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "speed": 0.5,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    }
+  ],
+  "failures": [
+    {
+      "name": "skip-decoy-quarantine",
+      "changedTurn": 1,
+      "safePrefixTurns": 3,
+      "firstLossTurn": 4,
+      "plan": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ]
+    },
+    {
+      "name": "reverse-turn-1",
+      "changedTurn": 1,
+      "safePrefixTurns": 5,
+      "firstLossTurn": 6,
+      "plan": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ]
+    },
+    {
+      "name": "reverse-turn-2",
+      "changedTurn": 2,
+      "safePrefixTurns": 8,
+      "firstLossTurn": 9,
+      "plan": [
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ]
+    },
+    {
+      "name": "reverse-turn-5",
+      "changedTurn": 5,
+      "safePrefixTurns": 4,
+      "firstLossTurn": 5,
+      "plan": [
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ]
+    },
+    {
+      "name": "reverse-turn-6",
+      "changedTurn": 6,
+      "safePrefixTurns": 5,
+      "firstLossTurn": 6,
+      "plan": [
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ]
+    },
+    {
+      "name": "reverse-turn-8",
+      "changedTurn": 8,
+      "safePrefixTurns": 12,
+      "firstLossTurn": 13,
+      "plan": [
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ]
+    },
+    {
+      "name": "reverse-turn-11",
+      "changedTurn": 11,
+      "safePrefixTurns": 14,
+      "firstLossTurn": 15,
+      "plan": [
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ]
+    },
+    {
+      "name": "reverse-turn-12",
+      "changedTurn": 12,
+      "safePrefixTurns": 14,
+      "firstLossTurn": 15,
+      "plan": [
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ]
+    },
+    {
+      "name": "reverse-turn-14",
+      "changedTurn": 14,
+      "safePrefixTurns": 17,
+      "firstLossTurn": 18,
+      "plan": [
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ]
+    },
+    {
+      "name": "reverse-turn-15",
+      "changedTurn": 15,
+      "safePrefixTurns": 17,
+      "firstLossTurn": 18,
+      "plan": [
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ]
+    }
+  ],
+  "omittedControls": [
+    {
+      "omitted": 0,
+      "result": {
+        "exhausted": 267,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 95,
+        "tested": 2136
+      }
+    },
+    {
+      "omitted": 1,
+      "result": {
+        "exhausted": 292,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 223,
+        "tested": 2336
+      }
+    },
+    {
+      "omitted": 2,
+      "result": {
+        "exhausted": 16804,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 10145,
+        "tested": 134432
+      }
+    },
+    {
+      "omitted": 3,
+      "result": {
+        "exhausted": 7896,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 7616,
+        "tested": 63168
+      }
+    },
+    {
+      "omitted": 4,
+      "result": {
+        "exhausted": 15120,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 12829,
+        "tested": 120960
+      }
+    }
+  ],
+  "sweeps": [
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "won": false
+    }
+  ]
+}

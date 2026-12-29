@@ -1,0 +1,17 @@
+[
+  {
+    "name": "wrong-first-source-turn",
+    "lossStep": 12,
+    "elapsed": 48.08333333333327
+  },
+  {
+    "name": "wrong-second-source-turn",
+    "lossStep": 12,
+    "elapsed": 48.08333333333327
+  },
+  {
+    "name": "wrong-return-direction",
+    "lossStep": 14,
+    "elapsed": 57.899999999999935
+  }
+]

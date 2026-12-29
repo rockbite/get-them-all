@@ -1,0 +1,65 @@
+{
+  "viewports": [
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 320,
+      "height": 568
+    }
+  ],
+  "partCounts": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "fivePartPositions": [
+    "first",
+    "middle",
+    "last"
+  ],
+  "locales": [
+    "en",
+    "fr",
+    "ar"
+  ],
+  "unaffordablePurchase": "no save mutation",
+  "fundedPurchase": {
+    "before": "1e4",
+    "after": "9.94e3",
+    "completed": 3,
+    "nextPart": "Cabins"
+  },
+  "finalSlidePurchase": {
+    "after": "9.988e3",
+    "unlocked": [
+      1
+    ],
+    "dialogClosed": true
+  },
+  "browserErrors": [],
+  "checks": [
+    {
+      "name": "two-parts",
+      "completed": 1
+    },
+    {
+      "name": "three-parts",
+      "completed": 1
+    },
+    {
+      "name": "four-parts",
+      "completed": 2
+    },
+    {
+      "name": "five-first",
+      "completed": 0
+    },
+    {
+      "name": "five-last",
+      "completed": 4
+    }
+  ]
+}

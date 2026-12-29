@@ -1,7 +1,7 @@
 import type { Group } from 'three/webgpu';
 import type { ParkAttraction } from '../../../game/park/ParkCatalog';
 import {
-  bounce, bounceSpot, bumper, bumperCar, bumperHits, chairLift, chairs, chairSeat, chairTurn, clamp01, ferrisPivot, plotTop,
+  bounce, bounceSpot, bumper, bumperCar, bumperHits, chairAnchor, chairLift, chairs, chairSeat, chairTurn, clamp01, dance, ferrisPivot, plotTop,
   slideCushion, teacupOrbit, teacups, teacupSpin, type Spot,
 } from '../../../game/park/ParkRideShapes';
 import type { ParkRideRuntime, ParkVisitor } from '../../../game/park/ParkTypes';
@@ -11,12 +11,11 @@ import type { RideModel } from './ParkRideModels';
 interface Spring { dent: number; speed: number; pressed: boolean }
 const TAU = Math.PI * 2;
 
-/** Everything that wobbles, spins, steams or gets squashed by the people on it. */
+/** Everything that wobbles, spins or gets squashed by the people on it. */
 export class ParkRideMotion {
   private readonly springs: Spring[];
   private readonly spot: Spot = { x: 0, y: 0, z: 0, yaw: 0 };
   private clock = 0;
-  private timer = 0;
   private last = 0;
   private readonly cos: number;
   private readonly sin: number;
@@ -62,7 +61,7 @@ export class ParkRideMotion {
           const id = ride.slots[s], rider = id >= 0 && visitors[id].phase === 'riding' ? visitors[id] : undefined;
           const depth = rider ? bounce.top - rider.y : 0;
           if (this.press(s, moving[s], depth > .01 ? depth : 0, bounce.top - bounce.bottom, dt) && s % 2 === 0) {
-            const at = bounceSpot(s); this.puffs.dust(this.worldX(at.x, at.z), bounce.top - .1, this.worldZ(at.x, at.z), .5, 3);
+            bounceSpot(s, spot); this.puffs.dust(this.worldX(spot.x, spot.z), bounce.top - .1, this.worldZ(spot.x, spot.z), .5, 3);
           }
         }
         break;
@@ -73,11 +72,9 @@ export class ParkRideMotion {
           moving[i].position.set(Math.sin(orbit) * teacups.orbit, 0, Math.cos(orbit) * teacups.orbit);
           moving[i].rotation.y = orbit + teacupSpin(i, t);
         }
-        // The teapot simmers, and boils over while the cups are flying round.
+        // The lid jiggles while the cups are flying round.
         const simmer = .25 + whirl; moving[3].position.y = 1.54 + Math.abs(Math.sin(this.clock * (5 + whirl * 9))) * .09 * simmer;
         moving[3].rotation.z = Math.sin(this.clock * 7) * .07 * simmer;
-        this.timer -= dt * (1 + whirl * 2.5);
-        if (this.timer <= 0) { this.timer = .8; this.puffs.steam(this.worldX(1.22, 0), 2.05, this.worldZ(1.22, 0)); }
         break;
       }
       case 'ferris': {
@@ -106,10 +103,11 @@ export class ParkRideMotion {
         const t = ride.progress, lift = chairLift(t), n = this.ride.capacity, crown = moving[0];
         crown.position.y = chairs.height + chairs.rise * lift; crown.rotation.set(0, chairTurn(t), Math.atan(chairs.wave * lift), 'ZYX');
         for (let i = 0; i < n; i++) {
+          chairAnchor(i, n, t, spot);
+          const chain = moving[1 + i], seat = moving[1 + n + i];
+          chain.position.set(spot.x, spot.y, spot.z);
           chairSeat(i, n, t, spot);
-          const chain = moving[1 + i], seat = moving[1 + n + i], s = Math.sin(spot.yaw), c = Math.cos(spot.yaw);
-          chain.position.set(s * chairs.ring, crown.position.y + s * chairs.ring * chairs.wave * lift, c * chairs.ring);
-          const out = Math.hypot(spot.x, spot.z) - chairs.ring, down = chain.position.y - spot.y;
+          const out = Math.hypot(spot.x - chain.position.x, spot.z - chain.position.z), down = chain.position.y - spot.y;
           chain.rotation.y = spot.yaw; chain.rotation.x = -Math.atan2(out, down); chain.scale.y = Math.hypot(out, down) / chairs.chain;
           seat.position.set(spot.x, spot.y, spot.z); seat.rotation.y = spot.yaw;
         }
@@ -122,7 +120,10 @@ export class ParkRideMotion {
         for (const i of [2, 3]) moving[i].scale.set(1 + kick * .07, 1 + kick * .1 * (side === i % 2 ? 1 : .4), 1 + kick * .07);
         moving[4].position.y = plotTop + 1.95 + Math.sin(this.clock * 2.2) * .05 + kick * .12; moving[4].rotation.z = Math.sin(beat * Math.PI) * .13 * playing;
         const phrase = Math.floor(beat / 16);
-        if (playing && phrase !== this.last) for (const x of [-2, 2]) this.puffs.confetti(this.worldX(x, -.9), 1.7, this.worldZ(x, -.9), 9, .75);
+        if (playing && phrase !== this.last) for (let side = -1; side <= 1; side += 2) {
+          const x = side * dance.speakerX, z = dance.speakerZ;
+          this.puffs.confetti(this.worldX(x, z), 1.7, this.worldZ(x, z), 9, .75);
+        }
         this.last = phrase;
         break;
       }

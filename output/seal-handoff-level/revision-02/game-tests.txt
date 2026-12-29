@@ -1,0 +1,1182 @@
+TAP version 13
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at GameMarkerManager.setProviders (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:59:10)
+#     at new GameMarkerManager (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:53:10)
+#     at fixture (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:32:19)
+#     at TestContext.<anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:51:56)
+#     at Test.runInAsyncScope (node:async_hooks:214:14)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at GameMarkerManager.setProviders (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:59:10)
+#     at new GameMarkerManager (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:53:10)
+#     at fixture (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:32:19)
+#     at TestContext.<anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:73:40)
+#     at Test.runInAsyncScope (node:async_hooks:214:14)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at GameMarkerManager.setProviders (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:59:10)
+#     at new GameMarkerManager (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:53:10)
+#     at fixture (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:32:19)
+#     at TestContext.<anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:110:36)
+#     at Test.runInAsyncScope (node:async_hooks:214:14)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at GameMarkerManager.setProviders (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:59:10)
+#     at new GameMarkerManager (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:53:10)
+#     at fixture (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:32:19)
+#     at TestContext.<anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:144:41)
+#     at Test.runInAsyncScope (node:async_hooks:214:14)
+# Subtest: Rescue map rejects locked and hidden levels, then preserves input targets for replay and the next unlock
+ok 1 - Rescue map rejects locked and hidden levels, then preserves input targets for replay and the next unlock
+  ---
+  duration_ms: 22.328666
+  type: 'test'
+  ...
+# Subtest: map redraws replace badge subscriptions, move attention to the next level, and dispose queued refreshes
+ok 2 - map redraws replace badge subscriptions, move attention to the next level, and dispose queued refreshes
+  ---
+  duration_ms: 11.866791
+  type: 'test'
+  ...
+# Subtest: scrolling reaches every gate while clipped targets stay above the safe-area navigation and below the heading
+ok 3 - scrolling reaches every gate while clipped targets stay above the safe-area navigation and below the heading
+  ---
+  duration_ms: 14.99975
+  type: 'test'
+  ...
+# Subtest: scrolling reuses the map cache and hidden offscreen hit targets cannot open gameplay
+ok 4 - scrolling reuses the map cache and hidden offscreen hit targets cannot open gameplay
+  ---
+  duration_ms: 41.589
+  type: 'test'
+  ...
+# Subtest: the original ten puzzles retain their renumbering and Seal & Handoff follows as puzzle 11
+ok 5 - the original ten puzzles retain their renumbering and Seal & Handoff follows as puzzle 11
+  ---
+  duration_ms: 9.92625
+  type: 'test'
+  ...
+# Subtest: puzzles 1–3 retain their selected layouts and rescue solutions, with four zombies in puzzle 1
+ok 6 - puzzles 1–3 retain their selected layouts and rescue solutions, with four zombies in puzzle 1
+  ---
+  duration_ms: 910.091833
+  type: 'test'
+  ...
+# Subtest: all puzzles mark every source, connecting corridor and rescue exit with arrows
+ok 7 - all puzzles mark every source, connecting corridor and rescue exit with arrows
+  ---
+  duration_ms: 0.746417
+  type: 'test'
+  ...
+# Subtest: puzzles 7 and 10 retain passengers inside closed door compartments without a corridor or arrow
+ok 8 - puzzles 7 and 10 retain passengers inside closed door compartments without a corridor or arrow
+  ---
+  duration_ms: 1.228125
+  type: 'test'
+  ...
+# Subtest: puzzle 10 keeps all four survivor groups and every zombie group when reducing to twelve survivors
+ok 9 - puzzle 10 keeps all four survivor groups and every zombie group when reducing to twelve survivors
+  ---
+  duration_ms: 0.533125
+  type: 'test'
+  ...
+# Subtest: ratings cover the new catalog and remain atomic when saving fails
+ok 10 - ratings cover the new catalog and remain atomic when saving fails
+  ---
+  duration_ms: 0.341041
+  type: 'test'
+  ...
+# Subtest: Puzzle lab is the only puzzle shortcut, while commands expose every playable ID
+ok 11 - Puzzle lab is the only puzzle shortcut, while commands expose every playable ID
+  ---
+  duration_ms: 0.514833
+  type: 'test'
+  ...
+# Subtest: canonical topology removes numbering and global mirrors without erasing population differences
+ok 12 - canonical topology removes numbering and global mirrors without erasing population differences
+  ---
+  duration_ms: 0.154083
+  type: 'test'
+  ...
+# Subtest: search budgets reject incomplete candidates, and difficulty sampling is reproducible
+ok 13 - search budgets reject incomplete candidates, and difficulty sampling is reproducible
+  ---
+  duration_ms: 119.231292
+  type: 'test'
+  ...
+# Subtest: numbered puzzle entries have independent state and both mirrored zombie mouths admit their occupants
+ok 14 - numbered puzzle entries have independent state and both mirrored zombie mouths admit their occupants
+  ---
+  duration_ms: 99.291625
+  type: 'test'
+  ...
+# Subtest: Crossroads can rescue all twelve through the merged passage while keeping bodies separate
+ok 15 - Crossroads can rescue all twelve through the merged passage while keeping bodies separate
+  ---
+  duration_ms: 382.357417
+  type: 'test'
+  ...
+# Subtest: an unsafe turn on branch 0 exposes only its own waiting survivors
+ok 16 - an unsafe turn on branch 0 exposes only its own waiting survivors
+  ---
+  duration_ms: 79.31425
+  type: 'test'
+  ...
+# Subtest: an unsafe turn on branch 1 exposes only its own waiting survivors
+ok 17 - an unsafe turn on branch 1 exposes only its own waiting survivors
+  ---
+  duration_ms: 80.34875
+  type: 'test'
+  ...
+# Subtest: pursuit between branches takes the shared passage instead of crossing the central wall
+ok 18 - pursuit between branches takes the shared passage instead of crossing the central wall
+  ---
+  duration_ms: 4.27675
+  type: 'test'
+  ...
+# Subtest: numbered cheats launch the matching puzzle and reject unknown ids before opening
+ok 19 - numbered cheats launch the matching puzzle and reject unknown ids before opening
+  ---
+  duration_ms: 0.635209
+  type: 'test'
+  ...
+# Subtest: broken mouth connections and cyclic room routes are rejected when loading
+ok 20 - broken mouth connections and cyclic room routes are rejected when loading
+  ---
+  duration_ms: 8.199541
+  type: 'test'
+  ...
+# Subtest: wall merging retains both sides of a passage when aligned mouths differ by floating-point roundoff
+ok 21 - wall merging retains both sides of a passage when aligned mouths differ by floating-point roundoff
+  ---
+  duration_ms: 2.974542
+  type: 'test'
+  ...
+# Subtest: the rescue demonstration separates the cast and finishes only after pocketing the gems
+ok 22 - the rescue demonstration separates the cast and finishes only after pocketing the gems
+  ---
+  duration_ms: 4.755834
+  type: 'test'
+  ...
+# Subtest: pausing and reduced motion retain the briefing completion gate
+ok 23 - pausing and reduced motion retain the briefing completion gate
+  ---
+  duration_ms: 1.043167
+  type: 'test'
+  ...
+# Subtest: Puzzle 3 starts everyone in the upper rooms, with no easy rescues at the final door
+ok 24 - Puzzle 3 starts everyone in the upper rooms, with no easy rescues at the final door
+  ---
+  duration_ms: 159.509125
+  type: 'test'
+  ...
+# Subtest: all twelve people can escape while both downstream doors retain their zombie groups
+ok 25 - all twelve people can escape while both downstream doors retain their zombie groups
+  ---
+  duration_ms: 728.458584
+  type: 'test'
+  ...
+# Subtest: releasing people before isolating the final door zombies sacrifices the arriving group
+ok 26 - releasing people before isolating the final door zombies sacrifices the arriving group
+  ---
+  duration_ms: 220.206625
+  type: 'test'
+  ...
+# Subtest: a fresh Puzzle 3 retry has its own twelve-person reward and clean door state
+ok 27 - a fresh Puzzle 3 retry has its own twelve-person reward and clean door state
+  ---
+  duration_ms: 493.408417
+  type: 'test'
+  ...
+# Subtest: the bonus invitation advertises every available gem in the authored puzzles
+ok 28 - the bonus invitation advertises every available gem in the authored puzzles
+  ---
+  duration_ms: 1.031583
+  type: 'test'
+  ...
+# Subtest: bonus offer rewards include holding-room survivors and keep large payouts in BigNumber
+ok 29 - bonus offer rewards include holding-room survivors and keep large payouts in BigNumber
+  ---
+  duration_ms: 0.105334
+  type: 'test'
+  ...
+# Subtest: normal startup ignores unrelated query parameters and malformed playtests fail before reading saved preferences
+ok 30 - normal startup ignores unrelated query parameters and malformed playtests fail before reading saved preferences
+  ---
+  duration_ms: 1.099791
+  type: 'test'
+  ...
+# Subtest: a direct playtest unlocks only earlier boards in fresh memory and leaves persistent player data unchanged
+ok 31 - a direct playtest unlocks only earlier boards in fresh memory and leaves persistent player data unchanged
+  ---
+  duration_ms: 4.310459
+  type: 'test'
+  ...
+# Subtest: a puzzle-one playtest skips intros without inventing completed puzzles or rewards
+ok 32 - a puzzle-one playtest skips intros without inventing completed puzzles or rewards
+  ---
+  duration_ms: 0.261583
+  type: 'test'
+  ...
+# Subtest: the continuous doors can rescue everybody while zombies stay in a side compartment
+ok 33 - the continuous doors can rescue everybody while zombies stay in a side compartment
+  ---
+  duration_ms: 216.472417
+  type: 'test'
+  ...
+# Subtest: turning the loading wheel before clearing the receiving entrance loses its people
+ok 34 - turning the loading wheel before clearing the receiving entrance loses its people
+  ---
+  duration_ms: 123.4405
+  type: 'test'
+  ...
+# Subtest: turning backwards lets zombies leave through the source mouth and reach waiting people
+ok 35 - turning backwards lets zombies leave through the source mouth and reach waiting people
+  ---
+  duration_ms: 82.010042
+  type: 'test'
+  ...
+# Subtest: survivors already in the blue rescue area stay safe after zombies reach the exit
+ok 36 - survivors already in the blue rescue area stay safe after zombies reach the exit
+  ---
+  duration_ms: 101.975667
+  type: 'test'
+  ...
+# Subtest: door input stays available while people enter and walk between rooms
+ok 37 - door input stays available while people enter and walk between rooms
+  ---
+  duration_ms: 0.617084
+  type: 'test'
+  ...
+# Subtest: people start leaving an exposed mouth while its door is still turning and the pointer is held
+ok 38 - people start leaving an exposed mouth while its door is still turning and the pointer is held
+  ---
+  duration_ms: 24.176041
+  type: 'test'
+  ...
+# Subtest: one held drag can pass several compartments without snapping or waiting for walking
+ok 39 - one held drag can pass several compartments without snapping or waiting for walking
+  ---
+  duration_ms: 20.263292
+  type: 'test'
+  ...
+# Subtest: ending a drag discards pending input without rewinding characters or completed rotation
+ok 40 - ending a drag discards pending input without rewinding characters or completed rotation
+  ---
+  duration_ms: 4.398
+  type: 'test'
+  ...
+# Subtest: a stationary tap does not turn a door and zero-time updates do not advance people
+ok 41 - a stationary tap does not turn a door and zero-time updates do not advance people
+  ---
+  duration_ms: 13.967334
+  type: 'test'
+  ...
+# Subtest: a drag counts once at 22.5 degrees of actual displacement in either direction
+ok 42 - a drag counts once at 22.5 degrees of actual displacement in either direction
+  ---
+  duration_ms: 16.311917
+  type: 'test'
+  ...
+# Subtest: puzzle dragging retains the campaign hand sensitivity without momentum
+ok 43 - puzzle dragging retains the campaign hand sensitivity without momentum
+  ---
+  duration_ms: 30.657583
+  type: 'test'
+  ...
+# Subtest: puzzle doors stop on release even with campaign flywheel 0
+ok 44 - puzzle doors stop on release even with campaign flywheel 0
+  ---
+  duration_ms: 23.908375
+  type: 'test'
+  ...
+# Subtest: puzzle doors stop on release even with campaign flywheel 1
+ok 45 - puzzle doors stop on release even with campaign flywheel 1
+  ---
+  duration_ms: 17.466416
+  type: 'test'
+  ...
+# Subtest: holding still stops a puzzle door and reversing the drag has no stored momentum
+ok 46 - holding still stops a puzzle door and reversing the drag has no stored momentum
+  ---
+  duration_ms: 12.661791
+  type: 'test'
+  ...
+# Subtest: fast swipes keep seated people between blades and inside the surround except at an open mouth
+ok 47 - fast swipes keep seated people between blades and inside the surround except at an open mouth
+  ---
+  duration_ms: 52.781208
+  type: 'test'
+  ...
+# Subtest: finished attempts reject input and rewards remain exact across retries
+ok 48 - finished attempts reject input and rewards remain exact across retries
+  ---
+  duration_ms: 159.821
+  type: 'test'
+  ...
+# Subtest: rescued people occupy distinct places inside the blue safe area
+ok 49 - rescued people occupy distinct places inside the blue safe area
+  ---
+  duration_ms: 353.833583
+  type: 'test'
+  ...
+# Subtest: invalid geometry and input reject cleanly without corrupting a running attempt
+ok 50 - invalid geometry and input reject cleanly without corrupting a running attempt
+  ---
+  duration_ms: 1.507166
+  type: 'test'
+  ...
+# Subtest: people retain shoulder spacing through admission, moving compartments, corridors and rescue
+ok 51 - people retain shoulder spacing through admission, moving compartments, corridors and rescue
+  ---
+  duration_ms: 296.643417
+  type: 'test'
+  ...
+# Subtest: a partially exposed compartment spreads its four occupants and comes to a quiet rest
+ok 52 - a partially exposed compartment spreads its four occupants and comes to a quiet rest
+  ---
+  duration_ms: 17.9745
+  type: 'test'
+  ...
+# Subtest: sampled drags blend walking speed instead of toggling a full-strength gait on every input sample
+ok 53 - sampled drags blend walking speed instead of toggling a full-strength gait on every input sample
+  ---
+  duration_ms: 10.847458
+  type: 'test'
+  ...
+# Subtest: reversing at a narrow opening keeps neighbours separate without body-sized position jumps
+ok 54 - reversing at a narrow opening keeps neighbours separate without body-sized position jumps
+  ---
+  duration_ms: 16.343125
+  type: 'test'
+  ...
+# Subtest: a zombie closes to contact, bites once, and lets the victim fall before fading
+ok 55 - a zombie closes to contact, bites once, and lets the victim fall before fading
+  ---
+  duration_ms: 15.142667
+  type: 'test'
+  ...
+# Subtest: safe-circle entry grants a reward once while the survivor continues to a separate place
+ok 56 - safe-circle entry grants a reward once while the survivor continues to a separate place
+  ---
+  duration_ms: 14.959083
+  type: 'test'
+  ...
+# Subtest: all room and ring walls form one continuous outline with only the rescue exit left open
+ok 57 - all room and ring walls form one continuous outline with only the rescue exit left open
+  ---
+  duration_ms: 82.351834
+  type: 'test'
+  ...
+# Subtest: two completed rescue introductions persist across sessions and tutorial reset permits teaching again
+ok 58 - two completed rescue introductions persist across sessions and tutorial reset permits teaching again
+  ---
+  duration_ms: 2.289792
+  type: 'test'
+  ...
+# Subtest: failed tutorial saves do not consume a view and invalid counters do not bypass teaching
+ok 59 - failed tutorial saves do not consume a view and invalid counters do not bypass teaching
+  ---
+  duration_ms: 1.384375
+  type: 'test'
+  ...
+# Subtest: renumbering migrates ratings only for the three retained generated boards
+ok 60 - renumbering migrates ratings only for the three retained generated boards
+  ---
+  duration_ms: 2.02825
+  type: 'test'
+  ...
+# Subtest: rescue people and zombies render within the core WebGPU vertex-buffer limit
+ok 61 - rescue people and zombies render within the core WebGPU vertex-buffer limit
+  ---
+  duration_ms: 14.210083
+  type: 'test'
+  ...
+# Subtest: every puzzle corridor produces visible arrow geometry and supports selecting its doors
+ok 62 - every puzzle corridor produces visible arrow geometry and supports selecting its doors
+  ---
+  duration_ms: 369.932458
+  type: 'test'
+  ...
+# Subtest: bonus rewards save between campaign levels without overwriting the next run
+ok 63 - bonus rewards save between campaign levels without overwriting the next run
+  ---
+  duration_ms: 56.731
+  type: 'test'
+  ...
+# Subtest: retries and reopened puzzles only pay improvements, including after reload and spending
+ok 64 - retries and reopened puzzles only pay improvements, including after reload and spending
+  ---
+  duration_ms: 4.666125
+  type: 'test'
+  ...
+# Subtest: failed reward saves roll back gems and claims (campaign finished: false)
+ok 65 - failed reward saves roll back gems and claims (campaign finished: false)
+  ---
+  duration_ms: 3.213042
+  type: 'test'
+  ...
+# Subtest: failed reward saves roll back gems and claims (campaign finished: true)
+ok 66 - failed reward saves roll back gems and claims (campaign finished: true)
+  ---
+  duration_ms: 2.405042
+  type: 'test'
+  ...
+# Subtest: old saves have no claims; malformed ledgers cannot silently reset duplicate protection
+ok 67 - old saves have no claims; malformed ledgers cannot silently reset duplicate protection
+  ---
+  duration_ms: 1.75125
+  type: 'test'
+  ...
+# Subtest: zero, excessive and stale-account rewards do not change the wallet
+ok 68 - zero, excessive and stale-account rewards do not change the wallet
+  ---
+  duration_ms: 3.386709
+  type: 'test'
+  ...
+# Subtest: large authored gem rewards remain BigNumber amounts through persistence and retry deltas
+ok 69 - large authored gem rewards remain BigNumber amounts through persistence and retry deltas
+  ---
+  duration_ms: 4.679459
+  type: 'test'
+  ...
+# Subtest: the puzzle UI buffers retries and settles each session before returning to the park
+ok 70 - the puzzle UI buffers retries and settles each session before returning to the park
+  ---
+  duration_ms: 1027.613708
+  type: 'test'
+  ...
+# Subtest: a historical paid best above a later catalog cap can be closed without paying again
+ok 71 - a historical paid best above a later catalog cap can be closed without paying again
+  ---
+  duration_ms: 0.768542
+  type: 'test'
+  ...
+# Subtest: automatic completion pays after the final gem flyout, returns immediately and cannot pay twice
+ok 72 - automatic completion pays after the final gem flyout, returns immediately and cannot pay twice
+  ---
+  duration_ms: 1.149958
+  type: 'test'
+  ...
+# Subtest: a fully collected exit shows only Continue and presents unpaid gems (previously paid: 0)
+ok 73 - a fully collected exit shows only Continue and presents unpaid gems (previously paid: 0)
+  ---
+  duration_ms: 1.298667
+  type: 'test'
+  ...
+# Subtest: a fully collected exit shows only Continue and presents unpaid gems (previously paid: 5)
+ok 74 - a fully collected exit shows only Continue and presents unpaid gems (previously paid: 5)
+  ---
+  duration_ms: 0.687375
+  type: 'test'
+  ...
+# Subtest: a fully collected exit shows only Continue and presents unpaid gems (previously paid: 11)
+ok 75 - a fully collected exit shows only Continue and presents unpaid gems (previously paid: 11)
+  ---
+  duration_ms: 0.798417
+  type: 'test'
+  ...
+# Subtest: a fully collected exit shows only Continue and presents unpaid gems (previously paid: 12)
+ok 76 - a fully collected exit shows only Continue and presents unpaid gems (previously paid: 12)
+  ---
+  duration_ms: 0.509709
+  type: 'test'
+  ...
+# Subtest: puzzle reward flyouts wait for the campaign HUD and consume their copied amount once
+ok 77 - puzzle reward flyouts wait for the campaign HUD and consume their copied amount once
+  ---
+  duration_ms: 17.8455
+  type: 'test'
+  ...
+# Subtest: reward flyouts retain whole icons after subtracting a previously credited reward
+ok 78 - reward flyouts retain whole icons after subtracting a previously credited reward
+  ---
+  duration_ms: 5.984791
+  type: 'test'
+  ...
+# Subtest: puzzle 5 rescues every passenger without entrance jams at different frame rates and drag speeds
+ok 79 - puzzle 5 rescues every passenger without entrance jams at different frame rates and drag speeds
+  ---
+  duration_ms: 3106.184416
+  type: 'test'
+  ...
+# Subtest: puzzle 5 makes the order of the same door turns matter
+ok 80 - puzzle 5 makes the order of the same door turns matter
+  ---
+  duration_ms: 82.330708
+  type: 'test'
+  ...
+# Subtest: puzzle 6 rescues every passenger without entrance jams at different frame rates and drag speeds
+ok 81 - puzzle 6 rescues every passenger without entrance jams at different frame rates and drag speeds
+  ---
+  duration_ms: 2154.088375
+  type: 'test'
+  ...
+# Subtest: puzzle 6 makes the order of the same door turns matter
+ok 82 - puzzle 6 makes the order of the same door turns matter
+  ---
+  duration_ms: 42.373958
+  type: 'test'
+  ...
+# Subtest: puzzle 7 rescues every passenger without entrance jams at different frame rates and drag speeds
+ok 83 - puzzle 7 rescues every passenger without entrance jams at different frame rates and drag speeds
+  ---
+  duration_ms: 2953.819
+  type: 'test'
+  ...
+# Subtest: puzzle 7 makes the order of the same door turns matter
+ok 84 - puzzle 7 makes the order of the same door turns matter
+  ---
+  duration_ms: 46.131917
+  type: 'test'
+  ...
+# Subtest: puzzle 8 rescues every passenger without entrance jams at different frame rates and drag speeds
+ok 85 - puzzle 8 rescues every passenger without entrance jams at different frame rates and drag speeds
+  ---
+  duration_ms: 2807.044666
+  type: 'test'
+  ...
+# Subtest: puzzle 8 makes the order of the same door turns matter
+ok 86 - puzzle 8 makes the order of the same door turns matter
+  ---
+  duration_ms: 27.913875
+  type: 'test'
+  ...
+# Subtest: puzzle 9 rescues every passenger without entrance jams at different frame rates and drag speeds
+ok 87 - puzzle 9 rescues every passenger without entrance jams at different frame rates and drag speeds
+  ---
+  duration_ms: 2500.036416
+  type: 'test'
+  ...
+# Subtest: puzzle 9 makes the order of the same door turns matter
+ok 88 - puzzle 9 makes the order of the same door turns matter
+  ---
+  duration_ms: 34.50125
+  type: 'test'
+  ...
+# Subtest: puzzle 10 rescues every passenger without entrance jams at different frame rates and drag speeds
+ok 89 - puzzle 10 rescues every passenger without entrance jams at different frame rates and drag speeds
+  ---
+  duration_ms: 3576.160125
+  type: 'test'
+  ...
+# Subtest: puzzle 10 makes the order of the same door turns matter
+ok 90 - puzzle 10 makes the order of the same door turns matter
+  ---
+  duration_ms: 27.099625
+  type: 'test'
+  ...
+# Subtest: new route boards expose connected walls, shared arrow routes and individual cheat commands
+ok 91 - new route boards expose connected walls, shared arrow routes and individual cheat commands
+  ---
+  duration_ms: 6.273208
+  type: 'test'
+  ...
+# Subtest: first run exposes only level one and all full rescues persist their sequential unlocks
+ok 92 - first run exposes only level one and all full rescues persist their sequential unlocks
+  ---
+  duration_ms: 7.774416
+  type: 'test'
+  ...
+# Subtest: partial exits and replays grant only the improvement and never unlock the next level
+ok 93 - partial exits and replays grant only the improvement and never unlock the next level
+  ---
+  duration_ms: 0.332375
+  type: 'test'
+  ...
+# Subtest: a completed original campaign opens Seal & Handoff and its rewards remain improvement-only
+ok 94 - a completed original campaign opens Seal & Handoff and its rewards remain improvement-only
+  ---
+  duration_ms: 3.287833
+  type: 'test'
+  ...
+# Subtest: best rescued distinguishes unplayed and zero-rescue attempts, survives reload, and never drops on replay
+ok 95 - best rescued distinguishes unplayed and zero-rescue attempts, survives reload, and never drops on replay
+  ---
+  duration_ms: 0.763375
+  type: 'test'
+  ...
+# Subtest: completion is an explicit full-rescue result, independent of whether more gems are paid
+ok 96 - completion is an explicit full-rescue result, independent of whether more gems are paid
+  ---
+  duration_ms: 0.275125
+  type: 'test'
+  ...
+# Subtest: failed critical writes leave reward, completion, profile, tutorial and revision unchanged
+ok 97 - failed critical writes leave reward, completion, profile, tutorial and revision unchanged
+  ---
+  duration_ms: 0.389792
+  type: 'test'
+  ...
+# Subtest: profile and the original two introduction views survive reload
+ok 98 - profile and the original two introduction views survive reload
+  ---
+  duration_ms: 0.296666
+  type: 'test'
+  ...
+# Subtest: invalid results, unknown levels and locked levels cannot affect persistence
+ok 99 - invalid results, unknown levels and locked levels cannot affect persistence
+  ---
+  duration_ms: 0.198791
+  type: 'test'
+  ...
+# Subtest: corrupt and future saves surface an error without replacing the saved evidence
+ok 100 - corrupt and future saves surface an error without replacing the saved evidence
+  ---
+  duration_ms: 0.920042
+  type: 'test'
+  ...
+# Subtest: reset clears only Get Them Out player data and invalidates stale sessions
+ok 101 - reset clears only Get Them Out player data and invalidates stale sessions
+  ---
+  duration_ms: 3.391042
+  type: 'test'
+  ...
+# Subtest: another open window cannot overwrite newly persisted progress
+ok 102 - another open window cannot overwrite newly persisted progress
+  ---
+  duration_ms: 0.30075
+  type: 'test'
+  ...
+# Subtest: currency save text remains lossless when unrelated profile data is updated
+ok 103 - currency save text remains lossless when unrelated profile data is updated
+  ---
+  duration_ms: 0.127833
+  type: 'test'
+  ...
+# Subtest: settlement returns pooled scratch amounts after success, no-op and storage failure
+ok 104 - settlement returns pooled scratch amounts after success, no-op and storage failure
+  ---
+  duration_ms: 0.154625
+  type: 'test'
+  ...
+# Subtest: debug gem grants add exactly 50 per press and persist across reload
+ok 105 - debug gem grants add exactly 50 per press and persist across reload
+  ---
+  duration_ms: 0.240166
+  type: 'test'
+  ...
+# Subtest: debug gem grants preserve puzzle bests, profile, tutorials and pending Build interactions
+ok 106 - debug gem grants preserve puzzle bests, profile, tutorials and pending Build interactions
+  ---
+  duration_ms: 0.346042
+  type: 'test'
+  ...
+# Subtest: failed debug gem writes do not change memory, persistence or pooled amount ownership
+ok 107 - failed debug gem writes do not change memory, persistence or pooled amount ownership
+  ---
+  duration_ms: 0.122167
+  type: 'test'
+  ...
+# Subtest: stale windows and reset sessions cannot grant debug gems over newer state
+ok 108 - stale windows and reset sessions cannot grant debug gems over newer state
+  ---
+  duration_ms: 0.174417
+  type: 'test'
+  ...
+# Subtest: the developer win settles every board as an ordinary full rescue
+ok 109 - the developer win settles every board as an ordinary full rescue
+  ---
+  duration_ms: 6.762166
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rescues both groups at 30 fps and 0.7 rad/s
+ok 110 - Seal & Handoff rescues both groups at 30 fps and 0.7 rad/s
+  ---
+  duration_ms: 96.19575
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rescues both groups at 30 fps and 1.2 rad/s
+ok 111 - Seal & Handoff rescues both groups at 30 fps and 1.2 rad/s
+  ---
+  duration_ms: 18.539625
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rescues both groups at 30 fps and 2.25 rad/s
+ok 112 - Seal & Handoff rescues both groups at 30 fps and 2.25 rad/s
+  ---
+  duration_ms: 8.141875
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rescues both groups at 60 fps and 0.7 rad/s
+ok 113 - Seal & Handoff rescues both groups at 60 fps and 0.7 rad/s
+  ---
+  duration_ms: 15.857292
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rescues both groups at 60 fps and 1.2 rad/s
+ok 114 - Seal & Handoff rescues both groups at 60 fps and 1.2 rad/s
+  ---
+  duration_ms: 30.95525
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rescues both groups at 60 fps and 2.25 rad/s
+ok 115 - Seal & Handoff rescues both groups at 60 fps and 2.25 rad/s
+  ---
+  duration_ms: 41.8345
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rescues both groups at 120 fps and 0.7 rad/s
+ok 116 - Seal & Handoff rescues both groups at 120 fps and 0.7 rad/s
+  ---
+  duration_ms: 12.985125
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rescues both groups at 120 fps and 1.2 rad/s
+ok 117 - Seal & Handoff rescues both groups at 120 fps and 1.2 rad/s
+  ---
+  duration_ms: 9.906583
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rescues both groups at 120 fps and 2.25 rad/s
+ok 118 - Seal & Handoff rescues both groups at 120 fps and 2.25 rad/s
+  ---
+  duration_ms: 9.272833
+  type: 'test'
+  ...
+# Subtest: the mirrored quarantine path also rescues everyone without releasing a hazard
+ok 119 - the mirrored quarantine path also rescues everyone without releasing a hazard
+  ---
+  duration_ms: 14.383
+  type: 'test'
+  ...
+# Subtest: safe states allow generous pauses at 0.7 rad/s
+ok 120 - safe states allow generous pauses at 0.7 rad/s
+  ---
+  duration_ms: 587.721375
+  type: 'test'
+  ...
+# Subtest: safe states allow generous pauses at 2.25 rad/s
+ok 121 - safe states allow generous pauses at 2.25 rad/s
+  ---
+  duration_ms: 161.309084
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rejects repeatFirstHandoff at 30 fps
+ok 122 - Seal & Handoff rejects repeatFirstHandoff at 30 fps
+  ---
+  duration_ms: 6.878292
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rejects leaveHazardRouteOpen at 30 fps
+ok 123 - Seal & Handoff rejects leaveHazardRouteOpen at 30 fps
+  ---
+  duration_ms: 13.94575
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rejects wrongFinalDirection at 30 fps
+ok 124 - Seal & Handoff rejects wrongFinalDirection at 30 fps
+  ---
+  duration_ms: 14.106375
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rejects rescueHazardFirst at 30 fps
+ok 125 - Seal & Handoff rejects rescueHazardFirst at 30 fps
+  ---
+  duration_ms: 18.35875
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rejects repeatFirstHandoff at 60 fps
+ok 126 - Seal & Handoff rejects repeatFirstHandoff at 60 fps
+  ---
+  duration_ms: 4.736083
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rejects leaveHazardRouteOpen at 60 fps
+ok 127 - Seal & Handoff rejects leaveHazardRouteOpen at 60 fps
+  ---
+  duration_ms: 3.8085
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rejects wrongFinalDirection at 60 fps
+ok 128 - Seal & Handoff rejects wrongFinalDirection at 60 fps
+  ---
+  duration_ms: 8.428208
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rejects rescueHazardFirst at 60 fps
+ok 129 - Seal & Handoff rejects rescueHazardFirst at 60 fps
+  ---
+  duration_ms: 7.644167
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rejects repeatFirstHandoff at 120 fps
+ok 130 - Seal & Handoff rejects repeatFirstHandoff at 120 fps
+  ---
+  duration_ms: 4.989
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rejects leaveHazardRouteOpen at 120 fps
+ok 131 - Seal & Handoff rejects leaveHazardRouteOpen at 120 fps
+  ---
+  duration_ms: 2.725709
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rejects wrongFinalDirection at 120 fps
+ok 132 - Seal & Handoff rejects wrongFinalDirection at 120 fps
+  ---
+  duration_ms: 6.793292
+  type: 'test'
+  ...
+# Subtest: Seal & Handoff rejects rescueHazardFirst at 120 fps
+ok 133 - Seal & Handoff rejects rescueHazardFirst at 120 fps
+  ---
+  duration_ms: 7.692625
+  type: 'test'
+  ...
+# Subtest: the captured hazard changes which final half-turn is safe
+ok 134 - the captured hazard changes which final half-turn is safe
+  ---
+  duration_ms: 26.911709
+  type: 'test'
+  ...
+# Subtest: the room pursuer waits for entry, then keeps approaching after everyone boards
+ok 135 - the room pursuer waits for entry, then keeps approaching after everyone boards
+  ---
+  duration_ms: 39.537125
+  type: 'test'
+  ...
+# Subtest: authored initial angles rotate every preloaded passenger without changing its compartment
+ok 136 - authored initial angles rotate every preloaded passenger without changing its compartment
+  ---
+  duration_ms: 0.422708
+  type: 'test'
+  ...
+# Subtest: authored wheel angles reject nonfinite values
+ok 137 - authored wheel angles reject nonfinite values
+  ---
+  duration_ms: 0.292
+  type: 'test'
+  ...
+# Subtest: room pursuers require a real holding room, finite in-room spawn and bounded whole count
+ok 138 - room pursuers require a real holding room, finite in-room spawn and bounded whole count
+  ---
+  duration_ms: 0.448709
+  type: 'test'
+  ...
+# Subtest: the sequence puzzle rescues all twelve people using the real drag, traffic and collision simulation
+ok 139 - the sequence puzzle rescues all twelve people using the real drag, traffic and collision simulation
+  ---
+  duration_ms: 629.482
+  type: 'test'
+  ...
+# Subtest: the same turns in a different order send the upper survivors into the occupied middle door
+ok 140 - the same turns in a different order send the upper survivors into the occupied middle door
+  ---
+  duration_ms: 99.931875
+  type: 'test'
+  ...
+# Subtest: both colors leave an upward-facing pocket along exactly the same marked path, even with north entry history
+ok 141 - both colors leave an upward-facing pocket along exactly the same marked path, even with north entry history
+  ---
+  duration_ms: 19.4985
+  type: 'test'
+  ...
+# Subtest: fast clockwise shortcuts still have consequences, independent of campaign upgrades
+ok 142 - fast clockwise shortcuts still have consequences, independent of campaign upgrades
+  ---
+  duration_ms: 202.322917
+  type: 'test'
+  ...
+# Subtest: parking zombies in the middle door does not free its remaining survivors
+ok 143 - parking zombies in the middle door does not free its remaining survivors
+  ---
+  duration_ms: 127.325958
+  type: 'test'
+  ...
+# Subtest: puzzle 4 has a closed loop, connected wall mouths, and a console command
+ok 144 - puzzle 4 has a closed loop, connected wall mouths, and a console command
+  ---
+  duration_ms: 14.887167
+  type: 'test'
+  ...
+# Subtest: visible arrows cover every actual corridor and exit, with no unmarked fork
+ok 145 - visible arrows cover every actual corridor and exit, with no unmarked fork
+  ---
+  duration_ms: 0.355084
+  type: 'test'
+  ...
+# Subtest: crowded corridor at 30 fps and drag speed 1.2 does not deadlock
+ok 146 - crowded corridor at 30 fps and drag speed 1.2 does not deadlock
+  ---
+  duration_ms: 433.819459
+  type: 'test'
+  ...
+# Subtest: crowded corridor at 30 fps and drag speed 1.6 does not deadlock
+ok 147 - crowded corridor at 30 fps and drag speed 1.6 does not deadlock
+  ---
+  duration_ms: 100.686292
+  type: 'test'
+  ...
+# Subtest: crowded corridor at 30 fps and drag speed 2 does not deadlock
+ok 148 - crowded corridor at 30 fps and drag speed 2 does not deadlock
+  ---
+  duration_ms: 110.928792
+  type: 'test'
+  ...
+# Subtest: crowded corridor at 60 fps and drag speed 1.2 does not deadlock
+ok 149 - crowded corridor at 60 fps and drag speed 1.2 does not deadlock
+  ---
+  duration_ms: 57.1665
+  type: 'test'
+  ...
+# Subtest: crowded corridor at 60 fps and drag speed 1.6 does not deadlock
+ok 150 - crowded corridor at 60 fps and drag speed 1.6 does not deadlock
+  ---
+  duration_ms: 48.756709
+  type: 'test'
+  ...
+# Subtest: crowded corridor at 60 fps and drag speed 2 does not deadlock
+ok 151 - crowded corridor at 60 fps and drag speed 2 does not deadlock
+  ---
+  duration_ms: 41.508333
+  type: 'test'
+  ...
+# Subtest: crowded corridor at 120 fps and drag speed 1.2 does not deadlock
+ok 152 - crowded corridor at 120 fps and drag speed 1.2 does not deadlock
+  ---
+  duration_ms: 62.461417
+  type: 'test'
+  ...
+# Subtest: crowded corridor at 120 fps and drag speed 1.6 does not deadlock
+ok 153 - crowded corridor at 120 fps and drag speed 1.6 does not deadlock
+  ---
+  duration_ms: 48.728
+  type: 'test'
+  ...
+# Subtest: crowded corridor at 120 fps and drag speed 2 does not deadlock
+ok 154 - crowded corridor at 120 fps and drag speed 2 does not deadlock
+  ---
+  duration_ms: 47.782708
+  type: 'test'
+  ...
+# Subtest: corridor handoff respects closed blades and full compartments, then drains when space opens
+ok 155 - corridor handoff respects closed blades and full compartments, then drains when space opens
+  ---
+  duration_ms: 40.787542
+  type: 'test'
+  ...
+# Subtest: a fast rotating door cannot strand followers at a passed mouth waypoint (30 fps)
+ok 156 - a fast rotating door cannot strand followers at a passed mouth waypoint (30 fps)
+  ---
+  duration_ms: 34.825167
+  type: 'test'
+  ...
+# Subtest: a fast rotating door cannot strand followers at a passed mouth waypoint (60 fps)
+ok 157 - a fast rotating door cannot strand followers at a passed mouth waypoint (60 fps)
+  ---
+  duration_ms: 28.565917
+  type: 'test'
+  ...
+# Subtest: a fast rotating door cannot strand followers at a passed mouth waypoint (120 fps)
+ok 158 - a fast rotating door cannot strand followers at a passed mouth waypoint (120 fps)
+  ---
+  duration_ms: 35.578333
+  type: 'test'
+  ...
+# Subtest: first-time story introduction persists, while old Rescue saves migrate without repeating onboarding
+ok 159 - first-time story introduction persists, while old Rescue saves migrate without repeating onboarding
+  ---
+  duration_ms: 2.933667
+  type: 'test'
+  ...
+# Subtest: a quest purchase charges once and resumes its free interaction after reload
+ok 160 - a quest purchase charges once and resumes its free interaction after reload
+  ---
+  duration_ms: 1.362083
+  type: 'test'
+  ...
+# Subtest: insufficient funds, out-of-order tasks and unpurchased interactions cannot change the save
+ok 161 - insufficient funds, out-of-order tasks and unpurchased interactions cannot change the save
+  ---
+  duration_ms: 1.352292
+  type: 'test'
+  ...
+# Subtest: failed purchases, completions and introduction writes keep money and story progress unchanged
+ok 162 - failed purchases, completions and introduction writes keep money and story progress unchanged
+  ---
+  duration_ms: 0.909166
+  type: 'test'
+  ...
+# Subtest: the introductory reward funds quest one and the ten existing puzzles fund the whole chapter
+ok 163 - the introductory reward funds quest one and the ten existing puzzles fund the whole chapter
+  ---
+  duration_ms: 20.845375
+  type: 'test'
+  ...
+# Subtest: corrupt story state is rejected without overwriting the original save
+ok 164 - corrupt story state is rejected without overwriting the original save
+  ---
+  duration_ms: 0.317125
+  type: 'test'
+  ...
+# Subtest: another window or reset cannot be overwritten by a stale story action
+ok 165 - another window or reset cannot be overwritten by a stale story action
+  ---
+  duration_ms: 6.304042
+  type: 'test'
+  ...
+# Subtest: cost copies cannot mutate the authored catalog price
+ok 166 - cost copies cannot mutate the authored catalog price
+  ---
+  duration_ms: 0.096333
+  type: 'test'
+  ...
+# Subtest: Build requires the gem balance, not a rescued-person or completed-level count
+ok 167 - Build requires the gem balance, not a rescued-person or completed-level count
+  ---
+  duration_ms: 0.449125
+  type: 'test'
+  ...
+# Subtest: interleaved original-puzzle earnings fund the legacy story without rounding dust blocking an exact-price purchase
+ok 168 - interleaved original-puzzle earnings fund the legacy story without rounding dust blocking an exact-price purchase
+  ---
+  duration_ms: 47.60575
+  type: 'test'
+  ...
+1..168
+# tests 168
+# suites 0
+# pass 168
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 18087.727958

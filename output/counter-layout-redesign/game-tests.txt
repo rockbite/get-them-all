@@ -1,0 +1,490 @@
+TAP version 13
+# Subtest: Rescue map rejects locked and hidden levels, then preserves input targets for replay and the next unlock
+ok 1 - Rescue map rejects locked and hidden levels, then preserves input targets for replay and the next unlock
+  ---
+  duration_ms: 7.150375
+  type: 'test'
+  ...
+# Subtest: the expanded map stays within its mobile texture budget
+ok 2 - the expanded map stays within its mobile texture budget
+  ---
+  duration_ms: 0.966666
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation gate 13 unlocks sequentially and remains reachable for replay
+ok 3 - Counter-Rotation gate 13 unlocks sequentially and remains reachable for replay
+  ---
+  duration_ms: 2.027
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation gate 14 unlocks sequentially and remains reachable for replay
+ok 4 - Counter-Rotation gate 14 unlocks sequentially and remains reachable for replay
+  ---
+  duration_ms: 1.963666
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation gate 15 unlocks sequentially and remains reachable for replay
+ok 5 - Counter-Rotation gate 15 unlocks sequentially and remains reachable for replay
+  ---
+  duration_ms: 1.94375
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation gate 16 unlocks sequentially and remains reachable for replay
+ok 6 - Counter-Rotation gate 16 unlocks sequentially and remains reachable for replay
+  ---
+  duration_ms: 2.74225
+  type: 'test'
+  ...
+# Subtest: map redraws replace badge subscriptions, move attention to the next level, and dispose queued refreshes
+ok 7 - map redraws replace badge subscriptions, move attention to the next level, and dispose queued refreshes
+  ---
+  duration_ms: 33.944208
+  type: 'test'
+  ...
+# Subtest: scrolling reaches every gate while clipped targets stay above the safe-area navigation and below the heading
+ok 8 - scrolling reaches every gate while clipped targets stay above the safe-area navigation and below the heading
+  ---
+  duration_ms: 15.241917
+  type: 'test'
+  ...
+# Subtest: scrolling reuses the map cache and hidden offscreen hit targets cannot open gameplay
+ok 9 - scrolling reuses the map cache and hidden offscreen hit targets cannot open gameplay
+  ---
+  duration_ms: 1.522958
+  type: 'test'
+  ...
+# Subtest: the original ten puzzles retain their renumbering, followed by Seal & Handoff and Counter-Rotation
+ok 10 - the original ten puzzles retain their renumbering, followed by Seal & Handoff and Counter-Rotation
+  ---
+  duration_ms: 31.658167
+  type: 'test'
+  ...
+# Subtest: puzzles 1–3 retain their selected layouts and rescue solutions, with four zombies in puzzle 1
+ok 11 - puzzles 1–3 retain their selected layouts and rescue solutions, with four zombies in puzzle 1
+  ---
+  duration_ms: 936.399792
+  type: 'test'
+  ...
+# Subtest: all puzzles mark every source, connecting corridor and rescue exit with arrows
+ok 12 - all puzzles mark every source, connecting corridor and rescue exit with arrows
+  ---
+  duration_ms: 0.958709
+  type: 'test'
+  ...
+# Subtest: puzzles 7 and 10 retain passengers inside closed door compartments without a corridor or arrow
+ok 13 - puzzles 7 and 10 retain passengers inside closed door compartments without a corridor or arrow
+  ---
+  duration_ms: 1.121375
+  type: 'test'
+  ...
+# Subtest: puzzle 10 keeps all four survivor groups and every zombie group when reducing to twelve survivors
+ok 14 - puzzle 10 keeps all four survivor groups and every zombie group when reducing to twelve survivors
+  ---
+  duration_ms: 1.560542
+  type: 'test'
+  ...
+# Subtest: ratings cover the new catalog and remain atomic when saving fails
+ok 15 - ratings cover the new catalog and remain atomic when saving fails
+  ---
+  duration_ms: 0.399166
+  type: 'test'
+  ...
+# Subtest: Puzzle lab is the only puzzle shortcut, while commands expose every playable ID
+ok 16 - Puzzle lab is the only puzzle shortcut, while commands expose every playable ID
+  ---
+  duration_ms: 0.541458
+  type: 'test'
+  ...
+# Subtest: canonical topology removes numbering and global mirrors without erasing population differences
+ok 17 - canonical topology removes numbering and global mirrors without erasing population differences
+  ---
+  duration_ms: 0.237209
+  type: 'test'
+  ...
+# Subtest: search budgets reject incomplete candidates, and difficulty sampling is reproducible
+ok 18 - search budgets reject incomplete candidates, and difficulty sampling is reproducible
+  ---
+  duration_ms: 26.148
+  type: 'test'
+  ...
+# Subtest: the three new Counter-Rotation boards have different route networks from Puzzle 13 and each other
+ok 19 - the three new Counter-Rotation boards have different route networks from Puzzle 13 and each other
+  ---
+  duration_ms: 3.748791
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 14 preserves paired and independent controls
+ok 20 - Counter-Rotation 14 preserves paired and independent controls
+  ---
+  duration_ms: 14.1225
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 14 fully rescues at 30 fps and 0.7 rad/s
+ok 21 - Counter-Rotation 14 fully rescues at 30 fps and 0.7 rad/s
+  ---
+  duration_ms: 824.85125
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 14 fully rescues at 60 fps and 1.2 rad/s
+ok 22 - Counter-Rotation 14 fully rescues at 60 fps and 1.2 rad/s
+  ---
+  duration_ms: 389.041417
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 14 fully rescues at 120 fps and 2.25 rad/s
+ok 23 - Counter-Rotation 14 fully rescues at 120 fps and 2.25 rad/s
+  ---
+  duration_ms: 238.538875
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 14 unlocks sequentially and retains rewards on reload and replay
+ok 24 - Counter-Rotation 14 unlocks sequentially and retains rewards on reload and replay
+  ---
+  duration_ms: 4.328667
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 15 preserves paired and independent controls
+ok 25 - Counter-Rotation 15 preserves paired and independent controls
+  ---
+  duration_ms: 4.344375
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 15 fully rescues at 30 fps and 0.7 rad/s
+ok 26 - Counter-Rotation 15 fully rescues at 30 fps and 0.7 rad/s
+  ---
+  duration_ms: 638.544666
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 15 fully rescues at 60 fps and 1.2 rad/s
+ok 27 - Counter-Rotation 15 fully rescues at 60 fps and 1.2 rad/s
+  ---
+  duration_ms: 553.234583
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 15 fully rescues at 120 fps and 2.25 rad/s
+ok 28 - Counter-Rotation 15 fully rescues at 120 fps and 2.25 rad/s
+  ---
+  duration_ms: 495.4545
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 15 unlocks sequentially and retains rewards on reload and replay
+ok 29 - Counter-Rotation 15 unlocks sequentially and retains rewards on reload and replay
+  ---
+  duration_ms: 1.502791
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 16 preserves paired and independent controls
+ok 30 - Counter-Rotation 16 preserves paired and independent controls
+  ---
+  duration_ms: 1.145333
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 16 fully rescues at 30 fps and 0.7 rad/s
+ok 31 - Counter-Rotation 16 fully rescues at 30 fps and 0.7 rad/s
+  ---
+  duration_ms: 504.845583
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 16 fully rescues at 60 fps and 1.2 rad/s
+ok 32 - Counter-Rotation 16 fully rescues at 60 fps and 1.2 rad/s
+  ---
+  duration_ms: 448.318625
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 16 fully rescues at 120 fps and 2.25 rad/s
+ok 33 - Counter-Rotation 16 fully rescues at 120 fps and 2.25 rad/s
+  ---
+  duration_ms: 399.383667
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation 16 unlocks sequentially and retains rewards on reload and replay
+ok 34 - Counter-Rotation 16 unlocks sequentially and retains rewards on reload and replay
+  ---
+  duration_ms: 1.319375
+  type: 'test'
+  ...
+# Subtest: dragging wheel 0 advances both paired drives on every physics tick
+ok 35 - dragging wheel 0 advances both paired drives on every physics tick
+  ---
+  duration_ms: 35.733292
+  type: 'test'
+  ...
+# Subtest: dragging wheel 1 advances both paired drives on every physics tick
+ok 36 - dragging wheel 1 advances both paired drives on every physics tick
+  ---
+  duration_ms: 8.930375
+  type: 'test'
+  ...
+# Subtest: dragging wheel 3 advances both paired drives on every physics tick
+ok 37 - dragging wheel 3 advances both paired drives on every physics tick
+  ---
+  duration_ms: 6.31775
+  type: 'test'
+  ...
+# Subtest: dragging wheel 4 advances both paired drives on every physics tick
+ok 38 - dragging wheel 4 advances both paired drives on every physics tick
+  ---
+  duration_ms: 7.937291
+  type: 'test'
+  ...
+# Subtest: release stops both partners and discards unconsumed handle input
+ok 39 - release stops both partners and discards unconsumed handle input
+  ---
+  duration_ms: 19.025917
+  type: 'test'
+  ...
+# Subtest: unlinked doors and existing levels retain independent input
+ok 40 - unlinked doors and existing levels retain independent input
+  ---
+  duration_ms: 18.304041
+  type: 'test'
+  ...
+# Subtest: invalid or rejected input cannot select another coupled pair
+ok 41 - invalid or rejected input cannot select another coupled pair
+  ---
+  duration_ms: 1.63125
+  type: 'test'
+  ...
+# Subtest: completion and abandonment retire both drives; a new attempt starts clean
+ok 42 - completion and abandonment retire both drives; a new attempt starts clean
+  ---
+  duration_ms: 15.008458
+  type: 'test'
+  ...
+# Subtest: coupling preserves authored starting phase through input reversals
+ok 43 - coupling preserves authored starting phase through input reversals
+  ---
+  duration_ms: 10.759584
+  type: 'test'
+  ...
+# Subtest: counter-rotation data rejects malformed, overlapping and out-of-range pairs
+ok 44 - counter-rotation data rejects malformed, overlapping and out-of-range pairs
+  ---
+  duration_ms: 1.60175
+  type: 'test'
+  ...
+# Subtest: campaign Counter-Rotation rescues everyone at 30 fps and 0.7 rad/s
+ok 45 - campaign Counter-Rotation rescues everyone at 30 fps and 0.7 rad/s
+  ---
+  duration_ms: 904.09125
+  type: 'test'
+  ...
+# Subtest: campaign Counter-Rotation rescues everyone at 30 fps and 1.2 rad/s
+ok 46 - campaign Counter-Rotation rescues everyone at 30 fps and 1.2 rad/s
+  ---
+  duration_ms: 406.206458
+  type: 'test'
+  ...
+# Subtest: campaign Counter-Rotation rescues everyone at 30 fps and 2.25 rad/s
+ok 47 - campaign Counter-Rotation rescues everyone at 30 fps and 2.25 rad/s
+  ---
+  duration_ms: 309.6515
+  type: 'test'
+  ...
+# Subtest: campaign Counter-Rotation rescues everyone at 60 fps and 0.7 rad/s
+ok 48 - campaign Counter-Rotation rescues everyone at 60 fps and 0.7 rad/s
+  ---
+  duration_ms: 387.004375
+  type: 'test'
+  ...
+# Subtest: campaign Counter-Rotation rescues everyone at 60 fps and 1.2 rad/s
+ok 49 - campaign Counter-Rotation rescues everyone at 60 fps and 1.2 rad/s
+  ---
+  duration_ms: 360.045125
+  type: 'test'
+  ...
+# Subtest: campaign Counter-Rotation rescues everyone at 60 fps and 2.25 rad/s
+ok 50 - campaign Counter-Rotation rescues everyone at 60 fps and 2.25 rad/s
+  ---
+  duration_ms: 310.353541
+  type: 'test'
+  ...
+# Subtest: campaign Counter-Rotation rescues everyone at 120 fps and 0.7 rad/s
+ok 51 - campaign Counter-Rotation rescues everyone at 120 fps and 0.7 rad/s
+  ---
+  duration_ms: 386.156875
+  type: 'test'
+  ...
+# Subtest: campaign Counter-Rotation rescues everyone at 120 fps and 1.2 rad/s
+ok 52 - campaign Counter-Rotation rescues everyone at 120 fps and 1.2 rad/s
+  ---
+  duration_ms: 360.368875
+  type: 'test'
+  ...
+# Subtest: campaign Counter-Rotation rescues everyone at 120 fps and 2.25 rad/s
+ok 53 - campaign Counter-Rotation rescues everyone at 120 fps and 2.25 rad/s
+  ---
+  duration_ms: 312.600375
+  type: 'test'
+  ...
+# Subtest: the same plan works through the opposite member of both transmissions
+ok 54 - the same plan works through the opposite member of both transmissions
+  ---
+  duration_ms: 357.210542
+  type: 'test'
+  ...
+# Subtest: the challenge permits initial observation and long planning pauses
+ok 55 - the challenge permits initial observation and long planning pauses
+  ---
+  duration_ms: 2717.871167
+  type: 'test'
+  ...
+# Subtest: skip-lower-exchange appears safe before a later coupled transfer exposes the mistake
+ok 56 - skip-lower-exchange appears safe before a later coupled transfer exposes the mistake
+  ---
+  duration_ms: 311.846208
+  type: 'test'
+  ...
+# Subtest: reverse-upper-transfer appears safe before a later coupled transfer exposes the mistake
+ok 57 - reverse-upper-transfer appears safe before a later coupled transfer exposes the mistake
+  ---
+  duration_ms: 161.501375
+  type: 'test'
+  ...
+# Subtest: rescue people and zombies render within the core WebGPU vertex-buffer limit
+ok 58 - rescue people and zombies render within the core WebGPU vertex-buffer limit
+  ---
+  duration_ms: 17.110166
+  type: 'test'
+  ...
+# Subtest: every puzzle corridor produces visible arrow geometry and supports selecting its doors
+ok 59 - every puzzle corridor produces visible arrow geometry and supports selecting its doors
+  ---
+  duration_ms: 493.620875
+  type: 'test'
+  ...
+# Subtest: first run exposes only level one and all full rescues persist their sequential unlocks
+ok 60 - first run exposes only level one and all full rescues persist their sequential unlocks
+  ---
+  duration_ms: 14.046625
+  type: 'test'
+  ...
+# Subtest: partial exits and replays grant only the improvement and never unlock the next level
+ok 61 - partial exits and replays grant only the improvement and never unlock the next level
+  ---
+  duration_ms: 0.433167
+  type: 'test'
+  ...
+# Subtest: a completed original campaign opens Seal & Handoff and its rewards remain improvement-only
+ok 62 - a completed original campaign opens Seal & Handoff and its rewards remain improvement-only
+  ---
+  duration_ms: 3.518583
+  type: 'test'
+  ...
+# Subtest: the five-wheel challenge opens without invalidating completed four-survivor Seal & Handoff saves
+ok 63 - the five-wheel challenge opens without invalidating completed four-survivor Seal & Handoff saves
+  ---
+  duration_ms: 2.309167
+  type: 'test'
+  ...
+# Subtest: existing progress through any of puzzles 1–12 loads without rewriting the save or unlocking Counter-Rotation early
+ok 64 - existing progress through any of puzzles 1–12 loads without rewriting the save or unlocking Counter-Rotation early
+  ---
+  duration_ms: 6.434167
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation unlocks after Puzzle 12 and atomically pays only improvements without changing earlier results
+ok 65 - Counter-Rotation unlocks after Puzzle 12 and atomically pays only improvements without changing earlier results
+  ---
+  duration_ms: 4.085
+  type: 'test'
+  ...
+# Subtest: best rescued distinguishes unplayed and zero-rescue attempts, survives reload, and never drops on replay
+ok 66 - best rescued distinguishes unplayed and zero-rescue attempts, survives reload, and never drops on replay
+  ---
+  duration_ms: 3.229333
+  type: 'test'
+  ...
+# Subtest: completion is an explicit full-rescue result, independent of whether more gems are paid
+ok 67 - completion is an explicit full-rescue result, independent of whether more gems are paid
+  ---
+  duration_ms: 0.223042
+  type: 'test'
+  ...
+# Subtest: failed critical writes leave reward, completion, profile, tutorial and revision unchanged
+ok 68 - failed critical writes leave reward, completion, profile, tutorial and revision unchanged
+  ---
+  duration_ms: 0.548459
+  type: 'test'
+  ...
+# Subtest: profile and the original two introduction views survive reload
+ok 69 - profile and the original two introduction views survive reload
+  ---
+  duration_ms: 0.548834
+  type: 'test'
+  ...
+# Subtest: invalid results, unknown levels and locked levels cannot affect persistence
+ok 70 - invalid results, unknown levels and locked levels cannot affect persistence
+  ---
+  duration_ms: 0.475292
+  type: 'test'
+  ...
+# Subtest: corrupt and future saves surface an error without replacing the saved evidence
+ok 71 - corrupt and future saves surface an error without replacing the saved evidence
+  ---
+  duration_ms: 3.871083
+  type: 'test'
+  ...
+# Subtest: reset clears only Get Them Out player data and invalidates stale sessions
+ok 72 - reset clears only Get Them Out player data and invalidates stale sessions
+  ---
+  duration_ms: 1.986084
+  type: 'test'
+  ...
+# Subtest: another open window cannot overwrite newly persisted progress
+ok 73 - another open window cannot overwrite newly persisted progress
+  ---
+  duration_ms: 0.138625
+  type: 'test'
+  ...
+# Subtest: currency save text remains lossless when unrelated profile data is updated
+ok 74 - currency save text remains lossless when unrelated profile data is updated
+  ---
+  duration_ms: 0.115458
+  type: 'test'
+  ...
+# Subtest: settlement returns pooled scratch amounts after success, no-op and storage failure
+ok 75 - settlement returns pooled scratch amounts after success, no-op and storage failure
+  ---
+  duration_ms: 0.313334
+  type: 'test'
+  ...
+# Subtest: debug gem grants add exactly 50 per press and persist across reload
+ok 76 - debug gem grants add exactly 50 per press and persist across reload
+  ---
+  duration_ms: 0.137
+  type: 'test'
+  ...
+# Subtest: debug gem grants preserve puzzle bests, profile, tutorials and pending Build interactions
+ok 77 - debug gem grants preserve puzzle bests, profile, tutorials and pending Build interactions
+  ---
+  duration_ms: 0.404791
+  type: 'test'
+  ...
+# Subtest: failed debug gem writes do not change memory, persistence or pooled amount ownership
+ok 78 - failed debug gem writes do not change memory, persistence or pooled amount ownership
+  ---
+  duration_ms: 0.1035
+  type: 'test'
+  ...
+# Subtest: stale windows and reset sessions cannot grant debug gems over newer state
+ok 79 - stale windows and reset sessions cannot grant debug gems over newer state
+  ---
+  duration_ms: 0.154417
+  type: 'test'
+  ...
+# Subtest: the developer win settles every board as an ordinary full rescue
+ok 80 - the developer win settles every board as an ordinary full rescue
+  ---
+  duration_ms: 7.107459
+  type: 'test'
+  ...
+1..80
+# tests 80
+# suites 0
+# pass 80
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7782.875666

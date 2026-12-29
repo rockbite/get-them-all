@@ -1,0 +1,103 @@
+{
+  "speed": 1.2,
+  "initialWait": 6,
+  "settleSeconds": 6,
+  "solution": [
+    {
+      "wheel": 1,
+      "degrees": 90
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wheel": 0,
+      "degrees": -90
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    },
+    {
+      "wheel": 2,
+      "degrees": 90
+    },
+    {
+      "wheel": 0,
+      "degrees": -90
+    },
+    {
+      "wheel": 2,
+      "degrees": -90
+    },
+    {
+      "wheel": 0,
+      "degrees": -90
+    },
+    {
+      "wheel": 1,
+      "degrees": 90
+    },
+    {
+      "wheel": 1,
+      "degrees": 90
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    },
+    {
+      "wheel": 2,
+      "degrees": -90
+    },
+    {
+      "wheel": 0,
+      "degrees": -90
+    },
+    {
+      "wheel": 1,
+      "degrees": 90
+    },
+    {
+      "wheel": 2,
+      "degrees": -90
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    },
+    {
+      "wheel": 2,
+      "degrees": -90
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    },
+    {
+      "wheel": 2,
+      "degrees": -90
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    }
+  ]
+}

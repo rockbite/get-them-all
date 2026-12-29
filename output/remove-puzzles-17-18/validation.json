@@ -1,0 +1,26 @@
+{
+  "removedPlayablePuzzles": [
+    17,
+    18
+  ],
+  "lastPlayablePuzzle": 16,
+  "retainedLevelDefinitionsUnchanged": true,
+  "retainedProofsUnchanged": true,
+  "saveVersion": 2,
+  "legacyResultsArchived": true,
+  "earnedGemsAndPopulationPreserved": true,
+  "browser": {
+    "method": "in-app browser normal UI",
+    "preview": "temporary local Vite on port 5196",
+    "observed": "Puzzle 16 opened; Exit returned to map displaying 15/16 levels completed and gate 16 at the top",
+    "temporaryPreviewStopped": true
+  },
+  "checks": {
+    "productionBuild": "passed",
+    "typecheck": "passed",
+    "all16PuzzleProofs": "passed",
+    "focusedSaveCatalogMapPlaytestAndRuntimeTests": "78/78 passed",
+    "fullSuite": "1216/1220 initially; three stale removal-related assertions updated and rechecked; one unrelated Japanese SAFE ZONE glyph coverage failure remains",
+    "diffWhitespace": "passed"
+  }
+}

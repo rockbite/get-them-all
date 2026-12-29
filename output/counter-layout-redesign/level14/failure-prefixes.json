@@ -1,0 +1,23 @@
+{
+  "reverse-exit-wheel-clearance": {
+    "changedTurn": 3,
+    "type": "reverse",
+    "safePrefixTurns": 14,
+    "firstLossTurn": 15,
+    "laterTurnsBeforeLoss": 12
+  },
+  "reverse-linked-handoff": {
+    "changedTurn": 5,
+    "type": "reverse",
+    "safePrefixTurns": 9,
+    "firstLossTurn": 10,
+    "laterTurnsBeforeLoss": 5
+  },
+  "skip-receiver-preparation": {
+    "changedTurn": 2,
+    "type": "omit",
+    "safePrefixTurns": 4,
+    "firstLossTurn": 5,
+    "laterTurnsBeforeLoss": 3
+  }
+}

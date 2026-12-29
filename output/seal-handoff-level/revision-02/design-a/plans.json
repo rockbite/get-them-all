@@ -1,0 +1,112 @@
+{
+  "correct": [
+    {
+      "wheel": 1,
+      "degrees": -45
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 1,
+      "degrees": 90
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 1,
+      "degrees": -180
+    },
+    {
+      "wait": 8
+    }
+  ],
+  "greedy": [
+    {
+      "wheel": 1,
+      "degrees": -45
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 8
+    }
+  ],
+  "wrongDirection": [
+    {
+      "wheel": 1,
+      "degrees": -45
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 1,
+      "degrees": 90
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 8
+    }
+  ]
+}

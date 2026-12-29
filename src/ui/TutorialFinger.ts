@@ -4,6 +4,7 @@ import type { HudKit } from './HudKit';
 /** Position the fingertip in its parent's coordinates. */
 export class TutorialFinger extends Container {
   private readonly reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  private readonly targetPoint = new Point();
   private time = 0;
 
   constructor(kit: HudKit) {
@@ -34,5 +35,13 @@ export class TutorialFinger extends Container {
     this.visible = true;
     const lift = this.reducedMotion.matches ? 0 : 3 * (1 - Math.cos(this.time * 5));
     this.position.set(x + lift, y + lift);
+  }
+
+  /** Follow a retained HUD control through world movement, resize and dialog transitions. */
+  pointAtControl(target: Container, dt: number) {
+    const area = target.boundsArea!;
+    this.targetPoint.set(area.x + area.width * .7, area.y + area.height * .65);
+    this.parent!.toLocal(this.targetPoint, target, this.targetPoint);
+    this.pointAt(this.targetPoint.x, this.targetPoint.y, dt);
   }
 }

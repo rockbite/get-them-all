@@ -1,0 +1,97 @@
+{
+  "id": 11,
+  "name": "Seal & Handoff",
+  "speed": 1.2,
+  "solution": [
+    {
+      "wheel": 1,
+      "degrees": -45
+    },
+    {
+      "wheel": 0,
+      "degrees": 180
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 8
+    }
+  ],
+  "late": [
+    {
+      "wheel": 1,
+      "degrees": -45
+    },
+    {
+      "wheel": 0,
+      "degrees": 180
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 8
+    }
+  ],
+  "receiverClosed": [
+    {
+      "wheel": 0,
+      "degrees": 180
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 1,
+      "degrees": -45
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 8
+    }
+  ],
+  "measuredClosingWindows": [
+    {
+      "speed": 0.7,
+      "from": 1.25,
+      "to": 4.125
+    },
+    {
+      "speed": 1,
+      "from": 1.75,
+      "to": 4.625
+    },
+    {
+      "speed": 1.2,
+      "from": 1.875,
+      "to": 4.75
+    },
+    {
+      "speed": 1.6,
+      "from": 2.125,
+      "to": 5
+    },
+    {
+      "speed": 2.25,
+      "from": 2.375,
+      "to": 5.25
+    }
+  ],
+  "windowUnits": "seconds after the donor half-turn ends; samples every0.125s",
+  "scope": "Verified against the implemented RescuePuzzle with authored initialAngle and roomThreats; no test-state mutation or adapter."
+}

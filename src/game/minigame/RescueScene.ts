@@ -119,6 +119,13 @@ export class RescueScene {
     target.y = (1 - this.projected.y) * this.height / 2;
   }
 
+  /** Floor labels share the board transform, including camera resize and off-centre exits. */
+  projectGround(x: number, z: number, target: { x: number; y: number }) {
+    this.projected.set(x, .03, z).applyMatrix4(this.board.matrixWorld).project(this.world.camera);
+    target.x = (this.projected.x + 1) * this.width / 2;
+    target.y = (1 - this.projected.y) * this.height / 2;
+  }
+
   /** The same plane-projected angle used by the campaign crank, in this board's coordinates. */
   pointerAngle(wheel: number, x: number, y: number) {
     this.pointer.set(0, .45, 0).applyMatrix4(this.board.matrixWorld);

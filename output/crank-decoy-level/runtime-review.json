@@ -1,0 +1,1687 @@
+{
+  "normal": {
+    "rescued": 12,
+    "lost": 0,
+    "passed": true,
+    "trace": [
+      {
+        "turn": "D-90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "",
+            "Z",
+            "HHHH"
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Z",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "D-90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "",
+            "ZZ",
+            "HHHH"
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "A+90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "",
+            "",
+            "ZZ"
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            "HHHH"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "A+90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            "HHHH"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "B+90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            "HHHH"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "B-90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "HHHH"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "B-90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "C+90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "C+90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "D+90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "E-90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            "HHHH"
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "E-90",
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "ZZZZ"
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "D+90",
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            "ZZZZ"
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "E+90",
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "HHHH",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "E+90",
+        "rescued": 8,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "D+90",
+        "rescued": 8,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "E-90",
+        "rescued": 8,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            "HHHH"
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "E-90",
+        "rescued": 12,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "ZZZZ"
+          ]
+        ],
+        "freeZombies": []
+      }
+    ]
+  },
+  "silent": {
+    "rescued": 0,
+    "lost": 1,
+    "passed": false,
+    "trace": [
+      {
+        "turn": "D-90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "",
+            "",
+            "HHHH"
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": [
+          {
+            "room": 2,
+            "motion": "hunt"
+          },
+          {
+            "room": 3,
+            "motion": "hunt"
+          }
+        ]
+      },
+      {
+        "turn": "D-90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "",
+            "",
+            "HHHH"
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": [
+          {
+            "room": 2,
+            "motion": "hunt"
+          },
+          {
+            "room": 3,
+            "motion": "hunt"
+          }
+        ]
+      },
+      {
+        "turn": "A+90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            "HHHH"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": [
+          {
+            "room": 2,
+            "motion": "hunt"
+          },
+          {
+            "room": 3,
+            "motion": "hunt"
+          }
+        ]
+      },
+      {
+        "turn": "A+90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            "HHHH"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": [
+          {
+            "room": 2,
+            "motion": "hunt"
+          },
+          {
+            "room": 3,
+            "motion": "hunt"
+          }
+        ]
+      },
+      {
+        "turn": "B+90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            "HHHH"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": [
+          {
+            "room": 2,
+            "motion": "hunt"
+          },
+          {
+            "room": 3,
+            "motion": "hunt"
+          }
+        ]
+      },
+      {
+        "turn": "B-90",
+        "rescued": 0,
+        "lost": 1,
+        "pockets": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "HHHH"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": [
+          {
+            "room": 2,
+            "motion": "attacking"
+          },
+          {
+            "room": 3,
+            "motion": "hunt"
+          }
+        ]
+      }
+    ]
+  },
+  "omissions": [
+    {
+      "omitted": 1,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "omitted": 2,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "omitted": 3,
+      "rescued": 8,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "omitted": 4,
+      "rescued": 8,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "omitted": 5,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "omitted": 6,
+      "rescued": 8,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "omitted": 7,
+      "rescued": 8,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "omitted": 8,
+      "rescued": 8,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "omitted": 9,
+      "rescued": 8,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "omitted": 10,
+      "rescued": 8,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "omitted": 11,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "omitted": 12,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "omitted": 13,
+      "rescued": 8,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "omitted": 14,
+      "rescued": 4,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "omitted": 15,
+      "rescued": 4,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "omitted": 16,
+      "rescued": 8,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "omitted": 17,
+      "rescued": 8,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "omitted": 18,
+      "rescued": 8,
+      "lost": 0,
+      "passed": false
+    }
+  ],
+  "merges": [
+    {
+      "merged": [
+        1,
+        2
+      ],
+      "netDegrees": -180,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "merged": [
+        3,
+        4
+      ],
+      "netDegrees": 180,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "merged": [
+        5,
+        6
+      ],
+      "netDegrees": 0,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "merged": [
+        6,
+        7
+      ],
+      "netDegrees": -180,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "merged": [
+        8,
+        9
+      ],
+      "netDegrees": 180,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "merged": [
+        11,
+        12
+      ],
+      "netDegrees": -180,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "merged": [
+        14,
+        15
+      ],
+      "netDegrees": 180,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "merged": [
+        17,
+        18
+      ],
+      "netDegrees": -180,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    }
+  ],
+  "compact": [
+    {
+      "wheel": 3,
+      "degrees": -90
+    },
+    {
+      "wheel": 3,
+      "degrees": -90
+    },
+    {
+      "wheel": 0,
+      "degrees": 180
+    },
+    {
+      "wheel": 1,
+      "degrees": 90
+    },
+    {
+      "wheel": 1,
+      "degrees": -180
+    },
+    {
+      "wheel": 2,
+      "degrees": 180
+    },
+    {
+      "wheel": 3,
+      "degrees": 90
+    },
+    {
+      "wheel": 4,
+      "degrees": -180
+    },
+    {
+      "wheel": 3,
+      "degrees": 90
+    },
+    {
+      "wheel": 4,
+      "degrees": 180
+    },
+    {
+      "wheel": 3,
+      "degrees": 90
+    },
+    {
+      "wheel": 4,
+      "degrees": -180
+    }
+  ],
+  "compactResult": {
+    "rescued": 12,
+    "lost": 0,
+    "passed": true,
+    "trace": [
+      {
+        "turn": "D-90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "",
+            "Z",
+            "HHHH"
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Z",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "D-90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "",
+            "ZZ",
+            "HHHH"
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "A+180",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            "HHHH"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "B+90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            "HHHH"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "B-180",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "C+180",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "D+90",
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "E-180",
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "ZZZZ"
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "D+90",
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            "ZZZZ"
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "E+180",
+        "rescued": 8,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "D+90",
+        "rescued": 8,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "ZZZZ",
+            "",
+            ""
+          ]
+        ],
+        "freeZombies": []
+      },
+      {
+        "turn": "E-180",
+        "rescued": 12,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "ZZZZ"
+          ]
+        ],
+        "freeZombies": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{"trial":135,"moves":18,"states":25368,"passed":false,"rescued":0,"lost":1}
+{"trial":136,"moves":18,"states":25898,"passed":true,"rescued":12,"lost":0}
+BEST 136 19.466055306813725
+{"trial":162,"moves":18,"states":25701,"passed":false,"rescued":0,"lost":1}
+{ best: 19.466055306813725, solved: 172 }

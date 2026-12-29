@@ -1,0 +1,9 @@
+{"trial":16,"moves":20,"explored":56843,"passed":true,"rescued":16,"lost":0}
+BEST 16 21.57946950771792
+{"trial":26,"moves":20,"explored":66892,"passed":true,"rescued":16,"lost":0}
+BEST 26 21.602954606051394
+{"trial":37,"moves":23,"explored":68324,"passed":true,"rescued":16,"lost":0}
+BEST 37 24.606010481895805
+{"trial":83,"moves":24,"explored":55781,"passed":true,"rescued":16,"lost":0}
+BEST 83 25.57674861777039
+{ best: 25.57674861777039, checked: 76 }

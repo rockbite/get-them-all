@@ -1,0 +1,107 @@
+{
+  hz: 30,
+  speed: 0.7,
+  normal: { rescued: 12, lost: 0, passed: true },
+  withoutAttraction: { rescued: 0, lost: 1, passed: false }
+}
+{
+  hz: 30,
+  speed: 1.2,
+  normal: { rescued: 12, lost: 0, passed: true },
+  withoutAttraction: { rescued: 0, lost: 1, passed: false }
+}
+{
+  hz: 30,
+  speed: 2.25,
+  normal: { rescued: 12, lost: 0, passed: true },
+  withoutAttraction: { rescued: 0, lost: 1, passed: false }
+}
+{
+  hz: 60,
+  speed: 0.7,
+  normal: { rescued: 12, lost: 0, passed: true },
+  withoutAttraction: { rescued: 0, lost: 1, passed: false }
+}
+{
+  hz: 60,
+  speed: 1.2,
+  normal: { rescued: 12, lost: 0, passed: true },
+  withoutAttraction: { rescued: 0, lost: 1, passed: false }
+}
+{
+  hz: 60,
+  speed: 2.25,
+  normal: { rescued: 12, lost: 0, passed: true },
+  withoutAttraction: { rescued: 0, lost: 1, passed: false }
+}
+{
+  hz: 120,
+  speed: 0.7,
+  normal: { rescued: 12, lost: 0, passed: true },
+  withoutAttraction: { rescued: 0, lost: 1, passed: false }
+}
+{
+  hz: 120,
+  speed: 1.2,
+  normal: { rescued: 12, lost: 0, passed: true },
+  withoutAttraction: { rescued: 0, lost: 1, passed: false }
+}
+{
+  hz: 120,
+  speed: 2.25,
+  normal: { rescued: 12, lost: 0, passed: true },
+  withoutAttraction: { rescued: 0, lost: 1, passed: false }
+}
+{
+  waits: [
+    { wait: 4, rescued: 12, lost: 0, passed: true },
+    { wait: 6, rescued: 12, lost: 0, passed: true },
+    { wait: 12, rescued: 12, lost: 0, passed: true },
+    { wait: 60, rescued: 12, lost: 0, passed: true }
+  ],
+  slow: [
+    { speed: 0.25, rescued: 12, lost: 0, passed: true },
+    { speed: 0.35, rescued: 12, lost: 0, passed: true },
+    { speed: 0.5, rescued: 12, lost: 0, passed: true }
+  ]
+}
+{
+  selectedFailures: [
+    {
+      name: 'skip-decoy-quarantine',
+      changedTurn: 1,
+      safePrefixTurns: 3,
+      firstLossTurn: 4,
+      plan: [Array]
+    },
+    {
+      name: 'reverse-turn-1',
+      changedTurn: 1,
+      safePrefixTurns: 5,
+      firstLossTurn: 6,
+      plan: [Array]
+    },
+    {
+      name: 'reverse-turn-8',
+      changedTurn: 8,
+      safePrefixTurns: 12,
+      firstLossTurn: 13,
+      plan: [Array]
+    },
+    {
+      name: 'reverse-turn-11',
+      changedTurn: 11,
+      safePrefixTurns: 14,
+      firstLossTurn: 15,
+      plan: [Array]
+    }
+  ],
+  omittedControls: [
+    { omitted: 0, result: [Object] },
+    { omitted: 1, result: [Object] },
+    { omitted: 2, result: [Object] },
+    { omitted: 3, result: [Object] },
+    { omitted: 4, result: [Object] }
+  ],
+  sweepWins: 0
+}

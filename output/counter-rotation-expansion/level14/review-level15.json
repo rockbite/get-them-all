@@ -1,0 +1,701 @@
+{
+  "candidate": 15,
+  "validation": "pass",
+  "productionTimedReplay": {
+    "rescued": 12,
+    "lost": 0,
+    "total": 12,
+    "finished": true
+  },
+  "geometryMatchesApproved": {
+    "bounds": true,
+    "wheels": true,
+    "rooms": true,
+    "exit": true,
+    "safeRadius": true,
+    "capacity": true,
+    "walkSpeed": true,
+    "maxAngularSpeed": true
+  },
+  "model": {
+    "solution": [
+      [
+        2,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "explored": 25898,
+    "rejected": 30820,
+    "tested": 146784
+  },
+  "first": {
+    "solution": [
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "explored": 2609,
+    "rejected": 1755,
+    "tested": 8622
+  },
+  "omitted": [
+    {
+      "omitted": 0,
+      "proof": {
+        "exhausted": 33,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 17,
+        "tested": 132
+      }
+    },
+    {
+      "omitted": 1,
+      "proof": {
+        "exhausted": 74,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 23,
+        "tested": 296
+      }
+    },
+    {
+      "omitted": 2,
+      "proof": {
+        "exhausted": 167,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 177,
+        "tested": 668
+      }
+    }
+  ],
+  "cycling": [
+    {
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "mask": 0,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "mask": 1,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "mask": 2,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "mask": 3,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "mask": 4,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "mask": 5,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "mask": 6,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "mask": 7,
+      "rescued": 0,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "mask": 0,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "mask": 1,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "mask": 2,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "mask": 3,
+      "rescued": 0,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "mask": 4,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "mask": 5,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "mask": 6,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "mask": 7,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        2
+      ],
+      "mask": 0,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        2
+      ],
+      "mask": 1,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        2
+      ],
+      "mask": 2,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        2
+      ],
+      "mask": 3,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        2
+      ],
+      "mask": 4,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        2
+      ],
+      "mask": 5,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        2
+      ],
+      "mask": 6,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        2
+      ],
+      "mask": 7,
+      "rescued": 0,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "mask": 0,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "mask": 1,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "mask": 2,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "mask": 3,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "mask": 4,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "mask": 5,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "mask": 6,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "mask": 7,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "mask": 0,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "mask": 1,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "mask": 2,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "mask": 3,
+      "rescued": 0,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "mask": 4,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "mask": 5,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "mask": 6,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "mask": 7,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        1,
+        0
+      ],
+      "mask": 0,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        1,
+        0
+      ],
+      "mask": 1,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        1,
+        0
+      ],
+      "mask": 2,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        1,
+        0
+      ],
+      "mask": 3,
+      "rescued": 0,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        1,
+        0
+      ],
+      "mask": 4,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        1,
+        0
+      ],
+      "mask": 5,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        1,
+        0
+      ],
+      "mask": 6,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        1,
+        0
+      ],
+      "mask": 7,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    }
+  ],
+  "limitations": [
+    "Model bounds apply only to settled quarter turns.",
+    "Geometry is intentionally shared with the approved compact board; diagonal pairings and occupants create the variation.",
+    "Fixed cycling probes are limited heuristic checks, not a proof against arbitrary continuous strategies."
+  ]
+}

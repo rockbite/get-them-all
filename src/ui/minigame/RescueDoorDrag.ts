@@ -48,9 +48,18 @@ export class RescueDoorDrag {
   }
 
   refreshCopy() {
-    for (const node of this.nodes) node.accessibleTitle = this.puzzle().layout.wheels[0].outlets
-      ? t('Drag the doors. People and zombies follow the arrows.')
-      : t('Drag a door to turn it. Guide people to the blue rescue area.');
+    const layout = this.puzzle().layout;
+    for (let wheel = 0; wheel < this.nodes.length; wheel++) {
+      const node = this.nodes[wheel];
+      const driven = layout.delayedDrives?.find(link => link.follower === wheel);
+      node.cursor = driven ? 'default' : this.pointer !== undefined && this.wheel === wheel ? 'grabbing' : 'grab';
+      node.accessibleTitle = driven
+        ? t('{wheel} is driven by {driver} with a {seconds}s delay.', {
+          wheel: String.fromCharCode(65 + wheel), driver: String.fromCharCode(65 + driven.driver), seconds: driven.delay })
+        : layout.wheels[0].outlets
+          ? t('Drag the doors. People and zombies follow the arrows.')
+          : t('Drag a door to turn it. Guide people to the blue rescue area.');
+    }
   }
 
   private pointerAngle(event: FederatedPointerEvent) {

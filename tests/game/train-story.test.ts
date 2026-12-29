@@ -5,6 +5,8 @@ import { trainQuestCost, trainQuests } from '../../src/game/build/TrainQuests';
 import { rescueLayouts, rescueMaximumReward } from '../../src/game/minigame/RescueLayout';
 import { RESCUE_SAVE_KEY, RescueSave } from '../../src/storage/RescueSave';
 
+const originalRescueLayouts = rescueLayouts.filter(level => level.id <= 10);
+
 class MemoryStorage implements Storage {
   readonly values = new Map<string, string>();
   writes = 0;
@@ -136,13 +138,13 @@ test('failed purchases, completions and introduction writes keep money and story
 
 test('the introductory reward funds quest one and the ten existing puzzles fund the whole chapter', () => {
   const available = new BigNumber(), required = new BigNumber();
-  for (const level of rescueLayouts) available.add(rescueMaximumReward(level));
+  for (const level of originalRescueLayouts) available.add(rescueMaximumReward(level));
   for (const quest of trainQuests) required.add(new BigNumber().set(quest.cost));
   assert.ok(required.compareTo(available) <= 0, 'finite puzzle rewards must cover the chapter');
   assert.ok(trainQuestCost(1, new BigNumber()).compareTo(rescueMaximumReward(rescueLayouts[0])) <= 0);
   const storage = new MemoryStorage();
   let save = new RescueSave(storage);
-  earnAll(save);
+  for (const level of originalRescueLayouts) save.settle(level.id, rescueMaximumReward(level), true);
   for (const quest of trainQuests) {
     assert.equal(save.beginBuildQuest(quest.id), true);
     save = new RescueSave(storage);
@@ -154,7 +156,7 @@ test('the introductory reward funds quest one and the ten existing puzzles fund 
   }
   assert.equal(save.gems.compareTo(available.sub(required).round()), 0);
   const balance = save.gems.toSaveString(), writes = storage.writes;
-  for (const level of rescueLayouts) assert.equal(save.settle(level.id, rescueMaximumReward(level), true), false);
+  for (const level of originalRescueLayouts) assert.equal(save.settle(level.id, rescueMaximumReward(level), true), false);
   assert.equal(save.gems.toSaveString(), balance, 'spent gems are not refunded by a completed-puzzle replay');
   assert.equal(storage.writes, writes);
 });
@@ -221,10 +223,10 @@ test('Build requires the gem balance, not a rescued-person or completed-level co
   assert.equal(save.status(2), 'locked');
 });
 
-test('interleaved puzzle earnings fund the story without rounding dust blocking an exact-price purchase', () => {
+test('interleaved original-puzzle earnings fund the legacy story without rounding dust blocking an exact-price purchase', () => {
   const storage = new MemoryStorage();
   let save = new RescueSave(storage);
-  for (const level of rescueLayouts) {
+  for (const level of originalRescueLayouts) {
     save.settle(level.id, rescueMaximumReward(level), true);
     save = new RescueSave(storage);
     while (save.buildCompleted < trainQuests.length) {

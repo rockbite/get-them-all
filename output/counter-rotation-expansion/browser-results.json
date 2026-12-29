@@ -1,0 +1,7882 @@
+{
+  "date": "2026-12-28",
+  "acceptance": {
+    "allThreeTouchWins": true,
+    "all61TurnsRecorded": true,
+    "normalSequentialUnlocks": true,
+    "rewardsCorrect": true,
+    "oldSavedBestsPreserved": true,
+    "allSavedComplete": true,
+    "reloadBalance": true,
+    "replayNoDuplicateReward": true,
+    "parkPopulation": true,
+    "exitAndResume": true,
+    "delayedWrongPlan": true,
+    "freshAttemptAfterLoss": true,
+    "shortPhoneFit": true,
+    "oppositeHandleInputs": true,
+    "mapTextureWithinBudget": true,
+    "consoleClean": true
+  },
+  "setup": "Isolated save completed through13 and firstSlide part purchased. First wins on14/15/16 use actual touch input only. Puzzle16 final run uses a fixed debug build after a development reload; the saved state after15 was copied to that isolated QA origin. No user browser save accessed.",
+  "replayMethod": "Only the later completed Puzzle16 replay uses explicit real-simulator debug solve.",
+  "initials": [
+    {
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 0,
+      "angles": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 0,
+      "angles": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 0,
+      "lost": 0,
+      "total": 16,
+      "moves": 0,
+      "angles": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    }
+  ],
+  "results": [
+    {
+      "active": true,
+      "screen": "result",
+      "level": 14,
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "moves": 19,
+      "angles": [
+        6.329051251976313,
+        -6.329051251976313,
+        3.150555340875881,
+        4.754403378310517,
+        -3.1348753934842235
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "active": true,
+      "screen": "result",
+      "level": 15,
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "moves": 18,
+      "angles": [
+        -0.025933944931094462,
+        -4.796713787342839,
+        4.8182704067266044,
+        4.796713787342839,
+        0.025933944931094462
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "active": true,
+      "screen": "result",
+      "level": 16,
+      "rescued": 16,
+      "lost": 0,
+      "total": 16,
+      "moves": 24,
+      "angles": [
+        -0.009879786302169817,
+        -3.077391479240106,
+        -6.351031494074215,
+        0.009879786302169817,
+        3.077391479240106
+      ],
+      "gems": "1.8800000000000008e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        }
+      ],
+      "population": 192
+    }
+  ],
+  "checkpoints": [
+    {
+      "move": 1,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 1,
+      "angles": [
+        -1.5906650136765617,
+        1.5906650136765617,
+        0,
+        0,
+        0
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 2,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 2,
+      "angles": [
+        0.0010701533694066753,
+        -0.0010701533694066753,
+        0,
+        0,
+        0
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 3,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 3,
+      "angles": [
+        1.5833515537612164,
+        -1.5833515537612164,
+        0,
+        0,
+        0
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 4,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 4,
+      "angles": [
+        1.5833515537612164,
+        -1.5833515537612164,
+        -1.5859564752841087,
+        0,
+        0
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 5,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 5,
+      "angles": [
+        1.5833515537612164,
+        -1.5833515537612164,
+        -3.1769140605844477,
+        0,
+        0
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 6,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 6,
+      "angles": [
+        3.1660245621047483,
+        -3.1660245621047483,
+        -3.1769140605844477,
+        0,
+        0
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 7,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 7,
+      "angles": [
+        4.747490404940916,
+        -4.747490404940916,
+        -3.1769140605844477,
+        0,
+        0
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 8,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 8,
+      "angles": [
+        6.329051251976313,
+        -6.329051251976313,
+        -3.1769140605844477,
+        0,
+        0
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 9,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 9,
+      "angles": [
+        6.329051251976313,
+        -6.329051251976313,
+        -1.588720870030286,
+        0,
+        0
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 10,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 10,
+      "angles": [
+        6.329051251976313,
+        -6.329051251976313,
+        -0.0005281676205175997,
+        0,
+        0
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 11,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 11,
+      "angles": [
+        6.329051251976313,
+        -6.329051251976313,
+        1.5750135866276829,
+        0,
+        0
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 12,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 12,
+      "angles": [
+        6.329051251976313,
+        -6.329051251976313,
+        3.150555340875881,
+        0,
+        0
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 13,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 13,
+      "angles": [
+        6.329051251976313,
+        -6.329051251976313,
+        3.150555340875881,
+        0,
+        1.5906929316792646
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 14,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 14,
+      "angles": [
+        6.329051251976313,
+        -6.329051251976313,
+        3.150555340875881,
+        1.5771699318782502,
+        1.5906929316792646
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 15,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 15,
+      "angles": [
+        6.329051251976313,
+        -6.329051251976313,
+        3.150555340875881,
+        3.165771803493132,
+        1.5906929316792646
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 16,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 16,
+      "angles": [
+        6.329051251976313,
+        -6.329051251976313,
+        3.150555340875881,
+        4.754403378310517,
+        1.5906929316792646
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 17,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 4,
+      "lost": 0,
+      "total": 12,
+      "moves": 17,
+      "angles": [
+        6.329051251976313,
+        -6.329051251976313,
+        3.150555340875881,
+        4.754403378310517,
+        0.001252188754807858
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 18,
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 8,
+      "lost": 0,
+      "total": 12,
+      "moves": 18,
+      "angles": [
+        6.329051251976313,
+        -6.329051251976313,
+        3.150555340875881,
+        4.754403378310517,
+        -1.5881485224202943
+      ],
+      "gems": "1.4800000000000004e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "move": 19,
+      "active": true,
+      "screen": "result",
+      "level": 14,
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "moves": 19,
+      "angles": [
+        6.329051251976313,
+        -6.329051251976313,
+        3.150555340875881,
+        4.754403378310517,
+        -3.1348753934842235
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 1,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 1,
+      "angles": [
+        0,
+        0,
+        -1.5910179824742834,
+        0,
+        0
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 2,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 2,
+      "angles": [
+        -1.592845350627859,
+        0,
+        -1.5910179824742834,
+        0,
+        1.592845350627859
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 3,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 3,
+      "angles": [
+        -3.185690701255712,
+        0,
+        -1.5910179824742834,
+        0,
+        3.185690701255712
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 4,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 4,
+      "angles": [
+        -4.77853605188358,
+        0,
+        -1.5910179824742834,
+        0,
+        4.77853605188358
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 5,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 5,
+      "angles": [
+        -4.77853605188358,
+        1.591472395704436,
+        -1.5910179824742834,
+        -1.591472395704436,
+        4.77853605188358
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 6,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 6,
+      "angles": [
+        -4.77853605188358,
+        -0.0005446589315905373,
+        -1.5910179824742834,
+        0.0005446589315905373,
+        4.77853605188358
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 7,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 7,
+      "angles": [
+        -4.77853605188358,
+        -1.599130768474301,
+        -1.5910179824742834,
+        1.599130768474301,
+        4.77853605188358
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 8,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 8,
+      "angles": [
+        -4.77853605188358,
+        -1.599130768474301,
+        0.01128310638249108,
+        1.599130768474301,
+        4.77853605188358
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 9,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 9,
+      "angles": [
+        -4.77853605188358,
+        -0.007596457014717566,
+        0.01128310638249108,
+        0.007596457014717566,
+        4.77853605188358
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 10,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 10,
+      "angles": [
+        -4.77853605188358,
+        -0.007596457014717566,
+        1.6135841952392644,
+        0.007596457014717566,
+        4.77853605188358
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 11,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 11,
+      "angles": [
+        -4.77853605188358,
+        -1.6061825665574274,
+        1.6135841952392644,
+        1.6061825665574274,
+        4.77853605188358
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 12,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 4,
+      "lost": 0,
+      "total": 12,
+      "moves": 12,
+      "angles": [
+        -3.1812682614753727,
+        -1.6061825665574274,
+        1.6135841952392644,
+        1.6061825665574274,
+        3.1812682614753727
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 13,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 4,
+      "lost": 0,
+      "total": 12,
+      "moves": 13,
+      "angles": [
+        -3.1812682614753727,
+        -1.6061825665574274,
+        3.2159693178698294,
+        1.6061825665574274,
+        3.1812682614753727
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 14,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 4,
+      "lost": 0,
+      "total": 12,
+      "moves": 14,
+      "angles": [
+        -3.1812682614753727,
+        -3.2047686761001395,
+        3.2159693178698294,
+        3.2047686761001395,
+        3.1812682614753727
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 15,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 8,
+      "lost": 0,
+      "total": 12,
+      "moves": 15,
+      "angles": [
+        -1.5840004710671682,
+        -3.2047686761001395,
+        3.2159693178698294,
+        3.2047686761001395,
+        1.5840004710671682
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 16,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 8,
+      "lost": 0,
+      "total": 12,
+      "moves": 16,
+      "angles": [
+        -1.5840004710671682,
+        -3.2047686761001395,
+        4.8182704067266044,
+        3.2047686761001395,
+        1.5840004710671682
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 17,
+      "active": true,
+      "screen": "playing",
+      "level": 15,
+      "rescued": 8,
+      "lost": 0,
+      "total": 12,
+      "moves": 17,
+      "angles": [
+        -1.5840004710671682,
+        -4.796713787342839,
+        4.8182704067266044,
+        4.796713787342839,
+        1.5840004710671682
+      ],
+      "gems": "1.6000000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "available"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 164
+    },
+    {
+      "move": 18,
+      "active": true,
+      "screen": "result",
+      "level": 15,
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "moves": 18,
+      "angles": [
+        -0.025933944931094462,
+        -4.796713787342839,
+        4.8182704067266044,
+        4.796713787342839,
+        0.025933944931094462
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 1,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 0,
+      "lost": 0,
+      "total": 16,
+      "moves": 1,
+      "angles": [
+        0,
+        1.5919449755658484,
+        0,
+        0,
+        -1.5919449755658484
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 2,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 0,
+      "lost": 0,
+      "total": 16,
+      "moves": 2,
+      "angles": [
+        1.5907254387705558,
+        1.5919449755658484,
+        0,
+        -1.5907254387705558,
+        -1.5919449755658484
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 3,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 0,
+      "lost": 0,
+      "total": 16,
+      "moves": 3,
+      "angles": [
+        0.003914146301679562,
+        1.5919449755658484,
+        0,
+        -0.003914146301679562,
+        -1.5919449755658484
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 4,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 4,
+      "lost": 0,
+      "total": 16,
+      "moves": 4,
+      "angles": [
+        0.003914146301679562,
+        0.002629943378560539,
+        0,
+        -0.003914146301679562,
+        -0.002629943378560539
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 5,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 4,
+      "lost": 0,
+      "total": 16,
+      "moves": 5,
+      "angles": [
+        0.003914146301679562,
+        -1.5738898176807654,
+        0,
+        -0.003914146301679562,
+        1.5738898176807654
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 6,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 4,
+      "lost": 0,
+      "total": 16,
+      "moves": 6,
+      "angles": [
+        0.003914146301679562,
+        -1.5738898176807654,
+        1.5909169933166463,
+        -0.003914146301679562,
+        1.5738898176807654
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 7,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 4,
+      "lost": 0,
+      "total": 16,
+      "moves": 7,
+      "angles": [
+        -1.5871439763498625,
+        -1.5738898176807654,
+        1.5909169933166463,
+        1.5871439763498625,
+        1.5738898176807654
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 8,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 4,
+      "lost": 0,
+      "total": 16,
+      "moves": 8,
+      "angles": [
+        -1.5871439763498625,
+        -1.5738898176807654,
+        0.0021920492319427694,
+        1.5871439763498625,
+        1.5738898176807654
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 9,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 4,
+      "lost": 0,
+      "total": 16,
+      "moves": 9,
+      "angles": [
+        -3.1692743496705216,
+        -1.5738898176807654,
+        0.0021920492319427694,
+        3.1692743496705216,
+        1.5738898176807654
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 10,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 4,
+      "lost": 0,
+      "total": 16,
+      "moves": 10,
+      "angles": [
+        -3.1692743496705216,
+        0.009023015067884391,
+        0.0021920492319427694,
+        3.1692743496705216,
+        -0.009023015067884391
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 11,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 4,
+      "lost": 0,
+      "total": 16,
+      "moves": 11,
+      "angles": [
+        -3.1692743496705216,
+        1.6009763654936118,
+        0.0021920492319427694,
+        3.1692743496705216,
+        -1.6009763654936118
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 12,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 4,
+      "lost": 0,
+      "total": 16,
+      "moves": 12,
+      "angles": [
+        -3.1692743496705216,
+        0.01553550634957944,
+        0.0021920492319427694,
+        3.1692743496705216,
+        -0.01553550634957944
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 13,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 4,
+      "lost": 0,
+      "total": 16,
+      "moves": 13,
+      "angles": [
+        -3.1692743496705216,
+        0.01553550634957944,
+        -1.586136098232265,
+        3.1692743496705216,
+        -0.01553550634957944
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 14,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 4,
+      "lost": 0,
+      "total": 16,
+      "moves": 14,
+      "angles": [
+        -4.750726824961904,
+        0.01553550634957944,
+        -1.586136098232265,
+        4.750726824961904,
+        -0.01553550634957944
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 15,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 4,
+      "lost": 0,
+      "total": 16,
+      "moves": 15,
+      "angles": [
+        -4.750726824961904,
+        1.5984709943218132,
+        -1.586136098232265,
+        4.750726824961904,
+        -1.5984709943218132
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 16,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 4,
+      "lost": 0,
+      "total": 16,
+      "moves": 16,
+      "angles": [
+        -4.750726824961904,
+        1.5984709943218132,
+        -3.1743001008878826,
+        4.750726824961904,
+        -1.5984709943218132
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 17,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 4,
+      "lost": 0,
+      "total": 16,
+      "moves": 17,
+      "angles": [
+        -3.1650482384287852,
+        1.5984709943218132,
+        -3.1743001008878826,
+        3.1650482384287852,
+        -1.5984709943218132
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 18,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 8,
+      "lost": 0,
+      "total": 16,
+      "moves": 18,
+      "angles": [
+        -3.1650482384287852,
+        0.022292626967599736,
+        -3.1743001008878826,
+        3.1650482384287852,
+        -0.022292626967599736
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 19,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 8,
+      "lost": 0,
+      "total": 16,
+      "moves": 19,
+      "angles": [
+        -3.1650482384287852,
+        0.022292626967599736,
+        -4.762489273376326,
+        3.1650482384287852,
+        -0.022292626967599736
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 20,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 8,
+      "lost": 0,
+      "total": 16,
+      "moves": 20,
+      "angles": [
+        -1.5874071978064905,
+        0.022292626967599736,
+        -4.762489273376326,
+        1.5874071978064905,
+        -0.022292626967599736
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 21,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 12,
+      "lost": 0,
+      "total": 16,
+      "moves": 21,
+      "angles": [
+        -1.5874071978064905,
+        -1.554111635635507,
+        -4.762489273376326,
+        1.5874071978064905,
+        1.554111635635507
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 22,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 12,
+      "lost": 0,
+      "total": 16,
+      "moves": 22,
+      "angles": [
+        -1.5874071978064905,
+        -1.554111635635507,
+        -6.351031494074215,
+        1.5874071978064905,
+        1.554111635635507
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 23,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 12,
+      "lost": 0,
+      "total": 16,
+      "moves": 23,
+      "angles": [
+        -0.009879786302169817,
+        -1.554111635635507,
+        -6.351031494074215,
+        0.009879786302169817,
+        1.554111635635507
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 24,
+      "active": true,
+      "screen": "result",
+      "level": 16,
+      "rescued": 16,
+      "lost": 0,
+      "total": 16,
+      "moves": 24,
+      "angles": [
+        -0.009879786302169817,
+        -3.077391479240106,
+        -6.351031494074215,
+        0.009879786302169817,
+        3.077391479240106
+      ],
+      "gems": "1.8800000000000008e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        }
+      ],
+      "population": 192
+    }
+  ],
+  "swapped16": [
+    {
+      "move": 4,
+      "original": {
+        "wheel": 1,
+        "degrees": -90
+      },
+      "replacement": {
+        "wheel": 4,
+        "degrees": 90
+      }
+    },
+    {
+      "move": 7,
+      "original": {
+        "wheel": 0,
+        "degrees": -90
+      },
+      "replacement": {
+        "wheel": 3,
+        "degrees": 90
+      }
+    }
+  ],
+  "mapBefore": {
+    "offset": 382,
+    "maxOffset": 1922,
+    "height": 718,
+    "cachePixels": {
+      "width": 605,
+      "height": 4096
+    },
+    "cacheBuilds": 1,
+    "visibleLevels": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "levels": [
+      {
+        "id": 1,
+        "x": 286,
+        "y": 2304,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 2,
+        "x": 92,
+        "y": 2144,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 3,
+        "x": 286,
+        "y": 1984,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 4,
+        "x": 92,
+        "y": 1824,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 5,
+        "x": 286,
+        "y": 1664,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 6,
+        "x": 92,
+        "y": 1504,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 7,
+        "x": 286,
+        "y": 1344,
+        "best": 16,
+        "total": 16
+      },
+      {
+        "id": 8,
+        "x": 92,
+        "y": 1184,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 9,
+        "x": 286,
+        "y": 1024,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 10,
+        "x": 92,
+        "y": 864,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 11,
+        "x": 286,
+        "y": 704,
+        "best": 4,
+        "total": 4
+      },
+      {
+        "id": 12,
+        "x": 92,
+        "y": 544,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 13,
+        "x": 286,
+        "y": 384,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 14,
+        "x": 92,
+        "y": 224,
+        "total": 12
+      },
+      {
+        "id": 15,
+        "x": 286,
+        "y": 64,
+        "total": 12
+      },
+      {
+        "id": 16,
+        "x": 92,
+        "y": -96,
+        "total": 16
+      }
+    ]
+  },
+  "map15": {
+    "offset": 222,
+    "maxOffset": 1922,
+    "height": 718,
+    "cachePixels": {
+      "width": 605,
+      "height": 4096
+    },
+    "cacheBuilds": 2,
+    "visibleLevels": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "levels": [
+      {
+        "id": 1,
+        "x": 286,
+        "y": 2464,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 2,
+        "x": 92,
+        "y": 2304,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 3,
+        "x": 286,
+        "y": 2144,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 4,
+        "x": 92,
+        "y": 1984,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 5,
+        "x": 286,
+        "y": 1824,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 6,
+        "x": 92,
+        "y": 1664,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 7,
+        "x": 286,
+        "y": 1504,
+        "best": 16,
+        "total": 16
+      },
+      {
+        "id": 8,
+        "x": 92,
+        "y": 1344,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 9,
+        "x": 286,
+        "y": 1184,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 10,
+        "x": 92,
+        "y": 1024,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 11,
+        "x": 286,
+        "y": 864,
+        "best": 4,
+        "total": 4
+      },
+      {
+        "id": 12,
+        "x": 92,
+        "y": 704,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 13,
+        "x": 286,
+        "y": 544,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 14,
+        "x": 92,
+        "y": 384,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 15,
+        "x": 286,
+        "y": 224,
+        "total": 12
+      },
+      {
+        "id": 16,
+        "x": 92,
+        "y": 64,
+        "total": 16
+      }
+    ]
+  },
+  "map16": {
+    "offset": 62,
+    "maxOffset": 1922,
+    "height": 718,
+    "cachePixels": {
+      "width": 605,
+      "height": 4096
+    },
+    "cacheBuilds": 3,
+    "visibleLevels": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "levels": [
+      {
+        "id": 1,
+        "x": 286,
+        "y": 2624,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 2,
+        "x": 92,
+        "y": 2464,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 3,
+        "x": 286,
+        "y": 2304,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 4,
+        "x": 92,
+        "y": 2144,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 5,
+        "x": 286,
+        "y": 1984,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 6,
+        "x": 92,
+        "y": 1824,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 7,
+        "x": 286,
+        "y": 1664,
+        "best": 16,
+        "total": 16
+      },
+      {
+        "id": 8,
+        "x": 92,
+        "y": 1504,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 9,
+        "x": 286,
+        "y": 1344,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 10,
+        "x": 92,
+        "y": 1184,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 11,
+        "x": 286,
+        "y": 1024,
+        "best": 4,
+        "total": 4
+      },
+      {
+        "id": 12,
+        "x": 92,
+        "y": 864,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 13,
+        "x": 286,
+        "y": 704,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 14,
+        "x": 92,
+        "y": 544,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 15,
+        "x": 286,
+        "y": 384,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 16,
+        "x": 92,
+        "y": 224,
+        "total": 16
+      }
+    ]
+  },
+  "mapCompleted": {
+    "offset": 62,
+    "maxOffset": 1922,
+    "height": 718,
+    "cachePixels": {
+      "width": 605,
+      "height": 4096
+    },
+    "cacheBuilds": 1,
+    "visibleLevels": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "levels": [
+      {
+        "id": 1,
+        "x": 286,
+        "y": 2624,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 2,
+        "x": 92,
+        "y": 2464,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 3,
+        "x": 286,
+        "y": 2304,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 4,
+        "x": 92,
+        "y": 2144,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 5,
+        "x": 286,
+        "y": 1984,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 6,
+        "x": 92,
+        "y": 1824,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 7,
+        "x": 286,
+        "y": 1664,
+        "best": 16,
+        "total": 16
+      },
+      {
+        "id": 8,
+        "x": 92,
+        "y": 1504,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 9,
+        "x": 286,
+        "y": 1344,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 10,
+        "x": 92,
+        "y": 1184,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 11,
+        "x": 286,
+        "y": 1024,
+        "best": 4,
+        "total": 4
+      },
+      {
+        "id": 12,
+        "x": 92,
+        "y": 864,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 13,
+        "x": 286,
+        "y": 704,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 14,
+        "x": 92,
+        "y": 544,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 15,
+        "x": 286,
+        "y": 384,
+        "best": 12,
+        "total": 12
+      },
+      {
+        "id": 16,
+        "x": 92,
+        "y": 224,
+        "best": 16,
+        "total": 16
+      }
+    ]
+  },
+  "paused": {
+    "active": true,
+    "screen": "exit",
+    "level": 14,
+    "rescued": 0,
+    "lost": 0,
+    "total": 12,
+    "moves": 5,
+    "angles": [
+      1.5833515537612164,
+      -1.5833515537612164,
+      -3.1769140605844477,
+      0,
+      0
+    ],
+    "gems": "1.4800000000000004e2",
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      },
+      {
+        "id": 11,
+        "status": "completed"
+      },
+      {
+        "id": 12,
+        "status": "completed"
+      },
+      {
+        "id": 13,
+        "status": "completed"
+      },
+      {
+        "id": 14,
+        "status": "available"
+      },
+      {
+        "id": 15,
+        "status": "locked"
+      },
+      {
+        "id": 16,
+        "status": "locked"
+      }
+    ],
+    "population": 152
+  },
+  "resumed": {
+    "active": true,
+    "screen": "playing",
+    "level": 14,
+    "rescued": 0,
+    "lost": 0,
+    "total": 12,
+    "moves": 5,
+    "angles": [
+      1.5833515537612164,
+      -1.5833515537612164,
+      -3.1769140605844477,
+      0,
+      0
+    ],
+    "gems": "1.4800000000000004e2",
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      },
+      {
+        "id": 11,
+        "status": "completed"
+      },
+      {
+        "id": 12,
+        "status": "completed"
+      },
+      {
+        "id": 13,
+        "status": "completed"
+      },
+      {
+        "id": 14,
+        "status": "available"
+      },
+      {
+        "id": 15,
+        "status": "locked"
+      },
+      {
+        "id": 16,
+        "status": "locked"
+      }
+    ],
+    "population": 152
+  },
+  "wrong": {
+    "active": true,
+    "screen": "playing",
+    "level": 14,
+    "rescued": 0,
+    "lost": 4,
+    "total": 12,
+    "moves": 6,
+    "angles": [
+      3.198958020596721,
+      -3.198958020596721,
+      -3.1929290375563935,
+      0,
+      0
+    ],
+    "gems": "1.5200000000000005e2",
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      },
+      {
+        "id": 11,
+        "status": "completed"
+      },
+      {
+        "id": 12,
+        "status": "completed"
+      },
+      {
+        "id": 13,
+        "status": "completed"
+      },
+      {
+        "id": 14,
+        "status": "available"
+      },
+      {
+        "id": 15,
+        "status": "locked"
+      },
+      {
+        "id": 16,
+        "status": "locked"
+      }
+    ],
+    "population": 152
+  },
+  "wrongCheckpoints": [
+    {
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 1,
+      "angles": [
+        -1.5928453506278586,
+        1.5928453506278586,
+        0,
+        0,
+        0
+      ],
+      "gems": "1.5200000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 2,
+      "angles": [
+        0.004422439780337365,
+        -0.004422439780337365,
+        0,
+        0,
+        0
+      ],
+      "gems": "1.5200000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 3,
+      "angles": [
+        0.004422439780337365,
+        -0.004422439780337365,
+        -1.6010458093925868,
+        0,
+        0
+      ],
+      "gems": "1.5200000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 4,
+      "angles": [
+        0.004422439780337365,
+        -0.004422439780337365,
+        -3.1929290375563935,
+        0,
+        0
+      ],
+      "gems": "1.5200000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 5,
+      "angles": [
+        1.6016902301885327,
+        -1.6016902301885327,
+        -3.1929290375563935,
+        0,
+        0
+      ],
+      "gems": "1.5200000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    },
+    {
+      "active": true,
+      "screen": "playing",
+      "level": 14,
+      "rescued": 0,
+      "lost": 4,
+      "total": 12,
+      "moves": 6,
+      "angles": [
+        3.198958020596721,
+        -3.198958020596721,
+        -3.1929290375563935,
+        0,
+        0
+      ],
+      "gems": "1.5200000000000005e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "available"
+        },
+        {
+          "id": 15,
+          "status": "locked"
+        },
+        {
+          "id": 16,
+          "status": "locked"
+        }
+      ],
+      "population": 152
+    }
+  ],
+  "wrongExit": {
+    "active": false,
+    "screen": "exit",
+    "level": 14,
+    "rescued": 0,
+    "lost": 12,
+    "total": 12,
+    "moves": 6,
+    "angles": [
+      3.198958020596721,
+      -3.198958020596721,
+      -3.1929290375563935,
+      0,
+      0
+    ],
+    "gems": "1.5200000000000005e2",
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      },
+      {
+        "id": 11,
+        "status": "completed"
+      },
+      {
+        "id": 12,
+        "status": "completed"
+      },
+      {
+        "id": 13,
+        "status": "completed"
+      },
+      {
+        "id": 14,
+        "status": "available"
+      },
+      {
+        "id": 15,
+        "status": "locked"
+      },
+      {
+        "id": 16,
+        "status": "locked"
+      }
+    ],
+    "population": 152
+  },
+  "wrongReset": {
+    "active": true,
+    "screen": "playing",
+    "level": 14,
+    "rescued": 0,
+    "lost": 0,
+    "total": 12,
+    "moves": 0,
+    "angles": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gems": "1.5200000000000005e2",
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      },
+      {
+        "id": 11,
+        "status": "completed"
+      },
+      {
+        "id": 12,
+        "status": "completed"
+      },
+      {
+        "id": 13,
+        "status": "completed"
+      },
+      {
+        "id": 14,
+        "status": "available"
+      },
+      {
+        "id": 15,
+        "status": "locked"
+      },
+      {
+        "id": 16,
+        "status": "locked"
+      }
+    ],
+    "population": 152
+  },
+  "reloaded": {
+    "active": false,
+    "screen": "playing",
+    "level": 1,
+    "rescued": 0,
+    "lost": 0,
+    "total": 12,
+    "moves": 0,
+    "angles": [
+      0,
+      0
+    ],
+    "gems": "1.8800000000000008e2",
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      },
+      {
+        "id": 11,
+        "status": "completed"
+      },
+      {
+        "id": 12,
+        "status": "completed"
+      },
+      {
+        "id": 13,
+        "status": "completed"
+      },
+      {
+        "id": 14,
+        "status": "completed"
+      },
+      {
+        "id": 15,
+        "status": "completed"
+      },
+      {
+        "id": 16,
+        "status": "completed"
+      }
+    ],
+    "population": 192
+  },
+  "replay": {
+    "active": true,
+    "screen": "result",
+    "level": 16,
+    "rescued": 16,
+    "lost": 0,
+    "total": 16,
+    "moves": 24,
+    "angles": [
+      1.734723475976807e-18,
+      -3.141592653589793,
+      -6.283185307179586,
+      -1.734723475976807e-18,
+      3.141592653589793
+    ],
+    "gems": "1.8800000000000008e2",
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      },
+      {
+        "id": 11,
+        "status": "completed"
+      },
+      {
+        "id": 12,
+        "status": "completed"
+      },
+      {
+        "id": 13,
+        "status": "completed"
+      },
+      {
+        "id": 14,
+        "status": "completed"
+      },
+      {
+        "id": 15,
+        "status": "completed"
+      },
+      {
+        "id": 16,
+        "status": "completed"
+      }
+    ],
+    "population": 192
+  },
+  "smallScreens": [
+    {
+      "width": 375,
+      "height": 667,
+      "scrollWidth": 375,
+      "scrollHeight": 667,
+      "level": 14,
+      "labels": [
+        "A",
+        "A",
+        "B",
+        "B",
+        "C",
+        "C",
+        "D",
+        "D",
+        "E",
+        "E",
+        "A ↻  =  B ↺",
+        "A ↻  =  B ↺",
+        "Puzzle 14",
+        "Puzzle 14",
+        "Rescued 0/12",
+        "Rescued 0/12",
+        "Linked doors turn in opposite directions.",
+        "Linked doors turn in opposite directions.",
+        "Exit",
+        "Exit",
+        "0/12",
+        "0/12"
+      ]
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "scrollWidth": 375,
+      "scrollHeight": 667,
+      "level": 15,
+      "labels": [
+        "A",
+        "A",
+        "B",
+        "B",
+        "C",
+        "C",
+        "D",
+        "D",
+        "E",
+        "E",
+        "A ↻  =  E ↺",
+        "A ↻  =  E ↺",
+        "B ↻  =  D ↺",
+        "B ↻  =  D ↺",
+        "Puzzle 15",
+        "Puzzle 15",
+        "Rescued 0/12",
+        "Rescued 0/12",
+        "Linked doors turn in opposite directions.",
+        "Linked doors turn in opposite directions.",
+        "Exit",
+        "Exit",
+        "0/12",
+        "0/12"
+      ]
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "scrollWidth": 375,
+      "scrollHeight": 667,
+      "level": 16,
+      "labels": [
+        "A",
+        "A",
+        "B",
+        "B",
+        "C",
+        "C",
+        "D",
+        "D",
+        "E",
+        "E",
+        "A ↻  =  D ↺",
+        "A ↻  =  D ↺",
+        "B ↻  =  E ↺",
+        "B ↻  =  E ↺",
+        "Puzzle 16",
+        "Puzzle 16",
+        "Rescued 0/16",
+        "Rescued 0/16",
+        "Linked doors turn in opposite directions.",
+        "Linked doors turn in opposite directions.",
+        "Exit",
+        "Exit",
+        "0/16",
+        "0/16"
+      ]
+    }
+  ],
+  "desktop16": {
+    "active": true,
+    "screen": "playing",
+    "level": 16,
+    "rescued": 0,
+    "lost": 0,
+    "total": 16,
+    "moves": 0,
+    "angles": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gems": "1.7600000000000007e2",
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      },
+      {
+        "id": 11,
+        "status": "completed"
+      },
+      {
+        "id": 12,
+        "status": "completed"
+      },
+      {
+        "id": 13,
+        "status": "completed"
+      },
+      {
+        "id": 14,
+        "status": "completed"
+      },
+      {
+        "id": 15,
+        "status": "completed"
+      },
+      {
+        "id": 16,
+        "status": "available"
+      }
+    ],
+    "population": 176
+  },
+  "reloadInterruption": {
+    "url": "http://127.0.0.1:5193/?webgl",
+    "state": {
+      "active": false,
+      "screen": "playing",
+      "level": 1,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 0,
+      "angles": [
+        0,
+        0
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    "automationError": "Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'snapshot')\n    at eval (eval at evaluate (:370:30), <anonymous>:1:29)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+    "completedTouchMoves": 3
+  },
+  "interruptedCheckpoints": [
+    {
+      "move": 1,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 0,
+      "lost": 0,
+      "total": 16,
+      "moves": 1,
+      "angles": [
+        0,
+        1.582780471081176,
+        0,
+        0,
+        -1.582780471081176
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 2,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 0,
+      "lost": 0,
+      "total": 16,
+      "moves": 2,
+      "angles": [
+        1.5780114556591618,
+        1.582780471081176,
+        0,
+        -1.5780114556591618,
+        -1.582780471081176
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    },
+    {
+      "move": 3,
+      "active": true,
+      "screen": "playing",
+      "level": 16,
+      "rescued": 0,
+      "lost": 0,
+      "total": 16,
+      "moves": 3,
+      "angles": [
+        -0.003681571531989513,
+        1.582780471081176,
+        0,
+        0.003681571531989513,
+        -1.582780471081176
+      ],
+      "gems": "1.7200000000000006e2",
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "available"
+        }
+      ],
+      "population": 176
+    }
+  ],
+  "errors": [],
+  "finalLiveServer": {
+    "level": 14,
+    "levels": 16
+  }
+}

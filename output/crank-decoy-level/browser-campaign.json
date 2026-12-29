@@ -1,0 +1,96 @@
+{
+  "afterRescue": {
+    "gems": "2.160000000000001e2",
+    "level": {
+      "id": 18,
+      "status": "completed"
+    }
+  },
+  "afterContinue": {
+    "active": false
+  },
+  "map": {
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      },
+      {
+        "id": 11,
+        "status": "completed"
+      },
+      {
+        "id": 12,
+        "status": "completed"
+      },
+      {
+        "id": 13,
+        "status": "completed"
+      },
+      {
+        "id": 14,
+        "status": "completed"
+      },
+      {
+        "id": 15,
+        "status": "completed"
+      },
+      {
+        "id": 16,
+        "status": "completed"
+      },
+      {
+        "id": 17,
+        "status": "completed"
+      },
+      {
+        "id": 18,
+        "status": "completed"
+      }
+    ],
+    "visibleLevels": [
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "gems": "2.160000000000001e2"
+  }
+}

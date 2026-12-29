@@ -1,0 +1,95 @@
+{
+  "validated": true,
+  "width": 18.4,
+  "height": 25.6,
+  "wheelColumns": [
+    -3.5,
+    3.5
+  ],
+  "returnLaneX": -10,
+  "totalColumns": 3,
+  "edges": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      -1
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "notIsomorphicTo13": true,
+  "crossRoomOverlaps": [],
+  "unintendedWheelIntersections": [],
+  "diagonalSegments": [],
+  "arrowsOutsideFloor": [],
+  "minimumNonincidentRoomCircleGap": 3.9513841940468266,
+  "clearance": [
+    {
+      "room": 0,
+      "wheel": 2,
+      "gap": 6.815529125313681
+    },
+    {
+      "room": 0,
+      "wheel": 3,
+      "gap": 6.815529125313681
+    },
+    {
+      "room": 1,
+      "wheel": 0,
+      "gap": 3.9513841940468266
+    },
+    {
+      "room": 1,
+      "wheel": 2,
+      "gap": 3.9513841940468266
+    },
+    {
+      "room": 2,
+      "wheel": 0,
+      "gap": 6.815529125313681
+    },
+    {
+      "room": 2,
+      "wheel": 1,
+      "gap": 6.815529125313681
+    },
+    {
+      "room": 3,
+      "wheel": 1,
+      "gap": 3.9513841940468266
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "gap": 3.9513841940468266
+    },
+    {
+      "room": 4,
+      "wheel": 1,
+      "gap": 3.9513841940468266
+    },
+    {
+      "room": 4,
+      "wheel": 3,
+      "gap": 6.802652485007213
+    }
+  ]
+}

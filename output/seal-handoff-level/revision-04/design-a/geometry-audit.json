@@ -1,0 +1,122 @@
+{
+  "mapped": {
+    "portsUnchanged": true,
+    "outletsUnchanged": true,
+    "passengersUnchanged": true,
+    "roomDestinationsUnchanged": true,
+    "rewardUnchanged": true,
+    "walkingSpeedUnchanged": true
+  },
+  "crossRoomOverlaps": [],
+  "unintendedWheelIntersections": [],
+  "minimumNonincidentRoomCircleGap": 2.2264541442283736,
+  "parallelFloorGap": 0.45290828845674724,
+  "cSideRailFloorToCircleGap": 0.32645414422837327,
+  "clearance": [
+    {
+      "room": 0,
+      "wheel": 1,
+      "gap": 3.9513841940468266
+    },
+    {
+      "room": 0,
+      "wheel": 3,
+      "gap": 8.802652485007213
+    },
+    {
+      "room": 0,
+      "wheel": 4,
+      "gap": 10.308907164521377
+    },
+    {
+      "room": 1,
+      "wheel": 2,
+      "gap": 5.8502200327961855
+    },
+    {
+      "room": 1,
+      "wheel": 3,
+      "gap": 14.681453640254698
+    },
+    {
+      "room": 1,
+      "wheel": 4,
+      "gap": 14.681453640254698
+    },
+    {
+      "room": 2,
+      "wheel": 0,
+      "gap": 3.9513841940468266
+    },
+    {
+      "room": 2,
+      "wheel": 3,
+      "gap": 5.8502200327961855
+    },
+    {
+      "room": 2,
+      "wheel": 4,
+      "gap": 5.526454144228374
+    },
+    {
+      "room": 3,
+      "wheel": 0,
+      "gap": 5.8502200327961855
+    },
+    {
+      "room": 3,
+      "wheel": 1,
+      "gap": 9.786712716842196
+    },
+    {
+      "room": 3,
+      "wheel": 4,
+      "gap": 3.9513841940468266
+    },
+    {
+      "room": 4,
+      "wheel": 0,
+      "gap": 14.681453640254698
+    },
+    {
+      "room": 4,
+      "wheel": 1,
+      "gap": 14.681453640254698
+    },
+    {
+      "room": 4,
+      "wheel": 2,
+      "gap": 5.8502200327961855
+    },
+    {
+      "room": 5,
+      "wheel": 0,
+      "gap": 8.802652485007213
+    },
+    {
+      "room": 5,
+      "wheel": 1,
+      "gap": 8.826454144228373
+    },
+    {
+      "room": 5,
+      "wheel": 3,
+      "gap": 2.2264541442283736
+    },
+    {
+      "room": 6,
+      "wheel": 1,
+      "gap": 6.802652485007213
+    },
+    {
+      "room": 6,
+      "wheel": 2,
+      "gap": 3.5264541442283734
+    },
+    {
+      "room": 6,
+      "wheel": 4,
+      "gap": 6.802652485007213
+    }
+  ]
+}

@@ -1,0 +1,1219 @@
+{
+  "title": "Existing puzzle audit",
+  "date": "2026-12-25",
+  "scope": "Read-only inspection of all ten current authored puzzles and their real continuous simulator. No production files changed.",
+  "headline": "The game already has spatial scheduling. The missing progression is new kinds of decisions.",
+  "caveat": "Observed code and replay results are facts. Difficulty, predictability and novelty judgments below are design inferences, not player-study findings. Stored proofs are valid solutions, not claimed shortest or unique solutions.",
+  "notation": "G1 is source wheel index 0. + / − are signed quarter-turns in simulator coordinates, not claims about screen clockwise direction. Each stored move is followed by the listed settling interval. Cycle rank counts independent cycles in the connected outlet graph including its exit; it is not a difficulty score.",
+  "verifiedFacts": [
+    "All ten original solutions passed npm run puzzles:verify in the real continuous simulation. The seven stored unsafe order swaps for levels 4–10 also produced losses as required by the verifier.",
+    "There are 2, 2, 3, 3, 4, 4, 5, 6, 5 and 6 rotating gates across levels 1–10. Every gate has four compartments and capacity 4 per compartment.",
+    "Every level uses walkSpeed 3.6. Levels 4–10 set maxAngularSpeed 2.25. All levels have 12 survivors except level 7, which has 16.",
+    "The player directly drags one gate at a time. Gates stop when drag ends and do not coast; they are not simple open/closed doors.",
+    "Actors move continuously and may enter or leave during rotation when a mouth is sufficiently exposed; quarter-turn completion is not the passage trigger.",
+    "In explicit-outlet levels, nearest outlet geometry selects the route for every passenger. Species and entry history do not select different routes.",
+    "Zombies pursue survivors in the same physical room, or the same wheel pocket while both are riding. Walls and blades separate otherwise nearby actors.",
+    "All full-rescue proofs use one quarter-turn followed by 6 seconds of settling (levels 1–3) or 12 seconds (levels 4–10). These successful plans do not require tight inter-gate timing.",
+    "Move count is measured after a drag turns a gate by 22.5 degrees, but no finite activation budget or global countdown exists in the puzzle engine. A stored proof turn is not the same metric as arbitrary player gestures."
+  ],
+  "decisionLoop": [
+    "Read compartment occupancy and floor arrows.",
+    "Predict where every occupant of a selected gate will go, including zombies.",
+    "Prepare the receiving gate or an empty holding space.",
+    "Choose gate and rotation direction; move a batch; allow transfer.",
+    "Re-evaluate the same separation invariant after each transfer."
+  ],
+  "recurringPatterns": [
+    "Batch four people through a gate while keeping zombies in separate pockets.",
+    "Prepare or clear the receiver before feeding more people.",
+    "Reverse direction to retain an unsafe group while discharging a safe one.",
+    "Use an emptied source/holding room as temporary storage.",
+    "Circulate unwanted traffic around a loop while advancing survivors.",
+    "Delay one branch until a shared junction is safe."
+  ],
+  "whyPredictable": [
+    "The objective and failure predicate remain stable: deliver all people while preventing reachable human–zombie contact. Once a player recognizes that invariant, many new diagrams become variations of one scheduling problem.",
+    "All survivors have the same relevant capabilities. A group identity does not change a route, goal, switch effect or resource; most differences are position and count.",
+    "Most actions affect the chosen rotor and its transported occupants. There are no remote causal links, consumable tools, rewritable route rules or persistent environmental transformations.",
+    "Settled moves let the player repeatedly reduce a continuous scene to a static occupancy diagram. Waiting often removes rather than adds uncertainty.",
+    "More gates and longer paths add visual search and working-memory load. Only additional dependencies, competing uses of space, or genuinely different action consequences increase reasoning depth."
+  ],
+  "complexityVerdict": "Layout complexity can increase intellectual difficulty when it introduces coupled loops, a shared bottleneck, or a return route that invalidates local progress. It does not guarantee it. Puzzle 3 has 3 gates and a 21-turn stored proof; Puzzle 7 has 5 gates, more actors and a 13-turn stored proof. These are illustrative proof lengths, not optimal-difficulty measurements.",
+  "extensions": [
+    {
+      "seed": "Compartment capacity and holding rooms",
+      "extension": "Reserve finite safe space; make a room a reusable buffer or temporarily assign a group to hold a plate.",
+      "newQuestion": "Where can a group wait without consuming a route another group needs?"
+    },
+    {
+      "seed": "Directed outlets and loops",
+      "extension": "Reconfigure a bridge/junction or let one mechanism change another route.",
+      "newQuestion": "Which topology should exist now, and which will be needed later?"
+    },
+    {
+      "seed": "Continuous passage and walking",
+      "extension": "Use visible broad phase windows or a plan/pause/step system; teach synchronization without reaction-speed demands.",
+      "newQuestion": "What must overlap in time, rather than merely happen earlier?"
+    },
+    {
+      "seed": "Blade separation and zombie pursuit",
+      "extension": "Use predictable lures or shelter states to change threat destinations.",
+      "newQuestion": "Can a threat become a tool for changing another state?"
+    },
+    {
+      "seed": "Multiple survivor origins",
+      "extension": "Assign temporary, visibly distinct roles or interdependent destinations.",
+      "newQuestion": "Which group enables another, and when can its enabling role be released?"
+    },
+    {
+      "seed": "Persistent rescued state",
+      "extension": "Introduce reversible routing before commitment and optional constraints for advanced mastery.",
+      "newQuestion": "Which actions can be undone, and what must be secured before a one-way commitment?"
+    }
+  ],
+  "sources": [
+    {
+      "path": "src/game/data/minigames.json",
+      "use": "All ten layout, population, route and speed facts."
+    },
+    {
+      "path": "src/game/minigame/RescuePuzzle.ts",
+      "line": 60,
+      "use": "Continuous gate control, actors, rescue resolution, move counting and stopping."
+    },
+    {
+      "path": "src/game/minigame/RescueTraffic.ts",
+      "line": 16,
+      "use": "Mouth admission, four-place reservations, independent walking and outlet transfer."
+    },
+    {
+      "path": "src/game/minigame/RescueRoutes.ts",
+      "line": 10,
+      "use": "Geometric route choice shared by all actors."
+    },
+    {
+      "path": "src/game/minigame/RescueEncounters.ts",
+      "line": 9,
+      "use": "Target eligibility, physical compartment protection and bite resolution."
+    },
+    {
+      "path": "src/game/minigame/RescueLayout.ts",
+      "line": 64,
+      "use": "Layout validation, capacity 4, explicit-outlet constraints and serial cycle restriction."
+    },
+    {
+      "path": "tools/puzzles/solutions.json",
+      "use": "Stored acceptance sequences, settling times, unsafe swaps."
+    },
+    {
+      "path": "tools/puzzles/replay.ts",
+      "line": 5,
+      "use": "Quarter-turn replay with settling through the actual simulator."
+    },
+    {
+      "path": "tools/puzzles/verify.ts",
+      "line": 6,
+      "use": "All-ten validation and unsafe-order assertions."
+    }
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "title": "Two-stage relay",
+      "gates": 2,
+      "rooms": 3,
+      "survivors": 12,
+      "zombies": 4,
+      "pocketCapacity": 4,
+      "walkSpeed": 3.6,
+      "ruleFamily": "serial south-outlet",
+      "topology": "Two gates in a chain; eight people upstream, four in the second holding room, four zombies beside the exit gate.",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "port": 2
+        },
+        {
+          "from": 2,
+          "to": "exit",
+          "port": 2
+        }
+      ],
+      "cycleRank": 0,
+      "storedProofTurns": 9,
+      "settleSeconds": 6,
+      "solution": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "solutionNotation": "G1− G2− G2− G1− G2+ G2+ G1− G2− G2−",
+      "solutionPattern": "Separate passenger pockets, transfer batches of four, and alternate the downstream rotation direction as occupancy changes.",
+      "designInference": "Establishes the central invariant: never let a survivor and zombie share a reachable compartment. Repeated ferrying already forms much of the solution.",
+      "unsafeSwap": null,
+      "verified": true
+    },
+    {
+      "id": 2,
+      "title": "Contamination at both stages",
+      "gates": 2,
+      "rooms": 4,
+      "survivors": 12,
+      "zombies": 4,
+      "pocketCapacity": 4,
+      "walkSpeed": 3.6,
+      "ruleFamily": "serial south-outlet",
+      "topology": "The same two-gate chain, now with one zombie at the first gate and three at the second.",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "port": 2
+        },
+        {
+          "from": 2,
+          "to": "exit",
+          "port": 2
+        }
+      ],
+      "cycleRank": 0,
+      "storedProofTurns": 9,
+      "settleSeconds": 6,
+      "solution": [
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "solutionNotation": "G2− G1+ G2− G1+ G2+ G2+ G1+ G2− G2−",
+      "solutionPattern": "Clear the downstream gate first, then use the opposite feeder direction from Puzzle 1.",
+      "designInference": "Adds an upstream threat and changes orientation decisions, but retains the same batch-transfer mental model.",
+      "unsafeSwap": null,
+      "verified": true
+    },
+    {
+      "id": 3,
+      "title": "Longer contaminated pipeline",
+      "gates": 3,
+      "rooms": 6,
+      "survivors": 12,
+      "zombies": 8,
+      "pocketCapacity": 4,
+      "walkSpeed": 3.6,
+      "ruleFamily": "serial south-outlet",
+      "topology": "Three gates in series, eleven people at the head and one already in the middle; zombies at all three gates.",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "port": 2
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "port": 2
+        },
+        {
+          "from": 3,
+          "to": "exit",
+          "port": 2
+        }
+      ],
+      "cycleRank": 0,
+      "storedProofTurns": 21,
+      "settleSeconds": 6,
+      "solution": [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "solutionNotation": "G2− G2− G1+ G3− G2− G1+ G2+ G3− G2+ G1+ G2− G3+ G3+ G2− G1+ G2+ G3− G3− G2+ G3+ G3+",
+      "solutionPattern": "Prepare the middle gate, then interleave batches through the pipeline.",
+      "designInference": "More state to remember and more actions, but no new action or rule. Its 21-turn stored proof is longer than several later, larger boards.",
+      "unsafeSwap": null,
+      "verified": true
+    },
+    {
+      "id": 4,
+      "title": "First recirculating junction",
+      "gates": 3,
+      "rooms": 5,
+      "survivors": 12,
+      "zombies": 8,
+      "pocketCapacity": 4,
+      "walkSpeed": 3.6,
+      "ruleFamily": "shared geometric outlets",
+      "topology": "Three gates; the exit gate can send passengers back to gate 2 instead of the exit.",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "port": 2
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "port": 2
+        },
+        {
+          "from": 3,
+          "to": 2,
+          "port": 0
+        },
+        {
+          "from": 3,
+          "to": "exit",
+          "port": 2
+        }
+      ],
+      "cycleRank": 1,
+      "storedProofTurns": 10,
+      "settleSeconds": 12,
+      "solution": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "solutionNotation": "G1− G2− G2− G1− G3− G3− G2− G3+ G2− G3−",
+      "solutionPattern": "Stage upstream transfers before using the shared return/exit gate; preserve safe pockets on revisited corridors.",
+      "designInference": "A meaningful topology change: local progress can contaminate a future route. Still solved through settled sequential turns.",
+      "unsafeSwap": [
+        0,
+        4
+      ],
+      "verified": true
+    },
+    {
+      "id": 5,
+      "title": "Four-gate return circuit",
+      "gates": 4,
+      "rooms": 7,
+      "survivors": 12,
+      "zombies": 12,
+      "pocketCapacity": 4,
+      "walkSpeed": 3.6,
+      "ruleFamily": "shared geometric outlets",
+      "topology": "A feeder enters a three-gate cycle; survivors start at both the feeder and exit-side gate, with zombies on three approaches.",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "port": 2
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "port": 2
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "port": 2
+        },
+        {
+          "from": 4,
+          "to": 2,
+          "port": 0
+        },
+        {
+          "from": 4,
+          "to": "exit",
+          "port": 2
+        }
+      ],
+      "cycleRank": 1,
+      "storedProofTurns": 15,
+      "settleSeconds": 12,
+      "solution": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          -1
+        ]
+      ],
+      "solutionNotation": "G1− G1− G2− G4− G3− G2+ G2− G4+ G2− G3− G4+ G3− G3− G4− G4−",
+      "solutionPattern": "Feed two turns before moving gate 2, then coordinate the cycle with passengers already near the exit.",
+      "designInference": "Adds nonlocal dependencies and a second survivor origin. Repetition risks becoming bookkeeping once the circulation invariant is recognized.",
+      "unsafeSwap": [
+        0,
+        2
+      ],
+      "verified": true
+    },
+    {
+      "id": 6,
+      "title": "Split, rejoin, circulate",
+      "gates": 4,
+      "rooms": 8,
+      "survivors": 12,
+      "zombies": 12,
+      "pocketCapacity": 4,
+      "walkSpeed": 3.6,
+      "ruleFamily": "shared geometric outlets",
+      "topology": "Gate 1 branches toward gates 2 and 3; both feed gate 4, which can return traffic to gate 2.",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "port": 1
+        },
+        {
+          "from": 1,
+          "to": 3,
+          "port": 2
+        },
+        {
+          "from": 2,
+          "to": 4,
+          "port": 2
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "port": 1
+        },
+        {
+          "from": 4,
+          "to": 2,
+          "port": 1
+        },
+        {
+          "from": 4,
+          "to": "exit",
+          "port": 2
+        }
+      ],
+      "cycleRank": 2,
+      "storedProofTurns": 13,
+      "settleSeconds": 12,
+      "solution": [
+        [
+          1,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          -1
+        ]
+      ],
+      "solutionNotation": "G2− G4+ G2− G2− G4+ G4+ G2− G1− G3+ G3+ G4− G4− G4−",
+      "solutionPattern": "Prepare gates 2 and 4 repeatedly before releasing the feeder and side group.",
+      "designInference": "Route choice and return-state preparation matter more than physical distance. Independent groups create useful scheduling pressure without a new rule family.",
+      "unsafeSwap": [
+        0,
+        1
+      ],
+      "verified": true
+    },
+    {
+      "id": 7,
+      "title": "Two branches, one exit",
+      "gates": 5,
+      "rooms": 7,
+      "survivors": 16,
+      "zombies": 16,
+      "pocketCapacity": 4,
+      "walkSpeed": 3.6,
+      "ruleFamily": "shared geometric outlets",
+      "topology": "Five gates split into left and right branches, rejoin at gate 5, and return to the branch point. Sixteen people and sixteen zombies, including extra preloaded pockets.",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "port": 2
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "port": 3
+        },
+        {
+          "from": 2,
+          "to": 4,
+          "port": 1
+        },
+        {
+          "from": 3,
+          "to": 5,
+          "port": 2
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "port": 2
+        },
+        {
+          "from": 5,
+          "to": 2,
+          "port": 0
+        },
+        {
+          "from": 5,
+          "to": "exit",
+          "port": 2
+        }
+      ],
+      "cycleRank": 2,
+      "storedProofTurns": 13,
+      "settleSeconds": 12,
+      "solution": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "solutionNotation": "G1− G2− G1− G5− G3− G4+ G4+ G2− G5+ G4− G5+ G3+ G5−",
+      "solutionPattern": "Preserve the shared exit state while alternating branch deliveries; one extra human group begins inside a pocket without a source corridor.",
+      "designInference": "The largest population does not imply the longest plan: its stored proof uses 13 turns. Distinct branch states are the real challenge.",
+      "unsafeSwap": [
+        0,
+        3
+      ],
+      "verified": true
+    },
+    {
+      "id": 8,
+      "title": "Two coupled loops",
+      "gates": 6,
+      "rooms": 9,
+      "survivors": 12,
+      "zombies": 12,
+      "pocketCapacity": 4,
+      "walkSpeed": 3.6,
+      "ruleFamily": "shared geometric outlets",
+      "topology": "Six gates form two overlapping loops around a routing junction; people begin at three locations.",
+      "edges": [
+        {
+          "from": 1,
+          "to": 3,
+          "port": 2
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "port": 3
+        },
+        {
+          "from": 3,
+          "to": 5,
+          "port": 2
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "port": 1
+        },
+        {
+          "from": 4,
+          "to": 2,
+          "port": 0
+        },
+        {
+          "from": 5,
+          "to": 6,
+          "port": 1
+        },
+        {
+          "from": 6,
+          "to": 4,
+          "port": 0
+        },
+        {
+          "from": 6,
+          "to": "exit",
+          "port": 2
+        }
+      ],
+      "cycleRank": 2,
+      "storedProofTurns": 17,
+      "settleSeconds": 12,
+      "solution": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          5,
+          -1
+        ]
+      ],
+      "solutionNotation": "G1− G1− G2− G4− G2+ G1+ G3− G1+ G3− G3− G5+ G3− G5+ G5+ G6− G6− G6−",
+      "solutionPattern": "Prepare top-loop circulation, then transfer through the lower exit loop without mixing the returning streams.",
+      "designInference": "Greater dependency span and visual tracking load, but the controls and safety invariant remain familiar.",
+      "unsafeSwap": [
+        0,
+        2
+      ],
+      "verified": true
+    },
+    {
+      "id": 9,
+      "title": "Return through the source",
+      "gates": 5,
+      "rooms": 8,
+      "survivors": 12,
+      "zombies": 12,
+      "pocketCapacity": 4,
+      "walkSpeed": 3.6,
+      "ruleFamily": "shared geometric outlets",
+      "topology": "Five gates form two loops; one outlet returns traffic to the first survivor room and another feeds the exit approach.",
+      "edges": [
+        {
+          "from": 1,
+          "to": 2,
+          "port": 1
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "port": 2
+        },
+        {
+          "from": 3,
+          "to": 1,
+          "port": 0
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "port": 3
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "port": 1
+        },
+        {
+          "from": 5,
+          "to": 3,
+          "port": 0
+        },
+        {
+          "from": 5,
+          "to": "exit",
+          "port": 2
+        }
+      ],
+      "cycleRank": 2,
+      "storedProofTurns": 15,
+      "settleSeconds": 12,
+      "solution": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "solutionNotation": "G1− G2− G2− G4− G3+ G4− G3+ G3+ G5+ G4− G4+ G4+ G5− G5− G5−",
+      "solutionPattern": "Empty and reuse source-side space while preserving an exit-side holding group.",
+      "designInference": "Reusing an emptied source as safe routing space is a useful reversal of an early assumption; the loop pattern itself is already established.",
+      "unsafeSwap": [
+        0,
+        4
+      ],
+      "verified": true
+    },
+    {
+      "id": 10,
+      "title": "Three-loop junction",
+      "gates": 6,
+      "rooms": 9,
+      "survivors": 12,
+      "zombies": 12,
+      "pocketCapacity": 4,
+      "walkSpeed": 3.6,
+      "ruleFamily": "shared geometric outlets",
+      "topology": "Six gates create three independent cycles; four groups of three survivors include one already inside an otherwise unconnected pocket.",
+      "edges": [
+        {
+          "from": 1,
+          "to": 3,
+          "port": 2
+        },
+        {
+          "from": 2,
+          "to": 1,
+          "port": 3
+        },
+        {
+          "from": 3,
+          "to": 5,
+          "port": 2
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "port": 1
+        },
+        {
+          "from": 4,
+          "to": 2,
+          "port": 0
+        },
+        {
+          "from": 5,
+          "to": 6,
+          "port": 1
+        },
+        {
+          "from": 5,
+          "to": 1,
+          "port": 3
+        },
+        {
+          "from": 6,
+          "to": 4,
+          "port": 0
+        },
+        {
+          "from": 6,
+          "to": "exit",
+          "port": 2
+        }
+      ],
+      "cycleRank": 3,
+      "storedProofTurns": 21,
+      "settleSeconds": 12,
+      "solution": [
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          5,
+          -1
+        ]
+      ],
+      "solutionNotation": "G4− G1− G1− G2+ G2+ G3− G1+ G3− G1+ G3− G3− G6+ G5+ G5+ G3− G5+ G6− G5+ G6− G6− G6−",
+      "solutionPattern": "Prepare gate 4 before the top pair, move groups through junctions, then repeatedly manage the final exit gate.",
+      "designInference": "Most promising existing seed for future depth: spare pocket capacity, recirculation and multiple origins. Complexity is still predominantly occupancy scheduling.",
+      "unsafeSwap": [
+        0,
+        3
+      ],
+      "verified": true
+    }
+  ]
+}

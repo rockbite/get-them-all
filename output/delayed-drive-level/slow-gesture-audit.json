@@ -1,0 +1,5606 @@
+[
+  {
+    "speed": 0.25,
+    "baseline": {
+      "passed": true,
+      "rescued": 12,
+      "lost": 0,
+      "checkpoints": [
+        {
+          "turn": 1,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.49996299346161466,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 2,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 4,
+          "wheel": 4,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 5,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 6,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.49996299346153616,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 7,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.49996299346156314,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 8,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 9,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.49996299346157835,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 10,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 11,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 12,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.4999629934616241,
+              "next": 2.842170943040401e-14
+            }
+          ]
+        },
+        {
+          "turn": 13,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.49996299346153616,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 14,
+          "wheel": 4,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 15,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 16,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 17,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 18,
+          "wheel": 4,
+          "rescued": 4,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 19,
+          "wheel": 4,
+          "rescued": 8,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 20,
+          "wheel": 4,
+          "rescued": 12,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        }
+      ]
+    },
+    "alternatives": [
+      {
+        "pause": 0,
+        "passed": false,
+        "rescued": 0,
+        "lost": 1,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.49996299346161466,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.49996299346153616,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 1,
+            "pending": [
+              {
+                "travel": 0.32912966012820344,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 0.2,
+        "passed": false,
+        "rescued": 0,
+        "lost": 1,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.49996299346161466,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.49996299346153616,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 1,
+            "pending": [
+              {
+                "travel": 0.3249629934615368,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 0.6,
+        "passed": false,
+        "rescued": 0,
+        "lost": 1,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.49996299346161466,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.49996299346153616,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 1,
+            "pending": [
+              {
+                "travel": 0.3166296601282035,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 1,
+        "passed": false,
+        "rescued": 0,
+        "lost": 1,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.49996299346161466,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.49996299346153616,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "speed": 0.35,
+    "baseline": {
+      "passed": true,
+      "rescued": 12,
+      "lost": 0,
+      "checkpoints": [
+        {
+          "turn": 1,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.6957963267949703,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 2,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 4,
+          "wheel": 4,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 5,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 6,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.6957963267948937,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 7,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.695796326794893,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 8,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 9,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.695796326794893,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 10,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 11,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 12,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.695796326794893,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 13,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.6957963267948937,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 14,
+          "wheel": 4,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 15,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 16,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 17,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 18,
+          "wheel": 4,
+          "rescued": 4,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 19,
+          "wheel": 4,
+          "rescued": 8,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 20,
+          "wheel": 4,
+          "rescued": 12,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        }
+      ]
+    },
+    "alternatives": [
+      {
+        "pause": 0,
+        "passed": false,
+        "rescued": 0,
+        "lost": 1,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.6957963267949703,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.6957963267949181,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 1,
+            "pending": [
+              {
+                "travel": 0.11829632679493056,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 0.2,
+        "passed": false,
+        "rescued": 0,
+        "lost": 1,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.6957963267949703,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.6957963267949181,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 1,
+            "pending": [
+              {
+                "travel": 0.11246299346159723,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 0.6,
+        "passed": false,
+        "rescued": 0,
+        "lost": 1,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.6957963267949703,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.6957963267949181,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 1,
+            "pending": [
+              {
+                "travel": 0.16496299346159737,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 1,
+        "passed": false,
+        "rescued": 0,
+        "lost": 1,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.6957963267949703,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.6957963267949181,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 1,
+            "pending": [
+              {
+                "travel": 0.16496299346159737,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "speed": 0.5,
+    "baseline": {
+      "passed": true,
+      "rescued": 12,
+      "lost": 0,
+      "checkpoints": [
+        {
+          "turn": 1,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.995796326794959,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 2,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 4,
+          "wheel": 4,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 5,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 6,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.9957963267948973,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 7,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.9957963267948986,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 8,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 9,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.995796326794891,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 10,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 11,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 12,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.995796326794868,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 13,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0.9957963267948973,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 14,
+          "wheel": 4,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 15,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 16,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 17,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 18,
+          "wheel": 4,
+          "rescued": 4,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 19,
+          "wheel": 4,
+          "rescued": 8,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 20,
+          "wheel": 4,
+          "rescued": 12,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        }
+      ]
+    },
+    "alternatives": [
+      {
+        "pause": 0,
+        "passed": true,
+        "rescued": 12,
+        "lost": 0,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.995796326794959,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.9957963267948973,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 7,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.9957963267948986,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 8,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 9,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.995796326794891,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 10,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 11,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 12,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.995796326794939,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 13,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.9957963267948973,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 14,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 15,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 16,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 17,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 18,
+            "wheel": 4,
+            "rescued": 4,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 19,
+            "wheel": 4,
+            "rescued": 8,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 20,
+            "wheel": 4,
+            "rescued": 12,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 0.2,
+        "passed": true,
+        "rescued": 12,
+        "lost": 0,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.995796326794959,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.9957963267948973,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 7,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.9957963267948986,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 8,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 9,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.995796326794891,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 10,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 11,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 12,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.9957963267949319,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 13,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.9957963267948973,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 14,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 15,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 16,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 17,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 18,
+            "wheel": 4,
+            "rescued": 4,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 19,
+            "wheel": 4,
+            "rescued": 8,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 20,
+            "wheel": 4,
+            "rescued": 12,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 0.6,
+        "passed": false,
+        "rescued": 0,
+        "lost": 1,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.995796326794959,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.9957963267948973,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 1,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 1,
+        "passed": false,
+        "rescued": 0,
+        "lost": 1,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.995796326794959,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.9957963267948973,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 1,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "speed": 0.6,
+    "baseline": {
+      "passed": true,
+      "rescued": 12,
+      "lost": 0,
+      "checkpoints": [
+        {
+          "turn": 1,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.1907963267949389,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 2,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 4,
+          "wheel": 4,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 5,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 6,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.1907963267949098,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 7,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.1907963267949042,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 8,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 9,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.1907963267949047,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 10,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 11,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 12,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.1907963267949468,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 13,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.1907963267948922,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 14,
+          "wheel": 4,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 15,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 16,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 17,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 18,
+          "wheel": 4,
+          "rescued": 4,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 19,
+          "wheel": 4,
+          "rescued": 8,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 20,
+          "wheel": 4,
+          "rescued": 12,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        }
+      ]
+    },
+    "alternatives": [
+      {
+        "pause": 0,
+        "passed": true,
+        "rescued": 12,
+        "lost": 0,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267949389,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267948922,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 7,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267949042,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 8,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 9,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267949047,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 10,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 11,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 12,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267949047,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 13,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267948922,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 14,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 15,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 16,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 17,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 18,
+            "wheel": 4,
+            "rescued": 4,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 19,
+            "wheel": 4,
+            "rescued": 8,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 20,
+            "wheel": 4,
+            "rescued": 12,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 0.2,
+        "passed": true,
+        "rescued": 12,
+        "lost": 0,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267949389,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267948922,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 7,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267949042,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 8,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 9,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267949047,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 10,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 11,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 12,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267949047,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 13,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267948922,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 14,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 15,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 16,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 17,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 18,
+            "wheel": 4,
+            "rescued": 4,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 19,
+            "wheel": 4,
+            "rescued": 8,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 20,
+            "wheel": 4,
+            "rescued": 12,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 0.6,
+        "passed": true,
+        "rescued": 12,
+        "lost": 0,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267949389,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267948922,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 7,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267949042,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 8,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 9,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267949047,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 10,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 11,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 12,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267949047,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 13,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267948922,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 14,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 15,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 16,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 17,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 18,
+            "wheel": 4,
+            "rescued": 4,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 19,
+            "wheel": 4,
+            "rescued": 8,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 20,
+            "wheel": 4,
+            "rescued": 12,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 1,
+        "passed": false,
+        "rescued": 0,
+        "lost": 1,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267949389,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.1907963267948922,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 1,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "speed": 0.7,
+    "baseline": {
+      "passed": true,
+      "rescued": 12,
+      "lost": 0,
+      "checkpoints": [
+        {
+          "turn": 1,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.3957963267949172,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 2,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 4,
+          "wheel": 4,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 5,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 6,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.3957963267948972,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 7,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.3957963267948958,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 8,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 9,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.3957963267948958,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 10,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 11,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 12,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.3957963267948958,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 13,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.3957963267948972,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 14,
+          "wheel": 4,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 15,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 16,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 17,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 18,
+          "wheel": 4,
+          "rescued": 4,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 19,
+          "wheel": 4,
+          "rescued": 8,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 20,
+          "wheel": 4,
+          "rescued": 12,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        }
+      ]
+    },
+    "alternatives": [
+      {
+        "pause": 0,
+        "passed": true,
+        "rescued": 12,
+        "lost": 0,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267949172,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948972,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 7,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.395796326794906,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 8,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 9,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948958,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 10,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 11,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 12,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948958,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 13,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948972,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 14,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 15,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 16,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 17,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 18,
+            "wheel": 4,
+            "rescued": 4,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 19,
+            "wheel": 4,
+            "rescued": 8,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 20,
+            "wheel": 4,
+            "rescued": 12,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 0.2,
+        "passed": true,
+        "rescued": 12,
+        "lost": 0,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267949172,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948972,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 7,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.395796326794906,
+                "next": 7.105427357601002e-15
+              }
+            ]
+          },
+          {
+            "turn": 8,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 9,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948958,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 10,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 11,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 12,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948958,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 13,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948972,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 14,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 15,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 16,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 17,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 18,
+            "wheel": 4,
+            "rescued": 4,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 19,
+            "wheel": 4,
+            "rescued": 8,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 20,
+            "wheel": 4,
+            "rescued": 12,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 0.6,
+        "passed": true,
+        "rescued": 12,
+        "lost": 0,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267949172,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948972,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 7,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.395796326794906,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 8,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 9,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948958,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 10,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 11,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 12,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948958,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 13,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948972,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 14,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 15,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 16,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 17,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 18,
+            "wheel": 4,
+            "rescued": 4,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 19,
+            "wheel": 4,
+            "rescued": 8,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 20,
+            "wheel": 4,
+            "rescued": 12,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 1,
+        "passed": true,
+        "rescued": 12,
+        "lost": 0,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267949172,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948972,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 7,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.395796326794906,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 8,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 9,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948958,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 10,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 11,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 12,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948958,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 13,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.3957963267948972,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 14,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 15,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 16,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 17,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 18,
+            "wheel": 4,
+            "rescued": 4,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 19,
+            "wheel": 4,
+            "rescued": 8,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 20,
+            "wheel": 4,
+            "rescued": 12,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "speed": 1.2,
+    "baseline": {
+      "passed": true,
+      "rescued": 12,
+      "lost": 0,
+      "checkpoints": [
+        {
+          "turn": 1,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.5707963267948966,
+              "next": 0.6833333333333327
+            }
+          ]
+        },
+        {
+          "turn": 2,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 4,
+          "wheel": 4,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 5,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 6,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.5707963267948966,
+              "next": 0.6833333333333371
+            }
+          ]
+        },
+        {
+          "turn": 7,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.5707963267948966,
+              "next": 0.68333333333333
+            }
+          ]
+        },
+        {
+          "turn": 8,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 9,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.5707963267948966,
+              "next": 0.6833333333333229
+            }
+          ]
+        },
+        {
+          "turn": 10,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 11,
+          "wheel": 1,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 12,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.5707963267948966,
+              "next": 0.6833333333333229
+            }
+          ]
+        },
+        {
+          "turn": 13,
+          "wheel": 0,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 1.5707963267948966,
+              "next": 0.6833333333333229
+            }
+          ]
+        },
+        {
+          "turn": 14,
+          "wheel": 4,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 15,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 16,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 17,
+          "wheel": 3,
+          "rescued": 0,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 18,
+          "wheel": 4,
+          "rescued": 3,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 19,
+          "wheel": 4,
+          "rescued": 6,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        },
+        {
+          "turn": 20,
+          "wheel": 4,
+          "rescued": 10,
+          "lost": 0,
+          "pending": [
+            {
+              "travel": 0,
+              "next": 0
+            }
+          ]
+        }
+      ]
+    },
+    "alternatives": [
+      {
+        "pause": 0,
+        "passed": true,
+        "rescued": 12,
+        "lost": 0,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333327
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.68333333333333
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.8107963267948959,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 7,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.68333333333333
+              }
+            ]
+          },
+          {
+            "turn": 8,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 9,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.68333333333333
+              }
+            ]
+          },
+          {
+            "turn": 10,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 11,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 12,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333229
+              }
+            ]
+          },
+          {
+            "turn": 13,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333229
+              }
+            ]
+          },
+          {
+            "turn": 14,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 15,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 16,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 17,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 18,
+            "wheel": 4,
+            "rescued": 3,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 19,
+            "wheel": 4,
+            "rescued": 6,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 20,
+            "wheel": 4,
+            "rescued": 10,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 0.2,
+        "passed": true,
+        "rescued": 12,
+        "lost": 0,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333327
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.68333333333333
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.5707963267948957,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 7,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333371
+              }
+            ]
+          },
+          {
+            "turn": 8,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 9,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333371
+              }
+            ]
+          },
+          {
+            "turn": 10,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 11,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 12,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333371
+              }
+            ]
+          },
+          {
+            "turn": 13,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333229
+              }
+            ]
+          },
+          {
+            "turn": 14,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 15,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 16,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 17,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 18,
+            "wheel": 4,
+            "rescued": 3,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 19,
+            "wheel": 4,
+            "rescued": 6,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 20,
+            "wheel": 4,
+            "rescued": 10,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 0.6,
+        "passed": true,
+        "rescued": 12,
+        "lost": 0,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333327
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.68333333333333
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0.0907963267948953,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 7,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333371
+              }
+            ]
+          },
+          {
+            "turn": 8,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 9,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333371
+              }
+            ]
+          },
+          {
+            "turn": 10,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 11,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 12,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333229
+              }
+            ]
+          },
+          {
+            "turn": 13,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333371
+              }
+            ]
+          },
+          {
+            "turn": 14,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 15,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 16,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 17,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 18,
+            "wheel": 4,
+            "rescued": 3,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 19,
+            "wheel": 4,
+            "rescued": 6,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 20,
+            "wheel": 4,
+            "rescued": 10,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pause": 1,
+        "passed": true,
+        "rescued": 12,
+        "lost": 0,
+        "checkpoints": [
+          {
+            "turn": 1,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333327
+              }
+            ]
+          },
+          {
+            "turn": 2,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 3,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 4,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 5,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.68333333333333
+              }
+            ]
+          },
+          {
+            "turn": 6,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 7,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.68333333333333
+              }
+            ]
+          },
+          {
+            "turn": 8,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 9,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.68333333333333
+              }
+            ]
+          },
+          {
+            "turn": 10,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 11,
+            "wheel": 1,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 12,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333229
+              }
+            ]
+          },
+          {
+            "turn": 13,
+            "wheel": 0,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 1.5707963267948966,
+                "next": 0.6833333333333229
+              }
+            ]
+          },
+          {
+            "turn": 14,
+            "wheel": 4,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 15,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 16,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 17,
+            "wheel": 3,
+            "rescued": 0,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 18,
+            "wheel": 4,
+            "rescued": 3,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 19,
+            "wheel": 4,
+            "rescued": 6,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          },
+          {
+            "turn": 20,
+            "wheel": 4,
+            "rescued": 10,
+            "lost": 0,
+            "pending": [
+              {
+                "travel": 0,
+                "next": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

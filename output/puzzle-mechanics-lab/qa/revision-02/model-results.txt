@@ -1,0 +1,81 @@
+PASS handoff: correct wheel replay rescues every human
+PASS handoff: wrong wheel replay has an honest unsuccessful consequence
+PASS handoff: replays are deterministic across frame cadences
+PASS handoff: undo restores a complete wheel action and reset clears it
+PASS handoff: invalid wheel and non-finite turns cannot mutate the board
+PASS gears: correct wheel replay rescues every human
+PASS gears: wrong wheel replay has an honest unsuccessful consequence
+PASS gears: replays are deterministic across frame cadences
+PASS gears: undo restores a complete wheel action and reset clears it
+PASS gears: invalid wheel and non-finite turns cannot mutate the board
+PASS echo: correct wheel replay rescues every human
+PASS echo: wrong wheel replay has an honest unsuccessful consequence
+PASS echo: replays are deterministic across frame cadences
+PASS echo: undo restores a complete wheel action and reset clears it
+PASS echo: invalid wheel and non-finite turns cannot mutate the board
+PASS noise: correct wheel replay rescues every human
+PASS noise: wrong wheel replay has an honest unsuccessful consequence
+PASS noise: replays are deterministic across frame cadences
+PASS noise: undo restores a complete wheel action and reset clears it
+PASS noise: invalid wheel and non-finite turns cannot mutate the board
+PASS clutch: correct wheel replay rescues every human
+PASS clutch: wrong wheel replay has an honest unsuccessful consequence
+PASS clutch: replays are deterministic across frame cadences
+PASS clutch: undo restores a complete wheel action and reset clears it
+PASS clutch: invalid wheel and non-finite turns cannot mutate the board
+PASS budget: correct wheel replay rescues every human
+PASS budget: wrong wheel replay has an honest unsuccessful consequence
+PASS budget: replays are deterministic across frame cadences
+PASS budget: undo restores a complete wheel action and reset clears it
+PASS budget: invalid wheel and non-finite turns cannot mutate the board
+PASS buffer: correct wheel replay rescues every human
+PASS buffer: wrong wheel replay has an honest unsuccessful consequence
+PASS buffer: replays are deterministic across frame cadences
+PASS buffer: undo restores a complete wheel action and reset clears it
+PASS buffer: invalid wheel and non-finite turns cannot mutate the board
+PASS ratchet: correct wheel replay rescues every human
+PASS ratchet: wrong wheel replay has an honest unsuccessful consequence
+PASS ratchet: replays are deterministic across frame cadences
+PASS ratchet: undo restores a complete wheel action and reset clears it
+PASS ratchet: invalid wheel and non-finite turns cannot mutate the board
+PASS rendezvous: correct wheel replay rescues every human
+PASS rendezvous: wrong wheel replay has an honest unsuccessful consequence
+PASS rendezvous: replays are deterministic across frame cadences
+PASS rendezvous: undo restores a complete wheel action and reset clears it
+PASS rendezvous: invalid wheel and non-finite turns cannot mutate the board
+PASS patrol: correct wheel replay rescues every human
+PASS patrol: wrong wheel replay has an honest unsuccessful consequence
+PASS patrol: replays are deterministic across frame cadences
+PASS patrol: undo restores a complete wheel action and reset clears it
+PASS patrol: invalid wheel and non-finite turns cannot mutate the board
+PASS combo: correct wheel replay rescues every human
+PASS combo: wrong wheel replay has an honest unsuccessful consequence
+PASS combo: replays are deterministic across frame cadences
+PASS combo: undo restores a complete wheel action and reset clears it
+PASS combo: invalid wheel and non-finite turns cannot mutate the board
+PASS A wheel retains four pocket identities while every rider follows its angular arc
+PASS Mouth exposure is geometric at partial angles and blades close all cardinal mouths at45°
+PASS A person can depart at a partial angle during a slow continuous hand-drag
+PASS An exposed partial-angle mouth admits a queued person while the wheel is turning
+PASS A closing blade returns an incomplete outside entry to its queue
+PASS Stopping manual rotation stops angular motion without coast
+PASS Only one independent wheel receives a direct turn command at a time
+PASS Blades isolate humans and zombies in different pockets
+PASS A human and zombie sharing one pocket cause the declared concept-model loss
+PASS Each species has four reserved compartment slots; later people stay queued
+PASS Four humans in an exposed pocket do not magically reject an entering zombie
+PASS Geared angular sums remain invariant when either handle is turned in either direction
+PASS A delayed wheel begins only after its delay and receives a continuous angular echo
+PASS Stopping the source cancels manual travel but does not erase an explicitly pending echo
+PASS The occupied station engages a clutch and can re-engage after the holder returns
+PASS The spring spends total absolute angle, including reversal, and undo restores its resource
+PASS An oversized turn stops exactly when the shared angular budget is exhausted
+PASS Ratchet commitment rejects reversal but preserves forward motion; undo removes the commitment
+PASS One-place buffer applies back-pressure without dropping the second passenger
+PASS Noise is caused by turning a wheel, and a committed target does not flicker on the next handle
+PASS A finished rescue refuses further turns without consuming undo history
+PASS wheel-engine.mjs: imports remain inside the standalone presentation
+PASS wheel-traffic.mjs: imports remain inside the standalone presentation
+PASS wheel-scenarios.mjs: imports remain inside the standalone presentation
+
+79/79 revised wheel checks passed.

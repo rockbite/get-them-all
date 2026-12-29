@@ -1,15 +1,16 @@
 import { BufferGeometry, Group } from 'three/webgpu';
-import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { createFloor } from '../../../game/Floor';
 import { ClayPaint, ClayPart } from '../../../game/batch/ClayBatch';
 import { DecalPart } from '../../../game/batch/DecalBatch';
 import type { SceneArt } from '../../../game/batch/SceneArt';
 import { BarrierGeometry, BarrierRun } from '../../../game/gate/BarrierGeometry';
 import { ContactShadowGeometry } from '../../../game/gate/ContactShadow';
-import { flowArrows } from '../../../game/minigame/RescueFlowArt';
 import { parkFlowPaths } from '../../../game/park/ParkFlowPaths';
+import { parkAttractions } from '../../../game/park/ParkCatalog';
+import { parkQueuePoint } from '../../../game/park/ParkQueueLayout';
 import type { ParkSimulation } from '../../../game/park/ParkSimulation';
 import type { SceneSettings } from '../../../game/settings';
+import { parkFlowArrows } from './ParkFlowArt';
 
 /** Source-game floor and wall surfaces, with the puzzle's flat arrows in the shared ground batch. */
 export class ParkGround {
@@ -23,6 +24,9 @@ export class ParkGround {
   private readonly arrows: DecalPart;
   private readonly ids: number[] = [];
   private initialized = false;
+  private queueRow = -1;
+  private population = -1;
+  private readonly queuePoint = { x: 0, z: 0 };
 
   constructor(private readonly art: SceneArt, settings: SceneSettings) {
     this.floor.scale.set(4, 1, 4);
@@ -42,23 +46,33 @@ export class ParkGround {
   }
 
   update(sim: ParkSimulation) {
+    if (this.population !== sim.visitors.length) {
+      this.population = sim.visitors.length;
+      parkQueuePoint(parkAttractions[0], Math.max(0, this.population - 1), this.queuePoint);
+      const bottom = Math.max(78, this.queuePoint.z + 24);
+      this.floor.scale.z = (bottom + 114) / 48; this.floor.position.z = (bottom - 114) / 2;
+    }
+    const first = sim.rides[sim.operationalIds[0] - 1];
+    const queueCount = first?.queueCount ?? 0;
+    const row = first?.definition.queue.vertical ? Math.floor(queueCount / first.definition.queue.columns) : 0;
     let changed = !this.initialized || this.ids.length !== sim.operationalIds.length;
     for (let i = 0; i < sim.operationalIds.length; i++) if (this.ids[i] !== sim.operationalIds[i]) changed = true;
-    if (!changed) return;
+    if (!changed && row === this.queueRow) return;
+    this.queueRow = row;
     this.initialized = true;
     this.ids.length = 0;
     for (const id of sim.operationalIds) this.ids.push(id);
-    const shape = sim.gate.divider, run = this.divider;
-    run.x = shape.x; run.z = sim.navigation.returnZ + .7;
-    run.angle = Math.PI / 2; run.length = shape.endZ - run.z;
-    run.height = shape.height; run.thickness = shape.thickness; run.bevel = shape.bevel;
-    this.wallGeometry.reshape(run.length + 12);
-    this.shadowGeometry.reshape(run.length + 12, run.height * .47);
-    this.wall.needsUpdate = this.shadow.needsUpdate = true;
-    this.wall.visible = this.shadow.visible = this.ids.length > 0;
-    const parts = parkFlowPaths(this.ids, sim.navigation).map(points => flowArrows({ points }, 0));
-    const geometry = parts.length ? mergeGeometries(parts, false)! : new BufferGeometry();
-    for (const part of parts) part.dispose();
+    if (changed) {
+      const shape = sim.gate.divider, run = this.divider;
+      run.x = shape.x; run.z = sim.navigation.returnZ + .7;
+      run.angle = Math.PI / 2; run.length = shape.endZ - run.z;
+      run.height = shape.height; run.thickness = shape.thickness; run.bevel = shape.bevel;
+      this.wallGeometry.reshape(run.length + 12);
+      this.shadowGeometry.reshape(run.length + 12, run.height * .47);
+      this.wall.needsUpdate = this.shadow.needsUpdate = true;
+      this.wall.visible = this.shadow.visible = this.ids.length > 0;
+    }
+    const geometry = parkFlowArrows(parkFlowPaths(this.ids, sim.navigation, queueCount));
     this.arrows.geometry.dispose(); this.arrows.geometry = geometry;
     this.art.ground.build();
   }

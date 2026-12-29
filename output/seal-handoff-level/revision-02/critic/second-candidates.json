@@ -1,0 +1,12 @@
+[
+  {
+    "name": "double-a",
+    "probes": 252,
+    "successes": []
+  },
+  {
+    "name": "loop-b",
+    "probes": 1296,
+    "successes": []
+  }
+]

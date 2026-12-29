@@ -84,28 +84,30 @@ function slideModel(materials: ParkMaterials): RideModel {
 
 function trampolineModel(materials: ParkMaterials): RideModel {
   const base = new ParkShapeBatch(materials), rim = new ParkShapeBatch(materials), domes: Group[] = [];
-  base.box(4.5, .5, 4.1, C.ivory, 0, .5, 0, .25);
-  for (let slot = 0; slot < 6; slot++) {
-    const spot = bounceSpot(slot), dome = new ParkShapeBatch(materials);
-    dome.ball(.72, (slot + Math.floor(slot / 3)) % 2 ? C.butter : C.teal, spot.x, .62, spot.z, .5, 1.04, .92);
+  base.box(bounce.width, .5, 4.1, C.ivory, 0, .5, 0, .25);
+  const spot = { x: 0, z: 0 }, extra = bounce.halfX - 2.02;
+  for (let slot = 0; slot < bounce.capacity; slot++) {
+    bounceSpot(slot, spot);
+    const dome = new ParkShapeBatch(materials);
+    dome.ball(.72, (slot + Math.floor(slot / bounce.columns)) % 2 ? C.butter : C.orange, spot.x, .62, spot.z, .5, 1.04, .92);
     domes.push(pivoted(dome.finish(), spot.x, bounce.bottom + .1, spot.z));
   }
-  const x = 2.02, z = 1.82;
+  const x = bounce.halfX, z = 1.82;
   // Two stacked inflatable tubes per wall. The front stays low, so nothing hides the jumpers.
   for (const side of [-1, 1]) {
-    rim.tube([[side * x, .92, -z], [side * x, .92, z]], .25, C.teal);
+    rim.tube([[side * x, .92, -z], [side * x, .92, z]], .25, C.orange);
     rim.tube([[side * x, 1.3, -z], [side * x, 1.3, z * .55]], .24, C.ivory);
   }
-  rim.tube([[-x, .92, -z], [x, .92, -z]], .25, C.teal);
+  rim.tube([[-x, .92, -z], [x, .92, -z]], .25, C.orange);
   rim.tube([[-x, 1.34, -z], [x, 1.34, -z]], .26, C.ivory);
-  rim.tube([[-x, .84, z], [-.95 * x, .84, z]], .24, C.teal);
-  rim.tube([[-.18, .84, z], [x, .84, z]], .24, C.ivory);
+  rim.tube([[-x, .84, z], [-1.919 - extra, .84, z]], .24, C.orange);
+  rim.tube([[-.18 - extra, .84, z], [x, .84, z]], .24, C.ivory);
   for (const [tx, tz, h] of [[-x, -z, 1.62], [x, -z, 1.62], [-x, z, 1.02], [x, z, 1.02]] as const) rim.join(() => {
     rim.cylinder(.42, h, C.orange, tx, .28 + h / 2, tz, .37);
     rim.ring(.33, .13, C.ivory, tx, .3 + h, tz, true);
     rim.ball(.38, C.butter, tx, .54 + h, tz);
   });
-  for (let i = 0; i < 2; i++) rim.box(.86, .22, .34, i ? C.orange : C.bright, -1.12, .4 + i * .14, z + .36 - i * .2, .1);
+  for (let i = 0; i < 2; i++) rim.box(.86, .22, .34, i ? C.orange : C.bright, -1.12 - extra, .4 + i * .14, z + .36 - i * .2, .1);
   return rideModel({ base: [base.finish()], cushions: domes, rim: [rim.finish()] }, domes);
 }
 

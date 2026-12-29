@@ -1,0 +1,62 @@
+[
+  {
+    "moves": [
+      [
+        0,
+        -1
+      ]
+    ],
+    "rescued": 0,
+    "lost": 0
+  },
+  {
+    "moves": [
+      [
+        0,
+        1
+      ]
+    ],
+    "rescued": 0,
+    "lost": 1
+  },
+  {
+    "moves": [
+      [
+        2,
+        -1
+      ]
+    ],
+    "rescued": 0,
+    "lost": 0
+  },
+  {
+    "moves": [
+      [
+        2,
+        1
+      ]
+    ],
+    "rescued": 0,
+    "lost": 1
+  },
+  {
+    "moves": [
+      [
+        3,
+        -1
+      ]
+    ],
+    "rescued": 0,
+    "lost": 0
+  },
+  {
+    "moves": [
+      [
+        3,
+        1
+      ]
+    ],
+    "rescued": 0,
+    "lost": 1
+  }
+]

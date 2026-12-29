@@ -1,0 +1,43 @@
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 941 modules transformed.
+rendering chunks...
+computing gzip size...
+../../../../private/tmp/gto-counter-rotation/index.html                                       1.34 kB │ gzip:   0.54 kB
+../../../../private/tmp/gto-counter-rotation/assets/master-limiter.worklet-CXpDCUP3.js        5.42 kB
+../../../../private/tmp/gto-counter-rotation/assets/index-DHSZt8Vt.css                        1.42 kB │ gzip:   0.62 kB
+../../../../private/tmp/gto-counter-rotation/assets/webworkerAll-Cf5gjyV2.js                  0.05 kB │ gzip:   0.06 kB
+../../../../private/tmp/gto-counter-rotation/assets/getTextureBatchBindGroup-Bz8u6FML.js      0.34 kB │ gzip:   0.26 kB
+../../../../private/tmp/gto-counter-rotation/assets/Cache-DG0UxZlh.js                         1.10 kB │ gzip:   0.55 kB
+../../../../private/tmp/gto-counter-rotation/assets/canvasUtils-96ky4uWT.js                   6.19 kB │ gzip:   2.08 kB
+../../../../private/tmp/gto-counter-rotation/assets/getTexelRangeRects-Cv1k4YoB.js           11.44 kB │ gzip:   3.01 kB
+../../../../private/tmp/gto-counter-rotation/assets/init-CdZxMX8H.js                         15.40 kB │ gzip:   4.73 kB
+../../../../private/tmp/gto-counter-rotation/assets/GCManagedHash-BHkG8zC1.js                19.32 kB │ gzip:   6.27 kB
+../../../../private/tmp/gto-counter-rotation/assets/browserAll-CtKuSZ5_.js                   29.00 kB │ gzip:   7.23 kB
+../../../../private/tmp/gto-counter-rotation/assets/Filter-VhWdsLns.js                       42.29 kB │ gzip:  12.11 kB
+../../../../private/tmp/gto-counter-rotation/assets/RenderTargetSystem-D7rhYYEX.js           59.85 kB │ gzip:  16.82 kB
+../../../../private/tmp/gto-counter-rotation/assets/GraphicsContext-XL0Hi5aA.js              62.27 kB │ gzip:  20.81 kB
+../../../../private/tmp/gto-counter-rotation/assets/CanvasPool-CxWesItv.js                   75.01 kB │ gzip:  24.44 kB
+../../../../private/tmp/gto-counter-rotation/assets/zh-JxyPr5rU.js                           83.91 kB │ gzip:  34.87 kB
+../../../../private/tmp/gto-counter-rotation/assets/tr-CH8fwuXS.js                           88.45 kB │ gzip:  31.40 kB
+../../../../private/tmp/gto-counter-rotation/assets/de-ClfpyXkm.js                           88.76 kB │ gzip:  31.50 kB
+../../../../private/tmp/gto-counter-rotation/assets/pt-BR-D0L6uq8M.js                        89.02 kB │ gzip:  31.09 kB
+../../../../private/tmp/gto-counter-rotation/assets/spanish-CJIR2mfs.js                      89.42 kB │ gzip:  31.26 kB
+../../../../private/tmp/gto-counter-rotation/assets/it-Bhaf7HDJ.js                           89.43 kB │ gzip:  30.84 kB
+../../../../private/tmp/gto-counter-rotation/assets/fr-DYq_T5fF.js                           91.87 kB │ gzip:  31.49 kB
+../../../../private/tmp/gto-counter-rotation/assets/pl-DLJEAoB9.js                           92.12 kB │ gzip:  33.02 kB
+../../../../private/tmp/gto-counter-rotation/assets/ko-C88f7mJm.js                           93.33 kB │ gzip:  35.02 kB
+../../../../private/tmp/gto-counter-rotation/assets/ja-B5tea31_.js                           99.92 kB │ gzip:  36.00 kB
+../../../../private/tmp/gto-counter-rotation/assets/ar-DBjBVAkf.js                          113.39 kB │ gzip:  35.91 kB
+../../../../private/tmp/gto-counter-rotation/assets/armenian-6MlxRpWF.js                    120.89 kB │ gzip:  37.33 kB
+../../../../private/tmp/gto-counter-rotation/assets/ru-Wve_634t.js                          121.51 kB │ gzip:  38.77 kB
+../../../../private/tmp/gto-counter-rotation/assets/uk-0lfY8sq7.js                          121.98 kB │ gzip:  38.71 kB
+../../../../private/tmp/gto-counter-rotation/assets/index-CzFvhaUJ.js                     1,624.80 kB │ gzip: 418.98 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 381ms
+Counter-Rotation preview: /private/tmp/gto-counter-rotation

@@ -1,0 +1,1 @@
+All shortfall dialog messages, placeholders and HUD glyphs verified in all 15 supported locales.

@@ -1,0 +1,11 @@
+import{readFileSync,writeFileSync}from'node:fs';
+import{RescuePuzzle}from'../../../src/game/minigame/RescuePuzzle';import{playTimedRescueSolution}from'../../../src/debug/RescueTimedPlayback';
+import{solve}from'./model';import{replay}from'./replay';
+const l=JSON.parse(readFileSync(new URL('./candidate.json',import.meta.url),'utf8')),proof=JSON.parse(readFileSync(new URL('./timed-proof.json',import.meta.url),'utf8'));
+const p=new RescuePuzzle(l),rooms=l.rooms.map(()=>new Set<number>()),original=p.update.bind(p);
+p.update=(dt:number)=>{original(dt);p.actors.forEach((actor,i)=>{if(actor.area==='holding'&&actor.room>=0)rooms[actor.room].add(i);});};
+playTimedRescueSolution(p,proof.solution);
+const without=structuredClone(l);without.wheels[2].outlets=without.wheels[2].outlets.filter((o:any)=>o.room!==5);
+const omittedReturn=solve(without,250000,60),first=solve(l,250000,60,undefined,true)!;
+const result={roomTraffic:rooms.map((s:Set<number>,room:number)=>({room,people:[...s].filter(i=>!p.actors[i].zombie).length,zombies:[...s].filter(i=>p.actors[i].zombie).length})),omittedReturn,firstRescueReal:'solution'in first?replay(l,first.solution):null};
+writeFileSync(new URL('./route-usage.json',import.meta.url),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({...result,firstRescueReal:result.firstRescueReal&&{rescued:result.firstRescueReal.rescued,lost:result.firstRescueReal.lost}}));

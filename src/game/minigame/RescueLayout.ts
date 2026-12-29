@@ -1,6 +1,7 @@
 import catalog from '../data/minigames.json';
 import { BigNumber } from '../../game-data/BigNumber';
 import { rescueExitWheel, rescueRoomMouths, type RescueOutlet } from './RescueRoutes';
+import { maxRescueDriveDelay } from './RescueDelayedDrive';
 
 export interface RescueWheelLayout {
   center: readonly number[];
@@ -10,6 +11,8 @@ export interface RescueWheelLayout {
   nextRoom: number;
   /** Authored crossing puzzles can use other mouths and revisit passages. */
   outlets?: readonly RescueOutlet[];
+  /** Authored starting orientation in radians; omitted doors begin at zero. */
+  initialAngle?: number;
 }
 export interface RescueRoomLayout {
   kind: 'people' | 'zombies' | 'holding';
@@ -25,13 +28,26 @@ export interface RescueRoomLayout {
   /** Interior corner points for a bent passage. */
   corners?: readonly (readonly number[])[];
 }
+export interface RescueDelayedDriveLayout { driver: number; follower: number; delay: number; }
+export interface RescueCrankDecoyLayout {
+  commitSeconds: number;
+  spawns: readonly { room: number; spawn: readonly number[]; count: number }[];
+}
 export interface RescueLayout {
   id: number;
   bounds: readonly number[];
   wheels: readonly RescueWheelLayout[];
+  /** Disjoint 1:1 transmissions: turning either door counter-rotates its partner. */
+  counterRotationPairs?: readonly (readonly [number, number])[];
+  /** Driver motion reaches its noninteractive follower in the opposite direction after this many seconds. */
+  delayedDrives?: readonly RescueDelayedDriveLayout[];
   rooms: readonly RescueRoomLayout[];
   /** Passengers already inside a door, including compartments with no adjoining corridor. */
   wheelPassengers?: readonly { wheel: number; pocket: number; kind: 'people' | 'zombies'; count: number }[];
+  /** Visible pursuers wait until a survivor enters their shared room, then approach its receiving door. */
+  roomThreats?: readonly { room: number; spawn: readonly number[]; count: number }[];
+  /** Corridor zombies follow audible adjacent wheels for a committed interval. */
+  crankDecoy?: RescueCrankDecoyLayout;
   exit: readonly number[];
   safeRadius: number;
   capacity: number;
@@ -68,6 +84,7 @@ export function validateRescueLayout(d: RescueLayout) {
   if (!Number.isInteger(d.id) || d.id < 1 || !rect(d.bounds) || !point(d.exit, 2)
     || d.wheels.length < 1 || d.rooms.length < 1 || d.capacity !== 4
     || d.wheels.some(w => !point(w.center, 2) || !Number.isFinite(w.radius) || w.radius < 2
+      || w.initialAngle !== undefined && !Number.isFinite(w.initialAngle)
       || !w.ports.length || !w.outlets && (!w.ports.includes(0) || !w.ports.includes(2))
       || w.ports.some((p, i) => !Number.isInteger(p) || p < 0 || p > 3 || i > 0 && p <= w.ports[i - 1])
       || !w.outlets && w.nextRoom !== -1 && (!roomIndex(w.nextRoom) || d.rooms[w.nextRoom].kind !== 'holding'))
@@ -82,11 +99,65 @@ export function validateRescueLayout(d: RescueLayout) {
     || d.wheelPassengers?.some(group => !Number.isInteger(group.wheel) || !d.wheels[group.wheel]?.outlets
       || !Number.isInteger(group.pocket) || group.pocket < 0 || group.pocket > 3
       || !['people', 'zombies'].includes(group.kind) || !Number.isInteger(group.count) || group.count < 1 || group.count > d.capacity)
+    || d.roomThreats?.some(group => !roomIndex(group.room) || d.rooms[group.room].kind !== 'holding'
+      || !d.wheels[d.rooms[group.room].wheel].outlets || !point(group.spawn, 2)
+      || !Number.isInteger(group.count) || group.count < 1 || group.count > d.capacity
+      || !d.rooms[group.room].floor.some(r => group.spawn[0] >= r[0] && group.spawn[0] <= r[2]
+        && group.spawn[1] >= r[1] && group.spawn[1] <= r[3]))
     || rescueSurvivorCount(d) < 1
     || !d.wheels.some(rescueExitWheel)
     || ![d.safeRadius, d.walkSpeed].every(n => Number.isFinite(n) && n > 0)
     || d.maxAngularSpeed !== undefined && (!Number.isFinite(d.maxAngularSpeed) || d.maxAngularSpeed <= 0)
     || !/^\d+(\.\d+)?$/.test(d.rewardPerSurvivor)) throw Error('Invalid revolving rescue layout');
+  const coupled = new Set<number>();
+  if (d.counterRotationPairs !== undefined) {
+    if (!Array.isArray(d.counterRotationPairs)) throw Error('Invalid rescue counter-rotation pairs');
+    for (const pair of d.counterRotationPairs) {
+      if (!Array.isArray(pair) || pair.length !== 2) throw Error('Invalid rescue counter-rotation pair');
+      for (const wheel of pair) {
+        if (!Number.isInteger(wheel) || wheel < 0 || wheel >= d.wheels.length || coupled.has(wheel))
+          throw Error('Counter-rotation pairs require distinct, unused rescue wheels');
+        coupled.add(wheel);
+      }
+    }
+  }
+  if (d.delayedDrives !== undefined) {
+    if (!Array.isArray(d.delayedDrives)) throw Error('Invalid rescue delayed drives');
+    for (const link of d.delayedDrives) {
+      if (!link || typeof link !== 'object' || Array.isArray(link)
+        || Object.keys(link).some(key => !['driver', 'follower', 'delay'].includes(key))
+        || !Number.isFinite(link.delay) || link.delay <= 0 || link.delay > maxRescueDriveDelay)
+        throw Error('Invalid rescue delayed drive');
+      for (const wheel of [link.driver, link.follower]) {
+        if (!Number.isInteger(wheel) || wheel < 0 || wheel >= d.wheels.length || coupled.has(wheel))
+          throw Error('Delayed drives require distinct, unused rescue wheels');
+        coupled.add(wheel);
+      }
+    }
+  }
+  if (d.crankDecoy !== undefined) {
+    const decoy = d.crankDecoy;
+    if (!decoy || typeof decoy !== 'object' || Array.isArray(decoy)
+      || Object.keys(decoy).some(key => key !== 'commitSeconds' && key !== 'spawns')
+      || !Number.isFinite(decoy.commitSeconds) || decoy.commitSeconds <= 0
+      || !Array.isArray(decoy.spawns) || d.wheels.some(wheel => !wheel.outlets))
+      throw Error('Invalid rescue crank decoy');
+    for (const group of decoy.spawns) {
+      if (!group || typeof group !== 'object' || Array.isArray(group)
+        || Object.keys(group).some(key => key !== 'room' && key !== 'spawn' && key !== 'count')
+        || !roomIndex(group.room) || d.rooms[group.room].kind !== 'holding'
+        || !Array.isArray(group.spawn) || !point(group.spawn, 2)
+        || !Number.isInteger(group.count) || group.count < 1 || group.count > d.capacity)
+        throw Error('Invalid rescue decoy spawn');
+      const columns = Math.min(2, group.count), rows = Math.ceil(group.count / columns);
+      for (let index = 0; index < group.count; index++) {
+        const x = group.spawn[0] + (index % columns - (columns - 1) / 2) * .72;
+        const z = group.spawn[1] + (Math.floor(index / columns) - (rows - 1) / 2) * .75;
+        if (!d.rooms[group.room].floor.some(box => x >= box[0] + .24 && x <= box[2] - .24
+          && z >= box[1] + .24 && z <= box[3] - .24)) throw Error('Decoy spawn must fit inside its room');
+      }
+    }
+  }
   for (let i = 0; i < d.wheels.length; i++) {
     const wheel = d.wheels[i];
     if (wheel.outlets) {

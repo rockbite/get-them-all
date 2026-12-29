@@ -4,7 +4,7 @@ import { registerMarker } from '../../game-markers/GameMarkerWidget';
 import { rescueLayouts, rescueSurvivorCount } from '../../game/minigame/RescueLayout';
 import { localeRevision, t } from '../../localization';
 import { HudInput } from '../HudInput';
-import { HudKit, ink, muted } from '../HudKit';
+import { HudKit, muted } from '../HudKit';
 import type { HomeFrame } from './HomeLayout';
 import type { HomeModel } from './HomeModel';
 import { levelMarker } from './homeMarkers';
@@ -17,7 +17,10 @@ export class RescueMapScreen {
   readonly root = new Container({ label: 'Rescue level map' });
   private readonly heading = this.root.addChild(new Container({ eventMode: 'none' }));
   private readonly source = new Container({ label: 'Rescue road artwork', eventMode: 'none' });
-  private readonly cache = RenderTexture.create({ width: rescueRoadWidth, height: rescueRoadHeight, resolution: 2 });
+  // The thirteenth gate takes a 2× cache beyond 4096px. Keep the whole road in
+  // one retained texture while bounding its physical dimensions on mobile.
+  private readonly cache = RenderTexture.create({ width: rescueRoadWidth, height: rescueRoadHeight,
+    resolution: Math.min(2, 4096 / Math.max(rescueRoadWidth, rescueRoadHeight)) });
   private readonly frame = new Rectangle(0, 0, rescueRoadWidth, 1);
   private readonly crop = new Texture({ source: this.cache.source, frame: this.frame, dynamic: true });
   private readonly picture = new Sprite({ texture: this.crop, eventMode: 'none' });
@@ -47,11 +50,12 @@ export class RescueMapScreen {
     this.completed = this.model.completedCount;
     for (const parent of [this.source, this.heading]) for (const child of parent.removeChildren()) child.destroy({ children: true });
     const { kit } = this;
-    kit.label(this.heading, t('Rescue'), 195, 14, 28, ink, 'black', .5);
     const progress = kit.label(this.heading, t('{count}/{total} levels completed', {
       count: this.completed, total: rescueLayouts.length,
-    }), 195, 43, 14, muted, true, .5);
+    }), 195, 14, 14, muted, true, .5);
     progress.scale.set(Math.min(1, 350 / Math.max(1, progress.width)));
+    const cost = kit.label(this.heading, t('Each Rescue attempt costs 1 ticket.'), 195, 34, 12, muted, false, .5);
+    cost.scale.set(Math.min(1, 350 / Math.max(1, cost.width)));
     for (let top = 0, index = 0; top < rescueRoadHeight; top += rescueRoadTileHeight, index++) {
       const road = new Sprite({ texture: kit.texture('rescue-road-' + index), eventMode: 'none' });
       road.y = top; this.source.addChild(road);
@@ -117,7 +121,7 @@ export class RescueMapScreen {
   layout(frame: HomeFrame) {
     this.pixelsPerUnit = frame.pixelsPerUnit;
     this.root.y = frame.contentTop;
-    this.scroll.layout(63, frame.contentHeight - 63, frame.pixelsPerUnit);
+    this.scroll.layout(54, frame.contentHeight - 54, frame.pixelsPerUnit);
     if (!this.laidOut) {
       this.laidOut = true; this.scroll.scrollTo(this.scroll.max); this.revealCurrent();
     }
@@ -131,6 +135,7 @@ export class RescueMapScreen {
   }
   inspect() {
     return { offset: this.scroll.offset, maxOffset: this.scroll.max, height: this.scroll.height,
+      cachePixels: { width: this.cache.source.pixelWidth, height: this.cache.source.pixelHeight },
       cacheBuilds: this.cacheBuilds, visibleLevels: this.stops.filter(s => this.input.get('rescue-level-' + s.id)?.visible).map(s => s.id),
       levels: this.stops.map(s => ({ id: s.id, x: s.x, y: this.root.y + this.scroll.root.y + s.y - this.scroll.offset,
         best: this.model.bestRescued(s.id), total: rescueSurvivorCount(rescueLayouts[s.id - 1]) })) };

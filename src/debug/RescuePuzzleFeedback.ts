@@ -13,14 +13,15 @@ export class RescuePuzzleFeedback {
     const text = storage.getItem(this.key);
     if (!text) return;
     const saved = JSON.parse(text);
-    if (![1, 2, 3].includes(saved.version) || !saved.ratings || typeof saved.ratings !== 'object' || Array.isArray(saved.ratings))
+    if (![1, 2, 3, 4].includes(saved.version) || !saved.ratings || typeof saved.ratings !== 'object' || Array.isArray(saved.ratings))
       throw Error('Invalid puzzle feedback');
     for (const [oldId, rating] of Object.entries(saved.ratings)) {
       const previous = Number(oldId) - (saved.version === 1 ? 3 : 0);
       if (!/^\d+$/.test(oldId) || !ratings.has(rating as RescueRating) || previous < 1
-        || previous > (saved.version < 3 ? 100 : 10)) throw Error('Invalid puzzle rating');
+        || saved.version < 3 && previous > 100) throw Error('Invalid puzzle rating');
       const id = saved.version < 3 ? retainedGeneratedIds[previous] : previous;
       if (id === undefined) continue; // Removed boards must not lend their ratings to reused IDs.
+      if (saved.version === 3 && (id === 17 || id === 18)) continue;
       rescueLayout(id);
       this.values[id] = rating as RescueRating;
     }
@@ -30,7 +31,7 @@ export class RescuePuzzleFeedback {
     rescueLayout(id);
     if (!ratings.has(rating)) throw Error('Invalid puzzle rating');
     const next = { ...this.values, [id]: rating };
-    this.storage.setItem(this.key, JSON.stringify({ version: 3, ratings: next }));
+    this.storage.setItem(this.key, JSON.stringify({ version: 4, ratings: next }));
     this.values[id] = rating;
   }
   export() {

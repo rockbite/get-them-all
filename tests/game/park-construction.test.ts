@@ -38,7 +38,7 @@ test('every configured stage has actual geometry, restores partially, and reveal
       assert.equal(scene.inspect().filter(a => a.available).length, Math.min(i + 2, 7));
     }
     // An original trampoline-only save keeps that paid attraction and offers Slide first.
-    scene.setProgress([0, 3, 0, 0, 0, 0, 0]);
-    assert.deepEqual(scene.inspect().filter(a => a.available).map(a => a.id), [1, 2]);
+    scene.setProgress([0, 0, 3, 0, 0, 0, 0]);
+    assert.deepEqual(scene.inspect().filter(a => a.available).map(a => a.id), [1, 3]);
   } finally { scene.destroy(); materials.dispose(); simulation.destroy(); }
 });

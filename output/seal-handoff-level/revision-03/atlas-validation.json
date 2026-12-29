@@ -1,0 +1,20 @@
+{
+  "atlas": "assets/generated/hud-b1918dd024a4.json",
+  "size": [
+    2048,
+    3824
+  ],
+  "aliases": 559,
+  "uniqueFrames": 543,
+  "allInBounds": true,
+  "nonoverlappingUniqueFrames": true,
+  "roadTiles": [
+    "rescue-road-0",
+    "rescue-road-1",
+    "rescue-road-2",
+    "rescue-road-3",
+    "rescue-road-4",
+    "rescue-road-5",
+    "rescue-road-6"
+  ]
+}

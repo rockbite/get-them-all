@@ -1,0 +1,257 @@
+{
+  "matrix": [
+    {
+      "hz": 30,
+      "speed": 0.7,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 30,
+      "speed": 1.2,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 30,
+      "speed": 2.25,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 0.7,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 1.2,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 2.25,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 0.7,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 1.2,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 2.25,
+      "normal": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "withoutAttraction": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    }
+  ],
+  "waits": [
+    {
+      "wait": 4,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "wait": 6,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "wait": 12,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "wait": 60,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    }
+  ],
+  "slow": [
+    {
+      "speed": 0.25,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "speed": 0.35,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "speed": 0.5,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    }
+  ],
+  "wrongPlans": [
+    {
+      "name": "skip-decoy-quarantine",
+      "changedTurn": 1,
+      "safePrefixTurns": 3,
+      "firstLossTurn": 4
+    },
+    {
+      "name": "reverse-turn-1",
+      "changedTurn": 1,
+      "safePrefixTurns": 5,
+      "firstLossTurn": 6
+    },
+    {
+      "name": "reverse-turn-8",
+      "changedTurn": 8,
+      "safePrefixTurns": 12,
+      "firstLossTurn": 13
+    },
+    {
+      "name": "reverse-turn-11",
+      "changedTurn": 11,
+      "safePrefixTurns": 14,
+      "firstLossTurn": 15
+    }
+  ],
+  "omittedControls": [
+    {
+      "omitted": 0,
+      "result": {
+        "exhausted": 267,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 95,
+        "tested": 2136
+      }
+    },
+    {
+      "omitted": 1,
+      "result": {
+        "exhausted": 292,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 223,
+        "tested": 2336
+      }
+    },
+    {
+      "omitted": 2,
+      "result": {
+        "exhausted": 16804,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 10145,
+        "tested": 134432
+      }
+    },
+    {
+      "omitted": 3,
+      "result": {
+        "exhausted": 7896,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 7616,
+        "tested": 63168
+      }
+    },
+    {
+      "omitted": 4,
+      "result": {
+        "exhausted": 15120,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 12829,
+        "tested": 120960
+      }
+    }
+  ],
+  "fixedSweepProbes": 192,
+  "fixedSweepWins": 0,
+  "caveat": "The 16-turn minimum applies only after the two verified quarantine strokes in a settled quarter-turn surrogate. It is not a full-board continuous-input minimum or a measurement of human difficulty."
+}

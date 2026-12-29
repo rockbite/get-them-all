@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: Rescue map rejects locked and hidden levels, then preserves input targets for replay and the next unlock
+ok 1 - Rescue map rejects locked and hidden levels, then preserves input targets for replay and the next unlock
+  ---
+  duration_ms: 8.46375
+  type: 'test'
+  ...
+# Subtest: the expanded map stays within its mobile texture budget
+ok 2 - the expanded map stays within its mobile texture budget
+  ---
+  duration_ms: 1.030958
+  type: 'test'
+  ...
+# Subtest: the Counter-Rotation gate unlocks after Puzzle 12 and remains reachable for replay
+ok 3 - the Counter-Rotation gate unlocks after Puzzle 12 and remains reachable for replay
+  ---
+  duration_ms: 1.963208
+  type: 'test'
+  ...
+# Subtest: map redraws replace badge subscriptions, move attention to the next level, and dispose queued refreshes
+ok 4 - map redraws replace badge subscriptions, move attention to the next level, and dispose queued refreshes
+  ---
+  duration_ms: 7.661875
+  type: 'test'
+  ...
+# Subtest: scrolling reaches every gate while clipped targets stay above the safe-area navigation and below the heading
+ok 5 - scrolling reaches every gate while clipped targets stay above the safe-area navigation and below the heading
+  ---
+  duration_ms: 7.515042
+  type: 'test'
+  ...
+# Subtest: scrolling reuses the map cache and hidden offscreen hit targets cannot open gameplay
+ok 6 - scrolling reuses the map cache and hidden offscreen hit targets cannot open gameplay
+  ---
+  duration_ms: 1.127542
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1462.548167

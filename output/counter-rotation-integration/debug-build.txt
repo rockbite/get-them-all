@@ -1,0 +1,69 @@
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - import "./tools/audio-mix" without a file extension (vite.config.ts:2:32). Add the file extension
+  - import "./MusicBlocks" without a file extension (src/audio/MusicSettings.ts:1:80). Add the file extension
+  - import "./CueCatalog" without a file extension (src/audio/CueMixSettings.ts:1:24). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 1095 modules transformed.
+rendering chunks...
+computing gzip size...
+../../../../private/tmp/gto-counter-rotation-campaign/index.html                                       1.95 kB │ gzip:   0.64 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/master-limiter.worklet-CXpDCUP3.js        5.42 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/logo-B2jGa-ZW.webp                        7.09 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/intro-DUEHRGlE.mp4                       71.53 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/index-DHSZt8Vt.css                        1.42 kB │ gzip:   0.62 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/webworkerAll-D8TYV2ZQ.js                  0.05 kB │ gzip:   0.06 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/web-GNwLxOMG.js                           0.12 kB │ gzip:   0.12 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/getTextureBatchBindGroup-CCXfkCDv.js      0.34 kB │ gzip:   0.26 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/rolldown-runtime-XKyaHtl9.js              0.72 kB │ gzip:   0.42 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/web-CM_KgaUW.js                           0.84 kB │ gzip:   0.40 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/RescuePlaytest-CtRA-A9x.js                0.96 kB │ gzip:   0.59 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/Cache-4agDQcrK.js                         1.10 kB │ gzip:   0.55 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/StartupScreen-DjtAj5tR.js                 2.49 kB │ gzip:   1.18 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/constants-FDmoybNx.js                     3.19 kB │ gzip:   1.12 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/StoreUpdateDialog-DMuc38SU.js             3.45 kB │ gzip:   1.86 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/CrashReporting-BKdfSSLe.js                5.35 kB │ gzip:   2.20 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/canvasUtils-B0PSHfo5.js                   6.19 kB │ gzip:   2.08 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/dist-C5suvwuS.js                          7.74 kB │ gzip:   3.08 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/localization-CtIWbtZE.js                  8.56 kB │ gzip:   3.90 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/getTexelRangeRects-DuP1RPCf.js           11.44 kB │ gzip:   3.01 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/DOMPipe-CF6jTswa.js                      14.71 kB │ gzip:   4.61 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/init-DMt4xiRx.js                         15.40 kB │ gzip:   4.73 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/GCManagedHash-A0eQtRYS.js                19.32 kB │ gzip:   6.28 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/init-9KYE-SX2.js                         23.78 kB │ gzip:   8.21 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/HudKit-7Ly1yW4E.js                       26.89 kB │ gzip:   9.99 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/CanvasRenderer-DLtcoUhg.js               27.32 kB │ gzip:   8.00 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/browserAll-BkRcOM50.js                   29.03 kB │ gzip:   7.26 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/BitmapFont-Bjw4aRnr.js                   33.48 kB │ gzip:  11.17 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/RescueLayout-CiVU_FgF.js                 36.16 kB │ gzip:   6.28 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/Filter-nrYm8ZNQ.js                       42.29 kB │ gzip:  12.11 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/RenderTargetSystem-B6e2BD3v.js           59.86 kB │ gzip:  16.82 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/WebGPURenderer-XmoyBG4X.js               60.79 kB │ gzip:  17.41 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/GraphicsContext-BaiRqju6.js              62.27 kB │ gzip:  20.81 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/index-CmaA4bV-.js                        71.50 kB │ gzip:  24.25 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/CanvasPool-UaVMO-2h.js                   74.33 kB │ gzip:  24.19 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/WebGLRenderer-CFj6Imtl.js                76.05 kB │ gzip:  20.83 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/zh-DGrQxEyI.js                           84.00 kB │ gzip:  34.92 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/attachRescueDebug-D2R8Kmjy.js            86.99 kB │ gzip:  22.97 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/tr-DWVjbzWp.js                           88.54 kB │ gzip:  31.45 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/de-ShMHwEok.js                           88.87 kB │ gzip:  31.56 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/pt-BR-WInr9NvB.js                        89.12 kB │ gzip:  31.15 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/it-B0e52E05.js                           89.52 kB │ gzip:  30.89 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/spanish-DuNp5eEf.js                      89.52 kB │ gzip:  31.31 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/fr-DVGuLXur.js                           91.97 kB │ gzip:  31.54 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/pl-BnGXsNLR.js                           92.22 kB │ gzip:  33.08 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/ko-BPmfKtpx.js                           93.43 kB │ gzip:  35.08 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/ja-BUDtcw-d.js                          100.02 kB │ gzip:  36.05 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/ar-DM8jMDfr.js                          113.51 kB │ gzip:  35.97 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/armenian-DJ312Ek-.js                    121.04 kB │ gzip:  37.38 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/ru-DQRMlCoL.js                          121.66 kB │ gzip:  38.84 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/uk-DY2VyFFm.js                          122.13 kB │ gzip:  38.77 kB
+../../../../private/tmp/gto-counter-rotation-campaign/assets/main-4mNK4mjl.js                      1,664.77 kB │ gzip: 453.74 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 394ms

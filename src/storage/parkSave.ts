@@ -37,9 +37,15 @@ export function readParkProgress(value: unknown): ParkProgress {
         throw Error('Invalid saved park part count');
       parts[key] = count;
     }
-    const next = parkAttractions.find(a => (parts[a.key] ?? 0) < a.parts.length);
-    for (const ride of parkAttractions) if (parts[ride.key] && parts[ride.key] < ride.parts.length && ride !== next)
-      throw Error('Invalid saved park construction sequence');
+    // The teacup/trampoline swap can leave a paid, unfinished trampoline behind the new next plot.
+    // Accept prefixes of either authored order, including while the player builds the new earlier ride.
+    const previousOrder = ['slide', 'trampoline', 'teacups', 'ferris', 'bumper', 'swings', 'stage'];
+    const currentOrder = parkAttractions.map(a => a.key);
+    const complete = (key: string) => parts[key] === parkAttractions.find(a => a.key === key)!.parts.length;
+    for (const ride of parkAttractions) if (parts[ride.key] && parts[ride.key] < ride.parts.length) {
+      const valid = [currentOrder, previousOrder].some(order => order.slice(0, order.indexOf(ride.key)).every(complete));
+      if (!valid) throw Error('Invalid saved park construction sequence');
+    }
   }
   return { version: 2, happiness: park.happiness, parts };
 }

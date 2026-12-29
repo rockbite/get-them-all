@@ -9,6 +9,8 @@ import type { RescueMiniGame } from '../ui/minigame/RescueMiniGame';
 import { rescueLayouts, rescueMaximumReward } from '../game/minigame/RescueLayout';
 import { attachRescueConsole } from './attachRescueConsole';
 import solutions from '../../tools/puzzles/solutions.json';
+import timedSolutions from '../../tools/puzzles/timed-solutions.json';
+import { playTimedRescueSolution } from './RescueTimedPlayback';
 import { BigNumber } from '../game-data/BigNumber';
 
 interface DebugOptions {
@@ -33,6 +35,12 @@ export function attachRescueDebug(options: DebugOptions) {
   const solve = () => {
     if (!mini.active || mini.currentScreen !== 'playing') throw Error('Open a puzzle before playback.');
     const puzzle = mini.currentPuzzle;
+    const timed = timedSolutions.find(row => row.id === puzzle.layout.id);
+    if (timed) {
+      playTimedRescueSolution(puzzle, timed.solution, 1 / 60, timed.speed);
+      mini.update(1 / 60);
+      return { id: puzzle.layout.id, rescued: puzzle.rescued, lost: puzzle.lost, total: puzzle.survivors.length };
+    }
     const solution = solutions.find(row => row.id === puzzle.layout.id);
     if (!solution) throw Error('No recorded solution for this puzzle.');
     const dt = 1 / 60;
@@ -59,12 +67,18 @@ export function attachRescueDebug(options: DebugOptions) {
         playSound('gemCollect');
         context.print(`Added 50 gems. Balance: ${formatRings(progress.gems)} gems.`);
       } });
-    registry.register({ name: 'puzzle', args: '<1-10>', help: 'Open an unlocked Rescue puzzle.', execute(args) {
+    registry.register({ name: 'puzzle', args: `<1-${rescueLayouts.length}>`, help: 'Open an unlocked Rescue puzzle.', execute(args) {
       const id = Number(args[0]);
-      if (!Number.isInteger(id) || id < 1 || id > rescueLayouts.length) throw Error('Use puzzle 1 through 10.');
+      if (!Number.isInteger(id) || id < 1 || id > rescueLayouts.length) throw Error(`Use puzzle 1 through ${rescueLayouts.length}.`);
       if (progress.status(id) === 'locked') throw Error('Complete the previous puzzle first.');
       debug.close(); options.openLevel(id);
     } });
+    registry.register({ name: 'unlock-all', args: '', help: 'Unlock every Rescue puzzle without completing levels or granting rewards; saved until reset.',
+      execute(args, context) {
+        if (args.length) throw Error('Use unlock-all without arguments.');
+        progress.unlockAllDebugPuzzles();
+        context.print(`All ${rescueLayouts.length} puzzles unlocked. New attempts still cost one Rescue ticket.`);
+      } });
     registry.register({ name: 'win', args: '', help: 'Complete the current stage: the open puzzle, the next puzzle on the Rescue map, or the next attraction part in the park (free).',
       button: { label: 'Win stage' }, execute(args, context) {
         if (args.length) throw Error('Use win without arguments.');
@@ -129,6 +143,15 @@ export function attachRescueDebug(options: DebugOptions) {
     return { active: mini.active, screen: mini.currentScreen, level: puzzle.layout.id,
       rescued: puzzle.rescued, lost: puzzle.lost, total: puzzle.survivors.length,
       moves: puzzle.moveCount, angles: puzzle.wheels.map(wheel => wheel.angle),
+      delayedDrives: puzzle.delayedDrives.map(drive => ({ driver: drive.driver, follower: drive.follower,
+        delay: drive.delay, pendingRadians: drive.pendingRadians, pendingTravel: drive.pendingTravel,
+        pendingPositiveRadians: drive.pendingPositiveRadians, pendingNegativeRadians: drive.pendingNegativeRadians,
+        nextSeconds: drive.nextSeconds, nextDirection: drive.nextDirection, angularSpeed: drive.angularSpeed })),
+      decoyTargets: puzzle.decoyTargets.map(target => ({ actorIndex: target.actorIndex, room: target.room,
+        targetWheel: target.targetWheel, targetPort: target.targetPort, remaining: target.remaining, active: target.active,
+        x: puzzle.actors[target.actorIndex].x, z: puzzle.actors[target.actorIndex].z,
+        area: puzzle.actors[target.actorIndex].area, motion: puzzle.actors[target.actorIndex].motion,
+        wheel: puzzle.actors[target.actorIndex].wheel, pocket: puzzle.actors[target.actorIndex].pocket })),
       levels: rescueLayouts.map(level => ({ id: level.id, status: progress.status(level.id) })),
       gems: progress.gems.toSaveString(), labels, stats: stats(), map: options.inspectMap(), build: options.inspectBuild(),
       buffer: { width: view.renderer.domElement.width, height: view.renderer.domElement.height },

@@ -14,6 +14,8 @@ export class ParkNavigation {
   private readonly visited = new Uint8Array(this.distance.length);
   private readonly reverse = new Int16Array(this.distance.length);
   private count = 0;
+  private slotBoxEnd = 0;
+  outboundX = 0;
   returnZ = -3;
 
   constructor(readonly divider: Readonly<ParkDivider>, private readonly rightWall: Readonly<ParkWall>) { this.rebuild([]); }
@@ -28,6 +30,8 @@ export class ParkNavigation {
       this.boxes.push(p.x - f.width / 2 - margin, p.z - f.depth / 2 - margin,
         p.x + f.width / 2 + margin, p.z + f.depth / 2 + margin);
     }
+    this.slotBoxEnd = this.boxes.length;
+    this.outboundX = (Math.max(...parkAttractions.map(a => a.position.x + a.footprint.width / 2)) + this.divider.x) / 2;
     const last = operational.length ? parkAttractions[operational[operational.length - 1] - 1] : parkAttractions[0];
     const lastTop = last.position.z - last.footprint.depth / 2;
     const next = parkAttractions[last.id];
@@ -73,8 +77,10 @@ export class ParkNavigation {
       return false;
     for (let i = 0; i < this.boxes.length; i += 4) {
       const x0 = this.boxes[i], z0 = this.boxes[i + 1], x1 = this.boxes[i + 2], z1 = this.boxes[i + 3];
-      // Exits lie just outside geometry; an already-on-slot visitor may leave that slot freely.
-      if (allowSlotExit && (x > x0 && x < x1 && z > z0 && z < z1 || tx > x0 && tx < x1 && tz > z0 && tz < z1)) continue;
+      // Let an existing visitor escape padding, and reach on-slot ride entries. A target
+      // inside wall padding must never make that wall traversable to the visibility graph.
+      if (allowSlotExit && (x > x0 && x < x1 && z > z0 && z < z1
+        || i < this.slotBoxEnd && tx > x0 && tx < x1 && tz > z0 && tz < z1)) continue;
       let lo = 0, hi = 1;
       const dx = tx - x, dz = tz - z;
       if (Math.abs(dx) < 1e-8) { if (x <= x0 || x >= x1) continue; }
@@ -95,6 +101,16 @@ export class ParkNavigation {
       if (!inside && tx > x0 && tx < x1 && tz > z0 && tz < z1) return false;
     }
     return true;
+  }
+
+  /** Writes waypoint x/z pairs into the visitor's retained buffer, omitting its starting point. */
+  planReturn(x: number, z: number, out: Float64Array) {
+    if (x >= this.divider.x || z <= this.returnZ) return this.plan(x, z, parkLayout.returnX, this.returnZ, out);
+    // Join the aisle beside the rides, walk to the far end, then cross to the gate lane.
+    let count = this.plan(x, z, this.outboundX, z, out);
+    out[count * 2] = this.outboundX; out[count * 2 + 1] = this.returnZ; count++;
+    out[count * 2] = parkLayout.returnX; out[count * 2 + 1] = this.returnZ; count++;
+    return count;
   }
 
   /** Writes waypoint x/z pairs into the visitor's retained buffer, omitting its starting point. */

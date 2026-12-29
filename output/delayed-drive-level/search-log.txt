@@ -1,0 +1,1 @@
+{"trial":199,"pair":{"driver":2,"follower":3,"delay":2},"moves":19,"explored":90101}

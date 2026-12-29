@@ -1,0 +1,7 @@
+{"trial":3,"length":16,"states":17031,"passed":true,"rescued":12,"lost":0}
+{"trial":23,"length":16,"states":17309,"passed":true,"rescued":12,"lost":0}
+{"trial":49,"length":16,"states":16232,"passed":true,"rescued":12,"lost":0}
+{"trial":66,"length":17,"states":16879,"passed":true,"rescued":12,"lost":0}
+{"trial":88,"length":17,"states":17101,"passed":true,"rescued":12,"lost":0}
+{"trial":139,"length":17,"states":15250,"passed":true,"rescued":12,"lost":0}
+{ best: 17, solved: 360 }

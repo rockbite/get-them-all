@@ -1,0 +1,55 @@
+{
+  "newPuzzle": 18,
+  "mechanic": "Crank Decoy",
+  "wheels": 5,
+  "columns": 3,
+  "layout": "T",
+  "survivors": 12,
+  "preservation": {
+    "existingLevels1Through17Unchanged": true,
+    "existingProofsUnchanged": true,
+    "catalogSettingsUnchanged": true,
+    "oldCompletedSaveLoads": true,
+    "level18Unlocks": true,
+    "existingRewardsPreserved": true,
+    "level18SettlementAndReload": true,
+    "duplicateReplayReward": false
+  },
+  "checks": {
+    "releaseBuildAndTypecheck": "passed",
+    "debugBuild": "passed",
+    "all18PuzzleProofs": "passed",
+    "newLevelNegativePlans": 4,
+    "gameSuite": {
+      "initialPassed": 1222,
+      "initialTotal": 1223,
+      "failure": "Japanese reward hint used a missing font glyph",
+      "resolution": "Rephrased using existing kana; focused localization plus new-level recheck 9/9 passed",
+      "logs": [
+        "tests.txt",
+        "rechecks.txt"
+      ]
+    },
+    "decoyRuntimeTests": 11,
+    "geometry": "passed",
+    "touchFullRescue": "passed",
+    "touchTargetLockPauseReplay": "passed",
+    "touchWrongOpeningDelayedLoss": "passed",
+    "oldSaveCampaign": "passed",
+    "diffWhitespace": "passed"
+  },
+  "limits": [
+    "18 quarter-turns is a reference plan, not a minimum; a 12-gesture equivalent also wins.",
+    "Model shortest-path claims cover only the settled continuation, not all continuous-angle input.",
+    "No live service, physical-device, deployment or publication testing."
+  ],
+  "existingBuildAdvisory": "Vite large-bundle warning remains",
+  "evidence": [
+    "DESIGN.md",
+    "browser-results.json",
+    "geometry-audit.json",
+    "robustness.json",
+    "runtime-review.json",
+    "puzzles-verify.txt"
+  ]
+}

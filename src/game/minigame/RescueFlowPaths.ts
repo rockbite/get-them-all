@@ -35,6 +35,12 @@ export function rescueFlowPaths(layout: RescueLayout): RescueFlowPath[] {
         return Math.abs(ax * bz - az * bx) > .00001 || ax * bx + az * bz < 0;
       }) });
   });
+  for (const threat of layout.roomThreats ?? []) {
+    const room = layout.rooms[threat.room];
+    // The approach joins the existing corridor arrows at its first bend; do not draw that shared leg twice.
+    paths.push({ room: threat.room, fromWheel: -1, fromPort: -1, toWheel: room.wheel, toPort: room.port,
+      points: [threat.spawn, room.corners?.[0] ?? mouth(room.wheel, room.port)] });
+  }
   layout.wheels.forEach((wheel, i) => {
     if (rescueExitWheel(wheel)) paths.push({ room: -1, fromWheel: i,
       fromPort: 2, toWheel: -1, toPort: -1,

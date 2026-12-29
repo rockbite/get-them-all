@@ -1,0 +1,14 @@
+[
+  {
+    "name": "delayed-reverse-2",
+    "safePrefixTurns": 11,
+    "editTurn": 2,
+    "firstLossTurn": 12
+  },
+  {
+    "name": "delayed-omit-2",
+    "safePrefixTurns": 6,
+    "editTurn": 2,
+    "firstLossTurn": 7
+  }
+]

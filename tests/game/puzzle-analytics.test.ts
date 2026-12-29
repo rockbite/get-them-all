@@ -1,3 +1,4 @@
+import { RescueResultReward } from '../../src/ui/minigame/RescueResultReward';
 import assert from 'node:assert/strict';
 import test, { type TestContext } from 'node:test';
 import { PuzzleAnalytics, type PuzzleAnalyticsState } from '../../src/analytics/PuzzleAnalytics';
@@ -35,10 +36,11 @@ async function fixture(t: TestContext, covered = false) {
     root: { visible: true }, screen: 'playing', hidden: [], modal: { close() {} },
     tutorial: progress, intro: { open() {}, update() {}, close() {} },
     puzzle: new RescuePuzzle(), best: new RescueBestReward(), rewards: progress, analytics,
-    credited: new BigNumber(), attemptCredited: new BigNumber(),
+    enter: (id: number) => progress.consumeRescueTicket(id),
+    credited: new BigNumber(), attemptCredited: new BigNumber(), resultReward: new RescueResultReward(),
     onReward: (amount: BigNumber) => flights.push(amount.toSaveString()),
     drag: { cancel() {}, update() {} }, exitButton: { flying: false, clear() {}, update() {} },
-    scene: { pose() {} }, resultContent: { update() {} },
+    scene: { pose() {} }, coupling: { pose() {} }, delayedDrive: { pose() {} }, decoy: { pose() {} }, resultContent: { update() {} },
     layout() {}, redraw() {}, createPuzzle() { return new RescuePuzzle(); },
   });
   t.mock.getter(HudModal, 'top', () => covered ? undefined : flow.modal);
@@ -55,6 +57,9 @@ async function fixture(t: TestContext, covered = false) {
     ends: () => state.pending.filter(row => row.params.action === 'end').map(row => row.params),
     uncover() { covered = false; },
     reopen() {
+      assert.equal(flow.currentScreen, 'result');
+      assert.equal(flow.root.visible, true, 'results wait for Continue');
+      flow.dismiss();
       assert.equal(flow.root.visible, false, 'a completed session returned to the park');
       flow.root.visible = true; flow.screen = 'playing'; flow.puzzle = new RescuePuzzle();
       flow.best = new RescueBestReward(); progress.best(1, flow.best.amount);
@@ -165,6 +170,7 @@ test('failed checkpoint and completion do not end an attempt, unlock a level or 
   assert.equal(f.progress.gems.compareTo(BigNumber.ZERO), 0);
   assert.equal(f.flow.credited.compareTo(BigNumber.ZERO), 0);
   assert.equal(f.flow.attemptCredited.compareTo(BigNumber.ZERO), 0);
+  assert.equal(f.flow.resultReward.added.compareTo(BigNumber.ZERO), 0, 'failed saves cannot appear on the receipt');
   assert.equal(f.ends().length, 0);
   assert.equal(BigNumber.poolStats().used, poolUsed);
   f.controls.fail = false; f.flow.checkpoint(); f.flow.finish(); f.flow.dismiss();
@@ -180,8 +186,10 @@ test('a failed final improvement retains prior checkpoint credit until a success
   f.score(12, 0); f.controls.fail = true;
   assert.throws(() => f.flow.finish(), /quota/);
   assert.equal(f.flow.attemptCredited.compareTo(new BigNumber('5')), 0);
+  assert.equal(f.flow.resultReward.added.toIntegerString(), '5', 'only the successful checkpoint appears');
   assert.equal(f.ends().length, 0);
   f.controls.fail = false; f.flow.finish(); f.flow.dismiss();
+  assert.equal(f.flow.resultReward.added.toIntegerString(), '12');
   assert.deepEqual(f.ends().map(row => row.gems_granted), ['12']);
   assert.deepEqual(f.flights, ['1.2e1']);
 });
@@ -214,4 +222,43 @@ test('an unavailable analytics service does not block completion or create attem
   assert.deepEqual(f.flights, ['1.2e1']);
   assert.deepEqual(f.state, { pending: [] });
   assert.equal(f.storage.getItem(playerSaveKey('puzzle-analytics')), null);
+});
+
+test('result retries spend a ticket while exit/resume and settlement do not', async t => {
+  const f = await fixture(t);
+  f.progress.consumeRescueTicket(1);
+  f.flow.update(.2);
+  f.flow.showExit(); f.flow.resume(); f.flow.checkpoint();
+  assert.equal(f.progress.tickets.toSaveString(), '4e0');
+  f.score(5, 7); f.flow.finish();
+  assert.equal(f.progress.tickets.toSaveString(), '4e0');
+  f.flow.replay();
+  assert.equal(f.progress.tickets.toSaveString(), '3e0');
+  assert.equal(f.flow.currentScreen, 'playing');
+  assert.equal(f.flow.currentPuzzle.rescued, 0);
+  assert.equal(f.progress.gems.toSaveString(), '5e0');
+});
+
+test('an empty wallet leaves a retry on its existing result without resetting puzzle or rewards', async t => {
+  const f = await fixture(t);
+  for (let i = 0; i < 5; i++) f.progress.consumeRescueTicket(1);
+  f.flow.update(.2); f.score(5, 7); f.flow.finish();
+  const puzzle = f.flow.currentPuzzle, revision = f.progress.revision;
+  f.flow.replay();
+  assert.equal(f.flow.currentPuzzle, puzzle);
+  assert.equal(f.flow.currentScreen, 'result');
+  assert.equal(f.progress.revision, revision);
+  assert.equal(f.progress.gems.toSaveString(), '5e0');
+  assert.equal(f.rows().filter(row => row.action === 'start').length, 1);
+});
+
+test('a rejected entry cannot open a board, tutorial or mutate the current scene', async t => {
+  const f = await fixture(t);
+  for (let i = 0; i < 5; i++) f.progress.consumeRescueTicket(1);
+  f.flow.root.visible = false;
+  const puzzle = f.flow.currentPuzzle;
+  assert.equal(f.flow.open(1), false);
+  assert.equal(f.flow.active, false);
+  assert.equal(f.flow.currentPuzzle, puzzle);
+  assert.equal(f.progress.needsRescueIntro, true);
 });

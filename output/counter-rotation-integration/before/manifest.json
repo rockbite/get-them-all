@@ -1,0 +1,17 @@
+{
+  "bundles": [
+    {
+      "name": "game-hud",
+      "assets": [
+        {
+          "alias": "hud-atlas",
+          "src": "assets/generated/hud-9cc9ab138107.json"
+        },
+        {
+          "alias": "train-atlas",
+          "src": "assets/generated/train-a8ba8768125e.json"
+        }
+      ]
+    }
+  ]
+}

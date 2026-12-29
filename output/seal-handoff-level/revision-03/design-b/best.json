@@ -1,0 +1,114 @@
+{
+  "seed": 88,
+  "topology": {
+    "seed": 88,
+    "nodes": [
+      {
+        "parent": 2,
+        "people": 3,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "parent": 2,
+        "people": 5,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "parent": 4,
+        "people": 0,
+        "left": 0,
+        "right": 0
+      },
+      {
+        "parent": 4,
+        "people": 4,
+        "left": 3,
+        "right": 1
+      },
+      {
+        "parent": -1,
+        "people": 0,
+        "left": 0,
+        "right": 0
+      }
+    ]
+  },
+  "proof": {
+    "solution": [
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "explored": 21939,
+    "rejectedMoves": 10366,
+    "testedMoves": 214820,
+    "rolloutWins": 0,
+    "rollouts": 256,
+    "score": 42.82
+  },
+  "real": {
+    "rescued": 12,
+    "lost": 0,
+    "total": 12,
+    "passed": true
+  }
+}

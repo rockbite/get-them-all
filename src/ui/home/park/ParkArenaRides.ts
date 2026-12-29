@@ -1,5 +1,5 @@
 import { CylinderGeometry, ExtrudeGeometry, Group, Quaternion, Shape, Vector3 } from 'three/webgpu';
-import { bumper, bumperCar, dance, plotTop } from '../../../game/park/ParkRideShapes';
+import { bumper, bumperCar, dance, danceSpot, plotTop } from '../../../game/park/ParkRideShapes';
 import { ParkMaterials, ParkShapeBatch, parkColors as C, roundedPlatform } from './ParkGeometry';
 import { rideModel, type RideModel } from './ParkRideModels';
 
@@ -20,16 +20,16 @@ function roundedLoop(f: number, w: number, d: number, r: number): readonly [numb
 
 export function bumperModel(materials: ParkMaterials): RideModel {
   const arena = new ParkShapeBatch(materials), cars: Group[] = [];
-  arena.add(roundedPlatform(4.3, 3.9, .06, 1.1), C.cream, 0, plotTop - .05, 0);
-  const segments = 16;
+  arena.add(roundedPlatform(bumper.halfX * 2 + .3, bumper.halfZ * 2 + .3, .06, bumper.corner), C.cream, 0, plotTop - .05, 0);
+  const segments = 28;
   for (let i = 0; i < segments; i++) arena.tube(Array.from({ length: 6 }, (_, k) => {
-    const [x, z] = roundedLoop((i + .06 + k / 5 * .88) / segments, bumper.halfX + .18, bumper.halfZ + .18, 1.0);
+    const [x, z] = roundedLoop((i + .06 + k / 5 * .88) / segments, bumper.halfX + .18, bumper.halfZ + .18, bumper.corner);
     return [x, plotTop + .24, z] as const;
   }), .25, i % 2 ? C.ivory : C.sky, false, 12);
   const parts: RideModel['parts'] = { arena: [arena.finish()] };
   const spot = { x: 0, y: 0, z: 0, yaw: 0 };
   for (let i = 0; i < bumper.cars; i++) {
-    const car = new ParkShapeBatch(materials), body = [C.orange, C.butter, C.coral, C.teal][i], trim = C.ivory;
+    const car = new ParkShapeBatch(materials), body = [C.orange, C.butter, C.coral, C.teal][i % 4], trim = C.ivory;
     car.join(() => {
       // A fat rubber ring, a round tub and one bold nose: readable as a car from high above.
       car.ring(.42, .19, C.dark, 0, plotTop + .2, 0, true);
@@ -39,7 +39,10 @@ export function bumperModel(materials: ParkMaterials): RideModel {
     });
     const group = car.finish(); bumperCar(i, 0, spot);
     group.position.set(spot.x, 0, spot.z); group.rotation.y = spot.yaw;
-    cars.push(group); parts['car' + (i + 1)] = [group];
+    cars.push(group);
+    // Keep the four existing paid stages and save identities; each delivers one row of five cars.
+    const part = 'car' + (Math.floor(i / bumper.columns) + 1);
+    (parts[part] ??= []).push(group);
   }
   return rideModel(parts, cars);
 }
@@ -56,22 +59,24 @@ function archBand(inner: number, outer: number, depth: number) {
 export function stageModel(materials: ParkMaterials): RideModel {
   const deck = new ParkShapeBatch(materials), shell = new ParkShapeBatch(materials), emblem = new ParkShapeBatch(materials);
   const tiles = [new ParkShapeBatch(materials), new ParkShapeBatch(materials)];
-  deck.cylinder(2.12, .16, C.plum, 0, plotTop + .04, dance.floorZ, 2.06);
-  for (let row = -2; row <= 2; row++) {
-    const count = 5 - Math.abs(row);
-    for (let i = 0; i < count; i++) {
-      const phase = ((i + row) % 2 + 2) % 2;
-      tiles[phase].add(new CylinderGeometry(.33, .36, .1, 28), phase ? C.butter : C.ivory, (i - (count - 1) / 2) * .79, dance.floor - .04, dance.floorZ + row * .69);
-    }
+  const floor = roundedPlatform(dance.width, dance.depth, .16, .65);
+  floor.computeBoundingBox();
+  // Extruded platforms grow upward from their base; keep the pressed tiles above the deck's top face.
+  deck.add(floor, C.plum, 0, dance.floor - .04 - floor.boundingBox!.max.y, dance.floorZ);
+  const spot = { x: 0, z: 0 };
+  for (let slot = 0; slot < dance.capacity; slot++) {
+    const phase = (slot % dance.columns + Math.floor(slot / dance.columns)) % 2;
+    danceSpot(slot, spot);
+    tiles[phase].add(new CylinderGeometry(.33, .36, .1, 28), phase ? C.butter : C.ivory, spot.x, dance.floor - .04, spot.z);
   }
   const tilt = new Quaternion().setFromAxisAngle(new Vector3(1, 0, 0), -.5);
   const colors = [C.plum, C.rose, C.orange, C.butter, C.ivory];
   // Each band is an arch of its own, stepping forward like a sunrise.
-  for (let i = 0; i < 5; i++) shell.add(archBand(1.9 - (i + 1) * .37, 1.9 - i * .37 - .02, .5 - i * .07), colors[i], 0, plotTop + .02, -1.88 + i * .02, tilt);
+  for (let i = 0; i < 5; i++) shell.add(archBand(1.9 - (i + 1) * .37, 1.9 - i * .37 - .02, .5 - i * .07), colors[i], 0, plotTop + .02, -2.25 + i * .02, tilt, 1.4, 1, 1);
   const parts: RideModel['parts'] = { deck: [deck.finish(), ...tiles.map(t => t.finish())], backdrop: [shell.finish()] };
   const moving = [parts.deck[1], parts.deck[2]], front = new Quaternion().setFromAxisAngle(new Vector3(1, 0, 0), Math.PI / 2);
   for (let i = 0; i < 2; i++) {
-    const speaker = new ParkShapeBatch(materials), x = i ? 2.02 : -2.02, z = -.92;
+    const speaker = new ParkShapeBatch(materials), x = i ? dance.speakerX : -dance.speakerX, z = dance.speakerZ;
     speaker.join(() => {
       speaker.box(.72, 1.32, .6, C.ivory, x, .66, z, .2);
       for (const [y, r] of [[.42, .24], [.96, .19]]) {
@@ -88,6 +93,6 @@ export function stageModel(materials: ParkMaterials): RideModel {
     emblem.bar(-.06, .02, 0, -.06, .62, 0, .055, C.orange); emblem.bar(.42, .1, 0, .42, .72, 0, .055, C.orange);
     emblem.tube([[-.06, .62, 0], [.42, .72, 0]], .085, C.orange, false, 6);
   });
-  const note = emblem.finish(); note.position.set(0, plotTop + 1.95, -2.75); parts.emblem = [note]; moving.push(note);
+  const note = emblem.finish(); note.position.set(0, plotTop + 1.95, -3.12); parts.emblem = [note]; moving.push(note);
   return rideModel(parts, moving);
 }

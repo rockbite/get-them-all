@@ -1,0 +1,6 @@
+{"trial":114,"turns":18,"states":163826,"rescued":12,"lost":0}
+BEST 114 19.732180481245596
+{"trial":144,"turns":20,"states":130511,"rescued":12,"lost":0}
+BEST 144 21.699381188258563
+{"trial":159,"turns":21,"states":103975,"rescued":12,"lost":0}
+BEST 159 22.666587715942107

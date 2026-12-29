@@ -1,0 +1,430 @@
+{
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "input": "actual mouse and CDP touch; no solve or actor mutation",
+  "mouseResult": {
+    "active": false,
+    "screen": "result",
+    "level": 11,
+    "rescued": 4,
+    "lost": 0,
+    "total": 4,
+    "moves": 7,
+    "angles": [
+      3.140350374718866,
+      1.722206849073957
+    ],
+    "gems": "1.2800000000000002e2"
+  },
+  "touchResult": {
+    "active": false,
+    "screen": "result",
+    "level": 11,
+    "rescued": 4,
+    "lost": 0,
+    "total": 4,
+    "moves": 7,
+    "angles": [
+      3.0731705166426204,
+      1.6045390651680653
+    ],
+    "gems": "1.2800000000000002e2"
+  },
+  "unsafeResult": {
+    "active": true,
+    "screen": "playing",
+    "level": 11,
+    "rescued": 0,
+    "lost": 4,
+    "total": 4,
+    "moves": 3,
+    "angles": [
+      2.6226314916715956,
+      0.015489512113722168
+    ],
+    "gems": "1.2400000000000002e2"
+  },
+  "replayResult": {
+    "active": true,
+    "screen": "playing",
+    "level": 11,
+    "rescued": 0,
+    "lost": 0,
+    "total": 4,
+    "moves": 0,
+    "angles": [
+      0.7853981633974483,
+      0.7853981633974483
+    ],
+    "gems": "1.2400000000000002e2"
+  },
+  "heldBefore": {
+    "active": true,
+    "screen": "playing",
+    "level": 11,
+    "rescued": 2,
+    "lost": 0,
+    "total": 4,
+    "moves": 6,
+    "angles": [
+      3.140350374718866,
+      4.718000413252317
+    ],
+    "gems": "1.2400000000000002e2"
+  },
+  "heldAfter": {
+    "active": true,
+    "screen": "playing",
+    "level": 11,
+    "rescued": 2,
+    "lost": 0,
+    "total": 4,
+    "moves": 6,
+    "angles": [
+      3.140350374718866,
+      4.718000413252317
+    ],
+    "gems": "1.2400000000000002e2"
+  },
+  "storageUnchanged": true,
+  "errors": [],
+  "checkpoints": [
+    {
+      "wheel": 1,
+      "degrees": -45,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 0,
+        "lost": 0,
+        "total": 4,
+        "moves": 1,
+        "angles": [
+          0.7853981633974483,
+          0.0062551402563067685
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "wheel": 0,
+      "degrees": -45,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 0,
+        "lost": 0,
+        "total": 4,
+        "moves": 2,
+        "angles": [
+          0.005622198016257358,
+          0.0062551402563067685
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "wheel": 1,
+      "degrees": 180,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 2,
+        "lost": 0,
+        "total": 4,
+        "moves": 3,
+        "angles": [
+          0.005622198016257358,
+          3.1501308385532973
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "wheel": 0,
+      "degrees": 90,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 2,
+        "lost": 0,
+        "total": 4,
+        "moves": 4,
+        "angles": [
+          1.5778007015970335,
+          3.1501308385532973
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "wheel": 1,
+      "degrees": 90,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 2,
+        "lost": 0,
+        "total": 4,
+        "moves": 5,
+        "angles": [
+          1.5778007015970335,
+          4.718000413252317
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "wheel": 0,
+      "degrees": 90,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 2,
+        "lost": 0,
+        "total": 4,
+        "moves": 6,
+        "angles": [
+          3.140350374718866,
+          4.718000413252317
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "wheel": 1,
+      "degrees": -180,
+      "result": {
+        "active": false,
+        "screen": "result",
+        "level": 11,
+        "rescued": 4,
+        "lost": 0,
+        "total": 4,
+        "moves": 7,
+        "angles": [
+          3.140350374718866,
+          1.722206849073957
+        ],
+        "gems": "1.2800000000000002e2"
+      }
+    },
+    {
+      "touch": true,
+      "wheel": 1,
+      "degrees": -45,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 0,
+        "lost": 0,
+        "total": 4,
+        "moves": 1,
+        "angles": [
+          0.7853981633974483,
+          0.020401932916170255
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "touch": true,
+      "wheel": 0,
+      "degrees": -45,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 0,
+        "lost": 0,
+        "total": 4,
+        "moves": 2,
+        "angles": [
+          -0.0241916745718662,
+          0.020401932916170255
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "touch": true,
+      "wheel": 1,
+      "degrees": 180,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 2,
+        "lost": 0,
+        "total": 4,
+        "moves": 3,
+        "angles": [
+          -0.0241916745718662,
+          3.196430659932712
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "touch": true,
+      "wheel": 0,
+      "degrees": 90,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 2,
+        "lost": 0,
+        "total": 4,
+        "moves": 4,
+        "angles": [
+          1.5247321465083306,
+          3.196430659932712
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "touch": true,
+      "wheel": 1,
+      "degrees": 90,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 2,
+        "lost": 0,
+        "total": 4,
+        "moves": 5,
+        "angles": [
+          1.5247321465083306,
+          4.760447123113024
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "touch": true,
+      "wheel": 0,
+      "degrees": 90,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 2,
+        "lost": 0,
+        "total": 4,
+        "moves": 6,
+        "angles": [
+          3.0731705166426204,
+          4.760447123113024
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "touch": true,
+      "wheel": 1,
+      "degrees": -180,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 3,
+        "lost": 0,
+        "total": 4,
+        "moves": 7,
+        "angles": [
+          3.0731705166426204,
+          1.6045390651680653
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "touch": true,
+      "wheel": 1,
+      "degrees": -45,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 0,
+        "lost": 0,
+        "total": 4,
+        "moves": 1,
+        "angles": [
+          0.7853981633974483,
+          0.015489512113722168
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "touch": true,
+      "wheel": 0,
+      "degrees": -45,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 0,
+        "lost": 0,
+        "total": 4,
+        "moves": 2,
+        "angles": [
+          0.0018694288735390122,
+          0.015489512113722168
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "touch": true,
+      "wheel": 0,
+      "degrees": 180,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 0,
+        "lost": 1,
+        "total": 4,
+        "moves": 3,
+        "angles": [
+          2.6226314916715956,
+          0.015489512113722168
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    },
+    {
+      "touch": true,
+      "wheel": 1,
+      "degrees": -45,
+      "result": {
+        "active": true,
+        "screen": "playing",
+        "level": 11,
+        "rescued": 0,
+        "lost": 0,
+        "total": 4,
+        "moves": 1,
+        "angles": [
+          0.7853981633974483,
+          0.015489512113721338
+        ],
+        "gems": "1.2400000000000002e2"
+      }
+    }
+  ]
+}

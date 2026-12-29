@@ -2,6 +2,11 @@
  * Pure ride geometry: one set of curves drives the clay models and the people riding them.
  * Coordinates are local to the attraction. +Z faces the camera; y = 0 is the ground.
  */
+import { parkAttractions } from './ParkCatalog';
+import { bumper, bumperCar, bumperHits } from './ParkBumperRide';
+export { bumper, bumperCar, bumperHits } from './ParkBumperRide';
+export type { BumperHit } from './ParkBumperRide';
+
 export interface Spot { x: number; y: number; z: number; yaw: number }
 
 const TAU = Math.PI * 2;
@@ -114,15 +119,23 @@ export function poseSlide(t: number, p: RidePose) {
 }
 
 // ── Bounce castle ───────────────────────────────────────────────────────────
-export const bounce = { columns: 3, gapX: 1.24, gapZ: 1.42, top: .98, bottom: .5, jumps: 5 };
-export const bounceSpot = (slot: number) => ({ x: (slot % 3 - 1) * bounce.gapX, z: (Math.floor(slot / 3) - .5) * bounce.gapZ + .06 });
+const trampoline = parkAttractions.find(a => a.key === 'trampoline')!;
+export const bounce = { columns: 5, rows: Math.ceil(trampoline.capacity / 5), capacity: trampoline.capacity,
+  width: trampoline.footprint.width - .4, halfX: trampoline.footprint.width / 2 - .43,
+  gapX: 1.24, gapZ: 1.42, top: .98, bottom: .5, jumps: 5 };
+export function bounceSpot(slot: number, out: Pick<Spot, 'x' | 'z'>) {
+  out.x = (slot % bounce.columns - (bounce.columns - 1) / 2) * bounce.gapX;
+  out.z = (Math.floor(slot / bounce.columns) - (bounce.rows - 1) / 2) * bounce.gapZ + .06;
+  return out;
+}
 
 export function poseBounce(slot: number, t: number, p: RidePose) {
-  const spot = bounceSpot(slot), travel = Math.min(bounce.jumps - 1e-6, t * bounce.jumps);
+  bounceSpot(slot, p);
+  const travel = Math.min(bounce.jumps - 1e-6, t * bounce.jumps);
   const jump = Math.floor(travel), f = travel - jump, last = jump === bounce.jumps - 1;
   const height = last ? .75 : 1.2 + (slot * 7 + jump * 5) % 4 * .24;
   const contact = clamp01(1 - Math.min(f, 1 - f) / .13);
-  p.x = spot.x; p.z = spot.z; p.floor = bounce.top;
+  p.floor = bounce.top;
   p.y = bounce.top + height * 4 * f * (1 - f) - contact * contact * .24;
   p.yaw = Math.sin((slot * 1.7 + jump) * 2.1) * .55;
   p.arms = -1.2 - 1.5 * Math.sin(f * Math.PI); p.animation = 'jump';
@@ -146,7 +159,9 @@ export function poseTeacup(slot: number, t: number, p: RidePose) {
 
 // ── Ferris wheel ────────────────────────────────────────────────────────────
 /** The wheel leans away from the camera, so it reads as a circle from the park's high view. */
-export const ferris = { hubY: 3.72, hubZ: -1.05, radius: 2.4, lean: .3, front: 1, seat: 1.34 };
+// Grow the rim upwards/backwards while retaining the boarding basket's original height and depth.
+export const ferris = { hubY: 3.72 + 1.2 * Math.cos(.3), hubZ: -1.05 - 1.2 * Math.sin(.3),
+  radius: 3.6, lean: .3, front: 1, seat: 1.34 };
 const leanCos = Math.cos(ferris.lean), leanSin = Math.sin(ferris.lean);
 export function ferrisPivot(angle: number, out: Spot) {
   const drop = Math.cos(angle) * ferris.radius;
@@ -165,66 +180,6 @@ export function poseFerrisRider(slot: number, angle: number, capacity: number, p
 }
 
 // ── Bumper cars ─────────────────────────────────────────────────────────────
-export const bumper = { cars: 4, halfX: 2.06, halfZ: 1.86, car: .6, seconds: 9, rate: 30 };
-export interface BumperHit { time: number; x: number; z: number; a: number; b: number; power: number }
-const homes = [[-1.05, .85], [1.05, .85], [1.05, -.75], [-1.05, -.75]] as const;
-
-/** Real little collisions, solved once and replayed: the same fun every lap and nothing per frame. */
-function driveBumpers() {
-  const frames = bumper.seconds * bumper.rate, dt = 1 / bumper.rate, n = bumper.cars;
-  const track = new Float32Array((frames + 1) * n * 3), hits: BumperHit[] = [];
-  const x = homes.map(h => h[0] as number), z = homes.map(h => h[1] as number);
-  const vx = [0, 0, 0, 0], vz = [0, 0, 0, 0], yaw = homes.map(h => Math.atan2(-h[0], -h[1])), spin = [0, 0, 0, 0];
-  const start = [...yaw];
-  for (let f = 0; f <= frames; f++) {
-    const time = f * dt, home = smooth(clamp01((time - 7.2) / 1.6));
-    for (let i = 0; i < n; i++) {
-      const at = (f * n + i) * 3;
-      track[at] = x[i] + (homes[i][0] - x[i]) * home; track[at + 1] = z[i] + (homes[i][1] - z[i]) * home;
-      const turn = Math.atan2(Math.sin(start[i] - yaw[i]), Math.cos(start[i] - yaw[i]));
-      track[at + 2] = yaw[i] + turn * home;
-    }
-    const drive = clamp01(time / .5) * (1 - home);
-    for (let i = 0; i < n; i++) {
-      // Chase a rival, peel away, then pick the next one.
-      const beat = Math.floor(time / 1.15 + i * .37), rival = (i + 1 + beat % 3) % n, flee = (beat + i) % 3 === 2;
-      let dx = flee ? Math.sin(beat * 2.4 + i * 1.9) * 1.3 - x[i] : x[rival] - x[i];
-      let dz = flee ? Math.cos(beat * 1.7 + i * 2.3) * 1.1 - z[i] : z[rival] - z[i];
-      const d = Math.hypot(dx, dz) || 1; dx /= d; dz /= d;
-      vx[i] = (vx[i] + dx * 7.5 * drive * dt) * (1 - 1.7 * dt); vz[i] = (vz[i] + dz * 7.5 * drive * dt) * (1 - 1.7 * dt);
-      x[i] += vx[i] * dt; z[i] += vz[i] * dt;
-      const heading = Math.atan2(vx[i], vz[i]), turn = Math.atan2(Math.sin(heading - yaw[i]), Math.cos(heading - yaw[i]));
-      if (Math.hypot(vx[i], vz[i]) > .3) yaw[i] += turn * Math.min(1, dt * 5);
-      yaw[i] += spin[i] * dt; spin[i] *= 1 - 3.2 * dt;
-      const limitX = bumper.halfX - bumper.car, limitZ = bumper.halfZ - bumper.car;
-      if (Math.abs(x[i]) > limitX) { x[i] = Math.sign(x[i]) * limitX; vx[i] *= -.9; spin[i] += vz[i] * 1.4; }
-      if (Math.abs(z[i]) > limitZ) { z[i] = Math.sign(z[i]) * limitZ; vz[i] *= -.9; spin[i] -= vx[i] * 1.4; }
-    }
-    for (let a = 0; a < n; a++) for (let b = a + 1; b < n; b++) {
-      const dx = x[b] - x[a], dz = z[b] - z[a], d = Math.hypot(dx, dz) || 1, overlap = bumper.car * 2 - d;
-      if (overlap <= 0) continue;
-      const nx = dx / d, nz = dz / d, closing = (vx[a] - vx[b]) * nx + (vz[a] - vz[b]) * nz;
-      x[a] -= nx * overlap / 2; z[a] -= nz * overlap / 2; x[b] += nx * overlap / 2; z[b] += nz * overlap / 2;
-      if (closing <= 0) continue;
-      const kick = closing * .95 + .5;
-      vx[a] -= nx * kick; vz[a] -= nz * kick; vx[b] += nx * kick; vz[b] += nz * kick;
-      spin[a] += (a + b) % 2 ? 4.5 : -4.5; spin[b] -= (a + b) % 2 ? 3.5 : -3.5;
-      if (home === 0) hits.push({ time, x: (x[a] + x[b]) / 2, z: (z[a] + z[b]) / 2, a, b, power: Math.min(1, closing / 3) });
-    }
-  }
-  return { track, hits };
-}
-const driven = driveBumpers();
-export const bumperHits: readonly BumperHit[] = driven.hits;
-
-export function bumperCar(slot: number, t: number, out: Spot) {
-  const frames = bumper.seconds * bumper.rate, f = clamp01(t) * frames, a = Math.min(frames - 1, Math.floor(f)), k = f - a;
-  const i = (a * bumper.cars + slot) * 3, j = i + bumper.cars * 3, d = driven.track;
-  out.x = d[i] + (d[j] - d[i]) * k; out.z = d[i + 1] + (d[j + 1] - d[i + 1]) * k; out.y = 0;
-  out.yaw = d[i + 2] + Math.atan2(Math.sin(d[j + 2] - d[i + 2]), Math.cos(d[j + 2] - d[i + 2])) * k;
-  return out;
-}
-
 export function poseBumper(slot: number, t: number, p: RidePose) {
   bumperCar(slot, t, p); p.y = .47; p.floor = p.y; p.animation = 'sit'; p.arms = -1.15;
   const time = t * bumper.seconds;
@@ -235,7 +190,8 @@ export function poseBumper(slot: number, t: number, p: RidePose) {
 }
 
 // ── Flying chairs ───────────────────────────────────────────────────────────
-export const chairs = { ring: 1.5, chain: 1.95, height: 3.05, turns: 4, flare: .6, rise: .45, wave: .12 };
+export const chairs = { ring: 3.5, pairSpacing: .72, chain: 1.95, height: 3.05, turns: 4, flare: .6, rise: .45, wave: .12 };
+export const chairPositions = (capacity: number) => capacity / 2;
 const ramp = .24;
 /** Speed ramps up, holds and ramps down; its integral keeps the start and end angles identical. */
 export function chairTurn(t: number) {
@@ -244,11 +200,19 @@ export function chairTurn(t: number) {
   return area / total * TAU * chairs.turns;
 }
 export const chairLift = (t: number) => smooth(clamp01(Math.min(t, 1 - t) / .3));
-export function chairSeat(slot: number, capacity: number, t: number, out: Spot) {
-  const angle = slot * TAU / capacity + chairTurn(t), lift = chairLift(t), flare = chairs.flare * lift;
-  const reach = chairs.ring + Math.sin(flare) * chairs.chain;
+/** First chairs occupy the inner side of every pair; second chairs occupy the outer side. */
+export function chairAnchor(slot: number, capacity: number, t: number, out: Spot) {
+  const positions = chairPositions(capacity), angle = slot % positions * TAU / positions + chairTurn(t), lift = chairLift(t);
+  const reach = chairs.ring + (slot < positions ? -.5 : .5) * chairs.pairSpacing;
   out.x = Math.sin(angle) * reach; out.z = Math.cos(angle) * reach; out.yaw = angle;
-  out.y = chairs.height + chairs.rise * lift - Math.cos(flare) * chairs.chain + Math.sin(angle) * reach * chairs.wave * lift;
+  out.y = chairs.height + chairs.rise * lift + out.x * chairs.wave * lift;
+  return out;
+}
+export function chairSeat(slot: number, capacity: number, t: number, out: Spot) {
+  chairAnchor(slot, capacity, t, out);
+  const lift = chairLift(t), flare = chairs.flare * lift, reach = Math.sin(flare) * chairs.chain;
+  out.x += Math.sin(out.yaw) * reach; out.z += Math.cos(out.yaw) * reach;
+  out.y += -Math.cos(flare) * chairs.chain + Math.sin(out.yaw) * reach * chairs.wave * lift;
   return out;
 }
 
@@ -259,20 +223,27 @@ export function poseChair(slot: number, capacity: number, t: number, p: RidePose
 }
 
 // ── Dance stage ─────────────────────────────────────────────────────────────
-export const dance = { floorX: 0, floorZ: .62, floor: .46, bpm: 116 };
+const stage = parkAttractions.find(a => a.key === 'stage')!;
+export const dance = { columns: 7, rows: Math.ceil(stage.capacity / 7), capacity: stage.capacity,
+  gapX: .88, gapZ: .82, floorX: 0, floorZ: .6, floor: .46, bpm: 116, width: 6.65, depth: 4.9, speakerX: 3.05, speakerZ: -1.85 };
+export function danceSpot(slot: number, out: Pick<Spot, 'x' | 'z'>) {
+  out.x = (slot % dance.columns - (dance.columns - 1) / 2) * dance.gapX;
+  out.z = dance.floorZ + (Math.floor(slot / dance.columns) - (dance.rows - 1) / 2) * dance.gapZ;
+  return out;
+}
 export function poseDance(slot: number, beat: number, p: RidePose) {
-  const row = Math.floor(slot / 4), column = slot % 4;
+  const row = Math.floor(slot / dance.columns), column = slot % dance.columns;
   const move = Math.floor(beat / 4) % 4, f = beat - Math.floor(beat), hop = Math.sin(f * Math.PI);
-  p.x = (column - 1.5) * .88 + (row ? .22 : -.22); p.z = dance.floorZ + (row ? -.52 : .56);
+  danceSpot(slot, p);
   p.yaw = 0; p.floor = dance.floor; p.y = dance.floor; p.animation = 'cheer';
   const bar = beat / 4 - Math.floor(beat / 4);
   if (move === 0) { p.y += hop * .22; p.arms = -2.7 + Math.cos(f * TAU) * .5; }
   else if (move === 1) {
     // Everyone steps left and right together.
     p.x += Math.sin(bar * TAU) * .24; p.y += hop * .1; p.yaw = Math.cos(bar * TAU) * .6; p.arms = -1.6 + Math.sin(beat * Math.PI) * 1;
-  } else if (move === 2) { p.yaw = smooth(bar) * TAU * (row ? -1 : 1); p.y += hop * .14; p.arms = -1.65; }
+  } else if (move === 2) { p.yaw = smooth(bar) * TAU * (row % 2 ? -1 : 1); p.y += hop * .14; p.arms = -1.65; }
   else {
-    const wave = clamp01(1 - Math.abs(bar * 5.5 - .75 - column) / .9);
+    const wave = clamp01(1 - Math.abs(bar * (dance.columns + 1.5) - .75 - column) / .9);
     p.y += Math.sin(wave * Math.PI / 2) * .75; p.arms = -.6 - wave * 2.2;
   }
 }

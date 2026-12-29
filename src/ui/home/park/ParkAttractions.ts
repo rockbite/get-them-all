@@ -16,7 +16,7 @@ interface AttractionCell {
 }
 /** Plinth outline: corner radius, or a number of lobes. */
 const plinths: Record<ParkAttractionKey, readonly [radius: number, lobes: number]> = {
-  slide: [1.5, 0], trampoline: [.9, 0], teacups: [0, 14], ferris: [1.1, 0], bumper: [1.3, 0], swings: [2.4, 0], stage: [1.9, 0],
+  slide: [1.5, 0], trampoline: [.9, 0], teacups: [0, 14], ferris: [1.1, 0], bumper: [1.3, 0], swings: [5.2, 0], stage: [.9, 0],
 };
 const none: readonly ParkVisitor[] = [];
 

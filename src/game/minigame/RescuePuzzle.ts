@@ -7,13 +7,16 @@ export type { RescueLayout, RescueWheelLayout } from './RescueLayout';
 import { referenceSettings } from '../settings';
 import { RescueTraffic } from './RescueTraffic';
 import { RescueEncounters } from './RescueEncounters';
+import { RescueRoomThreats } from './RescueRoomThreats';
+import { RescueDelayedDrive, delayedDriveStep, type RescueDelayedDriveState } from './RescueDelayedDrive';
+import { RescueCrankDecoy, type RescueDecoyTarget } from './RescueCrankDecoy';
 
 // Count a drag once the door itself has turned one detent (22.5°) from the grip point.
 const moveThreshold = 2 * Math.PI / 16;
 
 export type RescueState = 'walking' | 'rescued' | 'lost';
 export type RescueArea = 'people' | 'zombies' | 'holding' | 'wheel' | 'exit';
-type RescueMotion = 'queue' | 'entering' | 'riding' | 'walking' | 'hunt' | 'safe' | 'attacking' | 'bitten';
+type RescueMotion = 'waiting' | 'queue' | 'entering' | 'riding' | 'walking' | 'hunt' | 'safe' | 'attacking' | 'bitten';
 export interface RescueActor {
   readonly zombie: boolean;
   area: RescueArea;
@@ -67,6 +70,13 @@ export class RescuePuzzle {
   readonly rewardPerSurvivor: BigNumber;
   private readonly traffic: RescueTraffic;
   private readonly encounters: RescueEncounters;
+  private readonly roomThreats?: RescueRoomThreats;
+  private readonly counterRotationPartners: Int32Array;
+  private readonly delayedDrive?: RescueDelayedDrive;
+  readonly delayedDrives: readonly RescueDelayedDriveState[];
+  private readonly crankDecoy?: RescueCrankDecoy;
+  readonly decoyTargets: readonly RescueDecoyTarget[];
+  private delayedRemainder = 0;
   private draggingWheel = -1;
   private dragStartAngle = 0;
   private dragCounted = false;
@@ -79,15 +89,27 @@ export class RescuePuzzle {
       rating: ratedAngularSpeed(0, referenceSettings.radius) },
     wingThickness = .29, wallThickness = .23) {
     this.validate();
-    this.wheels = layout.wheels.map(() => ({ angle: 0, previousAngle: 0, angularSpeed: 0, drive: new HandCrankDrive() }));
+    this.wheels = layout.wheels.map(wheel => ({ angle: wheel.initialAngle ?? 0,
+      previousAngle: wheel.initialAngle ?? 0, angularSpeed: 0, drive: new HandCrankDrive() }));
+    this.counterRotationPartners = new Int32Array(this.wheels.length).fill(-1);
+    for (const [a, b] of layout.counterRotationPairs ?? []) {
+      this.counterRotationPartners[a] = b; this.counterRotationPartners[b] = a;
+    }
+    if (layout.delayedDrives?.length) this.delayedDrive = new RescueDelayedDrive(layout.delayedDrives, this.wheels.length);
+    this.delayedDrives = this.delayedDrive?.states ?? [];
     this.rewardPerSurvivor = new BigNumber(layout.rewardPerSurvivor);
     layout.rooms.forEach((room, i) => this.spawn(room, i));
     for (const group of layout.wheelPassengers ?? []) this.spawn({
       kind: group.kind, wheel: group.wheel, port: group.pocket, spawn: layout.wheels[group.wheel].center,
       count: group.count, columns: 2, wheelCount: group.count,
     }, -1);
+    this.spawnRoomThreats();
+    this.spawnDecoys();
+    if (layout.crankDecoy) this.crankDecoy = new RescueCrankDecoy(this);
+    this.decoyTargets = this.crankDecoy?.targets ?? [];
     this.traffic = new RescueTraffic(this, wingThickness, wallThickness);
     this.encounters = new RescueEncounters(this);
+    if (layout.roomThreats?.length) this.roomThreats = new RescueRoomThreats(this);
   }
 
   private validate() {
@@ -116,12 +138,41 @@ export class RescuePuzzle {
         actor.port = actor.pocket = room.port;
         actor.radial = wheel.radius * (i < 2 ? .46 : .74);
         actor.across = (i % 2 ? 1 : -1) * .28;
-        const angle = room.port * Math.PI / 2 + actor.across;
+        const angle = this.wheels[room.wheel].angle + room.port * Math.PI / 2 + actor.across;
         actor.x = wheel.center[0] + Math.sin(angle) * actor.radial;
         actor.z = wheel.center[1] - Math.cos(angle) * actor.radial;
       }
       this.actors.push(actor);
       (zombie ? this.zombies : this.survivors).push(actor);
+    }
+  }
+
+  private spawnRoomThreats() {
+    for (const group of this.layout.roomThreats ?? []) {
+      const room = this.layout.rooms[group.room], first = this.actors.length;
+      this.spawn({ ...room, kind: 'zombies', spawn: group.spawn, count: group.count, columns: 1, wheelCount: 0 }, group.room);
+      const wheel = this.layout.wheels[room.wheel];
+      for (let i = first; i < this.actors.length; i++) {
+        const actor = this.actors[i];
+        actor.area = room.kind; actor.motion = 'waiting'; actor.wheel = room.wheel;
+        const angle = room.port * Math.PI / 2 + (actor.lane ? .12 : -.12);
+        actor.path[0] = wheel.center[0] + Math.sin(angle) * (wheel.radius + .6);
+        actor.path[1] = wheel.center[1] - Math.cos(angle) * (wheel.radius + .6);
+        actor.pathLength = 2;
+      }
+    }
+  }
+
+  private spawnDecoys() {
+    for (const group of this.layout.crankDecoy?.spawns ?? []) {
+      const room = this.layout.rooms[group.room], first = this.actors.length;
+      const columns = Math.min(2, group.count), rows = Math.ceil(group.count / columns);
+      this.spawn({ ...room, kind: 'zombies', spawn: group.spawn, count: group.count, columns, wheelCount: 0 }, group.room);
+      for (let index = 0; index < group.count; index++) {
+        const actor = this.actors[first + index];
+        actor.area = room.kind; actor.motion = 'hunt'; actor.wheel = room.wheel;
+        actor.z = group.spawn[1] + (Math.floor(index / columns) - (rows - 1) / 2) * .75;
+      }
     }
   }
 
@@ -132,7 +183,7 @@ export class RescuePuzzle {
     return false;
   }
   get busy() {
-    if (this.draggingWheel >= 0 || this.rotating) return true;
+    if (this.draggingWheel >= 0 || this.rotating || this.delayedDrive?.pending || this.crankDecoy?.active) return true;
     for (const actor of this.actors) if (actor.moving) return true;
     return false;
   }
@@ -143,7 +194,8 @@ export class RescuePuzzle {
   }
 
   beginDrag(wheel: number) {
-    if (this.draggingWheel >= 0 || this.finished || !Number.isInteger(wheel) || wheel < 0 || wheel >= this.wheels.length) return false;
+    if (this.draggingWheel >= 0 || this.finished || !Number.isInteger(wheel) || wheel < 0 || wheel >= this.wheels.length
+      || this.delayedDrive?.isFollower(wheel)) return false;
     this.draggingWheel = wheel;
     this.dragStartAngle = this.wheels[wheel].angle;
     this.dragCounted = false;
@@ -153,12 +205,19 @@ export class RescuePuzzle {
   drag(radians: number, seconds: number) {
     if (this.draggingWheel < 0 || this.finished || !Number.isFinite(radians) || !Number.isFinite(seconds)) return;
     this.wheels[this.draggingWheel].drive.crank(radians, seconds, this.crank.gearRatio);
+    const partner = this.counterRotationPartners[this.draggingWheel];
+    // Both normal drives are sampled before the shared physics step advances traffic.
+    if (partner >= 0) this.wheels[partner].drive.crank(-radians, seconds, this.crank.gearRatio);
   }
 
   endDrag() {
     if (this.draggingWheel >= 0) {
       const wheel = this.wheels[this.draggingWheel];
       wheel.drive.reset(); wheel.angularSpeed = 0;
+      const partner = this.counterRotationPartners[this.draggingWheel];
+      if (partner >= 0) {
+        this.wheels[partner].drive.reset(); this.wheels[partner].angularSpeed = 0;
+      }
     }
     this.draggingWheel = -1;
   }
@@ -176,20 +235,28 @@ export class RescuePuzzle {
 
   update(delta: number) {
     let remaining = Math.max(0, Math.min(.1, delta));
+    if (this.delayedDrive) {
+      this.delayedRemainder += remaining;
+      remaining = Math.floor((this.delayedRemainder + 1e-10) / delayedDriveStep) * delayedDriveStep;
+      this.delayedRemainder = Math.max(0, this.delayedRemainder - remaining);
+    }
     // The same small physics steps keep openings and blade clearance stable during fast swipes.
     while (remaining > .000001) {
-      const dt = Math.min(1 / 120, remaining); remaining -= dt;
+      const dt = this.delayedDrive ? delayedDriveStep : Math.min(1 / 120, remaining); remaining -= dt;
       for (const actor of this.actors) {
         if (actor.state === 'lost' && actor.motion !== 'bitten') actor.fade = Math.max(0, actor.fade - dt * 3);
         actor.celebration = Math.max(0, actor.celebration - dt * 1.3);
       }
       this.encounters.advance(dt);
+      this.roomThreats?.update();
       for (const wheel of this.wheels) {
         wheel.previousAngle = wheel.angle;
-        // Only sampled drag input turns a puzzle door, with no flywheel buildup or coasting.
+        // Ordinary doors stop on release. Driven followers receive their committed motion below.
         wheel.angularSpeed = wheel.drive.step(dt, 0, Math.min(this.crank.rating, this.layout.maxAngularSpeed ?? Infinity), 0, false);
         wheel.angle += wheel.angularSpeed * dt;
       }
+      this.delayedDrive?.step(this.wheels);
+      this.crankDecoy?.update(dt);
       if (this.draggingWheel >= 0 && !this.dragCounted &&
         Math.abs(this.wheels[this.draggingWheel].angle - this.dragStartAngle) >= moveThreshold) {
         this.dragCounted = true;
@@ -204,6 +271,9 @@ export class RescuePuzzle {
   private stopDoors() {
     this.draggingWheel = -1;
     for (const wheel of this.wheels) { wheel.drive.reset(); wheel.angularSpeed = 0; }
+    this.delayedDrive?.clear();
+    this.crankDecoy?.clear();
+    this.delayedRemainder = 0;
   }
 
   /** Developer shortcut: everyone still inside reaches the exit at once. */

@@ -1,0 +1,502 @@
+{
+  "rescued": 12,
+  "lost": 0,
+  "initialIdle": 120,
+  "everyMoveWait": 120,
+  "rooms": [
+    {
+      "room": 0,
+      "people": [
+        3,
+        2,
+        1,
+        0,
+        7,
+        6,
+        5,
+        4
+      ],
+      "zombies": []
+    },
+    {
+      "room": 1,
+      "people": [],
+      "zombies": [
+        15,
+        14,
+        12,
+        13
+      ]
+    },
+    {
+      "room": 2,
+      "people": [
+        4,
+        5,
+        6,
+        7,
+        0,
+        1,
+        2,
+        3
+      ],
+      "zombies": [
+        20
+      ]
+    },
+    {
+      "room": 3,
+      "people": [
+        11,
+        10,
+        9,
+        8
+      ],
+      "zombies": [
+        21
+      ]
+    },
+    {
+      "room": 4,
+      "people": [],
+      "zombies": [
+        20,
+        21
+      ]
+    },
+    {
+      "room": 5,
+      "people": [
+        9,
+        8,
+        11,
+        10,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "zombies": []
+    }
+  ],
+  "snapshots": [
+    {
+      "turn": 1,
+      "wheel": 3,
+      "direction": -1,
+      "rescued": 0,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 2
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 3,
+          "wheel": 3,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "wheel": 3,
+      "direction": -1,
+      "rescued": 0,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 2
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 2
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "wheel": 0,
+      "direction": 1,
+      "rescued": 0,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 3
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 3
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "wheel": 0,
+      "direction": 1,
+      "rescued": 0,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "wheel": 1,
+      "direction": 1,
+      "rescued": 0,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "wheel": 1,
+      "direction": -1,
+      "rescued": 0,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "wheel": 1,
+      "direction": -1,
+      "rescued": 0,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "wheel": 2,
+      "direction": 1,
+      "rescued": 0,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "wheel": 2,
+      "direction": 1,
+      "rescued": 0,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "wheel": 3,
+      "direction": 1,
+      "rescued": 0,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "wheel": 4,
+      "direction": -1,
+      "rescued": 0,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 12,
+      "wheel": 4,
+      "direction": -1,
+      "rescued": 4,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 13,
+      "wheel": 3,
+      "direction": 1,
+      "rescued": 4,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 14,
+      "wheel": 4,
+      "direction": 1,
+      "rescued": 4,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 15,
+      "wheel": 4,
+      "direction": 1,
+      "rescued": 8,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 16,
+      "wheel": 3,
+      "direction": 1,
+      "rescued": 8,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 17,
+      "wheel": 4,
+      "direction": -1,
+      "rescued": 8,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    },
+    {
+      "turn": 18,
+      "wheel": 4,
+      "direction": -1,
+      "rescued": 12,
+      "lost": 0,
+      "decoys": [
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        },
+        {
+          "area": "wheel",
+          "motion": "riding",
+          "room": 4,
+          "wheel": 0,
+          "physicalPocket": 0
+        }
+      ]
+    }
+  ]
+}

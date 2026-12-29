@@ -1,0 +1,398 @@
+{
+  "bounds": [
+    -8.6,
+    -21.1,
+    10.1,
+    7.8
+  ],
+  "width": 18.7,
+  "height": 28.900000000000002,
+  "logicalRulesUnchanged": true,
+  "roomOverlaps": [],
+  "closestFloorGap": 0.45290828845674724,
+  "smallestUnrelatedWheelGap": 2.2264541442283736,
+  "endpointWallCrossings": [
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.811946409141117,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.816309732271104,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.820673055401088,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.825036378531075,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.829399701661061,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.833763024791046,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.838126347921032,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.842489671051019,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.8468529941810035,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.85121631731099,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.855579640440975,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.859942963570961,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.8643062867009474,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.868669609830932,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.8730329329609186,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.877396256090905,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 3,
+      "wheel": 3,
+      "angle": 5.88175957922089,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.670353755551324,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.6747170786813097,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.6790804018112957,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.6834437249412817,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.6878070480712677,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.6921703712012532,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.6965336943312392,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.7008970174612252,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.705260340591211,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.709623663721197,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.7139869868511823,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.7183503099811683,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.722713633111154,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.72707695624114,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.7314402793711254,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.7358036025011114,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    },
+    {
+      "room": 5,
+      "wheel": 2,
+      "angle": 2.740166925631097,
+      "radius": 2.615,
+      "inBodyClearRegion": false
+    }
+  ],
+  "mouthConnectivity": [
+    {
+      "room": 0,
+      "lane": -0.12,
+      "connected": true
+    },
+    {
+      "room": 0,
+      "lane": 0.12,
+      "connected": true
+    },
+    {
+      "room": 1,
+      "lane": -0.12,
+      "connected": true
+    },
+    {
+      "room": 1,
+      "lane": 0.12,
+      "connected": true
+    },
+    {
+      "room": 2,
+      "lane": -0.12,
+      "connected": true
+    },
+    {
+      "room": 2,
+      "lane": 0.12,
+      "connected": true
+    },
+    {
+      "room": 3,
+      "lane": -0.12,
+      "connected": true
+    },
+    {
+      "room": 3,
+      "lane": 0.12,
+      "connected": true
+    },
+    {
+      "room": 4,
+      "lane": -0.12,
+      "connected": true
+    },
+    {
+      "room": 4,
+      "lane": 0.12,
+      "connected": true
+    },
+    {
+      "room": 5,
+      "lane": -0.12,
+      "connected": true
+    },
+    {
+      "room": 5,
+      "lane": 0.12,
+      "connected": true
+    },
+    {
+      "room": 6,
+      "lane": -0.12,
+      "connected": true
+    },
+    {
+      "room": 6,
+      "lane": 0.12,
+      "connected": true
+    }
+  ],
+  "wallPaths": 4,
+  "cameraFit": [
+    {
+      "height": 844,
+      "top": 0,
+      "bottom": 0,
+      "oldDoorDiameter": 71.32295719844358,
+      "newDoorDiameter": 98.02139037433153,
+      "increasePercent": 37.43315508021388
+    },
+    {
+      "height": 844,
+      "top": 47,
+      "bottom": 34,
+      "oldDoorDiameter": 71.32295719844358,
+      "newDoorDiameter": 98.02139037433153,
+      "increasePercent": 37.43315508021388
+    },
+    {
+      "height": 700,
+      "top": 0,
+      "bottom": 0,
+      "oldDoorDiameter": 71.32295719844358,
+      "newDoorDiameter": 86.8564041448684,
+      "increasePercent": 21.779028179111748
+    }
+  ],
+  "gameplay": [
+    {
+      "name": "slow30fps",
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 96.79999999999707
+    },
+    {
+      "name": "fast120fps",
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 67.6083333333332
+    },
+    {
+      "name": "longSafePauses",
+      "rescued": 12,
+      "lost": 0,
+      "elapsed": 1225.0999999992146
+    }
+  ],
+  "failures": [
+    {
+      "name": "wrong-first-source-turn",
+      "rescued": 0,
+      "lost": 1,
+      "elapsed": 47.2499999999986
+    },
+    {
+      "name": "wrong-second-source-turn",
+      "rescued": 0,
+      "lost": 1,
+      "elapsed": 47.2499999999986
+    },
+    {
+      "name": "wrong-return-direction",
+      "rescued": 0,
+      "lost": 1,
+      "elapsed": 57.899999999997995
+    }
+  ],
+  "serial": {
+    "rescued": 12,
+    "lost": 0,
+    "elapsed": 307.68333333337796
+  }
+}

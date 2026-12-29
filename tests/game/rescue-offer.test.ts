@@ -7,7 +7,8 @@ test('the bonus invitation advertises every available gem in the authored puzzle
   for (const layout of rescueLayouts) {
     const maximum = rescueMaximumReward(layout);
     assert.ok(maximum instanceof BigNumber);
-    assert.equal(maximum.compareTo(new BigNumber(layout.id === 7 ? '16' : '12')), 0, `Puzzle ${layout.id}`);
+    const expected = layout.id === 11 ? '4' : [7, 16, 18].includes(layout.id) ? '16' : '12';
+    assert.equal(maximum.compareTo(new BigNumber(expected)), 0, `Puzzle ${layout.id}`);
   }
 });
 

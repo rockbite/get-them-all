@@ -1,0 +1,64 @@
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - import "./tools/audio-mix" without a file extension (vite.config.ts:2:32). Add the file extension
+  - import "./MusicBlocks" without a file extension (src/audio/MusicSettings.ts:1:80). Add the file extension
+  - import "./CueCatalog" without a file extension (src/audio/CueMixSettings.ts:1:24). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 1066 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                       1.81 kB │ gzip:   0.62 kB
+dist/assets/master-limiter.worklet-CXpDCUP3.js        5.42 kB
+dist/assets/logo-B2jGa-ZW.webp                        7.09 kB
+dist/assets/intro-DUEHRGlE.mp4                       71.53 kB
+dist/assets/index-DHSZt8Vt.css                        1.42 kB │ gzip:   0.62 kB
+dist/assets/webworkerAll-ClMM1tpW.js                  0.07 kB │ gzip:   0.08 kB
+dist/assets/web-GNwLxOMG.js                           0.12 kB │ gzip:   0.12 kB
+dist/assets/getTextureBatchBindGroup-Bz8u6FML.js      0.34 kB │ gzip:   0.26 kB
+dist/assets/web-CM_KgaUW.js                           0.84 kB │ gzip:   0.40 kB
+dist/assets/Cache-DG0UxZlh.js                         1.10 kB │ gzip:   0.55 kB
+dist/assets/StartupScreen-BB1AycE4.js                 2.49 kB │ gzip:   1.18 kB
+dist/assets/StoreUpdateDialog-tS7aoh60.js             3.42 kB │ gzip:   1.84 kB
+dist/assets/CrashReporting-BKdfSSLe.js                5.35 kB │ gzip:   2.20 kB
+dist/assets/canvasUtils-96ky4uWT.js                   6.19 kB │ gzip:   2.08 kB
+dist/assets/dist-C5suvwuS.js                          7.74 kB │ gzip:   3.08 kB
+dist/assets/getTexelRangeRects-BtT2cl1X.js           11.44 kB │ gzip:   3.01 kB
+dist/assets/DOMPipe-CFpaAmZN.js                      14.71 kB │ gzip:   4.61 kB
+dist/assets/init-DFMJQ2Rd.js                         15.42 kB │ gzip:   4.74 kB
+dist/assets/GCManagedHash-BHkG8zC1.js                19.32 kB │ gzip:   6.27 kB
+dist/assets/index-BWTdf9i2.js                        21.19 kB │ gzip:   7.88 kB
+dist/assets/getPo2TextureFromSource-Z-ZHk3qD.js      24.20 kB │ gzip:   8.38 kB
+dist/assets/HudKit-DziiDxd1.js                       26.82 kB │ gzip:   9.97 kB
+dist/assets/CanvasRenderer-BTJ5LOQ3.js               27.28 kB │ gzip:   7.98 kB
+dist/assets/browserAll-DLYp22QR.js                   29.05 kB │ gzip:   7.27 kB
+dist/assets/BitmapFont-BFb-Ku5u.js                   33.43 kB │ gzip:  11.14 kB
+dist/assets/Filter-VhWdsLns.js                       42.29 kB │ gzip:  12.11 kB
+dist/assets/RenderTargetSystem-ZfEbcDU8.js           59.86 kB │ gzip:  16.82 kB
+dist/assets/WebGPURenderer-CX1-xVS0.js               60.76 kB │ gzip:  17.39 kB
+dist/assets/prepareCanvasUi-DS838c4r.js              61.36 kB │ gzip:  20.98 kB
+dist/assets/GraphicsContext-XL0Hi5aA.js              62.27 kB │ gzip:  20.81 kB
+dist/assets/CanvasPool-CxWesItv.js                   75.01 kB │ gzip:  24.44 kB
+dist/assets/WebGLRenderer-CSKUqh7_.js                76.01 kB │ gzip:  20.81 kB
+dist/assets/zh-D3AJ9cBx.js                           84.51 kB │ gzip:  35.14 kB
+dist/assets/tr-KNMrIcd6.js                           89.06 kB │ gzip:  31.66 kB
+dist/assets/de-BFiXpHV4.js                           89.44 kB │ gzip:  31.77 kB
+dist/assets/pt-BR-BxrKFFBR.js                        89.68 kB │ gzip:  31.37 kB
+dist/assets/spanish-Dl6iArKx.js                      90.05 kB │ gzip:  31.47 kB
+dist/assets/it-DD3iEbyE.js                           90.07 kB │ gzip:  31.08 kB
+dist/assets/fr-BmZanQzL.js                           92.52 kB │ gzip:  31.76 kB
+dist/assets/pl-CCMyUN-e.js                           92.77 kB │ gzip:  33.29 kB
+dist/assets/ko-BKBF0Uzu.js                           94.02 kB │ gzip:  35.30 kB
+dist/assets/ja-j1bFD7Ld.js                          100.68 kB │ gzip:  36.31 kB
+dist/assets/ar-DZ2m6BY6.js                          114.18 kB │ gzip:  36.19 kB
+dist/assets/armenian-D0DKfy8X.js                    121.76 kB │ gzip:  37.61 kB
+dist/assets/ru-CdQLQW4B.js                          122.43 kB │ gzip:  39.10 kB
+dist/assets/uk-C9_rYNZn.js                          122.90 kB │ gzip:  39.03 kB
+dist/assets/main-vjZOG6-i.js                      1,710.76 kB │ gzip: 460.57 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 381ms

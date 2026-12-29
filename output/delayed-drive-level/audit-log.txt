@@ -1,0 +1,607 @@
+{
+  "id": 17,
+  "people": 12,
+  "zombies": 20,
+  "shortestSettledQuarterTurns": 20,
+  "firstSettledRescue": 9,
+  "matrix": [
+    {
+      "hz": 30,
+      "speed": 0.7,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 30,
+      "speed": 1.2,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 30,
+      "speed": 2.25,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 0.7,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 1.2,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 2.25,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 0.7,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 1.2,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 2.25,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      }
+    }
+  ],
+  "windows": [
+    {
+      "speed": 0.7,
+      "pause": 0,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 0.7,
+      "pause": 0.3,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 0.7,
+      "pause": 0.6,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 0.7,
+      "pause": 1,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 0.7,
+      "pause": 1.5,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 0.7,
+      "pause": 2,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 0.7,
+      "pause": 3,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 0.7,
+      "pause": 6,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 0,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 0.3,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 0.6,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 1,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 1.5,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 2,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 3,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 6,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 0,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 0.3,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 0.6,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 1,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 1.5,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 2,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 3,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 6,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    }
+  ],
+  "waits": [
+    {
+      "wait": 1,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "wait": 2,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "wait": 4,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "wait": 8,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "wait": 60,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    }
+  ],
+  "omittedControls": [
+    {
+      "omit": 0,
+      "exhausted": 60,
+      "capped": false,
+      "depthCapped": false,
+      "rejected": 51,
+      "tested": 360
+    },
+    {
+      "omit": 1,
+      "exhausted": 43,
+      "capped": false,
+      "depthCapped": false,
+      "rejected": 74,
+      "tested": 258
+    },
+    {
+      "omit": 3,
+      "exhausted": 2534,
+      "capped": false,
+      "depthCapped": false,
+      "rejected": 3204,
+      "tested": 15204
+    },
+    {
+      "omit": 4,
+      "exhausted": 11193,
+      "capped": false,
+      "depthCapped": false,
+      "rejected": 18353,
+      "tested": 67158
+    }
+  ],
+  "failures": [
+    {
+      "name": "reverse-setup-4",
+      "changedTurn": 4,
+      "safePrefixTurns": 17,
+      "firstLossTurn": 18
+    },
+    {
+      "name": "reverse-setup-6",
+      "changedTurn": 6,
+      "safePrefixTurns": 11,
+      "firstLossTurn": 12
+    },
+    {
+      "name": "reverse-setup-14",
+      "changedTurn": 14,
+      "safePrefixTurns": 17,
+      "firstLossTurn": 18
+    }
+  ],
+  "fixedSweepProbes": 384,
+  "fixedSweepWins": 0,
+  "modelCaveat": "Shortest and control results apply to the synchronized settled quarter-turn surrogate; not a minimum for delayed/continuous inputs or human difficulty."
+}

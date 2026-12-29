@@ -6,7 +6,7 @@ interface Puff { life: number; span: number; x: number; y: number; z: number; vx
   size: number; gravity: number; flat: boolean; spin: number; floor: number }
 const party = [C.orange, C.butter, 0xffffff, C.teal, C.coral, C.orange, C.rose, C.ivory];
 
-/** Little clay balls for dust, steam and confetti. One instanced draw, fixed pool, nothing when idle. */
+/** Little clay balls for dust and confetti. One instanced draw, fixed pool, nothing when idle. */
 export class ParkPuffs {
   readonly mesh: InstancedMesh;
   private readonly puffs: Puff[] = Array.from({ length: capacity }, () => ({ life: 0, span: 1, x: 0, y: 0, z: 0,
@@ -47,13 +47,6 @@ export class ParkPuffs {
       p.vx = Math.sin(a) * speed; p.vz = Math.cos(a) * speed; p.vy = .5 + this.random() * .5;
       p.size = .1 + this.random() * .1; p.life = p.span = .42 + this.random() * .22; p.gravity = 1.2; p.flat = false;
     }
-  }
-
-  steam(x: number, y: number, z: number) {
-    if (this.reduced) return;
-    const p = this.spawn(0xfffaf2);
-    p.x = x; p.y = y; p.z = z; p.floor = 0; p.vx = .12 + this.random() * .2; p.vz = -.1; p.vy = .75;
-    p.size = .15 + this.random() * .09; p.life = p.span = 1.5; p.gravity = -.1; p.flat = false;
   }
 
   confetti(x: number, y: number, z: number, count: number, power = 1) {

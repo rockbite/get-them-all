@@ -1,0 +1,373 @@
+{
+  "checks": [
+    {
+      "name": "need-gems-390",
+      "open": true,
+      "id": 4,
+      "completed": 3,
+      "shortfall": {
+        "open": true,
+        "missing": "5e1"
+      },
+      "action": {
+        "label": "Build Cabins: 70 Gems",
+        "enabled": false,
+        "bounds": {
+          "x": 49,
+          "y": 555,
+          "width": 292,
+          "height": 62
+        }
+      },
+      "gems": "2e1",
+      "tickets": "5e0",
+      "tab": "build",
+      "labels": [
+        "Not enough gems",
+        "Need 50 more gems",
+        "Play new puzzles or improve your best to earn gems.",
+        "Play Rescue",
+        "Later"
+      ],
+      "bounds": {
+        "x": 25,
+        "y": 237,
+        "width": 340,
+        "height": 368
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "overflow": false
+    },
+    {
+      "name": "later-retains-construction",
+      "open": true,
+      "id": 4,
+      "completed": 3,
+      "shortfall": {
+        "open": false,
+        "missing": "5e1"
+      },
+      "action": {
+        "label": "Build Cabins: 70 Gems",
+        "enabled": true,
+        "bounds": {
+          "x": 49,
+          "y": 555,
+          "width": 292,
+          "height": 62
+        }
+      },
+      "gems": "2e1",
+      "tickets": "5e0",
+      "tab": "build",
+      "labels": [],
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "overflow": false
+    },
+    {
+      "name": "need-gems-reopened",
+      "open": true,
+      "id": 4,
+      "completed": 3,
+      "shortfall": {
+        "open": true,
+        "missing": "5e1"
+      },
+      "action": {
+        "label": "Build Cabins: 70 Gems",
+        "enabled": false,
+        "bounds": {
+          "x": 49,
+          "y": 555,
+          "width": 292,
+          "height": 62
+        }
+      },
+      "gems": "2e1",
+      "tickets": "5e0",
+      "tab": "build",
+      "labels": [
+        "Not enough gems",
+        "Need 50 more gems",
+        "Play new puzzles or improve your best to earn gems.",
+        "Play Rescue",
+        "Later"
+      ],
+      "bounds": {
+        "x": 25,
+        "y": 237,
+        "width": 340,
+        "height": 368
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "overflow": false
+    },
+    {
+      "name": "need-gems-320",
+      "open": true,
+      "id": 4,
+      "completed": 3,
+      "shortfall": {
+        "open": true,
+        "missing": "5e1"
+      },
+      "action": {
+        "label": "Build Cabins: 70 Gems",
+        "enabled": false,
+        "bounds": {
+          "x": 40.205128205128204,
+          "y": 393.12820512820514,
+          "width": 239.58974358974362,
+          "height": 50.87179487179486
+        }
+      },
+      "gems": "2e1",
+      "tickets": "5e0",
+      "tab": "build",
+      "labels": [
+        "Not enough gems",
+        "Need 50 more gems",
+        "Play new puzzles or improve your best to earn gems.",
+        "Play Rescue",
+        "Later"
+      ],
+      "bounds": {
+        "x": 20.51282051282051,
+        "y": 132.2051282051282,
+        "width": 278.97435897435895,
+        "height": 301.948717948718
+      },
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "overflow": false
+    },
+    {
+      "name": "need-gems-hy",
+      "open": true,
+      "id": 4,
+      "completed": 3,
+      "shortfall": {
+        "open": true,
+        "missing": "5e1"
+      },
+      "action": {
+        "label": "Կառուցել Խցիկներ: 70 Գոհարներ",
+        "enabled": false,
+        "bounds": {
+          "x": 40.205128205128204,
+          "y": 393.12820512820514,
+          "width": 239.58974358974362,
+          "height": 50.87179487179486
+        }
+      },
+      "gems": "2e1",
+      "tickets": "5e0",
+      "tab": "build",
+      "labels": [
+        "Գոհարները չեն բավարարում",
+        "Պակասում է 50 գոհար",
+        "Գոհարներ վաստակելու համար խաղա նոր գլուխկոտրուկներ կամ բարելավիր լավագույն արդյունքդ։",
+        "Խաղալ Փրկել ռեժիմը",
+        "Ավելի ուշ"
+      ],
+      "bounds": {
+        "x": 20.51282051282051,
+        "y": 132.2051282051282,
+        "width": 278.97435897435895,
+        "height": 301.948717948718
+      },
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "overflow": false
+    },
+    {
+      "name": "need-gems-de",
+      "open": true,
+      "id": 4,
+      "completed": 3,
+      "shortfall": {
+        "open": true,
+        "missing": "5e1"
+      },
+      "action": {
+        "label": "Bauen Gondeln: 70 Juwelen",
+        "enabled": false,
+        "bounds": {
+          "x": 40.205128205128204,
+          "y": 393.12820512820514,
+          "width": 239.58974358974362,
+          "height": 50.87179487179486
+        }
+      },
+      "gems": "2e1",
+      "tickets": "5e0",
+      "tab": "build",
+      "labels": [
+        "Nicht genug Edelsteine",
+        "Noch 50 Edelsteine nötig",
+        "Spiele neue Rätsel oder verbessere deinen Bestwert, um Edelsteine zu verdienen.",
+        "Rettung spielen",
+        "Später"
+      ],
+      "bounds": {
+        "x": 20.51282051282051,
+        "y": 132.2051282051282,
+        "width": 278.97435897435895,
+        "height": 301.948717948718
+      },
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "overflow": false
+    },
+    {
+      "name": "need-gems-ar",
+      "open": true,
+      "id": 4,
+      "completed": 3,
+      "shortfall": {
+        "open": true,
+        "missing": "5e1"
+      },
+      "action": {
+        "label": "بناء المقصورات: 70 جواهر",
+        "enabled": false,
+        "bounds": {
+          "x": 40.205128205128204,
+          "y": 393.12820512820514,
+          "width": 239.58974358974362,
+          "height": 50.87179487179486
+        }
+      },
+      "gems": "2e1",
+      "tickets": "5e0",
+      "tab": "build",
+      "labels": [
+        "الجواهر غير كافية",
+        "⁧الجواهر غير كافية⁩",
+        "تحتاج إلى 50 جوهرة إضافية",
+        "⁧تحتاج إلى 50 جوهرة إضافية⁩",
+        "العب ألغازًا جديدة أو حسّن أفضل نتيجة لك لتربح الجواهر.",
+        "⁧العب ألغازًا جديدة أو حسّن أفضل نتيجة لك لتربح الجواهر.⁩",
+        "العب الإنقاذ",
+        "⁧العب الإنقاذ⁩",
+        "لاحقًا",
+        "⁧لاحقًا⁩"
+      ],
+      "bounds": {
+        "x": 20.51282051282051,
+        "y": 132.2051282051282,
+        "width": 278.97435897435895,
+        "height": 301.948717948718
+      },
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "overflow": false
+    },
+    {
+      "name": "need-gems-ja",
+      "open": true,
+      "id": 4,
+      "completed": 3,
+      "shortfall": {
+        "open": true,
+        "missing": "5e1"
+      },
+      "action": {
+        "label": "建設 ゴンドラ: 70 ジェム",
+        "enabled": false,
+        "bounds": {
+          "x": 40.205128205128204,
+          "y": 393.12820512820514,
+          "width": 239.58974358974362,
+          "height": 50.87179487179486
+        }
+      },
+      "gems": "2e1",
+      "tickets": "5e0",
+      "tab": "build",
+      "labels": [
+        "ジェムが足りません",
+        "あと50ジェム必要",
+        "新しいパズルに挑戦するか、ベストを更新してジェムを獲得しましょう。",
+        "レスキューを遊ぶ",
+        "あとで"
+      ],
+      "bounds": {
+        "x": 20.51282051282051,
+        "y": 132.2051282051282,
+        "width": 278.97435897435895,
+        "height": 301.948717948718
+      },
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "overflow": false
+    },
+    {
+      "name": "rescue-map-no-spend",
+      "open": false,
+      "id": 4,
+      "completed": 3,
+      "shortfall": {
+        "open": false,
+        "missing": "5e1"
+      },
+      "action": {
+        "label": "Build Cabins: 70 Gems",
+        "enabled": false,
+        "bounds": {
+          "x": 40.205128205128204,
+          "y": 393.12820512820514,
+          "width": 239.58974358974362,
+          "height": 50.87179487179486
+        }
+      },
+      "gems": "2e1",
+      "tickets": "5e0",
+      "tab": "rescue",
+      "labels": [
+        "Not enough gems",
+        "Need 50 more gems",
+        "Play new puzzles or improve your best to earn gems.",
+        "Play Rescue",
+        "Later"
+      ],
+      "bounds": {
+        "x": 20.51282051282051,
+        "y": 132.2051282051282,
+        "width": 278.97435897435895,
+        "height": 301.948717948718
+      },
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

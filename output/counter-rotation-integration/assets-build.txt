@@ -1,0 +1,13 @@
+
+> get-them-out@0.1.0 prebuild
+> npm run assets:pack && npm run vfx:pack
+
+
+> get-them-out@0.1.0 assets:pack
+> node tools/bake-park-icons.mjs && node --import tsx tools/pack-rescue-map.ts && node tools/pack-train.mjs && node tools/pack-hud.mjs
+
+Packed 17 train sprites at 2× into 2048×1739 (13.59 MiB RGBA)
+
+> get-them-out@0.1.0 vfx:pack
+> node tools/pack-nixie.mjs
+

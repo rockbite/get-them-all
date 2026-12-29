@@ -1,0 +1,191 @@
+{
+  "matrix": [
+    {
+      "hz": 30,
+      "speed": 0.7,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 30,
+      "speed": 1.2,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 30,
+      "speed": 2.25,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 0.7,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 1.2,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 2.25,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 0.7,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 1.2,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 2.25,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    }
+  ],
+  "overlapDelayEffect": {
+    "waitAfterCommittedTurn": 0.6,
+    "baselinePlanAllowsLongPlanningPauses": true,
+    "allNineDelayedRunsPass": true,
+    "allNineImmediateRunsLose": true,
+    "testedSharedSafePauseWindow": [
+      0,
+      1
+    ],
+    "note": "0, .3, .6 and 1s pauses after the advance command all pass at .7/1.2/2.25rad/s. The .6s proof fails for the immediate counterpart across all nine speed/cadence cases."
+  },
+  "missedDelayedHandoff": {
+    "rescued": 0,
+    "lost": 1,
+    "passed": false
+  }
+}

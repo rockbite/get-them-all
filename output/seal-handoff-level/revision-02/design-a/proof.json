@@ -1,0 +1,833 @@
+{
+  "idle120": {
+    "rescued": 0,
+    "lost": 0,
+    "allRiding": true
+  },
+  "plans": {
+    "correct": {
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 25.717,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    "mirrored": {
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 25.717,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 1,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        }
+      ]
+    },
+    "repeatFirstHandoff": {
+      "rescued": 2,
+      "lost": 1,
+      "elapsed": 15.667,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "attacking"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    "leaveHazardRouteOpen": {
+      "rescued": 0,
+      "lost": 1,
+      "elapsed": 8.867,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 0,
+          "motion": "attacking"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    "wrongFinalDirection": {
+      "rescued": 2,
+      "lost": 1,
+      "elapsed": 25.467,
+      "zombies": [
+        {
+          "area": "exit",
+          "pocket": 2,
+          "motion": "attacking"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    "rescueHazardFirst": {
+      "rescued": 2,
+      "lost": 1,
+      "elapsed": 30.783,
+      "zombies": [
+        {
+          "area": "exit",
+          "pocket": 2,
+          "motion": "attacking"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    }
+  },
+  "matrix": [
+    {
+      "speed": 0.5,
+      "dt": 0.03333333333333333,
+      "wait": 4,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 40.733,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.5,
+      "dt": 0.03333333333333333,
+      "wait": 8,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 56.733,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.5,
+      "dt": 0.03333333333333333,
+      "wait": 60,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 264.733,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.5,
+      "dt": 0.016666666666666666,
+      "wait": 4,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 40.633,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.5,
+      "dt": 0.016666666666666666,
+      "wait": 8,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 56.633,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.5,
+      "dt": 0.016666666666666666,
+      "wait": 60,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 264.633,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.5,
+      "dt": 0.008333333333333333,
+      "wait": 4,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 40.583,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.5,
+      "dt": 0.008333333333333333,
+      "wait": 8,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 56.583,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.5,
+      "dt": 0.008333333333333333,
+      "wait": 60,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 264.583,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.7,
+      "dt": 0.03333333333333333,
+      "wait": 4,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 33.9,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.7,
+      "dt": 0.03333333333333333,
+      "wait": 8,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 49.9,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.7,
+      "dt": 0.03333333333333333,
+      "wait": 60,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 257.9,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.7,
+      "dt": 0.016666666666666666,
+      "wait": 4,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 33.833,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.7,
+      "dt": 0.016666666666666666,
+      "wait": 8,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 49.833,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.7,
+      "dt": 0.016666666666666666,
+      "wait": 60,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 257.833,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.7,
+      "dt": 0.008333333333333333,
+      "wait": 4,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 33.8,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.7,
+      "dt": 0.008333333333333333,
+      "wait": 8,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 49.8,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 0.7,
+      "dt": 0.008333333333333333,
+      "wait": 60,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 257.8,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 1.2,
+      "dt": 0.03333333333333333,
+      "wait": 4,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 26.767,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 1.2,
+      "dt": 0.03333333333333333,
+      "wait": 8,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 42.767,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 1.2,
+      "dt": 0.03333333333333333,
+      "wait": 60,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 250.767,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 1.2,
+      "dt": 0.016666666666666666,
+      "wait": 4,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 26.717,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 1.2,
+      "dt": 0.016666666666666666,
+      "wait": 8,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 42.717,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 1.2,
+      "dt": 0.016666666666666666,
+      "wait": 60,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 250.717,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 1.2,
+      "dt": 0.008333333333333333,
+      "wait": 4,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 26.692,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 1.2,
+      "dt": 0.008333333333333333,
+      "wait": 8,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 42.692,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 1.2,
+      "dt": 0.008333333333333333,
+      "wait": 60,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 250.692,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 2.25,
+      "dt": 0.03333333333333333,
+      "wait": 4,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 22.1,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 2.25,
+      "dt": 0.03333333333333333,
+      "wait": 8,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 38.1,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 2.25,
+      "dt": 0.03333333333333333,
+      "wait": 60,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 246.1,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 2.25,
+      "dt": 0.016666666666666666,
+      "wait": 4,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 22.05,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 2.25,
+      "dt": 0.016666666666666666,
+      "wait": 8,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 38.05,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 2.25,
+      "dt": 0.016666666666666666,
+      "wait": 60,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 246.05,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 2.25,
+      "dt": 0.008333333333333333,
+      "wait": 4,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 22.042,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 2.25,
+      "dt": 0.008333333333333333,
+      "wait": 8,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 38.042,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    },
+    {
+      "speed": 2.25,
+      "dt": 0.008333333333333333,
+      "wait": 60,
+      "rescued": 4,
+      "lost": 0,
+      "elapsed": 246.042,
+      "zombies": [
+        {
+          "area": "wheel",
+          "pocket": 2,
+          "motion": "riding"
+        },
+        {
+          "area": "wheel",
+          "pocket": 3,
+          "motion": "riding"
+        }
+      ]
+    }
+  ]
+}

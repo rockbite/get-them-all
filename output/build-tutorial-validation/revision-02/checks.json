@@ -1,0 +1,56 @@
+{
+  "result": {
+    "active": true,
+    "screen": "result",
+    "gems": "1.2000000000000002e1",
+    "remainedOpenUntilContinue": true
+  },
+  "arrival": {
+    "tutorial": {
+      "step": "arriving",
+      "target": null
+    },
+    "phases": {
+      "arriving": 12
+    }
+  },
+  "ready": {
+    "elapsedMs": 5158,
+    "tutorial": {
+      "step": "ready",
+      "target": "marker"
+    },
+    "phases": {
+      "idle": 12
+    }
+  },
+  "shortfall": {
+    "gems": "0",
+    "action": {
+      "label": "Build Turntable: 15 Gems",
+      "enabled": true,
+      "bounds": {
+        "x": 49.22016618348614,
+        "y": 734.2702774689702,
+        "width": 291.54165416320296,
+        "height": 61.90267999355683
+      }
+    },
+    "partsBefore": 0,
+    "partsAfter": 0,
+    "gemsAfter": "0",
+    "dialogRemainsOpen": true
+  },
+  "viewports": [
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "reducedMotion": true
+    }
+  ],
+  "pageErrors": []
+}

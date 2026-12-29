@@ -1,0 +1,607 @@
+{
+  "id": 15,
+  "speed": 1.2,
+  "solution": [
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 0,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 0,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 3,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 3,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 0,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 3,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 0,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 3,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 0,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 1,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 1,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 0,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 1,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    }
+  ],
+  "mirrored": [
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 2,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 4,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 4,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 4,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 4,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 2,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 3,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 3,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 4,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 3,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 4,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 2,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 3,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 4,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 4,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 2,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 2,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 4,
+      "degrees": 90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 2,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 4,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 4,
+      "degrees": -90
+    },
+    {
+      "wait": 6
+    }
+  ],
+  "failures": {
+    "delayed-reverse-2": [
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 1,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 1,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 1,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      }
+    ],
+    "delayed-omit-2": [
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 1,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 1,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": -90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 1,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 6
+      }
+    ]
+  }
+}

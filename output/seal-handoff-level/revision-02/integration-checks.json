@@ -1,0 +1,11 @@
+{
+  "puzzlesVerified": 11,
+  "focusedGameTests": 168,
+  "focusedFailures": 0,
+  "typecheck": "passed",
+  "productionBundle": "passed",
+  "originalTenLayouts": "identical to HEAD",
+  "originalSolutionRecords": "unchanged",
+  "scope": "level 11 data, recorded solutions, verifier, focused tests and documentation",
+  "browser": "mouse and touch each rescue4/4; unsafe merge loses4; zero page errors; localStorage unchanged"
+}

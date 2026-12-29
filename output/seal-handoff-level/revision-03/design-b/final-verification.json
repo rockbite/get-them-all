@@ -1,0 +1,137 @@
+[
+  {
+    "name": "correct",
+    "dt": 0.03333333333333333,
+    "speed": 0.7,
+    "time": 96.79999999999707,
+    "rescued": 12,
+    "lost": 0
+  },
+  {
+    "name": "correct",
+    "dt": 0.03333333333333333,
+    "speed": 1.2,
+    "time": 79.39999999999806,
+    "rescued": 12,
+    "lost": 0
+  },
+  {
+    "name": "correct",
+    "dt": 0.03333333333333333,
+    "speed": 2.25,
+    "time": 67.63333333333206,
+    "rescued": 12,
+    "lost": 0
+  },
+  {
+    "name": "correct",
+    "dt": 0.016666666666666666,
+    "speed": 0.7,
+    "time": 96.48333333332914,
+    "rescued": 12,
+    "lost": 0
+  },
+  {
+    "name": "correct",
+    "dt": 0.016666666666666666,
+    "speed": 1.2,
+    "time": 79.0999999999968,
+    "rescued": 12,
+    "lost": 0
+  },
+  {
+    "name": "correct",
+    "dt": 0.016666666666666666,
+    "speed": 2.25,
+    "time": 67.61666666666412,
+    "rescued": 12,
+    "lost": 0
+  },
+  {
+    "name": "correct",
+    "dt": 0.008333333333333333,
+    "speed": 0.7,
+    "time": 96.47500000002285,
+    "rescued": 12,
+    "lost": 0
+  },
+  {
+    "name": "correct",
+    "dt": 0.008333333333333333,
+    "speed": 1.2,
+    "time": 79.10000000000902,
+    "rescued": 12,
+    "lost": 0
+  },
+  {
+    "name": "correct",
+    "dt": 0.008333333333333333,
+    "speed": 2.25,
+    "time": 67.61666666666655,
+    "rescued": 12,
+    "lost": 0
+  },
+  {
+    "name": "wrong-first-source-turn",
+    "speed": 0.7,
+    "time": 57.04999999999804,
+    "rescued": 0,
+    "lost": 1
+  },
+  {
+    "name": "wrong-first-source-turn",
+    "speed": 1.2,
+    "time": 48.083333333331886,
+    "rescued": 0,
+    "lost": 1
+  },
+  {
+    "name": "wrong-first-source-turn",
+    "speed": 2.25,
+    "time": 42.14999999999889,
+    "rescued": 0,
+    "lost": 1
+  },
+  {
+    "name": "wrong-second-source-turn",
+    "speed": 0.7,
+    "time": 57.04999999999804,
+    "rescued": 0,
+    "lost": 1
+  },
+  {
+    "name": "wrong-second-source-turn",
+    "speed": 1.2,
+    "time": 48.083333333331886,
+    "rescued": 0,
+    "lost": 1
+  },
+  {
+    "name": "wrong-second-source-turn",
+    "speed": 2.25,
+    "time": 42.14999999999889,
+    "rescued": 0,
+    "lost": 1
+  },
+  {
+    "name": "wrong-return-direction",
+    "speed": 0.7,
+    "time": 70.54999999999728,
+    "rescued": 0,
+    "lost": 1
+  },
+  {
+    "name": "wrong-return-direction",
+    "speed": 1.2,
+    "time": 57.899999999997995,
+    "rescued": 0,
+    "lost": 1
+  },
+  {
+    "name": "wrong-return-direction",
+    "speed": 2.25,
+    "time": 49.5833333333318,
+    "rescued": 0,
+    "lost": 1
+  }
+]

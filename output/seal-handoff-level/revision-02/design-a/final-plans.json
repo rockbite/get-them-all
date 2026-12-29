@@ -1,0 +1,246 @@
+{
+  "correct": [
+    {
+      "wheel": 1,
+      "degrees": -45
+    },
+    {
+      "wheel": 0,
+      "degrees": -45
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": 90
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": -180
+    },
+    {
+      "wait": 8
+    }
+  ],
+  "mirrored": [
+    {
+      "wheel": 1,
+      "degrees": -45
+    },
+    {
+      "wheel": 0,
+      "degrees": -45
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 0,
+      "degrees": -90
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    },
+    {
+      "wheel": 0,
+      "degrees": -90
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 8
+    }
+  ],
+  "repeatFirstHandoff": [
+    {
+      "wheel": 1,
+      "degrees": -45
+    },
+    {
+      "wheel": 0,
+      "degrees": -45
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 0,
+      "degrees": 180
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 8
+    }
+  ],
+  "leaveHazardRouteOpen": [
+    {
+      "wheel": 1,
+      "degrees": -45
+    },
+    {
+      "wheel": 0,
+      "degrees": -45
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 0,
+      "degrees": 180
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 8
+    }
+  ],
+  "wrongFinalDirection": [
+    {
+      "wheel": 1,
+      "degrees": -45
+    },
+    {
+      "wheel": 0,
+      "degrees": -45
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": 90
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 8
+    }
+  ],
+  "rescueHazardFirst": [
+    {
+      "wheel": 1,
+      "degrees": -45
+    },
+    {
+      "wheel": 0,
+      "degrees": -45
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 4
+    },
+    {
+      "wheel": 1,
+      "degrees": 180
+    },
+    {
+      "wait": 8
+    }
+  ]
+}

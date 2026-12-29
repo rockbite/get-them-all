@@ -1,0 +1,32 @@
+matrix 30 0.7 true 12 0
+matrix 30 1.2 true 12 0
+matrix 30 2.25 true 12 0
+matrix 60 0.7 true 12 0
+matrix 60 1.2 true 12 0
+matrix 60 2.25 true 12 0
+matrix 120 0.7 true 12 0
+matrix 120 1.2 true 12 0
+matrix 120 2.25 true 12 0
+wait 4 true 12 0
+wait 6 true 12 0
+wait 10 true 12 0
+wait 60 true 12 0
+failures [
+  { at: 2, type: 'reverse', delay: 12, lossAt: 14, lost: 1 },
+  { at: 5, type: 'reverse', delay: 9, lossAt: 14, lost: 1 },
+  { at: 4, type: 'reverse', delay: 5, lossAt: 9, lost: 1 },
+  { at: 1, type: 'reverse', delay: 4, lossAt: 5, lost: 1 },
+  { at: 4, type: 'omit', delay: 4, lossAt: 8, lost: 1 },
+  { at: 1, type: 'omit', delay: 3, lossAt: 4, lost: 1 },
+  { at: 2, type: 'omit', delay: 3, lossAt: 5, lost: 1 },
+  { at: 6, type: 'reverse', delay: 3, lossAt: 9, lost: 1 }
+]
+{
+  first: 9,
+  shortest: 17,
+  omittedControls: [
+    { omitted: 0, proof: [Object] },
+    { omitted: 2, proof: [Object] },
+    { omitted: 3, proof: [Object] }
+  ]
+}

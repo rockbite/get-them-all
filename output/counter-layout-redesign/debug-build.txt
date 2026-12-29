@@ -1,0 +1,69 @@
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - import "./tools/audio-mix" without a file extension (vite.config.ts:2:32). Add the file extension
+  - import "./MusicBlocks" without a file extension (src/audio/MusicSettings.ts:1:80). Add the file extension
+  - import "./CueCatalog" without a file extension (src/audio/CueMixSettings.ts:1:24). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 1099 modules transformed.
+rendering chunks...
+computing gzip size...
+../../../../private/tmp/gto-counter-layout-redesign/index.html                                       1.95 kB │ gzip:   0.65 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/master-limiter.worklet-CXpDCUP3.js        5.42 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/logo-B2jGa-ZW.webp                        7.09 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/intro-DUEHRGlE.mp4                       71.53 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/index-DHSZt8Vt.css                        1.42 kB │ gzip:   0.62 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/webworkerAll-BTaWoXJ9.js                  0.05 kB │ gzip:   0.06 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/web-GNwLxOMG.js                           0.12 kB │ gzip:   0.12 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/getTextureBatchBindGroup-CCXfkCDv.js      0.34 kB │ gzip:   0.26 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/rolldown-runtime-XKyaHtl9.js              0.72 kB │ gzip:   0.42 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/web-CM_KgaUW.js                           0.84 kB │ gzip:   0.40 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/RescuePlaytest-B5ZvCoTb.js                0.96 kB │ gzip:   0.59 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/Cache-4agDQcrK.js                         1.10 kB │ gzip:   0.55 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/StartupScreen-Bc68psmg.js                 2.49 kB │ gzip:   1.18 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/constants-FDmoybNx.js                     3.19 kB │ gzip:   1.12 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/StoreUpdateDialog-BL2eUxUV.js             3.45 kB │ gzip:   1.86 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/CrashReporting-BKdfSSLe.js                5.35 kB │ gzip:   2.20 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/canvasUtils-B0PSHfo5.js                   6.19 kB │ gzip:   2.08 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/dist-C5suvwuS.js                          7.74 kB │ gzip:   3.08 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/localization-DWQ16iQ5.js                  8.56 kB │ gzip:   3.90 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/getTexelRangeRects-DuP1RPCf.js           11.44 kB │ gzip:   3.01 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/DOMPipe-CF6jTswa.js                      14.71 kB │ gzip:   4.61 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/init-C85t5lzg.js                         15.40 kB │ gzip:   4.73 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/GCManagedHash-A0eQtRYS.js                19.32 kB │ gzip:   6.28 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/init-9KYE-SX2.js                         23.78 kB │ gzip:   8.21 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/HudKit-MBjcRypX.js                       26.89 kB │ gzip:   9.99 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/CanvasRenderer-DLtcoUhg.js               27.32 kB │ gzip:   8.00 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/browserAll-C9LfhMam.js                   29.03 kB │ gzip:   7.26 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/BitmapFont-Bjw4aRnr.js                   33.48 kB │ gzip:  11.17 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/Filter-nrYm8ZNQ.js                       42.29 kB │ gzip:  12.11 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/RescueLayout-XUgRIo4j.js                 42.80 kB │ gzip:   6.99 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/RenderTargetSystem-B6e2BD3v.js           59.86 kB │ gzip:  16.82 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/WebGPURenderer-XmoyBG4X.js               60.79 kB │ gzip:  17.41 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/GraphicsContext-BaiRqju6.js              62.27 kB │ gzip:  20.81 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/index-dbKm8oV4.js                        71.50 kB │ gzip:  24.25 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/CanvasPool-UaVMO-2h.js                   74.33 kB │ gzip:  24.19 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/WebGLRenderer-CFj6Imtl.js                76.05 kB │ gzip:  20.83 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/zh-D3AJ9cBx.js                           84.51 kB │ gzip:  35.14 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/tr-KNMrIcd6.js                           89.06 kB │ gzip:  31.66 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/de-BFiXpHV4.js                           89.44 kB │ gzip:  31.77 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/pt-BR-BxrKFFBR.js                        89.68 kB │ gzip:  31.37 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/spanish-Dl6iArKx.js                      90.05 kB │ gzip:  31.47 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/it-DD3iEbyE.js                           90.07 kB │ gzip:  31.08 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/fr-BmZanQzL.js                           92.52 kB │ gzip:  31.76 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/pl-CCMyUN-e.js                           92.77 kB │ gzip:  33.29 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/ko-BKBF0Uzu.js                           94.02 kB │ gzip:  35.30 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/attachRescueDebug-B0rztMZ8.js            97.36 kB │ gzip:  23.39 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/ja-j1bFD7Ld.js                          100.68 kB │ gzip:  36.31 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/ar-DZ2m6BY6.js                          114.18 kB │ gzip:  36.19 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/armenian-D0DKfy8X.js                    121.76 kB │ gzip:  37.61 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/ru-CdQLQW4B.js                          122.43 kB │ gzip:  39.10 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/uk-C9_rYNZn.js                          122.90 kB │ gzip:  39.03 kB
+../../../../private/tmp/gto-counter-layout-redesign/assets/main-FuHXSXbu.js                      1,671.30 kB │ gzip: 455.69 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 363ms

@@ -1,0 +1,50 @@
+{
+  "first": {
+    "found": true,
+    "solution": 9,
+    "states": 2802
+  },
+  "shortest": {
+    "found": true,
+    "solution": 19,
+    "states": 23031
+  },
+  "probes": [
+    {
+      "kind": "omit-control",
+      "omit": 0,
+      "found": false,
+      "states": 6,
+      "capped": false
+    },
+    {
+      "kind": "omit-control",
+      "omit": 2,
+      "found": false,
+      "states": 24,
+      "capped": false
+    },
+    {
+      "kind": "omit-control",
+      "omit": 3,
+      "found": false,
+      "states": 3738,
+      "capped": false
+    },
+    {
+      "kind": "omit-control",
+      "omit": 4,
+      "found": false,
+      "states": 2739,
+      "capped": false
+    }
+  ],
+  "firstReal": [
+    4,
+    0
+  ],
+  "shortestReal": [
+    12,
+    0
+  ]
+}

@@ -1,0 +1,3442 @@
+{
+  "date": "2026-12-28",
+  "method": "Real CDP touch input in isolated Chromium contexts with a fixed local debug build. Debug snapshots inspect state only; no solve or state injection used for full rescue.",
+  "saveScope": "Direct puzzle links use disposable temporary campaign progress; user storage untouched.",
+  "initial": {
+    "active": true,
+    "screen": "playing",
+    "level": 17,
+    "rescued": 0,
+    "lost": 0,
+    "total": 12,
+    "moves": 0,
+    "angles": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "delayedDrives": [
+      {
+        "driver": 0,
+        "follower": 2,
+        "delay": 2,
+        "pendingRadians": 0,
+        "pendingTravel": 0,
+        "pendingPositiveRadians": 0,
+        "pendingNegativeRadians": 0,
+        "nextSeconds": 0,
+        "nextDirection": 0,
+        "angularSpeed": 0
+      }
+    ],
+    "gems": "1.9200000000000008e2",
+    "population": 192,
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      },
+      {
+        "id": 11,
+        "status": "completed"
+      },
+      {
+        "id": 12,
+        "status": "completed"
+      },
+      {
+        "id": 13,
+        "status": "completed"
+      },
+      {
+        "id": 14,
+        "status": "completed"
+      },
+      {
+        "id": 15,
+        "status": "completed"
+      },
+      {
+        "id": 16,
+        "status": "completed"
+      },
+      {
+        "id": 17,
+        "status": "available"
+      }
+    ]
+  },
+  "completed": {
+    "active": true,
+    "screen": "result",
+    "level": 17,
+    "rescued": 12,
+    "lost": 0,
+    "total": 12,
+    "moves": 20,
+    "angles": [
+      0.09371712285312656,
+      -1.4838207850093081,
+      -0.09371712285321049,
+      3.2492396385927598,
+      -4.444158649166637
+    ],
+    "delayedDrives": [
+      {
+        "driver": 0,
+        "follower": 2,
+        "delay": 2,
+        "pendingRadians": 0,
+        "pendingTravel": 0,
+        "pendingPositiveRadians": 0,
+        "pendingNegativeRadians": 0,
+        "nextSeconds": 0,
+        "nextDirection": 0,
+        "angularSpeed": 0
+      }
+    ],
+    "gems": "2.040000000000001e2",
+    "population": 204,
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      },
+      {
+        "id": 11,
+        "status": "completed"
+      },
+      {
+        "id": 12,
+        "status": "completed"
+      },
+      {
+        "id": 13,
+        "status": "completed"
+      },
+      {
+        "id": 14,
+        "status": "completed"
+      },
+      {
+        "id": 15,
+        "status": "completed"
+      },
+      {
+        "id": 16,
+        "status": "completed"
+      },
+      {
+        "id": 17,
+        "status": "completed"
+      }
+    ]
+  },
+  "referencePlan": "timed-proof.overlap: A commits its turn before D is prepared, with a 0.6-second recorded gap.",
+  "checkpoints": [
+    {
+      "turn": 1,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 1,
+      "angles": [
+        -1.595771822237885,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 1.595771822237885,
+          "pendingTravel": 1.595771822237885,
+          "pendingPositiveRadians": 1.595771822237885,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0.5,
+          "nextDirection": 1,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 2,
+      "angles": [
+        -1.595771822237885,
+        -1.5639681724426713,
+        1.595771822237801,
+        0,
+        0
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 3,
+      "angles": [
+        -1.595771822237885,
+        -3.1279322810905525,
+        1.595771822237801,
+        0,
+        0
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 4,
+      "angles": [
+        -1.595771822237885,
+        -3.1279322810905525,
+        1.595771822237801,
+        0,
+        -1.5871488376975367
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 5,
+      "angles": [
+        0.012358264204265092,
+        -3.1279322810905525,
+        1.595771822237801,
+        0,
+        -1.5871488376975367
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": -1.6081300864421495,
+          "pendingTravel": 1.6081300864421495,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 1.6081300864421495,
+          "nextSeconds": 0.9833333333333343,
+          "nextDirection": -1,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 6,
+      "angles": [
+        0.012358264204265092,
+        -3.1279322810905525,
+        0.41507318153028083,
+        -1.5644410422881763,
+        -1.5871488376975367
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": -0.4274314457346293,
+          "pendingTravel": 0.4274314457346293,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0.4274314457346293,
+          "nextSeconds": 0,
+          "nextDirection": -1,
+          "angularSpeed": -1.6162475375384022
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 7,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 7,
+      "angles": [
+        -1.5547617293402032,
+        -3.1279322810905525,
+        -0.012358264204349025,
+        -1.5644410422881763,
+        -1.5871488376975367
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 1.5671199935444682,
+          "pendingTravel": 1.6406497025950635,
+          "pendingPositiveRadians": 1.6038848480697658,
+          "pendingNegativeRadians": 0.03676485452529765,
+          "nextSeconds": 0.8833333333333329,
+          "nextDirection": 1,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 8,
+      "angles": [
+        -1.5547617293402032,
+        -4.691504091404896,
+        1.5547617293401192,
+        -1.5644410422881763,
+        -1.5871488376975367
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 9,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 9,
+      "angles": [
+        -3.1225413865016844,
+        -4.691504091404896,
+        1.5547617293401192,
+        -1.5644410422881763,
+        -1.5871488376975367
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 1.5677796571614813,
+          "pendingTravel": 1.641161153898367,
+          "pendingPositiveRadians": 1.6044704055299241,
+          "pendingNegativeRadians": 0.03669074836844288,
+          "nextSeconds": 0.8833333333333329,
+          "nextDirection": 1,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 10,
+      "angles": [
+        -3.1225413865016844,
+        -3.087687158296797,
+        3.1225413865016005,
+        -1.5644410422881763,
+        -1.5871488376975367
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 11,
+      "angles": [
+        -3.1225413865016844,
+        -1.4838207850093081,
+        3.1225413865016005,
+        -1.5644410422881763,
+        -1.5871488376975367
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 12,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 12,
+      "angles": [
+        -1.5145560624230037,
+        -1.4838207850093081,
+        3.1225413865016005,
+        -1.5644410422881763,
+        -1.5871488376975367
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": -1.6079853240786808,
+          "pendingTravel": 1.6079853240786808,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 1.6079853240786808,
+          "nextSeconds": 0.9833333333333343,
+          "nextDirection": -1,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 13,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 13,
+      "angles": [
+        0.09371712285312656,
+        -1.4838207850093081,
+        1.5145560624229197,
+        -1.5644410422881763,
+        -1.5871488376975367
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": -1.60827318527613,
+          "pendingTravel": 1.60827318527613,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 1.60827318527613,
+          "nextSeconds": 0.9833333333333201,
+          "nextDirection": -1,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 14,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 14,
+      "angles": [
+        0.09371712285312656,
+        -1.4838207850093081,
+        -0.09371712285321049,
+        -1.5644410422881763,
+        0.017036312940551288
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 15,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 15,
+      "angles": [
+        0.09371712285312656,
+        -1.4838207850093081,
+        -0.09371712285321049,
+        0.04030430093598925,
+        0.017036312940551288
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 16,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 16,
+      "angles": [
+        0.09371712285312656,
+        -1.4838207850093081,
+        -0.09371712285321049,
+        1.644808347580053,
+        0.017036312940551288
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 17,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 17,
+      "angles": [
+        0.09371712285312656,
+        -1.4838207850093081,
+        -0.09371712285321049,
+        3.2492396385927598,
+        0.017036312940551288
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 18,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 4,
+      "lost": 0,
+      "total": 12,
+      "moves": 18,
+      "angles": [
+        0.09371712285312656,
+        -1.4838207850093081,
+        -0.09371712285321049,
+        3.2492396385927598,
+        -1.5356066354115048
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 19,
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 8,
+      "lost": 0,
+      "total": 12,
+      "moves": 19,
+      "angles": [
+        0.09371712285312656,
+        -1.4838207850093081,
+        -0.09371712285321049,
+        3.2492396385927598,
+        -3.0673182788264004
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    {
+      "turn": 20,
+      "active": true,
+      "screen": "result",
+      "level": 17,
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "moves": 20,
+      "angles": [
+        0.09371712285312656,
+        -1.4838207850093081,
+        -0.09371712285321049,
+        3.2492396385927598,
+        -4.444158649166637
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "2.040000000000001e2",
+      "population": 204,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "completed"
+        }
+      ]
+    }
+  ],
+  "touchDurations": [
+    {
+      "turn": 1,
+      "wheel": 0,
+      "milliseconds": 1574
+    },
+    {
+      "turn": 2,
+      "wheel": 1,
+      "milliseconds": 1148
+    },
+    {
+      "turn": 3,
+      "wheel": 1,
+      "milliseconds": 1148
+    },
+    {
+      "turn": 4,
+      "wheel": 4,
+      "milliseconds": 1114
+    },
+    {
+      "turn": 5,
+      "wheel": 0,
+      "milliseconds": 1047
+    },
+    {
+      "turn": 6,
+      "wheel": 3,
+      "milliseconds": 1150
+    },
+    {
+      "turn": 7,
+      "wheel": 0,
+      "milliseconds": 1147
+    },
+    {
+      "turn": 8,
+      "wheel": 1,
+      "milliseconds": 1147
+    },
+    {
+      "turn": 9,
+      "wheel": 0,
+      "milliseconds": 1150
+    },
+    {
+      "turn": 10,
+      "wheel": 1,
+      "milliseconds": 1045
+    },
+    {
+      "turn": 11,
+      "wheel": 1,
+      "milliseconds": 1048
+    },
+    {
+      "turn": 12,
+      "wheel": 0,
+      "milliseconds": 1049
+    },
+    {
+      "turn": 13,
+      "wheel": 0,
+      "milliseconds": 1047
+    },
+    {
+      "turn": 14,
+      "wheel": 4,
+      "milliseconds": 1049
+    },
+    {
+      "turn": 15,
+      "wheel": 3,
+      "milliseconds": 1050
+    },
+    {
+      "turn": 16,
+      "wheel": 3,
+      "milliseconds": 1079
+    },
+    {
+      "turn": 17,
+      "wheel": 3,
+      "milliseconds": 1049
+    },
+    {
+      "turn": 18,
+      "wheel": 4,
+      "milliseconds": 1863
+    },
+    {
+      "turn": 19,
+      "wheel": 4,
+      "milliseconds": 1849
+    }
+  ],
+  "automationNote": {
+    "message": "The game completed and stopped its doors during the final gesture before its requested angle. The angle-only helper subsequently reported a target miss; the observed 12/12 result, zero losses, 20 moves and normal settlement establish completion.",
+    "helperMessage": "Error: Touch target missed 4"
+  },
+  "followerInputIgnored": {
+    "before": {
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 0,
+      "angles": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    "after": {
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 0,
+      "angles": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    }
+  },
+  "pauseCheck": {
+    "start": {
+      "active": true,
+      "screen": "exit",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 1,
+      "angles": [
+        -1.5740735086339168,
+        0,
+        0.5145641678951199,
+        0,
+        0
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 1.0595093407387957,
+          "pendingTravel": 1.0595093407387957,
+          "pendingPositiveRadians": 1.0595093407387957,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 1,
+          "angularSpeed": 0.5377640257880101
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    "end": {
+      "active": true,
+      "screen": "exit",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 1,
+      "angles": [
+        -1.5740735086339168,
+        0,
+        0.5145641678951199,
+        0,
+        0
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 1.0595093407387957,
+          "pendingTravel": 1.0595093407387957,
+          "pendingPositiveRadians": 1.0595093407387957,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 1,
+          "angularSpeed": 0.5377640257880101
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    "resumed": {
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 1,
+      "angles": [
+        -1.5740735086339168,
+        0,
+        0.5145641678951199,
+        0,
+        0
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 1.0595093407387957,
+          "pendingTravel": 1.0595093407387957,
+          "pendingPositiveRadians": 1.0595093407387957,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 1,
+          "angularSpeed": 0.5377640257880101
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    }
+  },
+  "reversal": {
+    "queued": {
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 0,
+      "angles": [
+        0.012733699978486952,
+        0,
+        -0.31508600023768385,
+        0,
+        0
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0.30235230025919557,
+          "pendingTravel": 1.327544807490781,
+          "pendingPositiveRadians": 0.8149485538749882,
+          "pendingNegativeRadians": 0.5125962536157926,
+          "nextSeconds": 0,
+          "nextDirection": -1,
+          "angularSpeed": -0.598853248658795
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    "resolved": {
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "moves": 0,
+      "angles": [
+        0.012733699978486952,
+        0,
+        -0.012733699978484343,
+        0,
+        0
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    }
+  },
+  "freshReset": {
+    "active": true,
+    "screen": "playing",
+    "level": 17,
+    "rescued": 0,
+    "lost": 0,
+    "total": 12,
+    "moves": 0,
+    "angles": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "delayedDrives": [
+      {
+        "driver": 0,
+        "follower": 2,
+        "delay": 2,
+        "pendingRadians": 0,
+        "pendingTravel": 0,
+        "pendingPositiveRadians": 0,
+        "pendingNegativeRadians": 0,
+        "nextSeconds": 0,
+        "nextDirection": 0,
+        "angularSpeed": 0
+      }
+    ],
+    "gems": "1.9200000000000008e2",
+    "population": 192,
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      },
+      {
+        "id": 11,
+        "status": "completed"
+      },
+      {
+        "id": 12,
+        "status": "completed"
+      },
+      {
+        "id": 13,
+        "status": "completed"
+      },
+      {
+        "id": 14,
+        "status": "completed"
+      },
+      {
+        "id": 15,
+        "status": "completed"
+      },
+      {
+        "id": 16,
+        "status": "completed"
+      },
+      {
+        "id": 17,
+        "status": "available"
+      }
+    ]
+  },
+  "slowOverlap": {
+    "evidence": "slow-overlap-touch-attempt.json",
+    "result": {
+      "active": true,
+      "screen": "playing",
+      "level": 17,
+      "rescued": 0,
+      "lost": 1,
+      "total": 12,
+      "moves": 6,
+      "angles": [
+        0.01304920436564698,
+        -3.1908595673651092,
+        -0.01304920436564698,
+        -1.0604866603407577,
+        -1.564980903976552
+      ],
+      "delayedDrives": [
+        {
+          "driver": 0,
+          "follower": 2,
+          "delay": 2,
+          "pendingRadians": 0,
+          "pendingTravel": 0,
+          "pendingPositiveRadians": 0,
+          "pendingNegativeRadians": 0,
+          "nextSeconds": 0,
+          "nextDirection": 0,
+          "angularSpeed": 0
+        }
+      ],
+      "gems": "1.9200000000000008e2",
+      "population": 192,
+      "levels": [
+        {
+          "id": 1,
+          "status": "completed"
+        },
+        {
+          "id": 2,
+          "status": "completed"
+        },
+        {
+          "id": 3,
+          "status": "completed"
+        },
+        {
+          "id": 4,
+          "status": "completed"
+        },
+        {
+          "id": 5,
+          "status": "completed"
+        },
+        {
+          "id": 6,
+          "status": "completed"
+        },
+        {
+          "id": 7,
+          "status": "completed"
+        },
+        {
+          "id": 8,
+          "status": "completed"
+        },
+        {
+          "id": 9,
+          "status": "completed"
+        },
+        {
+          "id": 10,
+          "status": "completed"
+        },
+        {
+          "id": 11,
+          "status": "completed"
+        },
+        {
+          "id": 12,
+          "status": "completed"
+        },
+        {
+          "id": 13,
+          "status": "completed"
+        },
+        {
+          "id": 14,
+          "status": "completed"
+        },
+        {
+          "id": 15,
+          "status": "completed"
+        },
+        {
+          "id": 16,
+          "status": "completed"
+        },
+        {
+          "id": 17,
+          "status": "available"
+        }
+      ]
+    },
+    "interpretation": "Slow input shrinks the optional overlap interval; independently reproduced in slow-gesture-audit.json. The patient D-first plan passes at 0.25 rad/s and with long pauses."
+  },
+  "shortPhone": {
+    "width": 375,
+    "height": 667,
+    "scrollWidth": 375,
+    "scrollHeight": 667
+  },
+  "desktop": {
+    "width": 1440,
+    "height": 1000,
+    "scrollWidth": 1440,
+    "scrollHeight": 1000
+  },
+  "map": {
+    "visibleLevels": [
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "level17": {
+      "id": 17,
+      "x": 286,
+      "y": 236,
+      "best": 12,
+      "total": 12
+    },
+    "cachePixels": {
+      "width": 571,
+      "height": 4096
+    }
+  },
+  "replayOpened": {
+    "active": true,
+    "screen": "playing",
+    "level": 17,
+    "rescued": 0,
+    "lost": 0,
+    "total": 12,
+    "moves": 0,
+    "angles": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "delayedDrives": [
+      {
+        "driver": 0,
+        "follower": 2,
+        "delay": 2,
+        "pendingRadians": 0,
+        "pendingTravel": 0,
+        "pendingPositiveRadians": 0,
+        "pendingNegativeRadians": 0,
+        "nextSeconds": 0,
+        "nextDirection": 0,
+        "angularSpeed": 0
+      }
+    ],
+    "gems": "2.040000000000001e2",
+    "population": 204,
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      },
+      {
+        "id": 11,
+        "status": "completed"
+      },
+      {
+        "id": 12,
+        "status": "completed"
+      },
+      {
+        "id": 13,
+        "status": "completed"
+      },
+      {
+        "id": 14,
+        "status": "completed"
+      },
+      {
+        "id": 15,
+        "status": "completed"
+      },
+      {
+        "id": 16,
+        "status": "completed"
+      },
+      {
+        "id": 17,
+        "status": "completed"
+      }
+    ]
+  },
+  "existing16": {
+    "level": 16,
+    "delayedDrives": []
+  },
+  "visualReview": "Initial and pending board, countdown, both queued directions, exit preview, handoff, full rescue, 375\u00d7667 and 1440\u00d71000 fit, returned park and 17-gate map inspected.",
+  "pageErrors": [],
+  "passed": true
+}

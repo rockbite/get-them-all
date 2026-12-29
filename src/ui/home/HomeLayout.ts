@@ -18,7 +18,7 @@ export function homeFrame(host: HTMLElement, page: 'build' | 'rescue' = 'rescue'
   const top = parseFloat(style.getPropertyValue('--hud-top')) / scale || 0;
   const bottom = hudBottomInset(style, scale);
   const navigationY = height - bottom - (page === 'build' ? 82 : 8);
-  const contentTop = top + (page === 'build' ? 56 : 92);
+  const contentTop = top + 68;
   return { pixelsPerUnit: scale, height, top, bottom, navigationY, contentTop,
     contentHeight: Math.max(1, navigationY - contentTop - 8) };
 }

@@ -5,7 +5,7 @@ import { PNG } from 'pngjs';
 const source = new URL('../assets/raw/hud/', import.meta.url);
 const output = new URL('../public/assets/generated/', import.meta.url);
 const density = 2;
-const width = 2048; // Two columns of shelves keep the atlas well inside the 4096-pixel limit.
+const width = 2048;
 const gutter = 2;
 
 function guide(image, vertical, padding = false) {
@@ -27,8 +27,10 @@ function guide(image, vertical, padding = false) {
 }
 
 const items = [];
-let x = gutter, y = gutter, row = 0;
-// Shelf-pack the tallest sprites first so each row wastes little height. Keep the atlas within 4096 pixels.
+const shelves = [];
+let atlasHeight = 0;
+// Tallest-first shelves, with smaller sprites filling the best remaining gap in an earlier row.
+// Reusing those gaps keeps the full-resolution artwork inside the phone texture limit.
 const sources = readdirSync(source).filter(name => name.endsWith('.png')).sort().map(file => {
   const image = PNG.sync.read(readFileSync(new URL(file, source)));
   const border = file.endsWith('.9.png') ? 1 : 0;
@@ -45,8 +47,19 @@ for (const { file, image, border, w, h } of sources) {
     continue;
   }
   if (w + 2 * gutter > width) throw Error('Sprite exceeds atlas width: ' + file);
-  if (x + w + gutter > width) { x = gutter; y += row + 2 * gutter; row = 0; }
-  const frame = { x, y, w, h };
+  let shelf, remaining = Infinity;
+  for (const candidate of shelves) {
+    const gap = width - candidate.x - w - gutter;
+    if (candidate.height >= h && gap >= 0 && gap < remaining) {
+      shelf = candidate; remaining = gap;
+    }
+  }
+  if (!shelf) {
+    shelf = { x: gutter, y: atlasHeight + gutter, height: h };
+    shelves.push(shelf);
+    atlasHeight += h + 2 * gutter;
+  }
+  const frame = { x: shelf.x, y: shelf.y, w, h };
   const record = { frame };
   if (border) {
     const [left, right] = guide(image, false), [top, bottom] = guide(image, true);
@@ -57,10 +70,9 @@ for (const { file, image, border, w, h } of sources) {
   const item = { alias, record, image, border };
   items.push(item);
   placed.set(pixelsKey, item);
-  x += w + 2 * gutter;
-  row = Math.max(row, h);
+  shelf.x += w + 2 * gutter;
 }
-const atlas = new PNG({ width, height: y + row + gutter });
+const atlas = new PNG({ width, height: atlasHeight });
 if (atlas.height > 4096) throw Error('HUD atlas is ' + atlas.height + ' pixels tall; some phones cannot sample past 4096');
 const frames = {};
 for (const { alias, record, image, border, shared } of items) {

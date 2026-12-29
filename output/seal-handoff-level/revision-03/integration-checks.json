@@ -1,0 +1,17 @@
+{
+  "catalogSize": 12,
+  "allPuzzleProofs": "passed",
+  "focusedGameChecks": 189,
+  "catalogBoundaryRecheck": "9/9 passed after stale ID test fix",
+  "typecheck": "passed",
+  "releaseBuild": "passed",
+  "browserTouch": {
+    "rescued": 12,
+    "lost": 0,
+    "drags": 19,
+    "errors": 0
+  },
+  "saveIsolation": true,
+  "prior11BoardsUnchanged": true,
+  "previewPort": 5194
+}

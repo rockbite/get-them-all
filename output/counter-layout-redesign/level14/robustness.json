@@ -1,0 +1,696 @@
+{
+  "id": 14,
+  "wheels": 4,
+  "pairs": [
+    [
+      0,
+      1
+    ]
+  ],
+  "people": 12,
+  "zombies": 12,
+  "shortestSettledQuarterTurns": 17,
+  "firstSettledRescue": 9,
+  "modelCaveat": "Bounds only in the settled quarter-turn occupancy model, not arbitrary continuous controls or measured human difficulty.",
+  "matrix": [
+    {
+      "hz": 30,
+      "speed": 0.7,
+      "passed": true,
+      "rescued": 12,
+      "lost": 0
+    },
+    {
+      "hz": 30,
+      "speed": 1.2,
+      "passed": true,
+      "rescued": 12,
+      "lost": 0
+    },
+    {
+      "hz": 30,
+      "speed": 2.25,
+      "passed": true,
+      "rescued": 12,
+      "lost": 0
+    },
+    {
+      "hz": 60,
+      "speed": 0.7,
+      "passed": true,
+      "rescued": 12,
+      "lost": 0
+    },
+    {
+      "hz": 60,
+      "speed": 1.2,
+      "passed": true,
+      "rescued": 12,
+      "lost": 0
+    },
+    {
+      "hz": 60,
+      "speed": 2.25,
+      "passed": true,
+      "rescued": 12,
+      "lost": 0
+    },
+    {
+      "hz": 120,
+      "speed": 0.7,
+      "passed": true,
+      "rescued": 12,
+      "lost": 0
+    },
+    {
+      "hz": 120,
+      "speed": 1.2,
+      "passed": true,
+      "rescued": 12,
+      "lost": 0
+    },
+    {
+      "hz": 120,
+      "speed": 2.25,
+      "passed": true,
+      "rescued": 12,
+      "lost": 0
+    }
+  ],
+  "waits": [
+    {
+      "wait": 4,
+      "passed": true,
+      "rescued": 12,
+      "lost": 0
+    },
+    {
+      "wait": 6,
+      "passed": true,
+      "rescued": 12,
+      "lost": 0
+    },
+    {
+      "wait": 10,
+      "passed": true,
+      "rescued": 12,
+      "lost": 0
+    },
+    {
+      "wait": 60,
+      "passed": true,
+      "rescued": 12,
+      "lost": 0
+    }
+  ],
+  "mirrored": {
+    "passed": true,
+    "rescued": 12,
+    "lost": 0
+  },
+  "omittedControls": [
+    {
+      "omitted": 0,
+      "proof": {
+        "exhausted": 12,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 19,
+        "tested": 48
+      }
+    },
+    {
+      "omitted": 2,
+      "proof": {
+        "exhausted": 62,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 49,
+        "tested": 248
+      }
+    },
+    {
+      "omitted": 3,
+      "proof": {
+        "exhausted": 34,
+        "capped": false,
+        "depthCapped": false,
+        "rejected": 36,
+        "tested": 136
+      }
+    }
+  ],
+  "failureEvidence": {
+    "reverse-exit-wheel-clearance": {
+      "changedTurn": 3,
+      "type": "reverse",
+      "safePrefixTurns": 14,
+      "firstLossTurn": 15,
+      "laterTurnsBeforeLoss": 12
+    },
+    "reverse-linked-handoff": {
+      "changedTurn": 5,
+      "type": "reverse",
+      "safePrefixTurns": 9,
+      "firstLossTurn": 10,
+      "laterTurnsBeforeLoss": 5
+    },
+    "skip-receiver-preparation": {
+      "changedTurn": 2,
+      "type": "omit",
+      "safePrefixTurns": 4,
+      "firstLossTurn": 5,
+      "laterTurnsBeforeLoss": 3
+    }
+  },
+  "sweeps": [
+    {
+      "order": [
+        0,
+        2,
+        3
+      ],
+      "mask": 0,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        3
+      ],
+      "mask": 1,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        3
+      ],
+      "mask": 2,
+      "rescued": 0,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        3
+      ],
+      "mask": 3,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        3
+      ],
+      "mask": 4,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        3
+      ],
+      "mask": 5,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        3
+      ],
+      "mask": 6,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        2,
+        3
+      ],
+      "mask": 7,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        2
+      ],
+      "mask": 0,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        2
+      ],
+      "mask": 1,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        2
+      ],
+      "mask": 2,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        2
+      ],
+      "mask": 3,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        2
+      ],
+      "mask": 4,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        2
+      ],
+      "mask": 5,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        2
+      ],
+      "mask": 6,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        2
+      ],
+      "mask": 7,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        3
+      ],
+      "mask": 0,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        3
+      ],
+      "mask": 1,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        3
+      ],
+      "mask": 2,
+      "rescued": 0,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        3
+      ],
+      "mask": 3,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        3
+      ],
+      "mask": 4,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        3
+      ],
+      "mask": 5,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        3
+      ],
+      "mask": 6,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        0,
+        3
+      ],
+      "mask": 7,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        3,
+        0
+      ],
+      "mask": 0,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        3,
+        0
+      ],
+      "mask": 1,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        3,
+        0
+      ],
+      "mask": 2,
+      "rescued": 0,
+      "lost": 0,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        3,
+        0
+      ],
+      "mask": 3,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        3,
+        0
+      ],
+      "mask": 4,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        3,
+        0
+      ],
+      "mask": 5,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        3,
+        0
+      ],
+      "mask": 6,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        2,
+        3,
+        0
+      ],
+      "mask": 7,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        2
+      ],
+      "mask": 0,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        2
+      ],
+      "mask": 1,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        2
+      ],
+      "mask": 2,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        2
+      ],
+      "mask": 3,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        2
+      ],
+      "mask": 4,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        2
+      ],
+      "mask": 5,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        2
+      ],
+      "mask": 6,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        2
+      ],
+      "mask": 7,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        2,
+        0
+      ],
+      "mask": 0,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        2,
+        0
+      ],
+      "mask": 1,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        2,
+        0
+      ],
+      "mask": 2,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        2,
+        0
+      ],
+      "mask": 3,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        2,
+        0
+      ],
+      "mask": 4,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        2,
+        0
+      ],
+      "mask": 5,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        2,
+        0
+      ],
+      "mask": 6,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    },
+    {
+      "order": [
+        3,
+        2,
+        0
+      ],
+      "mask": 7,
+      "rescued": 0,
+      "lost": 1,
+      "passed": false
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+TAP version 13
+# Subtest: Rescue map rejects locked and hidden levels, then preserves input targets for replay and the next unlock
+ok 1 - Rescue map rejects locked and hidden levels, then preserves input targets for replay and the next unlock
+  ---
+  duration_ms: 6.625083
+  type: 'test'
+  ...
+# Subtest: the Counter-Rotation gate unlocks after Puzzle 12 and remains reachable for replay
+ok 2 - the Counter-Rotation gate unlocks after Puzzle 12 and remains reachable for replay
+  ---
+  duration_ms: 2.163542
+  type: 'test'
+  ...
+# Subtest: map redraws replace badge subscriptions, move attention to the next level, and dispose queued refreshes
+ok 3 - map redraws replace badge subscriptions, move attention to the next level, and dispose queued refreshes
+  ---
+  duration_ms: 5.218916
+  type: 'test'
+  ...
+# Subtest: scrolling reaches every gate while clipped targets stay above the safe-area navigation and below the heading
+ok 4 - scrolling reaches every gate while clipped targets stay above the safe-area navigation and below the heading
+  ---
+  duration_ms: 5.981416
+  type: 'test'
+  ...
+# Subtest: scrolling reuses the map cache and hidden offscreen hit targets cannot open gameplay
+ok 5 - scrolling reuses the map cache and hidden offscreen hit targets cannot open gameplay
+  ---
+  duration_ms: 1.105583
+  type: 'test'
+  ...
+# Subtest: the original ten puzzles retain their renumbering, followed by Seal & Handoff and Counter-Rotation
+ok 6 - the original ten puzzles retain their renumbering, followed by Seal & Handoff and Counter-Rotation
+  ---
+  duration_ms: 5.351875
+  type: 'test'
+  ...
+# Subtest: puzzles 1–3 retain their selected layouts and rescue solutions, with four zombies in puzzle 1
+ok 7 - puzzles 1–3 retain their selected layouts and rescue solutions, with four zombies in puzzle 1
+  ---
+  duration_ms: 412.122542
+  type: 'test'
+  ...
+# Subtest: all puzzles mark every source, connecting corridor and rescue exit with arrows
+ok 8 - all puzzles mark every source, connecting corridor and rescue exit with arrows
+  ---
+  duration_ms: 0.890375
+  type: 'test'
+  ...
+# Subtest: puzzles 7 and 10 retain passengers inside closed door compartments without a corridor or arrow
+ok 9 - puzzles 7 and 10 retain passengers inside closed door compartments without a corridor or arrow
+  ---
+  duration_ms: 1.137583
+  type: 'test'
+  ...
+# Subtest: puzzle 10 keeps all four survivor groups and every zombie group when reducing to twelve survivors
+ok 10 - puzzle 10 keeps all four survivor groups and every zombie group when reducing to twelve survivors
+  ---
+  duration_ms: 0.495208
+  type: 'test'
+  ...
+# Subtest: ratings cover the new catalog and remain atomic when saving fails
+ok 11 - ratings cover the new catalog and remain atomic when saving fails
+  ---
+  duration_ms: 0.398167
+  type: 'test'
+  ...
+# Subtest: Puzzle lab is the only puzzle shortcut, while commands expose every playable ID
+ok 12 - Puzzle lab is the only puzzle shortcut, while commands expose every playable ID
+  ---
+  duration_ms: 0.592667
+  type: 'test'
+  ...
+# Subtest: canonical topology removes numbering and global mirrors without erasing population differences
+ok 13 - canonical topology removes numbering and global mirrors without erasing population differences
+  ---
+  duration_ms: 0.187042
+  type: 'test'
+  ...
+# Subtest: search budgets reject incomplete candidates, and difficulty sampling is reproducible
+ok 14 - search budgets reject incomplete candidates, and difficulty sampling is reproducible
+  ---
+  duration_ms: 19.717292
+  type: 'test'
+  ...
+# Subtest: normal startup ignores unrelated query parameters and malformed playtests fail before reading saved preferences
+ok 15 - normal startup ignores unrelated query parameters and malformed playtests fail before reading saved preferences
+  ---
+  duration_ms: 1.157167
+  type: 'test'
+  ...
+# Subtest: a direct playtest unlocks only earlier boards in fresh memory and leaves persistent player data unchanged
+ok 16 - a direct playtest unlocks only earlier boards in fresh memory and leaves persistent player data unchanged
+  ---
+  duration_ms: 4.194125
+  type: 'test'
+  ...
+# Subtest: a puzzle-one playtest skips intros without inventing completed puzzles or rewards
+ok 17 - a puzzle-one playtest skips intros without inventing completed puzzles or rewards
+  ---
+  duration_ms: 0.235958
+  type: 'test'
+  ...
+# Subtest: a Counter-Rotation playtest opens Puzzle 13 with only its twelve predecessors completed
+ok 18 - a Counter-Rotation playtest opens Puzzle 13 with only its twelve predecessors completed
+  ---
+  duration_ms: 0.779125
+  type: 'test'
+  ...
+# Subtest: first run exposes only level one and all full rescues persist their sequential unlocks
+ok 19 - first run exposes only level one and all full rescues persist their sequential unlocks
+  ---
+  duration_ms: 4.248875
+  type: 'test'
+  ...
+# Subtest: partial exits and replays grant only the improvement and never unlock the next level
+ok 20 - partial exits and replays grant only the improvement and never unlock the next level
+  ---
+  duration_ms: 0.259125
+  type: 'test'
+  ...
+# Subtest: a completed original campaign opens Seal & Handoff and its rewards remain improvement-only
+ok 21 - a completed original campaign opens Seal & Handoff and its rewards remain improvement-only
+  ---
+  duration_ms: 2.472625
+  type: 'test'
+  ...
+# Subtest: the five-wheel challenge opens without invalidating completed four-survivor Seal & Handoff saves
+ok 22 - the five-wheel challenge opens without invalidating completed four-survivor Seal & Handoff saves
+  ---
+  duration_ms: 0.693125
+  type: 'test'
+  ...
+# Subtest: existing progress through any of puzzles 1–12 loads without rewriting the save or unlocking Counter-Rotation early
+ok 23 - existing progress through any of puzzles 1–12 loads without rewriting the save or unlocking Counter-Rotation early
+  ---
+  duration_ms: 2.859584
+  type: 'test'
+  ...
+# Subtest: Counter-Rotation unlocks after Puzzle 12 and atomically pays only improvements without changing earlier results
+ok 24 - Counter-Rotation unlocks after Puzzle 12 and atomically pays only improvements without changing earlier results
+  ---
+  duration_ms: 0.857583
+  type: 'test'
+  ...
+# Subtest: best rescued distinguishes unplayed and zero-rescue attempts, survives reload, and never drops on replay
+ok 25 - best rescued distinguishes unplayed and zero-rescue attempts, survives reload, and never drops on replay
+  ---
+  duration_ms: 0.716083
+  type: 'test'
+  ...
+# Subtest: completion is an explicit full-rescue result, independent of whether more gems are paid
+ok 26 - completion is an explicit full-rescue result, independent of whether more gems are paid
+  ---
+  duration_ms: 0.131584
+  type: 'test'
+  ...
+# Subtest: failed critical writes leave reward, completion, profile, tutorial and revision unchanged
+ok 27 - failed critical writes leave reward, completion, profile, tutorial and revision unchanged
+  ---
+  duration_ms: 0.577125
+  type: 'test'
+  ...
+# Subtest: profile and the original two introduction views survive reload
+ok 28 - profile and the original two introduction views survive reload
+  ---
+  duration_ms: 0.520875
+  type: 'test'
+  ...
+# Subtest: invalid results, unknown levels and locked levels cannot affect persistence
+ok 29 - invalid results, unknown levels and locked levels cannot affect persistence
+  ---
+  duration_ms: 0.22525
+  type: 'test'
+  ...
+# Subtest: corrupt and future saves surface an error without replacing the saved evidence
+ok 30 - corrupt and future saves surface an error without replacing the saved evidence
+  ---
+  duration_ms: 0.93825
+  type: 'test'
+  ...
+# Subtest: reset clears only Get Them Out player data and invalidates stale sessions
+ok 31 - reset clears only Get Them Out player data and invalidates stale sessions
+  ---
+  duration_ms: 1.176125
+  type: 'test'
+  ...
+# Subtest: another open window cannot overwrite newly persisted progress
+ok 32 - another open window cannot overwrite newly persisted progress
+  ---
+  duration_ms: 0.128291
+  type: 'test'
+  ...
+# Subtest: currency save text remains lossless when unrelated profile data is updated
+ok 33 - currency save text remains lossless when unrelated profile data is updated
+  ---
+  duration_ms: 0.10225
+  type: 'test'
+  ...
+# Subtest: settlement returns pooled scratch amounts after success, no-op and storage failure
+ok 34 - settlement returns pooled scratch amounts after success, no-op and storage failure
+  ---
+  duration_ms: 0.1295
+  type: 'test'
+  ...
+# Subtest: debug gem grants add exactly 50 per press and persist across reload
+ok 35 - debug gem grants add exactly 50 per press and persist across reload
+  ---
+  duration_ms: 0.103708
+  type: 'test'
+  ...
+# Subtest: debug gem grants preserve puzzle bests, profile, tutorials and pending Build interactions
+ok 36 - debug gem grants preserve puzzle bests, profile, tutorials and pending Build interactions
+  ---
+  duration_ms: 0.435417
+  type: 'test'
+  ...
+# Subtest: failed debug gem writes do not change memory, persistence or pooled amount ownership
+ok 37 - failed debug gem writes do not change memory, persistence or pooled amount ownership
+  ---
+  duration_ms: 0.149334
+  type: 'test'
+  ...
+# Subtest: stale windows and reset sessions cannot grant debug gems over newer state
+ok 38 - stale windows and reset sessions cannot grant debug gems over newer state
+  ---
+  duration_ms: 0.196416
+  type: 'test'
+  ...
+# Subtest: the developer win settles every board as an ordinary full rescue
+ok 39 - the developer win settles every board as an ordinary full rescue
+  ---
+  duration_ms: 6.443584
+  type: 'test'
+  ...
+1..39
+# tests 39
+# suites 0
+# pass 39
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 862.062708

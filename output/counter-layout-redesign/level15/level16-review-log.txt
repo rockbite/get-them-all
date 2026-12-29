@@ -1,0 +1,26 @@
+{
+  id: 16,
+  independentShortestTurns: 21,
+  explored: 131120,
+  production: { rescued: 16, lost: 0, passed: true },
+  firstRescue: { won: false, depth: 7, states: 451, capped: false },
+  omittedControls: [
+    { control: 0, won: false, states: 1, capped: false },
+    { control: 1, won: false, states: 6, capped: false },
+    { control: 4, won: false, states: 3138, capped: false }
+  ],
+  fixedPairDirectionSearches: [
+    { signs: [Array], won: false, states: 11, capped: false },
+    { signs: [Array], won: false, states: 9, capped: false },
+    { signs: [Array], won: false, states: 1, capped: false },
+    { signs: [Array], won: false, states: 1, capped: false }
+  ],
+  geometry: {
+    centers: [ [Array], [Array], [Array], [Array], [Array] ],
+    columns: 3,
+    width: 20.200000000000003,
+    orthogonalPaths: true,
+    geometricIssues: [],
+    graph: [ [Array], [Array], [Array], [Array], [Array], [Array] ]
+  }
+}

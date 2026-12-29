@@ -74,7 +74,7 @@ test('renumbering migrates ratings only for the three retained generated boards'
     assert.deepEqual(feedback.export(), [{ id: 1, rating: 'easy' }, { id: 2, rating: 'right' }, { id: 3, rating: 'hard' }]);
     assert.equal(feedback.get(100), undefined);
     feedback.set(7, 'right');
-    assert.equal(JSON.parse(saved).version, 3);
+    assert.equal(JSON.parse(saved).version, 4);
     assert.deepEqual(new RescuePuzzleFeedback(storage).export(), [...feedback.export()]);
   }
 });

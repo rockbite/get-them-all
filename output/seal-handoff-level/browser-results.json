@@ -1,0 +1,23 @@
+{
+  "checks": [
+    "Normal mouse drags rescue4/4 through real simulation; persistent storage unchanged",
+    "Releasing toward the closed receiver causes real survivor loss",
+    "Touch drags rotate real wheels and Exit pauses the live handoff",
+    "Touch-only handoff resumes from pause and completes4/4 with normal park return",
+    "Reload starts fresh; released touch holds its angle; Replay restores the closed receiver",
+    "Normal Exit returns to park; Rescue map includes the new11th gate"
+  ],
+  "errors": [],
+  "mobile": "390x844",
+  "desktop": "1440x1000",
+  "manualSuccess": {
+    "rescued": 4,
+    "lost": 0
+  },
+  "touchSuccess": {
+    "rescued": 4,
+    "lost": 0
+  },
+  "persistentStorageUnchanged": true,
+  "renderer": "development WebGL"
+}

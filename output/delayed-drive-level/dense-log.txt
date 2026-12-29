@@ -1,0 +1,26 @@
+{"trial":11,"moves":9,"explored":28737}
+{"trial":12,"moves":5,"explored":1016}
+{"trial":15,"moves":10,"explored":26338}
+{"trial":18,"moves":12,"explored":45116}
+{"trial":19,"moves":8,"explored":17323}
+{"trial":20,"moves":8,"explored":8290}
+{"trial":21,"moves":11,"explored":54067}
+{"trial":24,"moves":11,"explored":53006}
+{"trial":25,"moves":9,"explored":31613}
+{"trial":26,"moves":9,"explored":25575}
+{"trial":27,"moves":7,"explored":5300}
+{"trial":29,"moves":9,"explored":11722}
+{"trial":32,"moves":10,"explored":21404}
+{"trial":33,"moves":7,"explored":7439}
+{"trial":35,"moves":9,"explored":19236}
+{"trial":36,"moves":6,"explored":3239}
+{"trial":37,"moves":10,"explored":42871}
+{"trial":38,"moves":12,"explored":54711}
+{"trial":39,"moves":9,"explored":27572}
+{"trial":42,"moves":11,"explored":57554}
+{"trial":43,"moves":6,"explored":1642}
+{"trial":44,"moves":11,"explored":38901}
+{"trial":45,"moves":9,"explored":25767}
+{"trial":47,"moves":6,"explored":2205}
+{"trial":50,"moves":11,"explored":49526}
+{ best: 0, checked: 25 }

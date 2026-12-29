@@ -1,0 +1,1220 @@
+{
+  "modelLimit": "Settled whole-pocket occupancy search, not arbitrary continuous controls.",
+  "first": {
+    "found": true,
+    "solution": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "states": 19
+  },
+  "shortest": {
+    "found": true,
+    "solution": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "states": 55943
+  },
+  "probes": [
+    {
+      "kind": "omit-control",
+      "omit": 0,
+      "found": false,
+      "states": 3,
+      "capped": false
+    },
+    {
+      "kind": "omit-control",
+      "omit": 1,
+      "found": false,
+      "states": 1,
+      "capped": false
+    },
+    {
+      "kind": "omit-control",
+      "omit": 2,
+      "found": false,
+      "states": 40,
+      "capped": false
+    },
+    {
+      "kind": "both-pairs-one-way",
+      "a": -1,
+      "b": -1,
+      "found": false,
+      "states": 2,
+      "capped": false
+    },
+    {
+      "kind": "both-pairs-one-way",
+      "a": -1,
+      "b": 1,
+      "found": false,
+      "states": 2,
+      "capped": false
+    },
+    {
+      "kind": "both-pairs-one-way",
+      "a": 1,
+      "b": -1,
+      "found": false,
+      "states": 8,
+      "capped": false
+    },
+    {
+      "kind": "both-pairs-one-way",
+      "a": 1,
+      "b": 1,
+      "found": false,
+      "states": 63,
+      "capped": false
+    }
+  ],
+  "firstReal": {
+    "rescued": 4,
+    "lost": 0,
+    "total": 16,
+    "passed": false,
+    "steps": [
+      {
+        "wheel": 1,
+        "direction": 1,
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "HHHH",
+            "ZZZZ",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "ZZZZ",
+            "HHHH"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 0,
+        "direction": 1,
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "",
+            "HHHH",
+            "HHHH",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "ZZZZ",
+            "HHHH"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "HHHH",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 1,
+        "direction": -1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "",
+            "HHHH",
+            "HHHH",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "ZZZZ",
+            "HHHH"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  "shortestReal": {
+    "rescued": 16,
+    "lost": 0,
+    "total": 16,
+    "passed": true,
+    "steps": [
+      {
+        "wheel": 1,
+        "direction": 1,
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "HHHH",
+            "ZZZZ",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "ZZZZ",
+            "HHHH"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 0,
+        "direction": 1,
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "",
+            "HHHH",
+            "HHHH",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "ZZZZ",
+            "HHHH"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "HHHH",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 0,
+        "direction": -1,
+        "rescued": 0,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "ZZZZ",
+            "HHHH"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "HHHH",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 1,
+        "direction": -1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "ZZZZ",
+            "HHHH"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 1,
+        "direction": -1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "ZZZZ",
+            "HHHH"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 2,
+        "direction": 1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "HHHH",
+            "HHHH",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "ZZZZ",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 0,
+        "direction": -1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "",
+            "HHHH",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "ZZZZ",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 2,
+        "direction": -1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "",
+            "HHHH",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "ZZZZ",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 0,
+        "direction": -1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "HHHH",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "ZZZZ",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 1,
+        "direction": 1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "ZZZZ",
+            "HHHH"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 1,
+        "direction": -1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "ZZZZ",
+            "HHHH"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 2,
+        "direction": -1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "HHHH",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "HHHH",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 0,
+        "direction": -1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "HHHH",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "HHHH",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 1,
+        "direction": 1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZZZ",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "HHHH",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "HHHH",
+            "HHHH"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 1,
+        "direction": 1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZZZ",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "HHHH",
+            "HHHH"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 2,
+        "direction": -1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "ZZZZ",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "HHHH",
+            "HHHH"
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 0,
+        "direction": 1,
+        "rescued": 4,
+        "lost": 0,
+        "pockets": [
+          [
+            "",
+            "ZZZZ",
+            "ZZZZ",
+            ""
+          ],
+          [
+            "",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "HHHH",
+            "HHHH"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "HHHH",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 1,
+        "direction": -1,
+        "rescued": 8,
+        "lost": 0,
+        "pockets": [
+          [
+            "",
+            "ZZZZ",
+            "ZZZZ",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "HHHH",
+            "HHHH"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 2,
+        "direction": -1,
+        "rescued": 8,
+        "lost": 0,
+        "pockets": [
+          [
+            "",
+            "ZZZZ",
+            "ZZZZ",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "HHHH",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 0,
+        "direction": 1,
+        "rescued": 8,
+        "lost": 0,
+        "pockets": [
+          [
+            "",
+            "",
+            "ZZZZ",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "ZZZZ",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "HHHH",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "HHHH",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 1,
+        "direction": -1,
+        "rescued": 12,
+        "lost": 0,
+        "pockets": [
+          [
+            "",
+            "",
+            "ZZZZ",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "HHHH",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 2,
+        "direction": -1,
+        "rescued": 12,
+        "lost": 0,
+        "pockets": [
+          [
+            "",
+            "",
+            "ZZZZ",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HHHH",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 0,
+        "direction": 1,
+        "rescued": 12,
+        "lost": 0,
+        "pockets": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "ZZZZ",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "HHHH",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "wheel": 1,
+        "direction": -1,
+        "rescued": 16,
+        "lost": 0,
+        "pockets": [
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ZZZZ",
+            "",
+            "",
+            "ZZZZ"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  }
+}

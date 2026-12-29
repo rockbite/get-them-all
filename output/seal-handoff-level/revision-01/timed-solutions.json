@@ -1,0 +1,70 @@
+[
+  {
+    "id": 11,
+    "name": "Seal & Handoff",
+    "speed": 1.2,
+    "solution": [
+      {
+        "wheel": 1,
+        "degrees": -45
+      },
+      {
+        "wheel": 0,
+        "degrees": 180
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": 180
+      },
+      {
+        "wait": 8
+      }
+    ],
+    "late": [
+      {
+        "wheel": 1,
+        "degrees": -45
+      },
+      {
+        "wheel": 0,
+        "degrees": 180
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 1,
+        "degrees": 180
+      },
+      {
+        "wait": 8
+      }
+    ],
+    "receiverClosed": [
+      {
+        "wheel": 0,
+        "degrees": 180
+      },
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 1,
+        "degrees": -45
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": 180
+      },
+      {
+        "wait": 8
+      }
+    ]
+  }
+]

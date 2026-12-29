@@ -1,0 +1,11 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import type{RescueLayout}from '../../../../src/game/minigame/RescueLayout';
+import{replaySolution}from '../../../../tools/puzzles/replay';
+import{solve}from './loop-model';
+const catalog=JSON.parse(readFileSync(new URL('../../../../src/game/data/minigames.json',import.meta.url),'utf8'));
+const layout=catalog.rescue.find((l:RescueLayout)=>l.id===9) as RescueLayout;layout.id=11;
+layout.bounds=[-15.6,-20.1,10.1,7.8];layout.wheels[0].ports=[0,1,2,3];layout.wheels[3].outlets=[{port:1,room:4},{port:3,room:7}];
+layout.rooms[7]={kind:'holding',floor:[[-14.97355,-.97355,-9.30265,.97355],[-14.97355,-14.97355,-13.02645,.97355],[-14.97355,-14.97355,-2.30265,-13.02645]],wheel:0,port:3,spawn:[-3.8,-14],count:0,columns:2,wheelCount:0,corners:[[-14,0],[-14,-14]]};
+layout.wheelPassengers=[{wheel:3,pocket:3,kind:'zombies',count:4}];
+writeFileSync(new URL('./loop-candidate.json',import.meta.url),JSON.stringify(layout,null,2)+'\n');
+const proof=solve(layout,300000,30);const real=proof&&'solution'in proof?replaySolution(layout,proof.solution,1/30,12):undefined;const result={proof,real};writeFileSync(new URL('./loop-proof.json',import.meta.url),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result,null,2));

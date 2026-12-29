@@ -1,0 +1,1621 @@
+[
+  {
+    "name": "good",
+    "plan": [
+      {
+        "wheel": 2,
+        "degrees": -45
+      },
+      {
+        "wheel": 1,
+        "degrees": -45
+      },
+      {
+        "wait": 12
+      },
+      {
+        "wheel": 1,
+        "degrees": -180
+      },
+      {
+        "wait": 12
+      },
+      {
+        "wheel": 0,
+        "degrees": 180
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": 180
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": 180
+      },
+      {
+        "wait": 10
+      }
+    ],
+    "time": 42.216666666665205,
+    "rescued": 4,
+    "lost": 0,
+    "snapshots": [
+      {
+        "move": {
+          "wheel": 2,
+          "degrees": -45
+        },
+        "time": 0.6666666666666671,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.32,
+            "z": -11.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.32,
+            "z": -11.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.51,
+            "z": -11.78
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.51,
+            "z": -11.78
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1,
+            "x": 0.67,
+            "z": 1.74
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 3,
+            "room": -1,
+            "x": -1.82,
+            "z": -0.41
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "waiting",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 12,
+            "z": 4.63
+          }
+        ]
+      },
+      {
+        "move": {
+          "wheel": 1,
+          "degrees": -45
+        },
+        "time": 1.3333333333333335,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.32,
+            "z": -11.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.32,
+            "z": -11.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.51,
+            "z": -11.78
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.51,
+            "z": -11.78
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1,
+            "x": 1.11,
+            "z": -0.32
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 1,
+            "x": -3.88,
+            "z": 0.29
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "waiting",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 12,
+            "z": 4.63
+          }
+        ]
+      },
+      {
+        "move": {
+          "wait": 12
+        },
+        "time": 13.3333333333334,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.32,
+            "z": -11.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.32,
+            "z": -11.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.51,
+            "z": -11.78
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.51,
+            "z": -11.78
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1,
+            "x": 1.11,
+            "z": -0.32
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": -1.11,
+            "z": -9.68
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "waiting",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 12,
+            "z": 4.63
+          }
+        ]
+      },
+      {
+        "move": {
+          "wheel": 1,
+          "degrees": -180
+        },
+        "time": 15.966666666666864,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.32,
+            "z": -11.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.32,
+            "z": -11.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.51,
+            "z": -11.78
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.51,
+            "z": -11.78
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 1,
+            "pocket": 1,
+            "room": 1,
+            "x": -3.88,
+            "z": 0.29
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": -1.11,
+            "z": -9.68
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "waiting",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 12,
+            "z": 4.63
+          }
+        ]
+      },
+      {
+        "move": {
+          "wait": 12
+        },
+        "time": 27.96666666666601,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.32,
+            "z": -11.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.32,
+            "z": -11.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.51,
+            "z": -11.78
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.51,
+            "z": -11.78
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": -1.78,
+            "z": -9.49
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": -1.11,
+            "z": -9.68
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "waiting",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 12,
+            "z": 4.63
+          }
+        ]
+      },
+      {
+        "move": {
+          "wheel": 0,
+          "degrees": 180
+        },
+        "time": 30.599999999999195,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0,
+            "x": 0.32,
+            "z": -6.86
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0,
+            "x": -0.28,
+            "z": -6.62
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0,
+            "x": 0.3,
+            "z": -6.3
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0,
+            "x": -0.2,
+            "z": -6.05
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": 1.78,
+            "z": -10.51
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": 1.11,
+            "z": -10.32
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "waiting",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 12,
+            "z": 4.63
+          }
+        ]
+      },
+      {
+        "move": {
+          "wait": 3
+        },
+        "time": 33.59999999999903,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 2,
+            "room": 0,
+            "x": -0.51,
+            "z": -1.78
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 2,
+            "room": 0,
+            "x": 0.51,
+            "z": -1.78
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 2,
+            "room": 0,
+            "x": -0.32,
+            "z": -1.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 2,
+            "room": 0,
+            "x": 0.32,
+            "z": -1.11
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": 1.78,
+            "z": -10.51
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": 1.11,
+            "z": -10.32
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "waiting",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 12,
+            "z": 4.63
+          }
+        ]
+      },
+      {
+        "move": {
+          "wheel": 1,
+          "degrees": 180
+        },
+        "time": 36.23333333333221,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 1,
+            "pocket": 2,
+            "room": 2,
+            "x": 0.32,
+            "z": 3.72
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 1,
+            "pocket": 2,
+            "room": 2,
+            "x": -0.21,
+            "z": 3.92
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 1,
+            "pocket": 2,
+            "room": 2,
+            "x": 0.31,
+            "z": 3.16
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 1,
+            "pocket": 2,
+            "room": 2,
+            "x": -0.28,
+            "z": 3.35
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": 1.78,
+            "z": -10.51
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": 1.11,
+            "z": -10.32
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 10.94,
+            "z": 4.66
+          }
+        ]
+      },
+      {
+        "move": {
+          "wait": 3
+        },
+        "time": 39.23333333333204,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": -0.32,
+            "z": 8.89
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": 0.32,
+            "z": 8.89
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": -0.51,
+            "z": 8.22
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": 0.51,
+            "z": 8.22
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": 1.78,
+            "z": -10.51
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": 1.11,
+            "z": -10.32
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 3.74,
+            "z": 4.88
+          }
+        ]
+      },
+      {
+        "move": {
+          "wheel": 2,
+          "degrees": 180
+        },
+        "time": 41.866666666665225,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.32,
+            "z": 13.16
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.32,
+            "z": 13.36
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.32,
+            "z": 13.73
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.32,
+            "z": 13.94
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": 1.78,
+            "z": -10.51
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": 1.11,
+            "z": -10.32
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 2,
+            "pocket": 2,
+            "room": 2,
+            "x": -0.4,
+            "z": 8.61
+          }
+        ]
+      },
+      {
+        "move": {
+          "wait": 10
+        },
+        "time": 42.216666666665205,
+        "rescued": 4,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "rescued",
+            "motion": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.32,
+            "z": 13.99
+          },
+          {
+            "kind": "H",
+            "state": "rescued",
+            "motion": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.32,
+            "z": 14.19
+          },
+          {
+            "kind": "H",
+            "state": "rescued",
+            "motion": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.32,
+            "z": 14.55
+          },
+          {
+            "kind": "H",
+            "state": "rescued",
+            "motion": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.32,
+            "z": 14.77
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": 1.78,
+            "z": -10.51
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1,
+            "x": 1.11,
+            "z": -10.32
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 2,
+            "pocket": 2,
+            "room": 2,
+            "x": -0.32,
+            "z": 8.89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "naive",
+    "plan": [
+      {
+        "wheel": 2,
+        "degrees": -45
+      },
+      {
+        "wheel": 1,
+        "degrees": -45
+      },
+      {
+        "wheel": 0,
+        "degrees": 180
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": 180
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": 180
+      },
+      {
+        "wait": 10
+      }
+    ],
+    "time": 13.850000000000268,
+    "rescued": 0,
+    "lost": 4,
+    "snapshots": [
+      {
+        "move": {
+          "wheel": 2,
+          "degrees": -45
+        },
+        "time": 0.6666666666666671,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.32,
+            "z": -11.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.32,
+            "z": -11.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.51,
+            "z": -11.78
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.51,
+            "z": -11.78
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1,
+            "x": 0.67,
+            "z": 1.74
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 3,
+            "room": -1,
+            "x": -1.82,
+            "z": -0.41
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "waiting",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 12,
+            "z": 4.63
+          }
+        ]
+      },
+      {
+        "move": {
+          "wheel": 1,
+          "degrees": -45
+        },
+        "time": 1.3333333333333335,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.32,
+            "z": -11.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.32,
+            "z": -11.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": -0.51,
+            "z": -11.78
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1,
+            "x": 0.51,
+            "z": -11.78
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1,
+            "x": 1.11,
+            "z": -0.32
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 1,
+            "x": -3.88,
+            "z": 0.29
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "waiting",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 12,
+            "z": 4.63
+          }
+        ]
+      },
+      {
+        "move": {
+          "wheel": 0,
+          "degrees": 180
+        },
+        "time": 3.9666666666666575,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0,
+            "x": 0.32,
+            "z": -6.86
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0,
+            "x": -0.28,
+            "z": -6.62
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0,
+            "x": 0.3,
+            "z": -6.3
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0,
+            "x": -0.2,
+            "z": -6.05
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1,
+            "x": 1.11,
+            "z": -0.32
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 1,
+            "x": -7.44,
+            "z": -2.91
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "waiting",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 12,
+            "z": 4.63
+          }
+        ]
+      },
+      {
+        "move": {
+          "wait": 3
+        },
+        "time": 6.966666666666647,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 0,
+            "x": -0.51,
+            "z": -1.78
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 0,
+            "x": 0.51,
+            "z": -1.78
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 0,
+            "x": -0.32,
+            "z": -1.11
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 0,
+            "x": 0.32,
+            "z": -1.11
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1,
+            "x": 1.11,
+            "z": -0.32
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 1,
+            "x": -7.06,
+            "z": -9.29
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "waiting",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 12,
+            "z": 4.63
+          }
+        ]
+      },
+      {
+        "move": {
+          "wheel": 1,
+          "degrees": 180
+        },
+        "time": 9.600000000000056,
+        "rescued": 0,
+        "lost": 0,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 2,
+            "x": 0.31,
+            "z": 3.69
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 2,
+            "x": -0.2,
+            "z": 3.91
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 2,
+            "x": 0.32,
+            "z": 3.13
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 2,
+            "x": -0.29,
+            "z": 3.33
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "queue",
+            "wheel": 1,
+            "pocket": 1,
+            "room": 2,
+            "x": -0.33,
+            "z": 6.96
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 1,
+            "room": 1,
+            "x": -1.11,
+            "z": -9.68
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 10.94,
+            "z": 4.66
+          }
+        ]
+      },
+      {
+        "move": {
+          "wait": 3
+        },
+        "time": 12.600000000000206,
+        "rescued": 0,
+        "lost": 2,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "lost",
+            "motion": "bitten",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": -0.58,
+            "z": 8.51
+          },
+          {
+            "kind": "H",
+            "state": "lost",
+            "motion": "bitten",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": 0.48,
+            "z": 8.33
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": -0.51,
+            "z": 8.22
+          },
+          {
+            "kind": "H",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": 0.51,
+            "z": 8.22
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "attacking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": -0.03,
+            "z": 8.62
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 1,
+            "room": 1,
+            "x": -1.11,
+            "z": -9.68
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 3.74,
+            "z": 4.88
+          }
+        ]
+      },
+      {
+        "move": {
+          "wheel": 2,
+          "degrees": 180
+        },
+        "time": 13.850000000000268,
+        "rescued": 0,
+        "lost": 4,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "lost",
+            "motion": "bitten",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": 1.37,
+            "z": 9.17
+          },
+          {
+            "kind": "H",
+            "state": "lost",
+            "motion": "bitten",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": 1.3,
+            "z": 8.84
+          },
+          {
+            "kind": "H",
+            "state": "lost",
+            "motion": "bitten",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": 1.74,
+            "z": 9.36
+          },
+          {
+            "kind": "H",
+            "state": "lost",
+            "motion": "bitten",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": 1.81,
+            "z": 10.38
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "attacking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": 1.44,
+            "z": 9.9
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 1,
+            "room": 1,
+            "x": -1.11,
+            "z": -9.68
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 0.97,
+            "z": 5.47
+          }
+        ]
+      },
+      {
+        "move": {
+          "wait": 10
+        },
+        "time": 13.850000000000268,
+        "rescued": 0,
+        "lost": 4,
+        "actors": [
+          {
+            "kind": "H",
+            "state": "lost",
+            "motion": "bitten",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": 1.37,
+            "z": 9.17
+          },
+          {
+            "kind": "H",
+            "state": "lost",
+            "motion": "bitten",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": 1.3,
+            "z": 8.84
+          },
+          {
+            "kind": "H",
+            "state": "lost",
+            "motion": "bitten",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": 1.74,
+            "z": 9.36
+          },
+          {
+            "kind": "H",
+            "state": "lost",
+            "motion": "bitten",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": 1.81,
+            "z": 10.38
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "attacking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2,
+            "x": 1.44,
+            "z": 9.9
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "riding",
+            "wheel": 0,
+            "pocket": 1,
+            "room": 1,
+            "x": -1.11,
+            "z": -9.68
+          },
+          {
+            "kind": "Z",
+            "state": "walking",
+            "motion": "walking",
+            "wheel": 2,
+            "pocket": -1,
+            "room": 2,
+            "x": 0.97,
+            "z": 5.47
+          }
+        ]
+      }
+    ]
+  }
+]

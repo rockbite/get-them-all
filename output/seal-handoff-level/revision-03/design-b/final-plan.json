@@ -1,0 +1,553 @@
+{
+  "id": 12,
+  "name": "Three-loop handoff fallback",
+  "speed": 1.2,
+  "solution": [
+    {
+      "wheel": 2,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 1,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 2,
+      "degrees": -90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 2,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 3,
+      "degrees": -90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 2,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 2,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 2,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 3,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 3,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 3,
+      "degrees": 90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 4,
+      "degrees": -90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 4,
+      "degrees": -90
+    },
+    {
+      "wait": 3
+    },
+    {
+      "wheel": 4,
+      "degrees": -90
+    },
+    {
+      "wait": 8
+    }
+  ],
+  "failures": {
+    "wrong-first-source-turn": [
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 0,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      }
+    ],
+    "wrong-second-source-turn": [
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 0,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      }
+    ],
+    "wrong-return-direction": [
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 3
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      }
+    ]
+  },
+  "discrete": {
+    "shortestQuarterTurns": 19,
+    "explored": 30753,
+    "scope": "Settled count model only; continuous game can use other turn angles and timings."
+  },
+  "limitation": "Independent completion of C group first then either A group is possible in22/24quarterturns; interleaving is not mandatory."
+}

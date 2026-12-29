@@ -1,11 +1,11 @@
 import type { ParkAttraction, ParkAttractionKey } from './ParkCatalog';
-import { dance, poseBounce, poseBumper, poseChair, poseDance, poseFerrisRider, poseSlide, poseTeacup, smooth } from './ParkRideShapes';
+import { chairPositions, dance, poseBounce, poseBumper, poseChair, poseDance, poseFerrisRider, poseSlide, poseTeacup, smooth } from './ParkRideShapes';
 import type { ParkPose, ParkRideRuntime, ParkVisitor } from './ParkTypes';
 
 const TAU = Math.PI * 2;
 export const parkRideModes: Readonly<Record<ParkAttractionKey, 'independent' | 'batch' | 'indexed'>> = {
   trampoline: 'independent', slide: 'independent', teacups: 'batch', ferris: 'indexed',
-  bumper: 'batch', swings: 'batch', stage: 'independent',
+  bumper: 'batch', swings: 'batch', stage: 'batch',
 };
 
 type Sampler = (a: ParkAttraction, slot: number, t: number, angle: number, out: ParkPose) => void;
@@ -38,11 +38,13 @@ export function updateRideMechanics(ride: ParkRideRuntime, visitors: readonly Pa
       const id = ride.slots[s];
       if (id >= 0 && (visitors[id].phase === 'boarding' || visitors[id].phase === 'exiting')) pause = true;
     }
-    if (!pause) ride.clock += dt;
     const segment = ride.definition.interactionDuration / ride.slots.length;
-    const step = Math.floor(ride.clock / segment), time = ride.clock - step * segment;
     const hold = segment * .3;
-    ride.stationary = time <= hold;
+    // Boarding uses the station's dwell time instead of adding a second pause after the hop.
+    const remainingHold = Math.max(0, hold - ride.clock % segment);
+    ride.clock += pause ? Math.min(dt, remainingHold) : dt;
+    const step = Math.floor(ride.clock / segment), time = ride.clock - step * segment;
+    ride.stationary = time <= hold + 1e-8;
     ride.stationSlot = (ride.slots.length - step % ride.slots.length) % ride.slots.length;
     ride.angle = (step + smooth(Math.max(0, (time - hold) / (segment - hold)))) * TAU / ride.slots.length;
     ride.progress = (ride.angle / TAU) % 1;
@@ -50,11 +52,9 @@ export function updateRideMechanics(ride: ParkRideRuntime, visitors: readonly Pa
     return;
   }
   ride.clock += dt;
-  if (mode === 'independent') {
-    // Dancers, floor tiles and speakers all follow one beat.
-    if (ride.definition.key === 'stage') ride.angle = ride.clock * dance.bpm / 60;
-    return;
-  }
+  // The stage fills as a group so all 35 dancers can share a session, on one continuous musical beat.
+  if (ride.definition.key === 'stage') ride.angle = ride.clock * dance.bpm / 60;
+  if (mode === 'independent') return;
   if (ride.phase === 'loading') {
     let boarding = false;
     for (let s = 0; s < ride.slots.length; s++) if (ride.slots[s] >= 0 && visitors[ride.slots[s]].phase === 'boarding') boarding = true;
@@ -64,15 +64,19 @@ export function updateRideMechanics(ride: ParkRideRuntime, visitors: readonly Pa
     }
   } else if (ride.phase === 'running') {
     ride.elapsed += dt; ride.progress = Math.min(1, ride.elapsed / ride.definition.interactionDuration);
-    ride.angle = smooth(ride.progress) * TAU;
+    if (ride.definition.key !== 'stage') ride.angle = smooth(ride.progress) * TAU;
     if (ride.progress === 1) ride.phase = 'unloading';
   } else if (ride.occupied === 0) {
-    ride.phase = 'loading'; ride.elapsed = 0; ride.progress = 0; ride.angle = 0;
+    ride.phase = 'loading'; ride.elapsed = 0; ride.progress = 0;
+    if (ride.definition.key !== 'stage') ride.angle = 0;
   }
 }
 
 export function canBoardRide(ride: ParkRideRuntime, slot: number) {
   if (!ride.operational || ride.slots[slot] >= 0) return false;
+  if (ride.definition.key === 'swings' && slot >= chairPositions(ride.slots.length)) {
+    for (let first = 0; first < chairPositions(ride.slots.length); first++) if (ride.slots[first] < 0) return false;
+  }
   const mode = parkRideModes[ride.definition.key];
   return mode === 'independent' || mode === 'batch' && ride.phase === 'loading'
     || mode === 'indexed' && ride.stationary && ride.stationSlot === slot;

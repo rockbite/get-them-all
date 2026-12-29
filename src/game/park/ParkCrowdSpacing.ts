@@ -82,7 +82,8 @@ export class ParkCrowdSpacing {
       const other = visitors[this.neighbors[n]], ox = this.x - other.x, oz = this.z - other.z;
       const distance = Math.hypot(ox, oz);
       if (distance > .0001 && distance < diameter) {
-        this.x += ox / distance * (diameter - distance); this.z += oz / distance * (diameter - distance);
+        const tx = this.x + ox / distance * (diameter - distance), tz = this.z + oz / distance * (diameter - distance);
+        if (!avoidSolids || navigation.canStep(this.x, this.z, tx, tz)) { this.x = tx; this.z = tz; }
       }
     }
   }

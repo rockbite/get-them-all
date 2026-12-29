@@ -1,6 +1,7 @@
 import { Color, DirectionalLight, HemisphereLight, Scene, SRGBColorSpace, TSL, type WebGPURenderer } from 'three/webgpu';
 import { artBatches, createSceneArt } from '../../../game/batch/SceneArt';
 import { parkAttraction, parkAttractions, parkLayout } from '../../../game/park/ParkCatalog';
+import { parkQueuePoint } from '../../../game/park/ParkQueueLayout';
 import type { ParkSimulation } from '../../../game/park/ParkSimulation';
 import type { ParkGate } from '../../../game/park/ParkGate';
 import type { SceneSettings } from '../../../game/settings';
@@ -34,6 +35,7 @@ export class ParkWorld {
   private readonly point = { x: 0, z: 0 };
   private frames = 0;
   private lastCalls = 0;
+  private population = -1;
 
   constructor(settings: SceneSettings, private readonly gate: ParkGate) {
     this.scene.background = new Color(settings.floorColor);
@@ -67,6 +69,11 @@ export class ParkWorld {
   }
 
   update(dt: number, sim: ParkSimulation) {
+    if (this.population !== sim.visitors.length) {
+      this.population = sim.visitors.length;
+      parkQueuePoint(parkAttractions[0], Math.max(0, this.population - 1), this.point);
+      this.view.setQueueEnd(this.point.z + 2);
+    }
     this.view.update(dt);
     this.ground.update(sim);
     this.gateArt.update();
@@ -103,8 +110,9 @@ export class ParkWorld {
   confetti(x: number, y: number, z: number, count: number, power: number) { this.attractions.puffs.confetti(x, y, z, count, power); }
   pan(dx: number, dy: number) { this.view.pan(dx, dy); }
   zoom(factor: number, x?: number, y?: number) { this.view.zoom(factor, x, y); }
-  focusAttraction(id: number) { const a = parkAttraction(id); this.view.focus(-2, a.position.z - this.attractions.height(id) * .22); }
+  focusAttraction(id: number) { this.closeUp(id); }
   focusGate() { this.view.focus(2.8, parkLayout.gate.z); }
+  focusArrivals() { this.view.focus(parkLayout.start.x, parkLayout.start.z + 1.5); }
   screenToGround(x: number, y: number, out: ParkGroundPoint) { return this.view.screenToGround(x, y, out); }
   project(x: number, y: number, z: number, out: ParkScreenPoint) { return this.view.project(x, y, z, out); }
 

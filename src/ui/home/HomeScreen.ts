@@ -17,6 +17,8 @@ import { HomeProfile } from './HomeProfile';
 import { HomeSettings } from './HomeSettings';
 import { RescueMapScreen } from './RescueMapScreen';
 import { homeMarkerProviders } from './homeMarkers';
+import { ParkBuildTutorial } from '../../tutorial/ParkBuildTutorial';
+import { RescueTicketMeter } from '../minigame/RescueTicketMeter';
 
 export type { HomeModel, HomeCallbacks } from './HomeModel';
 export interface HomeOptions { device: DevicePreferences; renderer: Pick<Renderer, 'render'>;
@@ -34,6 +36,8 @@ export class HomeScreen {
   private readonly rescue: RescueMapScreen;
   private readonly settings: HomeSettings;
   private readonly profile: HomeProfile;
+  private readonly buildTutorial: ParkBuildTutorial;
+  private readonly tickets: RescueTicketMeter;
   private readonly events = new AbortController();
   private tab: 'build' | 'rescue' = 'build';
   private frame: HomeFrame;
@@ -41,14 +45,20 @@ export class HomeScreen {
   private height = 0;
   private revision = -1;
   private language = -1;
-  private balanceLabel?: GameLabel;
-  private balanceText = '';
+  private happinessLabel?: GameLabel;
+  private gemsLabel?: GameLabel;
+  private happinessText = '';
+  private gemsText = '';
 
   constructor(private readonly kit: HudKit, private readonly host: HTMLElement, stage: Container,
     private readonly model: HomeModel, callbacks: HomeCallbacks, options: HomeOptions) {
     this.background = kit.rule(this.root, 0, 0, 390, 1, Number.parseInt(preferred.floorColor.slice(1), 16));
     this.root.setChildIndex(this.background, 0);
     this.markers = new GameMarkerManager(homeMarkerProviders(model));
+    this.buildTutorial = new ParkBuildTutorial(model);
+    this.tickets = new RescueTicketMeter(kit, model, callbacks.openTickets);
+    this.header.addChild(this.tickets.root);
+    this.tickets.root.x = 60;
     this.build = new HomeBuild(kit, host, model, callbacks, options.settings, () => this.select('rescue'));
     this.background.visible = false;
     this.rescue = new RescueMapScreen(kit, model, this.markers, callbacks.openLevel, options.renderer);
@@ -90,54 +100,70 @@ export class HomeScreen {
 
   private refresh(force = false) {
     if (!force && this.revision === this.model.revision && this.language === localeRevision()) return;
-    const redraw = force || this.language !== localeRevision() || !this.balanceLabel;
+    const redraw = force || this.language !== localeRevision() || !this.happinessLabel || !this.gemsLabel;
     this.revision = this.model.revision;
     this.language = localeRevision();
+    this.tickets.update(true);
     this.markers.requestRefresh();
     if (this.tab === 'rescue') this.rescue.refresh();
-    const amount = formatRings(this.tab === 'build' ? this.model.happiness : this.model.gems);
-    if (!redraw && this.balanceLabel) {
-      if (this.balanceText !== amount) {
-        this.balanceText = amount;
-        this.balanceLabel.text = amount;
-        this.balanceLabel.scale.set(Math.min(1, 70 / Math.max(1, this.balanceLabel.getLocalBounds().width)));
+    const happiness = formatRings(this.model.happiness), gems = formatRings(this.model.gems);
+    if (!redraw && this.happinessLabel && this.gemsLabel) {
+      if (this.happinessText !== happiness) {
+        this.happinessText = happiness;
+        this.updateBalance(this.happinessLabel, happiness);
+      }
+      if (this.gemsText !== gems) {
+        this.gemsText = gems;
+        this.updateBalance(this.gemsLabel, gems);
       }
       return;
     }
     for (const child of this.headerArt.removeChildren()) child.destroy({ children: true });
     this.headerInput.begin();
     const { kit } = this;
-    if (this.tab === 'rescue') {
-      const title = kit.label(this.headerArt, t('Rescue'), 195, 29, 27, ink, 'black', .5);
-      title.scale.set(Math.min(1, 260 / Math.max(1, title.width)));
-    }
     for (const action of ['profile', 'settings'] as const) {
       const x = inlineX(390, action === 'profile' ? 31 : 359);
       const face = this.headerArt.addChild(new Container());
-      kit.pill(face, x - 18, 12, 36, 36);
       const back = action === 'profile' && this.tab === 'rescue';
-      if (back) kit.art(face, 'back-button', x, 30).scale.set(.65);
-      else kit.icon(face, action === 'profile' ? 'people' : 'gear', x, 30, 22);
+      if (back) {
+        const button = face.addChild(new Container({ x, y: 30, scale: .75 }));
+        kit.art(button, 'back-button', 0, 0);
+      } else {
+        kit.pill(face, x - 18, 12, 36, 36);
+        kit.icon(face, action === 'profile' ? 'people' : 'gear', x, 30, 22);
+      }
       this.headerInput.set(action, { x: x - 24, y: 6, width: 48, height: 48 }, {
         label: t(back ? 'Back' : action === 'profile' ? 'Profile' : 'Settings'),
         press: down => { face.y = down ? 2 : 0; face.alpha = down ? .8 : 1; },
         activate: () => back ? this.select('build') : action === 'profile' ? this.profile.open() : this.settings.open(),
       });
     }
-    const gemTop = this.tab === 'build' ? 12 : 52;
-    kit.pill(this.headerArt, 135, gemTop, 120, 34);
-    const balanceIcon = kit.icon(this.headerArt, this.tab === 'build' ? 'park-happiness' : 'gem', 158, gemTop + 17, 24, 0xffffff);
-    this.build.setHappinessTarget(this.tab === 'build' ? balanceIcon : undefined);
-    const balance = this.balanceLabel = kit.label(this.headerArt, amount, 205, gemTop + 17, 19, ink, true, .5);
-    this.balanceText = amount;
-    balance.scale.set(Math.min(1, 70 / Math.max(1, balance.width)));
+    for (const currency of ['gems', 'happiness'] as const) {
+      const x = currency === 'gems' ? 160 : 252;
+      const amount = currency === 'gems' ? gems : happiness;
+      kit.pill(this.headerArt, x, 12, 82, 34);
+      const icon = kit.icon(this.headerArt, currency === 'gems' ? 'gem' : 'park-happiness', x + 17, 29, 22, 0xffffff);
+      const label = kit.label(this.headerArt, amount, x + 52, 29, 19, ink, true, .5);
+      this.updateBalance(label, amount);
+      if (currency === 'gems') { this.gemsLabel = label; this.gemsText = amount; }
+      else {
+        this.happinessLabel = label; this.happinessText = amount;
+        this.build.setHappinessTarget(this.tab === 'build' ? icon : undefined);
+      }
+    }
     this.headerInput.end();
+  }
+
+  private updateBalance(label: GameLabel, amount: string) {
+    label.text = amount;
+    label.scale.set(Math.min(1, 44 / Math.max(1, label.getLocalBounds().width)));
   }
 
   update(dt: number) {
     if (!this.root.visible) return;
     if (this.width !== this.host.clientWidth || this.height !== this.host.clientHeight) this.layout();
     this.refresh();
+    this.tickets.update();
     this.settings.update(dt, this.frame);
     this.build.update(dt);
     this.rescue.update(dt);
@@ -148,6 +174,7 @@ export class HomeScreen {
     this.events.abort();
     this.settings.destroy(); this.profile.destroy();
     this.headerInput.destroy();
+    this.tickets.destroy();
     this.build.destroy(); this.rescue.destroy();
     this.root.destroy({ children: true });
     this.markers.dispose();
@@ -167,8 +194,8 @@ export class HomeScreen {
   debugBuildPart(grant: (id: number) => void) { return this.build.debugBuildPart(grant); }
 
   /** A puzzle closes by navigation; its board and crowd never enter the Build scene. */
-  returnFromRescue() {
-    this.select('build');
+  returnFromRescue(earnedReward: boolean) {
+    this.select(earnedReward ? this.buildTutorial.returnPage : 'rescue');
     this.update(0);
   }
 }

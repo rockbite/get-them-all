@@ -32,6 +32,8 @@ export class ParkCamera {
   private readonly a = { x: 0, z: 0 };
   private readonly b = { x: 0, z: 0 };
   private dirty = true;
+  private queueEnd = 6;
+  private readonly leftPan = Math.min(-5, ...parkAttractions.map(a => a.position.x - 1.5));
   private parkEnd = Math.min(...parkAttractions.map(a => a.position.z - a.footprint.depth / 2 - 1.4));
 
   setParkEnd(end: number) {
@@ -39,6 +41,8 @@ export class ParkCamera {
     if (this.site) return;
     this.z = this.clampZ(this.z); this.targetZ = this.clampZ(this.targetZ); this.dirty = true;
   }
+
+  setQueueEnd(end: number) { this.queueEnd = Math.max(6, end); }
 
   resize(width: number, height: number, top: number, bottom: number) {
     this.width = width; this.height = height; this.top = top; this.bottom = bottom;
@@ -93,7 +97,7 @@ export class ParkCamera {
   pan(dx: number, dy: number) {
     this.site = undefined;
     const across = dx * this.span / this.width, down = dy * this.span / this.width / Math.sin(this.elevation);
-    this.x = Math.max(-5, Math.min(5, this.x - across * this.cosYaw - down * this.sinYaw));
+    this.x = Math.max(this.leftPan, Math.min(5, this.x - across * this.cosYaw - down * this.sinYaw));
     this.z = this.clampZ(this.z + across * this.sinYaw - down * this.cosYaw);
     this.targetX = this.x; this.targetZ = this.z;
     this.dirty = true; this.update(0);
@@ -117,7 +121,7 @@ export class ParkCamera {
     // At the upper world edge, put the final crossover near the top safe area, not at viewport center.
     const toTop = ((this.top + this.bottom) / 2 - this.top - 24) * this.span / this.width / Math.sin(this.elevation);
     const minimum = Math.min(-1.5, this.parkEnd + toTop * this.cosYaw - this.span / 2 * this.sinYaw);
-    return Math.max(minimum, Math.min(6, z));
+    return Math.max(minimum, Math.min(this.queueEnd, z));
   }
 
   focus(x: number, z: number) { this.release(); this.targetX = x; this.targetZ = this.clampZ(z); }

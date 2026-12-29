@@ -1,0 +1,24 @@
+{
+  "viewports": [
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 320,
+      "height": 568
+    }
+  ],
+  "locales": [
+    "en",
+    "ar"
+  ],
+  "removed": [
+    "parts-built summary",
+    "Next badge",
+    "standalone Rescue footer"
+  ],
+  "footer": "Rescue to earn more gems below Build; tap opens Rescue",
+  "close": "inside card; LTR and RTL taps verified",
+  "browserErrors": []
+}

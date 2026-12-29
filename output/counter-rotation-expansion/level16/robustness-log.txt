@@ -1,0 +1,17 @@
+matrix 30 0.7 true 16 0
+matrix 30 1.2 true 16 0
+matrix 30 2.25 true 16 0
+matrix 60 0.7 true 16 0
+matrix 60 1.2 true 16 0
+matrix 60 2.25 true 16 0
+matrix 120 0.7 true 16 0
+matrix 120 1.2 true 16 0
+matrix 120 2.25 true 16 0
+pause 3 true 16 0
+pause 4 true 16 0
+pause 60 true 16 0
+opposite true
+failures [
+  { at: 1, type: 'reverse', delay: 7, lossAt: 8, lost: 1 },
+  { at: 12, type: 'omit', delay: 7, lossAt: 19, lost: 1 }
+]

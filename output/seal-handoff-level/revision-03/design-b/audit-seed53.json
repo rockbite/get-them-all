@@ -1,0 +1,3089 @@
+{
+  "matrix": [
+    {
+      "speed": 0.7,
+      "dt": 0.03333333333333333,
+      "rescued": 12,
+      "lost": 0,
+      "time": 270.80000000000035
+    },
+    {
+      "speed": 0.7,
+      "dt": 0.016666666666666666,
+      "rescued": 12,
+      "lost": 0,
+      "time": 270.48333333341253
+    },
+    {
+      "speed": 0.7,
+      "dt": 0.008333333333333333,
+      "rescued": 12,
+      "lost": 0,
+      "time": 270.4749999999191
+    },
+    {
+      "speed": 1.2,
+      "dt": 0.03333333333333333,
+      "rescued": 12,
+      "lost": 0,
+      "time": 253.39999999998872
+    },
+    {
+      "speed": 1.2,
+      "dt": 0.016666666666666666,
+      "rescued": 12,
+      "lost": 0,
+      "time": 253.10000000009003
+    },
+    {
+      "speed": 1.2,
+      "dt": 0.008333333333333333,
+      "rescued": 12,
+      "lost": 0,
+      "time": 253.09999999993482
+    },
+    {
+      "speed": 2.25,
+      "dt": 0.03333333333333333,
+      "rescued": 12,
+      "lost": 0,
+      "time": 241.63333333332272
+    },
+    {
+      "speed": 2.25,
+      "dt": 0.016666666666666666,
+      "rescued": 12,
+      "lost": 0,
+      "time": 241.6166666667476
+    },
+    {
+      "speed": 2.25,
+      "dt": 0.008333333333333333,
+      "rescued": 12,
+      "lost": 0,
+      "time": 241.6083333332786
+    }
+  ],
+  "waits": [
+    {
+      "settle": 2,
+      "rescued": 12,
+      "lost": 0,
+      "lossAt": -1,
+      "time": 63.09999999999773
+    },
+    {
+      "settle": 3,
+      "rescued": 12,
+      "lost": 0,
+      "lossAt": -1,
+      "time": 82.09999999999673
+    },
+    {
+      "settle": 4,
+      "rescued": 12,
+      "lost": 0,
+      "lossAt": -1,
+      "time": 101.09999999999575
+    },
+    {
+      "settle": 6,
+      "rescued": 12,
+      "lost": 0,
+      "lossAt": -1,
+      "time": 139.10000000000315
+    },
+    {
+      "settle": 8,
+      "rescued": 12,
+      "lost": 0,
+      "lossAt": -1,
+      "time": 177.10000000003356
+    },
+    {
+      "settle": 12,
+      "rescued": 12,
+      "lost": 0,
+      "lossAt": -1,
+      "time": 253.10000000009003
+    }
+  ],
+  "deviations": [
+    {
+      "changedStep": 1,
+      "move": [
+        2,
+        -1
+      ],
+      "rescued": 8,
+      "lost": 0,
+      "lossStep": 0
+    },
+    {
+      "changedStep": 2,
+      "move": [
+        1,
+        1
+      ],
+      "rescued": 12,
+      "lost": 0,
+      "lossStep": 0
+    },
+    {
+      "changedStep": 3,
+      "move": [
+        0,
+        -1
+      ],
+      "rescued": 0,
+      "lost": 1,
+      "lossStep": 10
+    },
+    {
+      "changedStep": 4,
+      "move": [
+        0,
+        -1
+      ],
+      "rescued": 0,
+      "lost": 1,
+      "lossStep": 10
+    },
+    {
+      "changedStep": 5,
+      "move": [
+        1,
+        -1
+      ],
+      "rescued": 0,
+      "lost": 1,
+      "lossStep": 5
+    },
+    {
+      "changedStep": 6,
+      "move": [
+        2,
+        1
+      ],
+      "rescued": 0,
+      "lost": 1,
+      "lossStep": 6
+    },
+    {
+      "changedStep": 7,
+      "move": [
+        1,
+        1
+      ],
+      "rescued": 0,
+      "lost": 1,
+      "lossStep": 7
+    },
+    {
+      "changedStep": 8,
+      "move": [
+        1,
+        1
+      ],
+      "rescued": 8,
+      "lost": 0,
+      "lossStep": 0
+    },
+    {
+      "changedStep": 9,
+      "move": [
+        2,
+        -1
+      ],
+      "rescued": 0,
+      "lost": 1,
+      "lossStep": 9
+    },
+    {
+      "changedStep": 10,
+      "move": [
+        3,
+        1
+      ],
+      "rescued": 0,
+      "lost": 1,
+      "lossStep": 14
+    },
+    {
+      "changedStep": 11,
+      "move": [
+        2,
+        -1
+      ],
+      "rescued": 0,
+      "lost": 1,
+      "lossStep": 11
+    },
+    {
+      "changedStep": 12,
+      "move": [
+        2,
+        -1
+      ],
+      "rescued": 0,
+      "lost": 1,
+      "lossStep": 12
+    },
+    {
+      "changedStep": 13,
+      "move": [
+        2,
+        -1
+      ],
+      "rescued": 8,
+      "lost": 0,
+      "lossStep": 0
+    },
+    {
+      "changedStep": 14,
+      "move": [
+        3,
+        -1
+      ],
+      "rescued": 0,
+      "lost": 1,
+      "lossStep": 14
+    },
+    {
+      "changedStep": 15,
+      "move": [
+        3,
+        -1
+      ],
+      "rescued": 0,
+      "lost": 1,
+      "lossStep": 15
+    },
+    {
+      "changedStep": 16,
+      "move": [
+        3,
+        -1
+      ],
+      "rescued": 0,
+      "lost": 1,
+      "lossStep": 16
+    },
+    {
+      "changedStep": 17,
+      "move": [
+        4,
+        1
+      ],
+      "rescued": 8,
+      "lost": 0,
+      "lossStep": 0
+    },
+    {
+      "changedStep": 18,
+      "move": [
+        4,
+        1
+      ],
+      "rescued": 8,
+      "lost": 0,
+      "lossStep": 0
+    },
+    {
+      "changedStep": 19,
+      "move": [
+        4,
+        1
+      ],
+      "rescued": 8,
+      "lost": 0,
+      "lossStep": 0
+    }
+  ],
+  "idle": {
+    "rescued": 0,
+    "lost": 0
+  },
+  "correct": {
+    "rescued": 12,
+    "lost": 0,
+    "time": 253.10000000009003,
+    "lossAt": -1,
+    "trace": [
+      {
+        "step": 1,
+        "move": [
+          2,
+          1
+        ],
+        "time": 25.316666666666162,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "move": [
+          1,
+          -1
+        ],
+        "time": 38.633333333331905,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "move": [
+          0,
+          1
+        ],
+        "time": 51.949999999997644,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          }
+        ]
+      },
+      {
+        "step": 4,
+        "move": [
+          0,
+          1
+        ],
+        "time": 65.26666666666338,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 0,
+            "pocket": 3,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          }
+        ]
+      },
+      {
+        "step": 5,
+        "move": [
+          1,
+          1
+        ],
+        "time": 78.58333333332912,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "move": [
+          2,
+          -1
+        ],
+        "time": 91.89999999999486,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          }
+        ]
+      },
+      {
+        "step": 7,
+        "move": [
+          1,
+          -1
+        ],
+        "time": 105.2166666666606,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "move": [
+          1,
+          -1
+        ],
+        "time": 118.53333333332634,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          }
+        ]
+      },
+      {
+        "step": 9,
+        "move": [
+          2,
+          1
+        ],
+        "time": 131.84999999999533,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "wheel": 3,
+            "pocket": 0,
+            "room": -1
+          }
+        ]
+      },
+      {
+        "step": 10,
+        "move": [
+          3,
+          -1
+        ],
+        "time": 145.1666666666724,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 1,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 1,
+            "room": -1
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          }
+        ]
+      },
+      {
+        "step": 11,
+        "move": [
+          2,
+          1
+        ],
+        "time": 158.48333333334946,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 1,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 1,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 1,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 1,
+            "room": 3
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          }
+        ]
+      },
+      {
+        "step": 12,
+        "move": [
+          2,
+          1
+        ],
+        "time": 171.80000000002653,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 2
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 1,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 1,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 1,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 1,
+            "room": 3
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          }
+        ]
+      },
+      {
+        "step": 13,
+        "move": [
+          2,
+          1
+        ],
+        "time": 185.1166666667036,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 1,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 1,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 1,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 1,
+            "room": 3
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          }
+        ]
+      },
+      {
+        "step": 14,
+        "move": [
+          3,
+          1
+        ],
+        "time": 198.43333333338066,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 0,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 0,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 0,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 0,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 0,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 2,
+            "pocket": 3,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 3,
+            "room": 4
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          }
+        ]
+      },
+      {
+        "step": 15,
+        "move": [
+          3,
+          1
+        ],
+        "time": 211.75000000005772,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 0,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 3,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 0,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 3,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 0,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 3,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 0,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 3,
+            "room": 3
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 3,
+            "room": 4
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          }
+        ]
+      },
+      {
+        "step": 16,
+        "move": [
+          3,
+          1
+        ],
+        "time": 225.0666666667348,
+        "rescued": 0,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 0,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 0,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 0,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 0,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 3,
+            "room": 4
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          }
+        ]
+      },
+      {
+        "step": 17,
+        "move": [
+          4,
+          -1
+        ],
+        "time": 238.38333333341185,
+        "rescued": 4,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 0,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 0,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 0,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 0,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 0,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 3,
+            "pocket": 3,
+            "room": 4
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 3,
+            "room": -1
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          }
+        ]
+      },
+      {
+        "step": 18,
+        "move": [
+          4,
+          -1
+        ],
+        "time": 251.70000000008892,
+        "rescued": 8,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 1,
+            "room": 4
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 1,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 1,
+            "room": 4
+          },
+          {
+            "state": "walking",
+            "wheel": 4,
+            "pocket": 1,
+            "room": 4
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 3,
+            "room": -1
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          }
+        ]
+      },
+      {
+        "step": 19,
+        "move": [
+          4,
+          -1
+        ],
+        "time": 253.10000000009003,
+        "rescued": 12,
+        "lost": 0,
+        "humans": [
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 0,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 3,
+            "room": -1
+          },
+          {
+            "state": "rescued",
+            "wheel": 4,
+            "pocket": 3,
+            "room": -1
+          }
+        ],
+        "zombies": [
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 1,
+            "pocket": 1,
+            "room": -1
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 0,
+            "room": 0
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          },
+          {
+            "wheel": 0,
+            "pocket": 1,
+            "room": 7
+          }
+        ]
+      }
+    ]
+  }
+}

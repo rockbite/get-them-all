@@ -1,0 +1,235 @@
+{
+  "checks": [
+    {
+      "name": "puzzle-1",
+      "level": 1,
+      "screen": "playing",
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "stats": {
+        "calls": 10,
+        "frameCalls": 1,
+        "drawCalls": 6,
+        "triangles": 31515,
+        "points": 0,
+        "lines": 0,
+        "timestamp": 0,
+        "walkers": 16
+      },
+      "labels": [
+        "SAFE ZONE",
+        "SAFE ZONE",
+        "Puzzle 1",
+        "Puzzle 1",
+        "Rescued 0/12",
+        "Rescued 0/12",
+        "Drag a door to turn it. Guide people to the blue rescue area.",
+        "Drag a door to turn it. Guide people to the blue rescue area.",
+        "Exit",
+        "Exit",
+        "0/12",
+        "0/12"
+      ]
+    },
+    {
+      "name": "normal-door-drag",
+      "moves": 1,
+      "angles": [
+        0.6264334933912831,
+        0
+      ]
+    },
+    {
+      "name": "real-solution",
+      "result": {
+        "id": 1,
+        "rescued": 12,
+        "lost": 0,
+        "total": 12
+      }
+    },
+    {
+      "name": "puzzle-1-crowd",
+      "level": 1,
+      "screen": "playing",
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "stats": {
+        "calls": 14,
+        "frameCalls": 1,
+        "drawCalls": 6,
+        "triangles": 31515,
+        "points": 0,
+        "lines": 0,
+        "timestamp": 0,
+        "walkers": 16
+      },
+      "labels": [
+        "SAFE ZONE",
+        "SAFE ZONE",
+        "Puzzle 1",
+        "Puzzle 1",
+        "Rescued 0/12",
+        "Rescued 0/12",
+        "Drag a door to turn it. Guide people to the blue rescue area.",
+        "Drag a door to turn it. Guide people to the blue rescue area.",
+        "Exit",
+        "Exit",
+        "12/12",
+        "12/12"
+      ]
+    },
+    {
+      "name": "puzzle-10-small",
+      "level": 10,
+      "screen": "playing",
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "stats": {
+        "calls": 9,
+        "frameCalls": 1,
+        "drawCalls": 6,
+        "triangles": 76825,
+        "points": 0,
+        "lines": 0,
+        "timestamp": 0,
+        "walkers": 24
+      },
+      "labels": [
+        "SAFE ZONE",
+        "SAFE ZONE",
+        "Puzzle 10",
+        "Puzzle 10",
+        "Rescued 0/12",
+        "Rescued 0/12",
+        "Drag the doors. People and zombies follow the arrows.",
+        "Drag the doors. People and zombies follow the arrows.",
+        "Exit",
+        "Exit",
+        "0/12",
+        "0/12"
+      ]
+    },
+    {
+      "name": "puzzle-18-offset-exit",
+      "level": 18,
+      "screen": "playing",
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "stats": {
+        "calls": 10,
+        "frameCalls": 1,
+        "drawCalls": 6,
+        "triangles": 63828,
+        "points": 0,
+        "lines": 0,
+        "timestamp": 0,
+        "walkers": 22
+      },
+      "labels": [
+        "SAFE ZONE",
+        "SAFE ZONE",
+        "A",
+        "A",
+        "B",
+        "B",
+        "C",
+        "C",
+        "D",
+        "D",
+        "E",
+        "E",
+        "No active lure",
+        "No active lure",
+        "Puzzle 18",
+        "Puzzle 18",
+        "Rescued 0/12",
+        "Rescued 0/12",
+        "Turn wheels to lure nearby zombies. A marked target holds for 3.6s.",
+        "Turn wheels to lure nearby zombies. A marked target holds for 3.6s.",
+        "Exit",
+        "Exit",
+        "0/12",
+        "0/12"
+      ]
+    },
+    {
+      "name": "puzzle-1-pl",
+      "level": 1,
+      "screen": "playing",
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "stats": {
+        "calls": 13,
+        "frameCalls": 1,
+        "drawCalls": 6,
+        "triangles": 31515,
+        "points": 0,
+        "lines": 0,
+        "timestamp": 0,
+        "walkers": 16
+      },
+      "labels": [
+        "BEZPIECZNA STREFA",
+        "BEZPIECZNA STREFA",
+        "Łamigłówka 1",
+        "Łamigłówka 1",
+        "Uratowani: 0/12",
+        "Uratowani: 0/12",
+        "Przeciągnij drzwi, aby je obrócić. Doprowadź ludzi do niebieskiej strefy ratunkowej.",
+        "Przeciągnij drzwi, aby je obrócić. Doprowadź ludzi do niebieskiej strefy ratunkowej.",
+        "Wyjdź",
+        "Wyjdź",
+        "0/12",
+        "0/12"
+      ]
+    },
+    {
+      "name": "puzzle-1-ar",
+      "level": 1,
+      "screen": "playing",
+      "rescued": 0,
+      "lost": 0,
+      "total": 12,
+      "stats": {
+        "calls": 23,
+        "frameCalls": 1,
+        "drawCalls": 6,
+        "triangles": 31515,
+        "points": 0,
+        "lines": 0,
+        "timestamp": 0,
+        "walkers": 16
+      },
+      "labels": [
+        "منطقة آمنة",
+        "⁧منطقة آمنة⁩",
+        "اللغز 1",
+        "⁧اللغز 1⁩",
+        "تم إنقاذ 0/12",
+        "⁧تم إنقاذ 0/12⁩",
+        "اسحب الباب لتدويره. أرشد الناس إلى منطقة الإنقاذ الزرقاء.",
+        "⁧اسحب الباب لتدويره. أرشد الناس إلى منطقة الإنقاذ الزرقاء.⁩",
+        "خروج",
+        "⁧خروج⁩",
+        "0/12",
+        "0/12"
+      ]
+    },
+    {
+      "name": "viewport",
+      "result": {
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "scrollHeight": 844
+      }
+    }
+  ],
+  "errors": []
+}

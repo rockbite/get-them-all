@@ -1,4 +1,8 @@
 export default {
+  "Not enough gems": "Գոհարները չեն բավարարում",
+  "Play new puzzles or improve your best to earn gems.": "Գոհարներ վաստակելու համար խաղա նոր գլուխկոտրուկներ կամ բարելավիր լավագույն արդյունքդ։",
+  "{completed} of {total} parts built": "Կառուցված է {completed} մաս՝ {total}-ից",
+  "Opens when complete": "Կբացվի ավարտելուց հետո",
   "Happiness": "Երջանկություն",
   "Gate": "Դարպաս",
   "Trampoline": "Բատուտ",

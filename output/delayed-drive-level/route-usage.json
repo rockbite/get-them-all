@@ -1,0 +1,41 @@
+{
+  "rescued": 12,
+  "lost": 0,
+  "roomTraffic": [
+    {
+      "room": 0,
+      "people": 8,
+      "zombies": 8
+    },
+    {
+      "room": 1,
+      "people": 12,
+      "zombies": 4
+    },
+    {
+      "room": 2,
+      "people": 12,
+      "zombies": 4
+    },
+    {
+      "room": 3,
+      "people": 12,
+      "zombies": 4
+    },
+    {
+      "room": 4,
+      "people": 0,
+      "zombies": 8
+    },
+    {
+      "room": 5,
+      "people": 4,
+      "zombies": 8
+    },
+    {
+      "room": 6,
+      "people": 0,
+      "zombies": 4
+    }
+  ]
+}

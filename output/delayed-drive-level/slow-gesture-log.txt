@@ -1,0 +1,130 @@
+{
+  speed: 0.25,
+  baseline: true,
+  overlaps: [
+    { pause: 0, passed: false, lossTurn: 6, pendingAtTurn5: [Array] },
+    { pause: 0.2, passed: false, lossTurn: 6, pendingAtTurn5: [Array] },
+    { pause: 0.6, passed: false, lossTurn: 6, pendingAtTurn5: [Array] },
+    {
+      pause: 1,
+      passed: false,
+      lossTurn: undefined,
+      pendingAtTurn5: [Array]
+    }
+  ]
+}
+{
+  speed: 0.35,
+  baseline: true,
+  overlaps: [
+    { pause: 0, passed: false, lossTurn: 6, pendingAtTurn5: [Array] },
+    { pause: 0.2, passed: false, lossTurn: 6, pendingAtTurn5: [Array] },
+    { pause: 0.6, passed: false, lossTurn: 6, pendingAtTurn5: [Array] },
+    { pause: 1, passed: false, lossTurn: 6, pendingAtTurn5: [Array] }
+  ]
+}
+{
+  speed: 0.5,
+  baseline: true,
+  overlaps: [
+    {
+      pause: 0,
+      passed: true,
+      lossTurn: undefined,
+      pendingAtTurn5: [Array]
+    },
+    {
+      pause: 0.2,
+      passed: true,
+      lossTurn: undefined,
+      pendingAtTurn5: [Array]
+    },
+    { pause: 0.6, passed: false, lossTurn: 6, pendingAtTurn5: [Array] },
+    { pause: 1, passed: false, lossTurn: 6, pendingAtTurn5: [Array] }
+  ]
+}
+{
+  speed: 0.6,
+  baseline: true,
+  overlaps: [
+    {
+      pause: 0,
+      passed: true,
+      lossTurn: undefined,
+      pendingAtTurn5: [Array]
+    },
+    {
+      pause: 0.2,
+      passed: true,
+      lossTurn: undefined,
+      pendingAtTurn5: [Array]
+    },
+    {
+      pause: 0.6,
+      passed: true,
+      lossTurn: undefined,
+      pendingAtTurn5: [Array]
+    },
+    { pause: 1, passed: false, lossTurn: 6, pendingAtTurn5: [Array] }
+  ]
+}
+{
+  speed: 0.7,
+  baseline: true,
+  overlaps: [
+    {
+      pause: 0,
+      passed: true,
+      lossTurn: undefined,
+      pendingAtTurn5: [Array]
+    },
+    {
+      pause: 0.2,
+      passed: true,
+      lossTurn: undefined,
+      pendingAtTurn5: [Array]
+    },
+    {
+      pause: 0.6,
+      passed: true,
+      lossTurn: undefined,
+      pendingAtTurn5: [Array]
+    },
+    {
+      pause: 1,
+      passed: true,
+      lossTurn: undefined,
+      pendingAtTurn5: [Array]
+    }
+  ]
+}
+{
+  speed: 1.2,
+  baseline: true,
+  overlaps: [
+    {
+      pause: 0,
+      passed: true,
+      lossTurn: undefined,
+      pendingAtTurn5: [Array]
+    },
+    {
+      pause: 0.2,
+      passed: true,
+      lossTurn: undefined,
+      pendingAtTurn5: [Array]
+    },
+    {
+      pause: 0.6,
+      passed: true,
+      lossTurn: undefined,
+      pendingAtTurn5: [Array]
+    },
+    {
+      pause: 1,
+      passed: true,
+      lossTurn: undefined,
+      pendingAtTurn5: [Array]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "checked": 1102,
+  "changed": [
+    "src/ui/home/ParkConstructionPopup.ts",
+    "src/ui/home/BuildScreen.ts",
+    "src/ui/home/HomeBuild.ts"
+  ],
+  "note": "The listed park UI files changed concurrently outside this preview task and were retained. No production source files were edited by this task; the puzzle catalog and original simulation files match the starting hashes."
+}

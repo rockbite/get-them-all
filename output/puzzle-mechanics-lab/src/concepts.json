@@ -1,0 +1,482 @@
+[
+  {
+    "id": "handoff",
+    "name": "Seal & Handoff",
+    "dimension": "Overlapping transfer windows",
+    "tagline": "An open donor is useful only when its receiver is ready.",
+    "wheelRule": "Four persistent wheel pockets carry their occupants around the hub. Authored mouths admit or release them only when the actual blade angle leaves clearance; stopping holds that angle.",
+    "extension": "The corridor between two normal wheels is exposed to a following zombie. The new level constraint is a handoff that must finish before the pursuer reaches the waiting group; there is no new control type.",
+    "idea": "Wheel A feeds people into a short corridor toward B. B starts with a blade across its incoming mouth. People need real walking time to enter B, while a zombie follows later. Prepare the receiving mouth before opening A, then turn B only after the group is aboard.",
+    "question": "Which mouth must be ready before the first person leaves?",
+    "aha": "The useful move begins at the receiving wheel. A correct departure is insufficient if its passengers arrive at a closed mouth.",
+    "controls": "Select and turn B to expose its incoming pocket. Turn A toward the connecting corridor, wait for the person to enter B fully, then turn B toward rescue. Use drag/stop or the angular shortcuts; pause and time stepping are review aids.",
+    "wrong": "Feed A while B remains sealed. People queue in the exposed corridor instead of reaching a protected pocket, and the following zombie reaches that queue.",
+    "right": "Prepare B first, then release from A. After the transfer is physically complete, rotate B so its occupied pocket carries the group away before the pursuer arrives.",
+    "variations": {
+      "beginner": "Current teaching board: one donor, one receiver and a clearly visible pursuer, with a generous interval to complete admission.",
+      "intermediate": "Proposal: a longer group has a trailing passenger still entering when its front passenger is already safe; the player must read full pocket admission before rotating.",
+      "advanced": "Proposal: two donor wheels share the same receiver. Reserve a safe receiving pocket for the second group before exposing either corridor."
+    },
+    "combinations": [
+      "Counter-Rotation: preparing the receiver also changes the donor phase.",
+      "Occupancy Clutch: one occupied pocket must keep the receiving drive available."
+    ],
+    "complexity": {
+      "label": "Low–medium",
+      "reason": "The base engine already supplies continuous admission, walking and compartment protection. The work is in readable timing and robust transfer forecasts.",
+      "scope": "Author coupled arrival paths, expose mouth clearance and show trailing occupancy. Validate admission during interrupted drags; do not replace it with end-of-turn teleportation."
+    },
+    "potential": "High as a progression tool when arrival dependencies change. It develops an existing spatial-scheduling affordance; simply shortening the safe interval would not create a new puzzle family.",
+    "risks": "A hidden trailing person or narrow clearance interval can make a good plan fail as an execution test.",
+    "mitigation": "Show every group member and the receiver capacity; keep broad safe intervals and allow pausing, stepping and undo.",
+    "sourceGames": [
+      "Cut the Rope",
+      "Into the Breach"
+    ],
+    "scores": [
+      4,
+      4,
+      5,
+      3,
+      4.5,
+      4,
+      4.5
+    ]
+  },
+  {
+    "id": "gears",
+    "name": "Counter-Rotation",
+    "dimension": "Coupled consequences",
+    "tagline": "Every useful turn also moves another occupied wheel.",
+    "wheelRule": "Four persistent wheel pockets carry their occupants around the hub. Authored mouths admit or release them only when the actual blade angle leaves clearance; stopping holds that angle.",
+    "extension": "A visible 1:1 mechanical transmission makes the linked wheel turn through the same angle in the opposite direction. The secondary motion is an explicit new rule, not baseline coasting.",
+    "idea": "Wheels A and B retain their normal pockets and ports, but their rotations are coupled. Each starts with a person in its north pocket and a rescue outlet to the south. One continuous half-turn carries both people to those outlets along opposite arcs.",
+    "question": "What else will move when I turn this wheel?",
+    "aha": "The second rotation is not a side effect to ignore. A safe coupled stroke can do two jobs at once.",
+    "controls": "Select either linked wheel and rotate it. Observe the equal counter-rotation at its partner, including the people carried by both wheels. Stop to inspect both mouth clearances before continuing.",
+    "wrong": "Turn A partway, then turn B as though it were independent. B’s input counter-turns A, undoing the first wheel’s progress and leaving both riders away from their rescue outlets.",
+    "right": "Use one continuous half-turn of the linked pair. The two north pockets reach their south outlets along opposite arcs; stop and let both passengers walk out.",
+    "variations": {
+      "beginner": "Current teaching board: two north-pocket riders, two south rescue outlets and one visible 1:1 opposite-direction link. A shared stroke serves both routes.",
+      "intermediate": "Proposal: one linked wheel also carries a zombie in a separate pocket. Stage that pocket behind a closed wall before making the useful shared rotation.",
+      "advanced": "Proposal: a safe bay lets one group step off before the gear pair is reused in the opposite direction; the correct plan depends on occupancy rather than a memorized turn sequence."
+    },
+    "combinations": [
+      "Occupancy Clutch: a helper pocket engages the gear train.",
+      "Crank Decoy: use a linked empty wheel to redirect danger before a rescue stroke.",
+      "Shared Turn Budget: one stroke spends the reserve while moving several useful loads."
+    ],
+    "complexity": {
+      "label": "Medium",
+      "reason": "The geometric relationship is simple, but all linked admission, collision and rider motion must advance on the same continuous clock.",
+      "scope": "Add an explicit coupling graph, transform angular input into linked motion, preview both directions and verify that stopping the input stops the directly coupled train."
+    },
+    "potential": "High: competing pocket contents, phase offsets, safe bays and reusing the same pair create different dependency problems without expanding the input vocabulary.",
+    "risks": "Unclear transmission direction makes the partner feel unpredictable. A sequence of arbitrary gear ratios could become bookkeeping.",
+    "mitigation": "Begin with a visible 1:1 opposite link and show both projected rotations. Teach one coupling before adding another relationship.",
+    "sourceGames": [
+      "The Incredible Machine",
+      "Portal"
+    ],
+    "scores": [
+      4.5,
+      4.5,
+      5,
+      4,
+      4.5,
+      4.5,
+      3.5
+    ]
+  },
+  {
+    "id": "echo",
+    "name": "Delayed Drive",
+    "dimension": "Planning committed future motion",
+    "tagline": "The turn is finished here, but its consequence is still on the way.",
+    "wheelRule": "Four persistent wheel pockets carry their occupants around the hub. Authored mouths admit or release them only when the actual blade angle leaves clearance; stopping holds that angle.",
+    "extension": "Wheel A sends an opposite angular motion to B through a transmission with a two-second delay. B’s later motion is a visible new mechanism; an unlinked wheel still stops when released.",
+    "idea": "A turn at A carries its own passenger toward rescue immediately and schedules a delayed counter-rotation at B. B’s passenger remains in a real pocket and travels when that delayed motion reaches the wheel. An immediate countermand can undo the useful destination before either journey is complete.",
+    "question": "What movement have I already committed to the future?",
+    "aha": "A quiet-looking wheel may already have a command on its way. The plan includes that pending motion, not just the current angles.",
+    "controls": "Turn A to carry its passenger and send the opposite motion to B. Inspect the queued transmission, then allow the two-second delay and both passengers’ exit travel to resolve. B is a driven follower; turning A again schedules another consequence rather than freely cancelling the first.",
+    "wrong": "Send a partial forward turn at A and immediately reverse it. A returns its own rider away from rescue; B’s delayed forward and return motions likewise fail to deliver its rider to the south outlet.",
+    "right": "Send the complete useful half-turn at A, rescuing its own passenger, then wait for B’s delayed opposite rotation and exit travel before issuing an incompatible reversal.",
+    "variations": {
+      "beginner": "Current teaching board: each wheel has a north-pocket passenger and a south rescue outlet. A responds immediately; B follows in the opposite direction after the visible two-second delay.",
+      "intermediate": "Proposal: a group enters a holding room during the delay, so the transmission must be sent before that group arrives.",
+      "advanced": "Proposal: two pending strokes have different useful roles; a safe pocket is needed between them so the return stroke does not reopen a danger route."
+    },
+    "combinations": [
+      "Seal & Handoff: schedule the receiver before releasing the donor.",
+      "Counter-Rotation: a delayed train imposes both directional and temporal obligations."
+    ],
+    "complexity": {
+      "label": "Medium–high",
+      "reason": "The queue must reproduce real angular motion deterministically while walking and other wheels continue on the same clock.",
+      "scope": "Add timestamped transmission events, previews and undoable queue state. Define precisely how interrupted drags and reversals enter the queue."
+    },
+    "potential": "High when delay changes where groups can be staged or when a command must be sent. Limited if every level is just the same countdown with a longer wait.",
+    "risks": "Hidden queued motion can feel like the wheel moved by itself or ignored the player.",
+    "mitigation": "Keep pending direction, amount and arrival time visible. Teach the delay safely and make the original stop-on-release rule explicit for unlinked wheels.",
+    "sourceGames": [
+      "The Incredible Machine",
+      "Cut the Rope"
+    ],
+    "scores": [
+      4.5,
+      4,
+      4.5,
+      4,
+      3.5,
+      4,
+      3
+    ]
+  },
+  {
+    "id": "noise",
+    "name": "Crank Decoy",
+    "dimension": "Redirecting threat intention",
+    "tagline": "Turning an empty wheel can protect a full one.",
+    "wheelRule": "Four persistent wheel pockets carry their occupants around the hub. Authored mouths admit or release them only when the actual blade angle leaves clearance; stopping holds that angle.",
+    "extension": "Cranking creates a visible attraction signal. A zombie commits to the chosen sounding wheel for a broad 3.6-second interval, then re-evaluates. Other turns do not silently steal that committed target.",
+    "idea": "The same action that carries people also attracts a nearby zombie. A short turn of empty wheel B can draw it away from occupied wheel A’s outlet. The player then uses A’s normal rotation to rescue its passengers while the diversion holds.",
+    "question": "Which wheel should the zombie move toward before I open the rescue route?",
+    "aha": "An empty wheel is not useless space. Its movement can change the threat’s destination while preserving the familiar control.",
+    "controls": "Turn the empty decoy wheel first. Read the zombie’s committed target and remaining attraction interval, then rotate the occupied wheel toward rescue. There is no separate beacon or sound button.",
+    "wrong": "Crank the occupied rescue wheel first. The zombie is attracted toward its outlet and threatens the people leaving through that room.",
+    "right": "Use the empty wheel to draw the zombie into the harmless branch, then rotate the occupied wheel while that destination remains committed. Finish the transfer before the threat returns.",
+    "variations": {
+      "beginner": "Current teaching board: one empty decoy wheel, one occupied rescue wheel and a visible attraction interval.",
+      "intermediate": "Proposal: the decoy wheel will later carry people, so its final compartment position must preserve their safe admission.",
+      "advanced": "Proposal: the diverted zombie occupies an isolated marked pocket that engages a clutch, turning a threat into temporary infrastructure."
+    },
+    "combinations": [
+      "Occupancy Clutch: protect the helper or use an isolated zombie as the load.",
+      "Counter-Rotation: a turn can redirect the threat and reposition a linked carrier at once."
+    ],
+    "complexity": {
+      "label": "Medium",
+      "reason": "The new target rule is manageable, but pursuit priority, commitment and expiry must be deterministic and visually trustworthy.",
+      "scope": "Add wheel-generated attraction, an explicit commitment timer, reachable-room targeting and intent forecasts. The presentation can communicate the signal visually without audio."
+    },
+    "potential": "High when relocating the threat changes access, occupancy or a later mechanical dependency. Repeated short races would exhaust the idea quickly.",
+    "risks": "If any later wheel turn unexpectedly changes the target, a successful plan becomes impossible to predict. Hidden range rules are another trust risk.",
+    "mitigation": "Preview the current target and commitment interval; keep re-targeting rules visible and avoid sub-second reaction demands.",
+    "sourceGames": [
+      "Into the Breach",
+      "The Incredible Machine"
+    ],
+    "scores": [
+      4.5,
+      4,
+      4.5,
+      4.5,
+      4,
+      4.5,
+      3.5
+    ]
+  },
+  {
+    "id": "clutch",
+    "name": "Occupancy Clutch",
+    "dimension": "A passenger becomes a dependency",
+    "tagline": "One group stays inside its wheel so another wheel can work.",
+    "wheelRule": "Four persistent wheel pockets carry their occupants around the hub. Authored mouths admit or release them only when the actual blade angle leaves clearance; stopping holds that angle.",
+    "extension": "An occupied, north-facing marked pocket on A engages B’s drive through a visible clutch. Moving that load away disengages B. The player changes the support state only by rotating A.",
+    "idea": "A helper rides in wheel A’s marked pocket. While that pocket is occupied at its engaged bearing, wheel B can rotate. Rescue B’s passenger first; then A can carry the helper to its own exit without stranding anyone.",
+    "question": "Who must remain in the wheel until the other group is safe?",
+    "aha": "The helper’s occupancy is part of the mechanism. Rescuing that group immediately can remove the ability to rescue the other.",
+    "controls": "Leave A’s occupied marked pocket at the engaged bearing while turning B toward its rescue outlet. Once B’s passengers are safe, rotate A to deliver the helper. There is no separate hold or plate command.",
+    "wrong": "Unload A first. Its marked pocket no longer engages the clutch, so B’s drive is unavailable while a passenger still needs it.",
+    "right": "Keep A engaged, complete B’s rescue, then turn A to rescue the helper. Both groups escape through normal wheel transport.",
+    "variations": {
+      "beginner": "Current teaching board: one marked helper pocket and one dependent drive with a visible engaged state.",
+      "intermediate": "Proposal: another group must take over the marked pocket before the first helper can leave.",
+      "advanced": "Proposal: an isolated zombie supplies the load instead of a person, but its eventual route must remain separated from every human compartment."
+    },
+    "combinations": [
+      "Counter-Rotation: the occupied pocket engages a linked gear train.",
+      "Crank Decoy: turning a wheel brings a threat to or away from the required load position.",
+      "Passing Bay: reserve space for the helper’s eventual escape."
+    ],
+    "complexity": {
+      "label": "Medium",
+      "reason": "The load condition is simple; the challenge is making engagement and release deterministic while people enter and leave continuously.",
+      "scope": "Add a marked-pocket occupancy condition, linked drive permission, visible mechanical state and stranded-group feedback. Preserve all passengers during interruption and undo."
+    },
+    "potential": "High: helper handoffs, alternative loads and the helper’s eventual escape create dependencies that remain meaningful with the same wheel gesture.",
+    "risks": "A tiny positional boundary could disengage the drive unexpectedly, or players may forget the helper remains inside.",
+    "mitigation": "Mark the contributing pocket clearly, use a broad engagement interval and show all remaining people plus the clutch state.",
+    "sourceGames": [
+      "Lemmings",
+      "Baba Is You"
+    ],
+    "scores": [
+      4.5,
+      4.5,
+      4.5,
+      4,
+      4.5,
+      4.5,
+      4
+    ]
+  },
+  {
+    "id": "budget",
+    "name": "Shared Turn Budget",
+    "dimension": "Allocating angular work",
+    "tagline": "One useful sweep should do more than one job.",
+    "wheelRule": "Four persistent wheel pockets carry their occupants around the hub. Authored mouths admit or release them only when the actual blade angle leaves clearance; stopping holds that angle.",
+    "extension": "A finite shared spring budget measures absolute angular travel across the mechanism. Reversing spends more travel rather than refunding it; waiting costs nothing. This teaching board allows one quarter-turn of work.",
+    "idea": "Opposite pockets of A carry four people, and the useful outlets lie to its sides. A single quarter-turn can deliver both loads. Spending the allowance on a partial turn and reversal uses the same amount of angular work without reaching either useful destination.",
+    "question": "How many useful transfers can this one stroke serve?",
+    "aha": "The scarce resource is angular work, not taps. A loaded stroke can serve opposite pockets together.",
+    "controls": "Inspect the occupied pockets and side outlets before turning. Spend the shared allowance on one useful sweep; do not expect reversing to refill it. Undo restores the review state and its budget.",
+    "wrong": "Turn partway and reverse to the starting angle. The angular reserve is spent even though the people have returned to where they began.",
+    "right": "Use one quarter-turn in a useful direction so the two opposite loads reach the side outlets together, then let them walk out without further rotation.",
+    "variations": {
+      "beginner": "Current teaching board: a visible quarter-turn reserve and two opposite loads that can share one sweep.",
+      "intermediate": "Proposal: the shortest local exit causes an expensive receiver reset; compare the total angular work of both complete plans.",
+      "advanced": "Proposal: a linked stroke moves several groups efficiently but also exposes a zombie pocket unless the loads are staged first."
+    },
+    "combinations": [
+      "Counter-Rotation: the same stroke advances linked loads.",
+      "Passing Bay: temporary storage can avoid an otherwise necessary empty reset."
+    ],
+    "complexity": {
+      "label": "Low–medium",
+      "reason": "Angular accounting is straightforward; the design must distinguish useful planning from an arbitrary restriction on experimentation.",
+      "scope": "Track total absolute input travel consistently with coupling, show the remaining angular reserve and restore it exactly under undo."
+    },
+    "potential": "Moderate. Best as an optional mastery constraint or an occasional resource puzzle; it is weaker as a permanent campaign-wide limit.",
+    "risks": "An unexplained turn allowance creates artificial difficulty and punishes exploring the wheel.",
+    "mitigation": "Express the reserve as visible wheel sectors, supply meaningful alternative plans, and preserve unlimited review undo.",
+    "sourceGames": [
+      "Lemmings",
+      "The Incredible Machine"
+    ],
+    "scores": [
+      3.5,
+      3.5,
+      4.5,
+      2.5,
+      4.5,
+      3.5,
+      4.5
+    ]
+  },
+  {
+    "id": "buffer",
+    "name": "Passing Bay",
+    "dimension": "Reserving empty space",
+    "tagline": "A free corridor can be more valuable than an open door.",
+    "wheelRule": "Four persistent wheel pockets carry their occupants around the hub. Authored mouths admit or release them only when the actual blade angle leaves clearance; stopping holds that angle.",
+    "extension": "The shared corridor has a one-person waiting capacity. The receiver’s incoming pocket already contains four people. Finite corridor storage is the added constraint; the familiar wheel-pocket capacity still applies.",
+    "idea": "Two people in donor A need to pass through a tiny bay into B, but B’s incoming pocket is full. Clear the receiver before feeding the donor. Otherwise one person fills the bay and the rest are held by backpressure.",
+    "question": "Where will the next person stand if the receiver cannot accept them?",
+    "aha": "An empty pocket or bay is a resource to preserve. Opening a route does not create room at its destination.",
+    "controls": "Rotate B to clear its occupied incoming pocket, let its passengers leave, then rotate A to feed the bay. After admission to B, turn B toward rescue. All transfers occur through actual wheel mouths.",
+    "wrong": "Feed A before clearing B. One person occupies the tiny bay, B cannot admit them, and the remaining donor passenger cannot leave. This is a recoverable traffic block, not an automatic death.",
+    "right": "Empty B’s receiving pocket first. Then transfer A’s group through the bay and rotate B after admission, reusing the space in a safe order.",
+    "variations": {
+      "beginner": "Current teaching board: one visibly small bay and a full receiving pocket.",
+      "intermediate": "Proposal: the same bay is needed in opposite directions; one group must leave it before the other can enter.",
+      "advanced": "Proposal: a linked pair changes which receiving pocket is available while the only shared bay remains occupied."
+    },
+    "combinations": [
+      "Occupancy Clutch: the helper must retain an escape space.",
+      "Counter-Rotation: clearing one receiving pocket moves another load.",
+      "Shared Turn Budget: use storage to avoid empty repositioning."
+    ],
+    "complexity": {
+      "label": "Medium",
+      "reason": "The engine needs reliable reservations and bounded-room occupancy, not merely visual crowd congestion.",
+      "scope": "Add explicit corridor capacity, deterministic backpressure, room/pocket occupancy displays and clear recovery feedback."
+    },
+    "potential": "High for level construction, especially across shared bottlenecks. This is a finite-storage extension of existing scheduling, so its originality should not be overstated.",
+    "risks": "A blocked queue can look like a movement bug if capacity and the downstream dependency are hidden.",
+    "mitigation": "Show the bay’s free spaces, identify the full receiving pocket and allow the player to clear the block without restarting.",
+    "sourceGames": [
+      "Lemmings",
+      "Portal"
+    ],
+    "scores": [
+      4,
+      4.5,
+      5,
+      2.5,
+      4,
+      4,
+      4
+    ]
+  },
+  {
+    "id": "ratchet",
+    "name": "Ratchet Commitment",
+    "dimension": "An irreversible directional choice",
+    "tagline": "The wheel still turns; the option to reverse may not survive.",
+    "wheelRule": "Four persistent wheel pockets carry their occupants around the hub. Authored mouths admit or release them only when the actual blade angle leaves clearance; stopping holds that angle.",
+    "extension": "Crossing a visibly marked clockwise tooth engages a one-way pawl. The wheel keeps its four pockets and continuous motion, but reverse input is mechanically blocked after that commitment.",
+    "idea": "A human begins in A’s west pocket and a zombie in its east pocket. The human can reach the south rescue outlet by turning the safe direction before crossing the ratchet. A careless clockwise commitment removes the intended reversal and routes the zombie toward the exit side.",
+    "question": "Which option must remain available after this first turn?",
+    "aha": "The first rotation changes the future action set. Returning the pointer is not the same as restoring the mechanism.",
+    "controls": "Inspect the pawl marker and passenger pockets, then choose the safe initial direction. If the tooth has engaged, reverse input is blocked; Undo restores the review state before commitment.",
+    "wrong": "Turn clockwise past the marked tooth, then try to reverse. The pawl blocks that reversal, and the early turn has already moved the zombie toward the rescue-side route.",
+    "right": "Turn counterclockwise before engaging the tooth so the west human pocket reaches the south rescue outlet while the zombie remains separated.",
+    "variations": {
+      "beginner": "Current teaching board: one visible tooth and a clear safe initial direction.",
+      "intermediate": "Proposal: a group must use a return route before the wheel is committed to one-way travel.",
+      "advanced": "Proposal: two pawls affect a shared route; decide which irreversible commitment can be made first without removing another group’s escape."
+    },
+    "combinations": [
+      "Passing Bay: clear the shared space before losing the reverse route.",
+      "Delayed Drive: a queued movement may cross a commitment marker later."
+    ],
+    "complexity": {
+      "label": "Medium",
+      "reason": "The latch is simple state, but a continuous drag crossing its marker must produce a consistent and legible commitment.",
+      "scope": "Add an angular crossing trigger, one-way drive permission, clear preview and exact undo of the latched state."
+    },
+    "potential": "Moderate–high for occasional commitment puzzles. It should change a dependency, not merely force clockwise play for an entire chapter.",
+    "risks": "Surprise irreversibility feels unfair, especially if a fast drag crosses the marker unintentionally.",
+    "mitigation": "Make the tooth and blocked direction visible before touching the wheel, use a broad readable marker and preserve immediate undo.",
+    "sourceGames": [
+      "Cut the Rope",
+      "Monument Valley"
+    ],
+    "scores": [
+      4,
+      4,
+      4.5,
+      3.5,
+      4,
+      4,
+      3.5
+    ]
+  },
+  {
+    "id": "rendezvous",
+    "name": "Shared Departure",
+    "dimension": "Synchronizing independent journeys",
+    "tagline": "Two safe rescues must also arrive together.",
+    "wheelRule": "Four persistent wheel pockets carry their occupants around the hub. Authored mouths admit or release them only when the actual blade angle leaves clearance; stopping holds that angle.",
+    "extension": "Both rescue routes belong to one shared departure. The first arrival starts a three-second window for the other group. Wheel input still controls only release and transport; the departure condition is passive and visibly timed.",
+    "idea": "Two independent wheel doors send groups along their own paths to the same departure event. Waiting until the first group is fully settled before starting the second misses the interval. The player schedules overlapping journeys with the same wheel turns.",
+    "question": "When must the second journey start relative to the first arrival?",
+    "aha": "Safe sequences are not necessarily synchronized plans. The relevant quantity is arrival time after walking, not simply which door was opened first.",
+    "controls": "Rotate the first wheel toward its outlet, then start the second wheel’s transport without waiting for the first group’s entire escape to finish. Use the displayed boarding interval to inspect overlap rather than reacting at the last moment.",
+    "wrong": "Complete the first group’s arrival and wait before moving the other wheel. The second group reaches the shared destination after its boarding window.",
+    "right": "Overlap the two journeys so both groups finish their routes during the broad departure window. Prepare the second release while the first group is still travelling.",
+    "variations": {
+      "beginner": "Current teaching board: two clear approaches and a visible three-second boarding interval.",
+      "intermediate": "Proposal: unequal path lengths require releasing the farther group earlier, even if it is not the first wheel on screen.",
+      "advanced": "Proposal: one group first supports a clutch, then has to join the shared departure after the dependent group is released."
+    },
+    "combinations": [
+      "Occupancy Clutch: one group’s enabling duty affects its departure time.",
+      "Delayed Drive: send an early command so a later release arrives on time."
+    ],
+    "complexity": {
+      "label": "Medium",
+      "reason": "Arrival bookkeeping is straightforward; the challenge is communicating a shared timing objective without replacing planning with hurry.",
+      "scope": "Add a passive departure window, arrival forecasts and a visible state for groups that miss it. Keep all wheel motion and walking continuous."
+    },
+    "potential": "Moderate. Useful when routes and dependencies change relative arrival times; weak if difficulty only comes from a shorter boarding timer.",
+    "risks": "The deadline can feel arbitrary or undermine the satisfaction of a group that otherwise reached safety.",
+    "mitigation": "Explain the shared departure visually, keep broad intervals and offer forecasts, pause and undo. Evaluate player acceptance before making it a core rule.",
+    "sourceGames": [
+      "Cut the Rope",
+      "Into the Breach"
+    ],
+    "scores": [
+      4,
+      3.5,
+      4.5,
+      3.5,
+      3.5,
+      4,
+      3.5
+    ]
+  },
+  {
+    "id": "patrol",
+    "name": "Arrival Forecast",
+    "dimension": "Predicting a moving crossing",
+    "tagline": "The corridor must be safe when they arrive, not just when they leave.",
+    "wheelRule": "Four persistent wheel pockets carry their occupants around the hub. Authored mouths admit or release them only when the actual blade angle leaves clearance; stopping holds that angle.",
+    "extension": "A visible zombie patrol crosses the outgoing rescue corridor on a predictable schedule. The new constraint is the relationship between wheel release, travel time and the crossing phase; no patrol-control button is added.",
+    "idea": "A group rides wheel A toward the south outlet. Its walking time means an apparently empty corridor can become dangerous before the group reaches the crossing. Choose the departure phase using the patrol forecast.",
+    "question": "Where will the zombie be after this wheel turn and the walk that follows?",
+    "aha": "Waiting inside a protected pocket can be progress. The safest-looking moment at the wheel is not necessarily the safe arrival phase.",
+    "controls": "Observe the patrol’s current and upcoming crossing, wait while the group remains protected inside A, then rotate A toward rescue in the safe departure phase. Stop, pause and step to inspect the forecast.",
+    "wrong": "Release immediately because the exit corridor appears clear now. The moving zombie reaches the crossing during the group’s later journey.",
+    "right": "Wait for the forecasted safe phase, then perform the normal wheel transfer so the group reaches and clears the crossing between patrol visits.",
+    "variations": {
+      "beginner": "Current teaching board: one wheel, one crossing and a broad forecasted safe interval.",
+      "intermediate": "Proposal: a longer route shifts the arrival phase and can be safer than the short route.",
+      "advanced": "Proposal: the receiver is mechanically linked to another wheel, so preparing its admission window also changes a different group’s shelter."
+    },
+    "combinations": [
+      "Seal & Handoff: the receiver must be ready throughout the safe interval.",
+      "Counter-Rotation: both destination states have to be forecast together."
+    ],
+    "complexity": {
+      "label": "Low–medium",
+      "reason": "A fixed patrol is simple, but its forecast must match continuous travel and actual collision behavior.",
+      "scope": "Add a deterministic patrol schedule, reachable-room movement and an arrival forecast derived from the same simulation used for play."
+    },
+    "potential": "Moderate. Changes in path length, shelter and receiver state can create prediction puzzles; merely making the zombie faster adds execution difficulty.",
+    "risks": "Watching repeated cycles can become tedious, and tight timing can obscure an otherwise correct insight.",
+    "mitigation": "Keep generous intervals, show the future crossing and support immediate replay. Increase dependencies rather than speed.",
+    "sourceGames": [
+      "Into the Breach",
+      "Cut the Rope"
+    ],
+    "scores": [
+      3.5,
+      3.5,
+      5,
+      2.5,
+      4.5,
+      4,
+      4
+    ]
+  },
+  {
+    "id": "combo",
+    "name": "Three Links, One Rescue",
+    "dimension": "Load + coupled motion + intention",
+    "tagline": "A helper holds the drive, a spare wheel draws danger, and a linked stroke completes the rescue.",
+    "wheelRule": "Four persistent wheel pockets carry their occupants around the hub. Authored mouths admit or release them only when the actual blade angle leaves clearance; stopping holds that angle.",
+    "extension": "This board combines the already-taught occupancy clutch, opposite gear link and committed crank attraction. No extra in-world controls are introduced.",
+    "idea": "The helper in A’s marked pocket engages the B/C gear train. A short turn of empty C redirects the roaming zombie and counter-rotates B. Compensate for that new B angle while delivering B’s passenger, then rotate A to rescue the helper.",
+    "question": "How can one wheel turn prepare both the threat and the next transport?",
+    "aha": "The empty-wheel decoy also changes the linked carrier’s phase. The plan must account for that useful side effect while preserving the helper’s load.",
+    "controls": "Keep A engaged. Turn empty C to establish the zombie diversion, then turn B toward its rescue outlet while accounting for the counter-rotation already caused by C. Rescue B’s passenger before turning A to release the helper.",
+    "wrong": "Unload the helper in A first. The gear train disengages while B still contains a passenger, so the remaining rescue cannot proceed.",
+    "right": "Preserve the clutch load, use C as the wheel-generated decoy, complete B’s compensated gear stroke, and rescue A’s helper last. All people board, ride and leave the same four-pocket wheel doors.",
+    "variations": {
+      "beginner": "Proposal: teach each relationship separately, then combine only clutch + gears with no roaming zombie.",
+      "intermediate": "The demonstrated board combines the three familiar rules: helper load, opposite B/C motion and wheel-generated attraction.",
+      "advanced": "Proposal: another group can take over the clutch load, creating a choice between an early helper release and a safer final gear phase."
+    },
+    "combinations": [
+      "Seal & Handoff can add a receiving-mouth dependency after the three-rule combination is understood.",
+      "Do not add another new rule until players can explain which of the three current effects follows from each wheel turn."
+    ],
+    "complexity": {
+      "label": "High as a first feature; moderate after the three components",
+      "reason": "Most risk lies in interactions between movement, load release and target commitment, not the number of visible objects.",
+      "scope": "Compose the validated gear, clutch and attraction systems on one clock; test interrupted drags, queued admissions, lost support, target expiry and undo together."
+    },
+    "potential": "High if each added relation changes the plan while staying legible. The combined board is a review hypothesis, not evidence that a full campaign can sustain the same density.",
+    "risks": "Introducing all three at once can make mistakes impossible to attribute. The decoy turn’s gear consequence is especially easy to miss.",
+    "mitigation": "Teach each rule separately, show all three relationships on the board and let the reviewer advance one event at a time. Present the combination only after simpler transfer tests.",
+    "sourceGames": [
+      "The Incredible Machine",
+      "Lemmings",
+      "Into the Breach"
+    ],
+    "scores": null
+  }
+]

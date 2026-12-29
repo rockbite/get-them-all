@@ -32,15 +32,16 @@
         "z": 2.92
       },
       "exit": {
-        "x": 1.2,
-        "z": 3.0
+        "x": 2.89,
+        "z": 1.5
       },
       "queue": {
         "origin": {
-          "x": 1.16,
+          "x": 2.12,
           "z": 3.72
         },
-        "columns": 4,
+        "columns": 5,
+        "vertical": true,
         "rows": 2,
         "overflowRows": 6,
         "spacing": 0.96
@@ -48,13 +49,13 @@
       "capacity": 4,
       "interactionDuration": 6,
       "happiness": "2",
-      "cost": "12",
+      "cost": "16",
       "currency": "gems",
       "parts": [
         {
           "id": "supports",
           "title": "Supports and stairs",
-          "cost": "6",
+          "cost": "4",
           "requiresPopulation": 0,
           "visuals": [
             "supports"
@@ -64,7 +65,7 @@
         {
           "id": "ramp",
           "title": "Slide ramp",
-          "cost": "6",
+          "cost": "12",
           "requiresPopulation": 0,
           "visuals": [
             "ramp"
@@ -75,80 +76,11 @@
     },
     {
       "id": 2,
-      "key": "trampoline",
-      "title": "Trampoline",
-      "position": {
-        "x": -2.87,
-        "z": -8.15
-      },
-      "footprint": {
-        "width": 4.9,
-        "depth": 4.6
-      },
-      "facing": 0,
-      "entry": {
-        "x": -1.72,
-        "z": 2.72
-      },
-      "exit": {
-        "x": 2.89,
-        "z": -0.805
-      },
-      "queue": {
-        "origin": {
-          "x": 1.16,
-          "z": 3.52
-        },
-        "columns": 4,
-        "rows": 2,
-        "overflowRows": 6,
-        "spacing": 0.96
-      },
-      "capacity": 6,
-      "interactionDuration": 5,
-      "happiness": "1",
-      "cost": "30",
-      "currency": "gems",
-      "parts": [
-        {
-          "id": "base",
-          "title": "Foundation",
-          "cost": "8",
-          "requiresPopulation": 0,
-          "visuals": [
-            "base"
-          ],
-          "preview": "park-trampoline-base"
-        },
-        {
-          "id": "cushions",
-          "title": "Bounce cushions",
-          "cost": "10",
-          "requiresPopulation": 0,
-          "visuals": [
-            "cushions"
-          ],
-          "preview": "park-trampoline-cushions"
-        },
-        {
-          "id": "rim",
-          "title": "Safety rim",
-          "cost": "12",
-          "requiresPopulation": 0,
-          "visuals": [
-            "rim"
-          ],
-          "preview": "park-trampoline-rim"
-        }
-      ]
-    },
-    {
-      "id": 3,
       "key": "teacups",
       "title": "Teacups",
       "position": {
         "x": -2.92,
-        "z": -16.3
+        "z": -8.15
       },
       "footprint": {
         "width": 5.0,
@@ -176,13 +108,13 @@
       "capacity": 6,
       "interactionDuration": 8,
       "happiness": "3",
-      "cost": "80",
+      "cost": "72",
       "currency": "gems",
       "parts": [
         {
           "id": "base",
           "title": "Turntable",
-          "cost": "15",
+          "cost": "12",
           "requiresPopulation": 0,
           "visuals": [
             "base"
@@ -192,7 +124,7 @@
         {
           "id": "cup1",
           "title": "First cup",
-          "cost": "20",
+          "cost": "15",
           "requiresPopulation": 0,
           "visuals": [
             "cup1"
@@ -222,46 +154,115 @@
       ]
     },
     {
-      "id": 4,
-      "key": "ferris",
-      "title": "Ferris wheel",
+      "id": 3,
+      "key": "trampoline",
+      "title": "Trampoline",
       "position": {
-        "x": -3.32,
-        "z": -24.65
+        "x": -4.11,
+        "z": -16.3
       },
       "footprint": {
-        "width": 5.8,
-        "depth": 5.0
+        "width": 7.38,
+        "depth": 4.6
       },
-      "facing": 12,
+      "facing": 0,
       "entry": {
-        "x": -1.72,
-        "z": 2.92
+        "x": -2.96,
+        "z": 2.72
       },
       "exit": {
-        "x": 3.34,
-        "z": -0.875
+        "x": 4.13,
+        "z": -0.805
       },
       "queue": {
         "origin": {
-          "x": 1.16,
-          "z": 3.72
+          "x": 2.4,
+          "z": 3.52
         },
-        "columns": 4,
+        "columns": 6,
         "rows": 2,
         "overflowRows": 6,
         "spacing": 0.96
       },
-      "capacity": 8,
-      "interactionDuration": 20,
+      "capacity": 10,
+      "interactionDuration": 5,
+      "happiness": "1",
+      "cost": "105",
+      "currency": "gems",
+      "parts": [
+        {
+          "id": "base",
+          "title": "Foundation",
+          "cost": "30",
+          "requiresPopulation": 0,
+          "visuals": [
+            "base"
+          ],
+          "preview": "park-trampoline-base"
+        },
+        {
+          "id": "cushions",
+          "title": "Bounce cushions",
+          "cost": "35",
+          "requiresPopulation": 0,
+          "visuals": [
+            "cushions"
+          ],
+          "preview": "park-trampoline-cushions"
+        },
+        {
+          "id": "rim",
+          "title": "Safety rim",
+          "cost": "40",
+          "requiresPopulation": 0,
+          "visuals": [
+            "rim"
+          ],
+          "preview": "park-trampoline-rim"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "key": "ferris",
+      "title": "Ferris wheel",
+      "position": {
+        "x": -4.62,
+        "z": -25.5
+      },
+      "footprint": {
+        "width": 8.4,
+        "depth": 6
+      },
+      "facing": 12,
+      "entry": {
+        "x": -1.72,
+        "z": 3.42
+      },
+      "exit": {
+        "x": 4.64,
+        "z": -1.05
+      },
+      "queue": {
+        "origin": {
+          "x": 3.54,
+          "z": 4.22
+        },
+        "columns": 9,
+        "rows": 2,
+        "overflowRows": 6,
+        "spacing": 0.96
+      },
+      "capacity": 15,
+      "interactionDuration": 10,
       "happiness": "5",
-      "cost": "180",
+      "cost": "305",
       "currency": "gems",
       "parts": [
         {
           "id": "supports",
           "title": "Support frame",
-          "cost": "25",
+          "cost": "45",
           "requiresPopulation": 0,
           "visuals": [
             "supports"
@@ -271,7 +272,7 @@
         {
           "id": "axle",
           "title": "Axle",
-          "cost": "30",
+          "cost": "50",
           "requiresPopulation": 0,
           "visuals": [
             "axle"
@@ -281,7 +282,7 @@
         {
           "id": "wheel",
           "title": "Wheel",
-          "cost": "45",
+          "cost": "60",
           "requiresPopulation": 0,
           "visuals": [
             "wheel"
@@ -291,7 +292,7 @@
         {
           "id": "cabins",
           "title": "Cabins",
-          "cost": "50",
+          "cost": "70",
           "requiresPopulation": 0,
           "visuals": [
             "cabins"
@@ -301,7 +302,7 @@
         {
           "id": "platform",
           "title": "Boarding platform",
-          "cost": "30",
+          "cost": "80",
           "requiresPopulation": 0,
           "visuals": [
             "platform"
@@ -315,42 +316,42 @@
       "key": "bumper",
       "title": "Bumper cars",
       "position": {
-        "x": -2.87,
-        "z": -32.75
+        "x": -6.47,
+        "z": -39.1
       },
       "footprint": {
-        "width": 4.9,
-        "depth": 4.5
+        "width": 12.1,
+        "depth": 10.6
       },
       "facing": 0,
       "entry": {
         "x": -1.72,
-        "z": 2.67
+        "z": 5.72
       },
       "exit": {
-        "x": 2.89,
-        "z": -0.787
+        "x": 6.49,
+        "z": -1.855
       },
       "queue": {
         "origin": {
-          "x": 1.16,
-          "z": 3.47
+          "x": 5.39,
+          "z": 6.52
         },
-        "columns": 4,
+        "columns": 12,
         "rows": 2,
         "overflowRows": 6,
         "spacing": 0.96
       },
-      "capacity": 4,
+      "capacity": 20,
       "interactionDuration": 9,
       "happiness": "7",
-      "cost": "360",
+      "cost": "610",
       "currency": "gems",
       "parts": [
         {
           "id": "arena",
           "title": "Arena",
-          "cost": "60",
+          "cost": "90",
           "requiresPopulation": 0,
           "visuals": [
             "arena"
@@ -359,8 +360,8 @@
         },
         {
           "id": "car1",
-          "title": "First car",
-          "cost": "75",
+          "title": "Bumper cars",
+          "cost": "100",
           "requiresPopulation": 0,
           "visuals": [
             "car1"
@@ -369,8 +370,8 @@
         },
         {
           "id": "car2",
-          "title": "Second car",
-          "cost": "75",
+          "title": "Bumper cars",
+          "cost": "120",
           "requiresPopulation": 0,
           "visuals": [
             "car2"
@@ -379,8 +380,8 @@
         },
         {
           "id": "car3",
-          "title": "Third car",
-          "cost": "75",
+          "title": "Bumper cars",
+          "cost": "140",
           "requiresPopulation": 0,
           "visuals": [
             "car3"
@@ -389,8 +390,8 @@
         },
         {
           "id": "car4",
-          "title": "Fourth car",
-          "cost": "75",
+          "title": "Bumper cars",
+          "cost": "160",
           "requiresPopulation": 0,
           "visuals": [
             "car4"
@@ -404,42 +405,43 @@
       "key": "swings",
       "title": "Swings",
       "position": {
-        "x": -2.87,
-        "z": -40.8
+        "x": -5.62,
+        "z": -53.6
       },
       "footprint": {
-        "width": 4.9,
-        "depth": 4.9
+        "width": 10.4,
+        "depth": 10.4
       },
       "facing": 0,
       "entry": {
         "x": -1.72,
-        "z": 2.87
+        "z": 5.62
       },
       "exit": {
-        "x": 2.89,
-        "z": -0.858
+        "x": 5.64,
+        "z": -1.82
       },
       "queue": {
         "origin": {
-          "x": 1.16,
-          "z": 3.67
+          "x": 4.54,
+          "z": 6.42
         },
-        "columns": 4,
+        "columns": 11,
         "rows": 2,
         "overflowRows": 6,
-        "spacing": 0.96
+        "spacing": 0.96,
+        "overflowX": -7.6
       },
-      "capacity": 8,
+      "capacity": 24,
       "interactionDuration": 8.5,
       "happiness": "9",
-      "cost": "650",
+      "cost": "1280",
       "currency": "gems",
       "parts": [
         {
           "id": "supports",
           "title": "Support frame",
-          "cost": "100",
+          "cost": "180",
           "requiresPopulation": 0,
           "visuals": [
             "supports"
@@ -449,7 +451,7 @@
         {
           "id": "beam",
           "title": "Turntable",
-          "cost": "120",
+          "cost": "200",
           "requiresPopulation": 0,
           "visuals": [
             "beam"
@@ -459,7 +461,7 @@
         {
           "id": "chains",
           "title": "Chains",
-          "cost": "130",
+          "cost": "250",
           "requiresPopulation": 0,
           "visuals": [
             "chains"
@@ -469,7 +471,7 @@
         {
           "id": "seats",
           "title": "Seats",
-          "cost": "150",
+          "cost": "300",
           "requiresPopulation": 0,
           "visuals": [
             "seats"
@@ -479,7 +481,7 @@
         {
           "id": "mats",
           "title": "Safety mats",
-          "cost": "150",
+          "cost": "350",
           "requiresPopulation": 0,
           "visuals": [
             "mats"
@@ -493,42 +495,43 @@
       "key": "stage",
       "title": "Music stage",
       "position": {
-        "x": -2.92,
-        "z": -48.95
+        "x": -4.12,
+        "z": -66.0
       },
       "footprint": {
-        "width": 5.0,
-        "depth": 4.7
+        "width": 7.4,
+        "depth": 7
       },
-      "facing": 10,
+      "facing": 0,
       "entry": {
         "x": -1.72,
-        "z": 2.77
+        "z": 3.92
       },
       "exit": {
-        "x": 2.94,
-        "z": -0.823
+        "x": 4.14,
+        "z": -1.225
       },
       "queue": {
         "origin": {
-          "x": 1.16,
-          "z": 3.57
+          "x": 3.04,
+          "z": 4.72
         },
-        "columns": 4,
+        "columns": 8,
         "rows": 2,
         "overflowRows": 6,
-        "spacing": 0.96
+        "spacing": 0.96,
+        "overflowX": -7.3
       },
-      "capacity": 8,
+      "capacity": 35,
       "interactionDuration": 8,
       "happiness": "12",
-      "cost": "1000",
+      "cost": "2650",
       "currency": "gems",
       "parts": [
         {
           "id": "deck",
           "title": "Stage floor",
-          "cost": "150",
+          "cost": "400",
           "requiresPopulation": 0,
           "visuals": [
             "deck"
@@ -538,7 +541,7 @@
         {
           "id": "backdrop",
           "title": "Backdrop",
-          "cost": "200",
+          "cost": "450",
           "requiresPopulation": 0,
           "visuals": [
             "backdrop"
@@ -548,7 +551,7 @@
         {
           "id": "speaker1",
           "title": "Left speaker",
-          "cost": "200",
+          "cost": "500",
           "requiresPopulation": 0,
           "visuals": [
             "speaker1"
@@ -558,7 +561,7 @@
         {
           "id": "speaker2",
           "title": "Right speaker",
-          "cost": "200",
+          "cost": "600",
           "requiresPopulation": 0,
           "visuals": [
             "speaker2"
@@ -568,7 +571,7 @@
         {
           "id": "emblem",
           "title": "Final decoration",
-          "cost": "250",
+          "cost": "700",
           "requiresPopulation": 0,
           "visuals": [
             "emblem"

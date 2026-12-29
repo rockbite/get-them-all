@@ -1,0 +1,21 @@
+{"trial":7,"moves":20,"explored":130823,"passed":true,"rescued":16,"lost":0}
+BEST 7 21.699725667787913
+{"trial":10,"moves":19,"explored":135456,"passed":true,"rescued":16,"lost":0}
+{"trial":25,"moves":19,"explored":125523,"passed":true,"rescued":16,"lost":0}
+{"trial":41,"moves":19,"explored":138955,"passed":true,"rescued":16,"lost":0}
+{"trial":48,"moves":20,"explored":138114,"passed":true,"rescued":16,"lost":0}
+BEST 48 21.707550004100497
+{"trial":62,"moves":19,"explored":134422,"passed":true,"rescued":16,"lost":0}
+{"trial":69,"moves":19,"explored":134112,"passed":true,"rescued":16,"lost":0}
+{"trial":77,"moves":19,"explored":109717,"passed":true,"rescued":16,"lost":0}
+{"trial":96,"moves":20,"explored":138118,"passed":true,"rescued":16,"lost":0}
+BEST 96 21.70755418231313
+{"trial":117,"moves":19,"explored":137214,"passed":true,"rescued":16,"lost":0}
+{"trial":132,"moves":19,"explored":133637,"passed":true,"rescued":16,"lost":0}
+{"trial":164,"moves":21,"explored":130534,"passed":true,"rescued":16,"lost":0}
+BEST 164 22.6994066106846
+{"trial":167,"moves":21,"explored":128041,"passed":true,"rescued":16,"lost":0}
+{"trial":192,"moves":19,"explored":109167,"passed":true,"rescued":16,"lost":0}
+{"trial":193,"moves":21,"explored":131120,"passed":true,"rescued":16,"lost":0}
+BEST 193 22.700052823398682
+{ best: 22.700052823398682, checked: 195 }

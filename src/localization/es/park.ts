@@ -1,4 +1,8 @@
 export default {
+  "Not enough gems": "No hay suficientes gemas",
+  "Play new puzzles or improve your best to earn gems.": "Juega nuevos puzles o mejora tu récord para ganar gemas.",
+  "{completed} of {total} parts built": "{completed} de {total} partes construidas",
+  "Opens when complete": "Abre al completarse",
   "Happiness": "Felicidad",
   "Gate": "Puerta",
   "Trampoline": "Cama elástica",

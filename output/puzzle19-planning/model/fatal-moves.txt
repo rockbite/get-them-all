@@ -1,0 +1,48 @@
+== 1 min 27.0 states 12011 dead 0.873
+turn 1 FATAL A+ rescued 1 after 9 :: A+ A+ A+ B- B+ B+ B- A+ A+ | next loses A+,B-,B+,
+turn 1 FATAL B+ rescued 1 after 9 :: B+ A+ A+ A+ B- B+ B- A+ A+ | next loses A+,B-,B+,
+turn 2 FATAL A+ rescued 1 after 11 :: B- A+ A- A- A- A+ B+ B+ B- B+ A+ A+ | next loses A+,B+,
+turn 3 A+ ok +0.0
+turn 3 B- ok +2.0
+turn 4 B- ok +2.0
+turn 5 B- ok +0.0
+turn 6 FATAL A- rescued 1 after 9 :: B- B+ B+ A+ A- A- A- A+ B- B- B+ B- A+ A+ | next loses A-,A+,B-,B+,
+turn 6 A+ ok +2.0
+turn 7 FATAL A- rescued 1 after 11 :: B- B+ B+ A+ A- B- A- A+ A- A- A+ B- B+ B- B+ A+ A+ | next loses A+,B+,
+turn 7 A+ ok +4.0
+turn 7 FATAL B+ rescued 1 after 11 :: B- B+ B+ A+ A- B- B+ A- A+ A- A- A+ B- B+ B- A+ A+ | next loses A+,B-,B+,
+turn 8 FATAL A- rescued 1 after 13 :: B- B+ B+ A+ A- B- B- A- A+ A- A+ A- A- A+ B+ B- B+ B- A+ A+ | next loses A+,B-,B+,
+turn 8 A+ ok +4.0
+turn 9 A- ok +0.0
+turn 9 A+ ok +4.0
+turn 9 B- ok +2.0
+turn 10 A+ ok +4.0
+turn 10 B- ok +2.0
+turn 11 B- ok +0.0
+turn 12 A- ok +4.0
+turn 13 A- ok +4.0
+turn 13 B- ok +2.0
+turn 13 B+ ok +2.0
+turn 15 B- ok +2.0
+turn 16 A- ok +0.0
+turn 16 A+ ok +4.0
+turn 17 A- ok +0.0
+turn 17 A+ ok +4.0
+turn 17 B- ok +2.0
+turn 18 A+ ok +4.0
+turn 18 B- ok +2.0
+turn 19 A+ ok +4.0
+turn 19 B- ok +0.0
+turn 20 A+ ok +0.0
+turn 21 B- ok +0.0
+turn 22 FATAL A- rescued 2 after 5 :: B- B+ B+ A+ A- B- B- B+ B+ A- A+ B- A+ B+ A- B- B+ A- A- B- A+ A- A+ B- B+ A+ | next loses A-,A+,B-,B+,
+turn 23 FATAL A- rescued 2 after 4 :: B- B+ B+ A+ A- B- B- B+ B+ A- A+ B- A+ B+ A- B- B+ A- A- B- A+ B- A- A+ B+ A+ | next loses A-,A+,B-,B+,
+turn 23 FATAL A+ rescued 2 after 1 :: B- B+ B+ A+ A- B- B- B+ B+ A- A+ B- A+ B+ A- B- B+ A- A- B- A+ B- A+ | next loses A-,A+,B-,B+,
+turn 24 A- ok +4.0
+turn 24 B- ok +2.0
+turn 24 B+ ok +2.0
+turn 26 A- ok +1.0
+turn 26 A+ ok +1.0
+turn 27 A- ok +1.0
+turn 27 A+ ok +1.0
+turn 27 B+ ok +2.0

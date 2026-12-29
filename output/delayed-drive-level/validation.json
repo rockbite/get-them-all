@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-28",
+  "scope": "Append Puzzle 17 and its optional delayed-drive runtime/HUD; preserve levels 1\u201316.",
+  "campaign": {
+    "existingLevels1Through16Unchanged": true,
+    "existingProofsUnchanged": true,
+    "catalogSettingsUnchanged": true,
+    "oldCompletedSaveLoads": true,
+    "level17Unlocks": true,
+    "existingRewardsPreserved": true,
+    "level17SettlementAndReload": true,
+    "duplicateReplayReward": false
+  },
+  "geometry": {
+    "original": [
+      "5|1,2;2,3;4;0,5;0",
+      "4|1,2;0;3;1,4",
+      "5|1,2;2;3,4;0,5;3",
+      "5|1,2;0;3;4;1,5"
+    ],
+    "distinct": true,
+    "result": {
+      "id": 17,
+      "graph": "5|1,2;3,4;3;0;0,5",
+      "wheels": 5,
+      "columns": 3,
+      "width": 20.200000000000003,
+      "height": 29.3,
+      "survivors": 12,
+      "paths": 8,
+      "issues": []
+    }
+  },
+  "gameTests": {
+    "passed": 1192,
+    "failed": 0,
+    "evidence": "game-tests-final.txt"
+  },
+  "puzzleProofs": {
+    "passed": 17,
+    "includesOverlapAndUnsafePlans": true,
+    "evidence": "puzzle-verification.txt"
+  },
+  "typecheck": {
+    "passed": true,
+    "evidence": "typecheck.txt"
+  },
+  "packedProductionBuild": {
+    "passed": true,
+    "evidence": "build.txt"
+  },
+  "debugBuild": {
+    "passed": true,
+    "evidence": "debug-build.txt"
+  },
+  "browser": {
+    "passed": true,
+    "rescued": 12,
+    "lost": 0,
+    "moves": 20,
+    "pageErrors": 0,
+    "evidence": "browser-results.json"
+  },
+  "limitations": [
+    "Twenty turns is a verified reference and the settled synchronized model minimum, not a global continuous-input minimum.",
+    "The optional overlapping route needs moderate gestures; very slow turns require preparing D first. The patient route supports 0.25 rad/s turns and long pauses.",
+    "Local simulator and browser checks do not measure human difficulty or physical-device performance."
+  ],
+  "passed": true
+}

@@ -1,0 +1,7019 @@
+{
+  "matrix": [
+    {
+      "hz": 30,
+      "speed": 0.7,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 30,
+      "speed": 1.2,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 30,
+      "speed": 2.25,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 0.7,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 1.2,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 60,
+      "speed": 2.25,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 0.7,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 1.2,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "hz": 120,
+      "speed": 2.25,
+      "baseline": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "overlap": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    }
+  ],
+  "windows": [
+    {
+      "speed": 0.7,
+      "pause": 0,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 0.7,
+      "pause": 0.3,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 0.7,
+      "pause": 0.6,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 0.7,
+      "pause": 1,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 0.7,
+      "pause": 1.5,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 0.7,
+      "pause": 2,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 0.7,
+      "pause": 3,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 0.7,
+      "pause": 6,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 0,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 0.3,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 0.6,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 1,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 1.5,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 2,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 3,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 1.2,
+      "pause": 6,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 0,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 0.3,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 0.6,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 1,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 1.5,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 2,
+      "delayed": {
+        "rescued": 12,
+        "lost": 0,
+        "passed": true
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 3,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    },
+    {
+      "speed": 2.25,
+      "pause": 6,
+      "delayed": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      },
+      "immediate": {
+        "rescued": 0,
+        "lost": 1,
+        "passed": false
+      }
+    }
+  ],
+  "waits": [
+    {
+      "wait": 1,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "wait": 2,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "wait": 4,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "wait": 8,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    },
+    {
+      "wait": 60,
+      "rescued": 12,
+      "lost": 0,
+      "passed": true
+    }
+  ],
+  "omittedControls": [
+    {
+      "omit": 0,
+      "exhausted": 60,
+      "capped": false,
+      "depthCapped": false,
+      "rejected": 51,
+      "tested": 360
+    },
+    {
+      "omit": 1,
+      "exhausted": 43,
+      "capped": false,
+      "depthCapped": false,
+      "rejected": 74,
+      "tested": 258
+    },
+    {
+      "omit": 3,
+      "exhausted": 2534,
+      "capped": false,
+      "depthCapped": false,
+      "rejected": 3204,
+      "tested": 15204
+    },
+    {
+      "omit": 4,
+      "exhausted": 11193,
+      "capped": false,
+      "depthCapped": false,
+      "rejected": 18353,
+      "tested": 67158
+    }
+  ],
+  "first": {
+    "solution": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        4,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        -1
+      ]
+    ],
+    "explored": 4592,
+    "rejected": 4124,
+    "tested": 18040
+  },
+  "failures": [
+    {
+      "name": "reverse-setup-4",
+      "kind": "reverse",
+      "changedTurn": 4,
+      "safePrefixTurns": 17,
+      "firstLossTurn": 18,
+      "delay": 14,
+      "plan": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "result": {
+        "rescued": 0,
+        "lost": 1,
+        "total": 12,
+        "passed": false,
+        "time": 131.74999999999966,
+        "steps": [
+          {
+            "wheel": 0,
+            "direction": -1,
+            "time": 13.316666666666631,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "ZZZZ",
+                ""
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": -1,
+            "time": 20.633333333333276,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "HHHH",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "ZZZZ",
+                ""
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": -1,
+            "time": 27.94999999999992,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "ZZZZ",
+                ""
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "wheel": 4,
+            "direction": 1,
+            "time": 35.266666666666566,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "ZZZZ",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "wheel": 3,
+            "direction": -1,
+            "time": 42.583333333333215,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 0,
+            "direction": 1,
+            "time": 49.899999999999864,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 0,
+            "direction": -1,
+            "time": 57.21666666666651,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "HHHH",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": -1,
+            "time": 64.53333333333316,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "ZZZZ",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 0,
+            "direction": -1,
+            "time": 71.84999999999981,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "ZZZZ",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": 1,
+            "time": 79.16666666666646,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": 1,
+            "time": 86.4833333333331,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 0,
+            "direction": 1,
+            "time": 93.79999999999976,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 0,
+            "direction": 1,
+            "time": 101.1166666666664,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 4,
+            "direction": 1,
+            "time": 108.43333333333305,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "wheel": 3,
+            "direction": 1,
+            "time": 115.7499999999997,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ]
+            ]
+          },
+          {
+            "wheel": 3,
+            "direction": 1,
+            "time": 123.06666666666635,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ]
+            ]
+          },
+          {
+            "wheel": 3,
+            "direction": 1,
+            "time": 130.38333333333298,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "",
+                "H",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ]
+            ]
+          },
+          {
+            "wheel": 4,
+            "direction": -1,
+            "time": 131.74999999999966,
+            "rescued": 0,
+            "lost": 1,
+            "pockets": [
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "",
+                "H",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "HH",
+                "HHH"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "reverse-setup-6",
+      "kind": "reverse",
+      "changedTurn": 6,
+      "safePrefixTurns": 11,
+      "firstLossTurn": 12,
+      "delay": 6,
+      "plan": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "result": {
+        "rescued": 0,
+        "lost": 1,
+        "total": 12,
+        "passed": false,
+        "time": 90.8333333333331,
+        "steps": [
+          {
+            "wheel": 0,
+            "direction": -1,
+            "time": 13.316666666666631,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "ZZZZ",
+                ""
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": -1,
+            "time": 20.633333333333276,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "HHHH",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "ZZZZ",
+                ""
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": -1,
+            "time": 27.94999999999992,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "ZZZZ",
+                ""
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "wheel": 4,
+            "direction": -1,
+            "time": 35.266666666666566,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "ZZZZ",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "wheel": 3,
+            "direction": -1,
+            "time": 42.583333333333215,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 0,
+            "direction": -1,
+            "time": 49.899999999999864,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "HHHH",
+                "HHHH",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 0,
+            "direction": -1,
+            "time": 57.21666666666651,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "HHHH",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "HHHH",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": -1,
+            "time": 64.53333333333316,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "HHHH",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "ZZZZ",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 0,
+            "direction": -1,
+            "time": 71.84999999999981,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                "HHHH"
+              ],
+              [
+                "HHHH",
+                "",
+                "ZZZZ",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": 1,
+            "time": 79.16666666666646,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                "HHHH"
+              ],
+              [
+                "HHHH",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": 1,
+            "time": 86.4833333333331,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 0,
+            "direction": 1,
+            "time": 90.8333333333331,
+            "rescued": 0,
+            "lost": 1,
+            "pockets": [
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "HHHZZZZ",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "reverse-setup-14",
+      "kind": "reverse",
+      "changedTurn": 14,
+      "safePrefixTurns": 17,
+      "firstLossTurn": 18,
+      "delay": 4,
+      "plan": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "result": {
+        "rescued": 0,
+        "lost": 1,
+        "total": 12,
+        "passed": false,
+        "time": 131.84999999999965,
+        "steps": [
+          {
+            "wheel": 0,
+            "direction": -1,
+            "time": 13.316666666666631,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "ZZZZ",
+                ""
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": -1,
+            "time": 20.633333333333276,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "HHHH",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "ZZZZ",
+                ""
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": -1,
+            "time": 27.94999999999992,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "ZZZZ",
+                ""
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "wheel": 4,
+            "direction": -1,
+            "time": 35.266666666666566,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                "HHHH"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "ZZZZ",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "wheel": 3,
+            "direction": -1,
+            "time": 42.583333333333215,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "HHHH",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "ZZZZ",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 0,
+            "direction": 1,
+            "time": 49.899999999999864,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "HHHH",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 0,
+            "direction": -1,
+            "time": 57.21666666666651,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "ZZZZ",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "HHHH",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": -1,
+            "time": 64.53333333333316,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "ZZZZ",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "ZZZZ",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 0,
+            "direction": -1,
+            "time": 71.84999999999981,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "HHHH",
+                "",
+                "ZZZZ",
+                "HHHH"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": 1,
+            "time": 79.16666666666646,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "HHHH",
+                "",
+                "ZZZZ",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 1,
+            "direction": 1,
+            "time": 86.4833333333331,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 0,
+            "direction": 1,
+            "time": 93.79999999999976,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "ZZZZ",
+                "",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                "HHHH"
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 0,
+            "direction": 1,
+            "time": 101.1166666666664,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "ZZZZ"
+              ]
+            ]
+          },
+          {
+            "wheel": 4,
+            "direction": -1,
+            "time": 108.43333333333305,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "Z",
+                ""
+              ]
+            ]
+          },
+          {
+            "wheel": 3,
+            "direction": 1,
+            "time": 115.7499999999997,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "Z",
+                "HHHH"
+              ]
+            ]
+          },
+          {
+            "wheel": 3,
+            "direction": 1,
+            "time": 123.06666666666635,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "HHHH",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "Z",
+                "HHHH"
+              ]
+            ]
+          },
+          {
+            "wheel": 3,
+            "direction": 1,
+            "time": 130.38333333333298,
+            "rescued": 0,
+            "lost": 0,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "H",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "Z",
+                "HHHH"
+              ]
+            ]
+          },
+          {
+            "wheel": 4,
+            "direction": -1,
+            "time": 131.84999999999965,
+            "rescued": 0,
+            "lost": 1,
+            "pockets": [
+              [
+                "",
+                "ZZZZ",
+                "",
+                ""
+              ],
+              [
+                "ZZZZ",
+                "",
+                "",
+                "ZZZZ"
+              ],
+              [
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "H",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "HHH",
+                "HHH"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sweeps": [
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 0,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 1,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 2,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 3,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 4,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 5,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 6,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 7,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 8,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 9,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 10,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 11,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 12,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 13,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 14,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bits": 15,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 0,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 1,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 2,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 3,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 4,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 5,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 6,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 7,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 8,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 9,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 10,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 11,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 12,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 13,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 14,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        1,
+        4,
+        3
+      ],
+      "bits": 15,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 0,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 1,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 2,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 3,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 4,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 5,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 6,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 7,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 8,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 9,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 10,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 11,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 12,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 13,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 14,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "bits": 15,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 0,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 1,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 2,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 3,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 4,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 5,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 6,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 7,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 8,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 9,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 10,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 11,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 12,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 13,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 14,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        3,
+        4,
+        1
+      ],
+      "bits": 15,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 0,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 1,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 2,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 3,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 4,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 5,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 6,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 7,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 8,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 9,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 10,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 11,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 12,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 13,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 14,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        1,
+        3
+      ],
+      "bits": 15,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 0,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 1,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 2,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 3,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 4,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 5,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 6,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 7,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 8,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 9,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 10,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 11,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 12,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 13,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 14,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        0,
+        4,
+        3,
+        1
+      ],
+      "bits": 15,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 0,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 1,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 2,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 3,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 4,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 5,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 6,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 7,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 8,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 9,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 10,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 11,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 12,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 13,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 14,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        3,
+        4
+      ],
+      "bits": 15,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 0,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 1,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 2,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 3,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 4,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 5,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 6,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 7,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 8,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 9,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 10,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 11,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 12,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 13,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 14,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        0,
+        4,
+        3
+      ],
+      "bits": 15,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 0,
+      "turn": 13,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 1,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 2,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 3,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 4,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 5,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 6,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 7,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 8,
+      "turn": 13,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 9,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 10,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 11,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 12,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 13,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 14,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "bits": 15,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 0,
+      "turn": 13,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 1,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 2,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 3,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 4,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 5,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 6,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 7,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 8,
+      "turn": 13,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 9,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 10,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 11,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 12,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 13,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 14,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        3,
+        4,
+        0
+      ],
+      "bits": 15,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 0,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 1,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 2,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 3,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 4,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 5,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 6,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 7,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 8,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 9,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 10,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 11,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 12,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 13,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 14,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        0,
+        3
+      ],
+      "bits": 15,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 0,
+      "turn": 13,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 1,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 2,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 3,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 4,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 5,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 6,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 7,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 8,
+      "turn": 13,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 9,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 10,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 11,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 12,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 13,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 14,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "bits": 15,
+      "turn": 1,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 0,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 1,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 2,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 3,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 4,
+      "turn": 6,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 5,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 6,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 7,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 8,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 9,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 10,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 11,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 12,
+      "turn": 6,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 13,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 14,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        1,
+        4
+      ],
+      "bits": 15,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 0,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 1,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 2,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 3,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 4,
+      "turn": 6,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 5,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 6,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 7,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 8,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 9,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 10,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 11,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 12,
+      "turn": 6,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 13,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 14,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        0,
+        4,
+        1
+      ],
+      "bits": 15,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 0,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 1,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 2,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 3,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 4,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 5,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 6,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 7,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 8,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 9,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 10,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 11,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 12,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 13,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 14,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "bits": 15,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 0,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 1,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 2,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 3,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 4,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 5,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 6,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 7,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 8,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 9,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 10,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 11,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 12,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 13,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 14,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "bits": 15,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 0,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 1,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 2,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 3,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 4,
+      "turn": 7,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 5,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 6,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 7,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 8,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 9,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 10,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 11,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 12,
+      "turn": 7,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 13,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 14,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "bits": 15,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 0,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 1,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 2,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 3,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 4,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 5,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 6,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 7,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 8,
+      "turn": 5,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 9,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 10,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 11,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 12,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 13,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 14,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "bits": 15,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 0,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 1,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 2,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 3,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 4,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 5,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 6,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 7,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 8,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 9,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 10,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 11,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 12,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 13,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 14,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        1,
+        3
+      ],
+      "bits": 15,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 0,
+      "turn": 6,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 1,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 2,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 3,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 4,
+      "turn": 6,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 5,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 6,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 7,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 8,
+      "turn": 6,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 9,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 10,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 11,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 12,
+      "turn": 6,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 13,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 14,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        0,
+        3,
+        1
+      ],
+      "bits": 15,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 0,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 1,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 2,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 3,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 4,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 5,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 6,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 7,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 8,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 9,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 10,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 11,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 12,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 13,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 14,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "bits": 15,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 0,
+      "turn": 14,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 1,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 2,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 3,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 4,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 5,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 6,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 7,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 8,
+      "turn": 14,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 9,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 10,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 11,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 12,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 13,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 14,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        1,
+        3,
+        0
+      ],
+      "bits": 15,
+      "turn": 2,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 0,
+      "turn": 6,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 1,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 2,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 3,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 4,
+      "turn": 7,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 5,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 6,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 7,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 8,
+      "turn": 6,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 9,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 10,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 11,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 12,
+      "turn": 7,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 13,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 14,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        0,
+        1
+      ],
+      "bits": 15,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 0,
+      "turn": 6,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 1,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 2,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 3,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 4,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 5,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 6,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 7,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 8,
+      "turn": 6,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 9,
+      "turn": 4,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 10,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 11,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 12,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 13,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 14,
+      "turn": 3,
+      "won": false
+    },
+    {
+      "order": [
+        4,
+        3,
+        1,
+        0
+      ],
+      "bits": 15,
+      "turn": 3,
+      "won": false
+    }
+  ]
+}

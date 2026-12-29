@@ -6,6 +6,8 @@ import { HudInput } from '../HudInput';
 import { HudKit, ink, orange } from '../HudKit';
 import type { HomeFrame } from './HomeLayout';
 import { ParkConstructionPopup } from './ParkConstructionPopup';
+import { ParkBuildTutorial, type ParkBuildTutorialStep } from '../../tutorial/ParkBuildTutorial';
+import { TutorialFinger } from '../TutorialFinger';
 
 export interface BuildModel {
   readonly gems: BigNumber;
@@ -13,12 +15,12 @@ export interface BuildModel {
   readonly parkUnlocked: readonly number[];
   readonly parkPopulation: number;
   readonly revision: number;
+  readonly parkBuildTutorial: ParkBuildTutorialStep;
   parkParts(id: number): number;
 }
 export interface BuildCallbacks {
   build(id: number, part: string): void;
   rescue(): void;
-  focusNext(): void;
 }
 
 /** The primary park has one Rescue action and one world-anchored construction marker. */
@@ -32,6 +34,8 @@ export class BuildScreen {
   private readonly markerArt = this.marker.addChild(new Container({ eventMode: 'none' }));
   private readonly markerInput = new HudInput(this.marker);
   private readonly popup: ParkConstructionPopup;
+  private readonly tutorial: ParkBuildTutorial;
+  private readonly finger: TutorialFinger;
   private revision = -1;
   private language = -1;
   private busy = false;
@@ -44,6 +48,8 @@ export class BuildScreen {
   private frame?: HomeFrame;
 
   constructor(private readonly kit: HudKit, private readonly model: BuildModel, private readonly callbacks: BuildCallbacks) {
+    this.tutorial = new ParkBuildTutorial(model);
+    this.finger = this.marker.addChild(new TutorialFinger(kit));
     this.popup = new ParkConstructionPopup(kit, model, callbacks.build, callbacks.rescue);
     this.root.addChild(this.popup.root);
     this.refresh();
@@ -51,6 +57,7 @@ export class BuildScreen {
 
   get modalOpen() { return this.popup.open; }
   get upcomingId() { return this.nextId; }
+  get tutorialActive() { return this.model.parkBuildTutorial === 'arriving' || this.tutorial.target(this.modalOpen) !== null; }
 
   layout(frame: HomeFrame) {
     this.frame = frame; this.placeDock(0);
@@ -97,24 +104,26 @@ export class BuildScreen {
       kit.icon(this.markerArt, 'park-build', 0, -5, 42, 0xffffff);
       kit.pill(this.markerArt, -31, 23, 62, 23);
       kit.label(this.markerArt, t('Build'), 0, 34, 14, ink, true, .5);
-      this.markerInput.set('park-build-marker', { x: -40, y: -41, width: 80, height: 92 }, {
+      const target = this.markerInput.set('park-build-marker', { x: -40, y: -41, width: 80, height: 92 }, {
         label: tContent('Build {attraction}', { attraction: tContent(next.title) }), disabled: this.busy,
         press: down => { this.markerArt.scale.set(down ? .94 : 1); },
         activate: () => this.openConstruction(next.id),
       });
+      this.finger.includeInHitArea(target);
     }
     this.input.end(); this.markerInput.end();
     this.popup.setState(this.busy, this.saveError);
   }
 
   openConstruction(id: number) {
-    if (id !== this.nextId || this.busy) return;
-    this.callbacks.focusNext(); this.popup.show(id, this.marker);
+    if (id !== this.nextId || this.busy || this.model.parkBuildTutorial === 'arriving') return;
+    this.popup.show(id, this.marker);
+    this.finger.visible = false;
     if (this.frame) this.popup.update(0, this.frame);
   }
 
   placeMarker(x: number, y: number, visible: boolean) {
-    this.marker.visible = !!this.nextId && !this.busy && !this.modalOpen && visible;
+    this.marker.visible = !!this.nextId && !this.busy && !this.modalOpen && visible && this.model.parkBuildTutorial !== 'arriving';
     this.marker.position.set(x, y - 40 + Math.sin(this.clock * 2.5) * 3);
   }
   setSceneBusy(value: boolean) { this.busy = value; this.refresh(true); }
@@ -124,6 +133,10 @@ export class BuildScreen {
   update(dt: number) {
     if (!this.root.visible) return;
     this.clock += dt; this.refresh(); this.placeDock(dt);
+    if (this.tutorial.target(this.modalOpen) === 'marker' && this.markerInput.available('park-build-marker'))
+      this.finger.pointAtControl(this.markerInput.get('park-build-marker')!, dt);
+    else this.finger.visible = false;
+    this.popup.setTutorial(this.tutorial.target(this.modalOpen) === 'purchase');
     if (this.frame) this.popup.update(dt, this.frame);
   }
 
@@ -131,6 +144,8 @@ export class BuildScreen {
     const bounds = this.markerInput.get('park-build-marker')?.getBounds();
     return { visible: this.root.visible, unlocked: [...this.model.parkUnlocked], population: this.model.parkPopulation,
       busy: this.busy, rescueVisible: this.dock.visible, saveError: this.saveError, upcoming: this.nextId,
+      tutorial: { step: this.model.parkBuildTutorial,
+        target: this.finger.visible && this.marker.visible ? 'marker' : this.popup.tutorialVisible ? 'purchase' : null },
       marker: { visible: this.marker.visible, bounds: bounds ? { x: bounds.x, y: bounds.y, width: bounds.width, height: bounds.height } : null },
       construction: this.popup.inspect(), action: this.popup.inspect().action };
   }

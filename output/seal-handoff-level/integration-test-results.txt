@@ -1,0 +1,486 @@
+TAP version 13
+# Subtest: bonus puzzles stay disabled in the base game even when obsolete flags are false
+ok 1 - bonus puzzles stay disabled in the base game even when obsolete flags are false
+  ---
+  duration_ms: 3.681917
+  type: 'test'
+  ...
+# Subtest: bonus puzzles stay disabled in the base game even when obsolete flags are true
+ok 2 - bonus puzzles stay disabled in the base game even when obsolete flags are true
+  ---
+  duration_ms: 1.358084
+  type: 'test'
+  ...
+# Subtest: an activated puzzle artifact enables the next unaccepted puzzle after any level from two onward
+ok 3 - an activated puzzle artifact enables the next unaccepted puzzle after any level from two onward
+  ---
+  duration_ms: 29.192333
+  type: 'test'
+  ...
+# Subtest: unrelated mutations leave puzzles disabled and invalid puzzle values are rejected
+ok 4 - unrelated mutations leave puzzles disabled and invalid puzzle values are rejected
+  ---
+  duration_ms: 22.584958
+  type: 'test'
+  ...
+# Subtest: skips keep puzzle one; accepting saves immediately, survives reload and preserves the pending next venue
+ok 5 - skips keep puzzle one; accepting saves immediately, survives reload and preserves the pending next venue
+  ---
+  duration_ms: 22.48775
+  type: 'test'
+  ...
+# Subtest: all ten acceptances end offers permanently, including delayed starts beyond campaign level eleven
+ok 6 - all ten acceptances end offers permanently, including delayed starts beyond campaign level eleven
+  ---
+  duration_ms: 6.715959
+  type: 'test'
+  ...
+# Subtest: a failed acceptance write rolls back the ledger and permits the same offer to be retried
+ok 7 - a failed acceptance write rolls back the ledger and permits the same offer to be retried
+  ---
+  duration_ms: 5.003041
+  type: 'test'
+  ...
+# Subtest: old saves retain known played puzzles but do not consume skipped lower IDs
+ok 8 - old saves retain known played puzzles but do not consume skipped lower IDs
+  ---
+  duration_ms: 5.255625
+  type: 'test'
+  ...
+# Subtest: malformed acceptance history is rejected instead of making a consumed puzzle available again
+ok 9 - malformed acceptance history is rejected instead of making a consumed puzzle available again
+  ---
+  duration_ms: 0.256375
+  type: 'test'
+  ...
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at GameMarkerManager.setProviders (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:59:10)
+#     at new GameMarkerManager (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:53:10)
+#     at fixture (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:32:19)
+#     at TestContext.<anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:51:56)
+#     at Test.runInAsyncScope (node:async_hooks:214:14)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at GameMarkerManager.setProviders (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:59:10)
+#     at new GameMarkerManager (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:53:10)
+#     at fixture (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:32:19)
+#     at TestContext.<anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:73:40)
+#     at Test.runInAsyncScope (node:async_hooks:214:14)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:103:32)
+#     at node:internal/process/task_queues:149:7
+#     at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+#     at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at GameMarkerManager.setProviders (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:59:10)
+#     at new GameMarkerManager (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:53:10)
+#     at fixture (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:32:19)
+#     at TestContext.<anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:110:36)
+#     at Test.runInAsyncScope (node:async_hooks:214:14)
+# Could not evaluate game marker home:build TypeError: Cannot read properties of undefined (reading 'includes')
+#     at <anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:65)
+#     at Array.find (<anonymous>)
+#     at buildActionAvailable (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:22:32)
+#     at Object.evaluate (/Users/haykkirakosyan/StudioProjects/get-them-out/src/ui/home/homeMarkers.ts:13:57)
+#     at GameMarkerManager.refresh (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:114:33)
+#     at GameMarkerManager.setProviders (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:59:10)
+#     at new GameMarkerManager (/Users/haykkirakosyan/StudioProjects/get-them-out/src/game-markers/GameMarkerManager.ts:53:10)
+#     at fixture (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:32:19)
+#     at TestContext.<anonymous> (/Users/haykkirakosyan/StudioProjects/get-them-out/tests/game/home-map.test.ts:144:41)
+#     at Test.runInAsyncScope (node:async_hooks:214:14)
+# Subtest: Rescue map rejects locked and hidden levels, then preserves input targets for replay and the next unlock
+ok 10 - Rescue map rejects locked and hidden levels, then preserves input targets for replay and the next unlock
+  ---
+  duration_ms: 10.833
+  type: 'test'
+  ...
+# Subtest: map redraws replace badge subscriptions, move attention to the next level, and dispose queued refreshes
+ok 11 - map redraws replace badge subscriptions, move attention to the next level, and dispose queued refreshes
+  ---
+  duration_ms: 6.958834
+  type: 'test'
+  ...
+# Subtest: scrolling reaches every gate while clipped targets stay above the safe-area navigation and below the heading
+ok 12 - scrolling reaches every gate while clipped targets stay above the safe-area navigation and below the heading
+  ---
+  duration_ms: 4.398041
+  type: 'test'
+  ...
+# Subtest: scrolling reuses the map cache and hidden offscreen hit targets cannot open gameplay
+ok 13 - scrolling reuses the map cache and hidden offscreen hit targets cannot open gameplay
+  ---
+  duration_ms: 1.211958
+  type: 'test'
+  ...
+# Subtest: the original ten puzzles retain their renumbering and Seal & Handoff follows as puzzle 11
+ok 14 - the original ten puzzles retain their renumbering and Seal & Handoff follows as puzzle 11
+  ---
+  duration_ms: 5.603416
+  type: 'test'
+  ...
+# Subtest: puzzles 1–3 retain their selected layouts and rescue solutions, with four zombies in puzzle 1
+ok 15 - puzzles 1–3 retain their selected layouts and rescue solutions, with four zombies in puzzle 1
+  ---
+  duration_ms: 431.064375
+  type: 'test'
+  ...
+# Subtest: all puzzles mark every source, connecting corridor and rescue exit with arrows
+ok 16 - all puzzles mark every source, connecting corridor and rescue exit with arrows
+  ---
+  duration_ms: 0.687709
+  type: 'test'
+  ...
+# Subtest: puzzles 7 and 10 retain passengers inside closed door compartments without a corridor or arrow
+ok 17 - puzzles 7 and 10 retain passengers inside closed door compartments without a corridor or arrow
+  ---
+  duration_ms: 1.054916
+  type: 'test'
+  ...
+# Subtest: puzzle 10 keeps all four survivor groups and every zombie group when reducing to twelve survivors
+ok 18 - puzzle 10 keeps all four survivor groups and every zombie group when reducing to twelve survivors
+  ---
+  duration_ms: 0.377917
+  type: 'test'
+  ...
+# Subtest: ratings cover the new catalog and remain atomic when saving fails
+ok 19 - ratings cover the new catalog and remain atomic when saving fails
+  ---
+  duration_ms: 0.349291
+  type: 'test'
+  ...
+# Subtest: Puzzle lab is the only puzzle shortcut, while commands expose every playable ID
+ok 20 - Puzzle lab is the only puzzle shortcut, while commands expose every playable ID
+  ---
+  duration_ms: 0.376042
+  type: 'test'
+  ...
+# Subtest: canonical topology removes numbering and global mirrors without erasing population differences
+ok 21 - canonical topology removes numbering and global mirrors without erasing population differences
+  ---
+  duration_ms: 0.194875
+  type: 'test'
+  ...
+# Subtest: search budgets reject incomplete candidates, and difficulty sampling is reproducible
+ok 22 - search budgets reject incomplete candidates, and difficulty sampling is reproducible
+  ---
+  duration_ms: 20.113209
+  type: 'test'
+  ...
+# Subtest: the bonus invitation advertises every available gem in the authored puzzles
+ok 23 - the bonus invitation advertises every available gem in the authored puzzles
+  ---
+  duration_ms: 0.918291
+  type: 'test'
+  ...
+# Subtest: bonus offer rewards include holding-room survivors and keep large payouts in BigNumber
+ok 24 - bonus offer rewards include holding-room survivors and keep large payouts in BigNumber
+  ---
+  duration_ms: 0.645458
+  type: 'test'
+  ...
+# Subtest: first run exposes only level one and all full rescues persist their sequential unlocks
+ok 25 - first run exposes only level one and all full rescues persist their sequential unlocks
+  ---
+  duration_ms: 4.778875
+  type: 'test'
+  ...
+# Subtest: partial exits and replays grant only the improvement and never unlock the next level
+ok 26 - partial exits and replays grant only the improvement and never unlock the next level
+  ---
+  duration_ms: 0.49725
+  type: 'test'
+  ...
+# Subtest: a completed original campaign opens Seal & Handoff and its rewards remain improvement-only
+ok 27 - a completed original campaign opens Seal & Handoff and its rewards remain improvement-only
+  ---
+  duration_ms: 1.811542
+  type: 'test'
+  ...
+# Subtest: best rescued distinguishes unplayed and zero-rescue attempts, survives reload, and never drops on replay
+ok 28 - best rescued distinguishes unplayed and zero-rescue attempts, survives reload, and never drops on replay
+  ---
+  duration_ms: 1.169041
+  type: 'test'
+  ...
+# Subtest: completion is an explicit full-rescue result, independent of whether more gems are paid
+ok 29 - completion is an explicit full-rescue result, independent of whether more gems are paid
+  ---
+  duration_ms: 0.206125
+  type: 'test'
+  ...
+# Subtest: failed critical writes leave reward, completion, profile, tutorial and revision unchanged
+ok 30 - failed critical writes leave reward, completion, profile, tutorial and revision unchanged
+  ---
+  duration_ms: 0.306542
+  type: 'test'
+  ...
+# Subtest: profile and the original two introduction views survive reload
+ok 31 - profile and the original two introduction views survive reload
+  ---
+  duration_ms: 0.703167
+  type: 'test'
+  ...
+# Subtest: invalid results, unknown levels and locked levels cannot affect persistence
+ok 32 - invalid results, unknown levels and locked levels cannot affect persistence
+  ---
+  duration_ms: 0.412958
+  type: 'test'
+  ...
+# Subtest: corrupt and future saves surface an error without replacing the saved evidence
+ok 33 - corrupt and future saves surface an error without replacing the saved evidence
+  ---
+  duration_ms: 0.649667
+  type: 'test'
+  ...
+# Subtest: reset clears only Get Them Out player data and invalidates stale sessions
+ok 34 - reset clears only Get Them Out player data and invalidates stale sessions
+  ---
+  duration_ms: 1.625084
+  type: 'test'
+  ...
+# Subtest: another open window cannot overwrite newly persisted progress
+ok 35 - another open window cannot overwrite newly persisted progress
+  ---
+  duration_ms: 0.1995
+  type: 'test'
+  ...
+# Subtest: currency save text remains lossless when unrelated profile data is updated
+ok 36 - currency save text remains lossless when unrelated profile data is updated
+  ---
+  duration_ms: 0.149084
+  type: 'test'
+  ...
+# Subtest: settlement returns pooled scratch amounts after success, no-op and storage failure
+ok 37 - settlement returns pooled scratch amounts after success, no-op and storage failure
+  ---
+  duration_ms: 0.159833
+  type: 'test'
+  ...
+# Subtest: debug gem grants add exactly 50 per press and persist across reload
+ok 38 - debug gem grants add exactly 50 per press and persist across reload
+  ---
+  duration_ms: 0.189375
+  type: 'test'
+  ...
+# Subtest: debug gem grants preserve puzzle bests, profile, tutorials and pending Build interactions
+ok 39 - debug gem grants preserve puzzle bests, profile, tutorials and pending Build interactions
+  ---
+  duration_ms: 0.32025
+  type: 'test'
+  ...
+# Subtest: failed debug gem writes do not change memory, persistence or pooled amount ownership
+ok 40 - failed debug gem writes do not change memory, persistence or pooled amount ownership
+  ---
+  duration_ms: 0.115666
+  type: 'test'
+  ...
+# Subtest: stale windows and reset sessions cannot grant debug gems over newer state
+ok 41 - stale windows and reset sessions cannot grant debug gems over newer state
+  ---
+  duration_ms: 0.174917
+  type: 'test'
+  ...
+# Subtest: the developer win settles every board as an ordinary full rescue
+ok 42 - the developer win settles every board as an ordinary full rescue
+  ---
+  duration_ms: 5.480833
+  type: 'test'
+  ...
+# Subtest: first-time story introduction persists, while old Rescue saves migrate without repeating onboarding
+ok 43 - first-time story introduction persists, while old Rescue saves migrate without repeating onboarding
+  ---
+  duration_ms: 2.768458
+  type: 'test'
+  ...
+# Subtest: a quest purchase charges once and resumes its free interaction after reload
+ok 44 - a quest purchase charges once and resumes its free interaction after reload
+  ---
+  duration_ms: 1.519292
+  type: 'test'
+  ...
+# Subtest: insufficient funds, out-of-order tasks and unpurchased interactions cannot change the save
+ok 45 - insufficient funds, out-of-order tasks and unpurchased interactions cannot change the save
+  ---
+  duration_ms: 1.297542
+  type: 'test'
+  ...
+# Subtest: failed purchases, completions and introduction writes keep money and story progress unchanged
+ok 46 - failed purchases, completions and introduction writes keep money and story progress unchanged
+  ---
+  duration_ms: 0.883291
+  type: 'test'
+  ...
+# Subtest: the introductory reward funds quest one and the ten existing puzzles fund the whole chapter
+ok 47 - the introductory reward funds quest one and the ten existing puzzles fund the whole chapter
+  ---
+  duration_ms: 3.282042
+  type: 'test'
+  ...
+# Subtest: corrupt story state is rejected without overwriting the original save
+ok 48 - corrupt story state is rejected without overwriting the original save
+  ---
+  duration_ms: 0.300625
+  type: 'test'
+  ...
+# Subtest: another window or reset cannot be overwritten by a stale story action
+ok 49 - another window or reset cannot be overwritten by a stale story action
+  ---
+  duration_ms: 1.611333
+  type: 'test'
+  ...
+# Subtest: cost copies cannot mutate the authored catalog price
+ok 50 - cost copies cannot mutate the authored catalog price
+  ---
+  duration_ms: 0.067583
+  type: 'test'
+  ...
+# Subtest: Build requires the gem balance, not a rescued-person or completed-level count
+ok 51 - Build requires the gem balance, not a rescued-person or completed-level count
+  ---
+  duration_ms: 0.555375
+  type: 'test'
+  ...
+# Subtest: interleaved original-puzzle earnings fund the legacy story without rounding dust blocking an exact-price purchase
+ok 52 - interleaved original-puzzle earnings fund the legacy story without rounding dust blocking an exact-price purchase
+  ---
+  duration_ms: 2.211084
+  type: 'test'
+  ...
+1..52
+# tests 52
+# suites 0
+# pass 52
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 966.373375

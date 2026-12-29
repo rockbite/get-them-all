@@ -1,0 +1,34 @@
+[
+  {
+    "name": "reverse-transfer-2",
+    "safeTurns": 8,
+    "mistakeTurn": 2,
+    "lossTurn": 9,
+    "delay": 7,
+    "before": {
+      "lost": 0,
+      "bitten": 0,
+      "rescued": 0
+    },
+    "after": {
+      "lost": 1,
+      "rescued": 0
+    }
+  },
+  {
+    "name": "omit-transfer-13",
+    "safeTurns": 19,
+    "mistakeTurn": 13,
+    "lossTurn": 20,
+    "delay": 7,
+    "before": {
+      "lost": 0,
+      "bitten": 0,
+      "rescued": 4
+    },
+    "after": {
+      "lost": 1,
+      "rescued": 4
+    }
+  }
+]

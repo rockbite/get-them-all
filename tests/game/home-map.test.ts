@@ -22,8 +22,9 @@ function fixture() {
   } as unknown as HudKit;
   const state = { completed: 0, revision: 0 };
   const model: HomeModel = {
-    gems: new BigNumber(),
-    buildCompleted: 0, buildPending: null,
+    gems: new BigNumber(), happiness: new BigNumber(),
+    tickets: new BigNumber('5'), ticketSeconds: () => 0,
+    parkUnlocked: [], parkPopulation: 0, parkParts: () => 0, parkBuildTutorial: 'waiting',
     get completedCount() { return state.completed; },
     get revision() { return state.revision; },
     status(id): RescueLevelStatus { return id <= state.completed ? 'completed' : id === state.completed + 1 ? 'available' : 'locked'; },
@@ -69,6 +70,35 @@ test('Rescue map rejects locked and hidden levels, then preserves input targets 
   } finally { map.destroy(); markers.dispose(); }
 });
 
+test('the expanded map stays within its mobile texture budget', () => {
+  const { map, markers } = fixture();
+  try {
+    const size = map.inspect().cachePixels;
+    assert.ok(size.width > 0 && size.width <= 4096);
+    assert.ok(size.height > 0 && size.height <= 4096);
+    assert.equal(map.inspect().levels.length, rescueLayouts.length);
+  } finally { map.destroy(); markers.dispose(); }
+});
+
+for (const id of [13, 14, 15, 16, 17, 18, 19]) test(`Mechanic gate ${id} unlocks sequentially and remains reachable for replay`, () => {
+  const { state, map, markers, opened, target, tap } = fixture();
+  try {
+    map.scroll.scrollTo(0);
+    const gate = target(id);
+    state.completed = id - 2; state.revision++; map.refresh();
+    assert.equal(gate.visible, true);
+    tap(id);
+    assert.deepEqual(opened, []);
+    state.completed = id - 1; state.revision++; map.refresh();
+    assert.equal(target(id), gate);
+    tap(id);
+    assert.deepEqual(opened, [id]);
+    state.completed = id; state.revision++; map.refresh();
+    tap(id);
+    assert.deepEqual(opened, [id, id]);
+  } finally { map.destroy(); markers.dispose(); }
+});
+
 test('map redraws replace badge subscriptions, move attention to the next level, and dispose queued refreshes', async () => {
   const { kit, state, map, markers } = fixture();
   const tab = new Container();
@@ -76,7 +106,7 @@ test('map redraws replace badge subscriptions, move attention to the next level,
   try {
     assert.equal(markers.state(rescueMarker).count, 1);
     assert.equal(badge.visible, true);
-    for (let completed = 0; completed <= 10; completed++) {
+    for (let completed = 0; completed <= rescueLayouts.length; completed++) {
       state.completed = completed;
       state.revision++;
       map.refresh();
@@ -84,13 +114,13 @@ test('map redraws replace badge subscriptions, move attention to the next level,
       markers.requestRefresh();
       await Promise.resolve();
       const rows = markers.inspect();
-      for (let id = 1; id <= 10; id++) {
+      for (const { id } of rescueLayouts) {
         assert.equal(rows.find(row => row.id === levelMarker(id))!.registrations, 1,
           'each redraw retains exactly one badge subscriber per level');
         assert.equal(markers.state(levelMarker(id)).count, Number(id === completed + 1));
       }
-      assert.equal(markers.state(rescueMarker).count, Number(completed < 10));
-      assert.equal(badge.visible, completed < 10);
+      assert.equal(markers.state(rescueMarker).count, Number(completed < rescueLayouts.length));
+      assert.equal(badge.visible, completed < rescueLayouts.length);
     }
     map.destroy();
     tab.destroy({ children: true });
@@ -122,7 +152,7 @@ test('scrolling reaches every gate while clipped targets stay above the safe-are
       const reached = new Set<number>();
       for (let offset = 0; offset <= map.scroll.max + 50; offset += 50) {
         map.scroll.scrollTo(offset);
-        for (let id = 1; id <= 10; id++) {
+        for (const { id } of rescueLayouts) {
           if (!target(id).visible) continue;
           reached.add(id);
           const bounds = target(id).getBounds();
@@ -131,7 +161,7 @@ test('scrolling reaches every gate while clipped targets stay above the safe-are
           assert.ok(bounds.maxY <= frame.navigationY * frame.pixelsPerUnit + 1e-6);
         }
       }
-      assert.equal(reached.size, 10);
+      assert.equal(reached.size, rescueLayouts.length);
     }
   } finally {
     if (original) Object.defineProperty(globalThis, 'getComputedStyle', original);

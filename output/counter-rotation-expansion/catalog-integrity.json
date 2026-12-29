@@ -1,0 +1,18 @@
+{
+  "existing13Unchanged": true,
+  "catalogMetadataUnchanged": true,
+  "existingProofsUnchanged": true,
+  "newIds": [
+    14,
+    15,
+    16
+  ],
+  "runtimeFilesUnchanged": {
+    "src/game/minigame/RescuePuzzle.ts": true,
+    "src/game/minigame/RescueLayout.ts": true,
+    "src/ui/minigame/RescueMiniGame.ts": true,
+    "src/ui/minigame/RescueCouplingHud.ts": true,
+    "src/storage/RescueSave.ts": true,
+    "src/ui/home/RescueMapScreen.ts": true
+  }
+}

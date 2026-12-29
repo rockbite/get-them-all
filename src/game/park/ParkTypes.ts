@@ -2,7 +2,7 @@ import type { ParkAttraction } from './ParkCatalog';
 import type { Tumble } from '../crowd/Tumble';
 
 export type ParkAnimation = 'idle' | 'walk' | 'sit' | 'jump' | 'cheer' | 'slide';
-export type ParkVisitorPhase = 'idle' | 'queue' | 'boarding' | 'riding' | 'exiting' | 'returning' | 'gateQueue' | 'gate' | 'gateExit';
+export type ParkVisitorPhase = 'idle' | 'arriving' | 'queue' | 'boarding' | 'riding' | 'exiting' | 'returning' | 'gateQueue' | 'gate' | 'gateExit';
 export interface ParkPose {
   x: number; y: number; z: number; yaw: number;
   animation: ParkAnimation; animationTime: number;
@@ -35,6 +35,8 @@ export interface ParkVisitor extends ParkPose {
   goalX: number; goalZ: number; nearest: number; stalled: number; squeeze: number;
   joy: number;
   queueIndex: number;
+  /** Returning visitors first clear the queue's side, then walk to its moving rear. */
+  queueEntryStage: number;
   rewardGiven: boolean;
 }
 

@@ -1,0 +1,647 @@
+{
+  "id": 18,
+  "speed": 1.2,
+  "solution": [
+    {
+      "wait": 6
+    },
+    {
+      "wheel": 3,
+      "degrees": -90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 3,
+      "degrees": -90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 0,
+      "degrees": 90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 1,
+      "degrees": 90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 1,
+      "degrees": -90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 2,
+      "degrees": 90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 2,
+      "degrees": 90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 3,
+      "degrees": 90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 4,
+      "degrees": -90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 4,
+      "degrees": -90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 3,
+      "degrees": 90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 4,
+      "degrees": 90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 4,
+      "degrees": 90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 3,
+      "degrees": 90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 4,
+      "degrees": -90
+    },
+    {
+      "wait": 8
+    },
+    {
+      "wheel": 4,
+      "degrees": -90
+    },
+    {
+      "wait": 8
+    }
+  ],
+  "failures": {
+    "skip-decoy-quarantine": [
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 1,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      }
+    ],
+    "reverse-turn-1": [
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 1,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      }
+    ],
+    "reverse-turn-8": [
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 1,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 2,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      }
+    ],
+    "reverse-turn-11": [
+      {
+        "wait": 6
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 0,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 1,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 1,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 2,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 3,
+        "degrees": 90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      },
+      {
+        "wheel": 4,
+        "degrees": -90
+      },
+      {
+        "wait": 8
+      }
+    ]
+  }
+}

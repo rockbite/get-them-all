@@ -1,0 +1,1601 @@
+[
+  {
+    "seed": 7,
+    "score": 23.021385428830065,
+    "proof": {
+      "solution": [
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "explored": 16877,
+      "rejected": 17575,
+      "tested": 160550
+    },
+    "real": {
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "passed": true
+    },
+    "groups": [
+      {
+        "wheel": 0,
+        "pocket": 0,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 2,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 4,
+        "pocket": 3,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 2,
+        "pocket": 2,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 4,
+        "pocket": 1,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "seed": 17,
+    "score": 24.422573489023666,
+    "proof": {
+      "solution": [
+        [
+          0,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "explored": 29433,
+      "rejected": 37188,
+      "tested": 278160
+    },
+    "real": {
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "passed": true
+    },
+    "groups": [
+      {
+        "wheel": 1,
+        "pocket": 1,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 0,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 2,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 3,
+        "pocket": 0,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 2,
+        "pocket": 1,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 4,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "seed": 23,
+    "score": 24.554282646678015,
+    "proof": {
+      "solution": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "explored": 35329,
+      "rejected": 45475,
+      "tested": 343330
+    },
+    "real": {
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "passed": true
+    },
+    "groups": [
+      {
+        "wheel": 3,
+        "pocket": 2,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 2,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 0,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 4,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 0,
+        "kind": "zombies",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "seed": 27,
+    "score": 24.446579651167845,
+    "proof": {
+      "solution": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "explored": 30429,
+      "rejected": 37820,
+      "tested": 290150
+    },
+    "real": {
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "passed": true
+    },
+    "groups": [
+      {
+        "wheel": 0,
+        "pocket": 3,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 2,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 2,
+        "pocket": 2,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 0,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 2,
+        "pocket": 1,
+        "kind": "zombies",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "seed": 45,
+    "score": 24.45770629648854,
+    "proof": {
+      "solution": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "explored": 30902,
+      "rejected": 39056,
+      "tested": 299970
+    },
+    "real": {
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "passed": true
+    },
+    "groups": [
+      {
+        "wheel": 2,
+        "pocket": 1,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 0,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 0,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 1,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 3,
+        "pocket": 0,
+        "kind": "zombies",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "seed": 50,
+    "score": 23.497552322457935,
+    "proof": {
+      "solution": [
+        [
+          0,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "explored": 32657,
+      "rejected": 41120,
+      "tested": 307490
+    },
+    "real": {
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "passed": true
+    },
+    "groups": [
+      {
+        "wheel": 1,
+        "pocket": 0,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 1,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 2,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 4,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 2,
+        "pocket": 1,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 3,
+        "pocket": 2,
+        "kind": "zombies",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "seed": 51,
+    "score": 25.548316403265524,
+    "proof": {
+      "solution": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "explored": 35038,
+      "rejected": 44602,
+      "tested": 336300
+    },
+    "real": {
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "passed": true
+    },
+    "groups": [
+      {
+        "wheel": 0,
+        "pocket": 2,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 0,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 0,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 1,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 4,
+        "pocket": 1,
+        "kind": "zombies",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "seed": 52,
+    "score": 25.43160917379122,
+    "proof": {
+      "solution": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "explored": 29804,
+      "rejected": 37623,
+      "tested": 283820
+    },
+    "real": {
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "passed": true
+    },
+    "groups": [
+      {
+        "wheel": 0,
+        "pocket": 2,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 2,
+        "pocket": 1,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 0,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 2,
+        "pocket": 2,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "seed": 53,
+    "score": 26.45421976693579,
+    "proof": {
+      "solution": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "explored": 30753,
+      "rejected": 38894,
+      "tested": 298410
+    },
+    "real": {
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "passed": true
+    },
+    "groups": [
+      {
+        "wheel": 0,
+        "pocket": 3,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 0,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 2,
+        "pocket": 1,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 1,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 3,
+        "pocket": 0,
+        "kind": "zombies",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "seed": 57,
+    "score": 23.39193395165153,
+    "proof": {
+      "solution": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "explored": 28209,
+      "rejected": 35704,
+      "tested": 257990
+    },
+    "real": {
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "passed": true
+    },
+    "groups": [
+      {
+        "wheel": 0,
+        "pocket": 3,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 2,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 2,
+        "pocket": 1,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 3,
+        "pocket": 2,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 1,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 3,
+        "pocket": 0,
+        "kind": "zombies",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "seed": 62,
+    "score": 24.528403517790302,
+    "proof": {
+      "solution": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "explored": 34084,
+      "rejected": 43202,
+      "tested": 327650
+    },
+    "real": {
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "passed": true
+    },
+    "groups": [
+      {
+        "wheel": 1,
+        "pocket": 1,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 3,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 2,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 3,
+        "pocket": 2,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 4,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "seed": 70,
+    "score": 24.420905008692394,
+    "proof": {
+      "solution": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "explored": 29365,
+      "rejected": 37217,
+      "tested": 277590
+    },
+    "real": {
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "passed": true
+    },
+    "groups": [
+      {
+        "wheel": 2,
+        "pocket": 1,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 2,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 3,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 0,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 3,
+        "pocket": 0,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 2,
+        "pocket": 2,
+        "kind": "zombies",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "seed": 76,
+    "score": 23.48761052013509,
+    "proof": {
+      "solution": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "explored": 32210,
+      "rejected": 40877,
+      "tested": 311990
+    },
+    "real": {
+      "rescued": 12,
+      "lost": 0,
+      "total": 12,
+      "passed": true
+    },
+    "groups": [
+      {
+        "wheel": 1,
+        "pocket": 0,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 3,
+        "pocket": 2,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 3,
+        "pocket": 0,
+        "kind": "people",
+        "count": 4
+      },
+      {
+        "wheel": 4,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 0,
+        "pocket": 0,
+        "kind": "zombies",
+        "count": 4
+      },
+      {
+        "wheel": 1,
+        "pocket": 3,
+        "kind": "zombies",
+        "count": 4
+      }
+    ]
+  }
+]

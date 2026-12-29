@@ -1,0 +1,12 @@
+{
+  id: 18,
+  graph: '5|1,2;2;3,4;0;5',
+  wheels: 5,
+  columns: 3,
+  width: 20.200000000000003,
+  height: 29.3,
+  survivors: 12,
+  pairs: undefined,
+  paths: 7,
+  issues: []
+}

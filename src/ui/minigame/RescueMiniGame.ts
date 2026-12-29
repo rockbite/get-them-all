@@ -16,7 +16,12 @@ import { hudBottomInset } from '../hudBottomInset';
 import { RescueDoorDrag } from './RescueDoorDrag';
 import { RescueExitButton } from './RescueExitButton';
 import { RescueResultContent } from './RescueResultContent';
+import { RescueResultReward } from './RescueResultReward';
 import { RescueIntroDialog } from './RescueIntroDialog';
+import { RescueCouplingHud } from './RescueCouplingHud';
+import { RescueDelayedDriveHud } from './RescueDelayedDriveHud';
+import { RescueDecoyHud } from './RescueDecoyHud';
+import { RescueSafeZoneLabel } from './RescueSafeZoneLabel';
 
 type Screen = 'playing' | 'result' | 'exit';
 
@@ -43,6 +48,10 @@ export class RescueMiniGame {
   private drag: RescueDoorDrag;
   private readonly exitButton: RescueExitButton;
   private readonly resultContent: RescueResultContent;
+  private readonly coupling: RescueCouplingHud;
+  private readonly delayedDrive: RescueDelayedDriveHud;
+  private readonly decoy: RescueDecoyHud;
+  private readonly safeZone: RescueSafeZoneLabel;
   private intro?: RescueIntroDialog;
   private analytics?: PuzzleAnalytics;
   private readonly hidden: Container[] = [];
@@ -51,6 +60,7 @@ export class RescueMiniGame {
   private readonly credited = new BigNumber();
   /** Durable grants made during this attempt, including background checkpoints. */
   private readonly attemptCredited = new BigNumber();
+  private readonly resultReward = new RescueResultReward();
   private screen: Screen = 'playing';
   private width = 0;
   private height = 0;
@@ -60,15 +70,24 @@ export class RescueMiniGame {
   private top = 0;
   private bottom = 0;
   private language = -1;
-  private onClose?: () => void;
+  private onClose?: (earnedReward: boolean) => void;
 
   constructor(private readonly kit: HudKit, private readonly host: HTMLElement, stage: Container,
     private readonly world: RescueContext, private readonly settings: SceneSettings, private readonly tutorial: RescueIntroProgress,
-    private readonly rewards: RescueProgressPort, private readonly onReward: (amount: BigNumber) => void) {
+    private readonly rewards: RescueProgressPort, private readonly onReward: (amount: BigNumber) => void,
+    private readonly enter: (id: number) => boolean) {
     this.scene = new RescueScene(world, settings, this.puzzle);
     this.drag = new RescueDoorDrag(this.scene, () => this.puzzle,
       () => this.active && this.screen === 'playing' && HudModal.top === this.modal && !document.hidden);
     this.root.addChild(this.drag.root);
+    this.safeZone = new RescueSafeZoneLabel(kit);
+    this.root.addChild(this.safeZone.root);
+    this.coupling = new RescueCouplingHud(kit);
+    this.root.addChild(this.coupling.root);
+    this.delayedDrive = new RescueDelayedDriveHud(kit);
+    this.root.addChild(this.delayedDrive.root);
+    this.decoy = new RescueDecoyHud(kit);
+    this.root.addChild(this.decoy.root);
     this.root.addChild(this.face);
     this.input = new HudInput(this.root);
     this.exitButton = new RescueExitButton(kit, rescueSurvivorCapacity, () => this.showExit());
@@ -93,15 +112,16 @@ export class RescueMiniGame {
 
   get angularSpeed() { return this.screen === 'playing' ? this.puzzle.angularSpeed : 0; }
   private get canResume() { return this.screen === 'exit' && this.puzzle.rescued < this.puzzle.survivors.length; }
-  private get resultPanelHeight() { return this.canResume || this.puzzle.lost ? 450 : 394; }
+  private get resultPanelHeight() { return this.canResume || this.puzzle.lost ? 540 : 484; }
   render(renderer: WebGPURenderer) {
     this.intro?.render(renderer);
     this.scene.render(renderer);
     return true;
   }
 
-  open(id = 1, onClose?: () => void, analytics?: PuzzleAnalytics) {
+  open(id = 1, onClose?: (earnedReward: boolean) => void, analytics?: PuzzleAnalytics) {
     const layout = rescueLayout(id);
+    if (!this.enter(id)) return false;
     if (this.active) {
       // Replacing a puzzle is not a return to its previous browser or campaign continuation.
       this.onClose = undefined;
@@ -115,12 +135,16 @@ export class RescueMiniGame {
     this.scene = new RescueScene(this.world, this.settings, this.puzzle);
     this.drag = new RescueDoorDrag(this.scene, () => this.puzzle,
       () => this.active && this.screen === 'playing' && HudModal.top === this.modal && !document.hidden);
-    this.root.addChildAt(this.drag.root, this.root.getChildIndex(this.face));
+    this.root.addChildAt(this.drag.root, this.root.getChildIndex(this.coupling.root));
+    this.coupling.configure(layout);
+    this.delayedDrive.configure(this.puzzle);
+    this.decoy.configure(this.puzzle);
     this.exitButton.clear();
     this.best = new RescueBestReward();
     this.credited.set(0);
     this.attemptCredited.set(0);
     this.rewards.best(id, this.best.amount);
+    this.resultReward.begin(this.best.amount);
     const stage = this.root.parent;
     if (stage) {
       // A distinct gameplay mode owns the HUD until the campaign resumes.
@@ -166,21 +190,29 @@ export class RescueMiniGame {
     const amount = BigNumber.pool().set(this.credited);
     this.credited.set(0);
     try {
-      done?.();
-      if (amount.compareTo(BigNumber.ZERO) > 0) this.onReward(amount);
+      const earnedReward = amount.compareTo(BigNumber.ZERO) > 0;
+      done?.(earnedReward);
+      if (earnedReward) this.onReward(amount);
     } finally { amount.free(); }
   }
 
   private startAttempt() {
+    if (!this.enter(this.puzzle.layout.id)) return;
     this.best.record(this.puzzle);
     this.drag.cancel();
     const replay = this.screen === 'playing';
     if (replay) this.endAttempt('restart');
     this.attemptCredited.set(0);
+    const paid = BigNumber.pool();
+    try { this.resultReward.begin(this.rewards.best(this.puzzle.layout.id, paid)); }
+    finally { paid.free(); }
     this.puzzle = this.createPuzzle();
     this.exitButton.clear();
     this.screen = 'playing';
     this.scene.pose(this.puzzle);
+    this.coupling.pose(this.puzzle);
+    this.delayedDrive.pose(this.puzzle);
+    this.decoy.pose(this.puzzle, this.scene);
     this.redraw();
     this.analytics?.start(replay ? 'replay' : 'retry');
   }
@@ -223,7 +255,7 @@ export class RescueMiniGame {
     this.puzzle.finish();
     this.screen = 'result';
     if (!this.puzzle.lost) playSound('finish');
-    this.dismiss();
+    this.redraw();
   }
 
   /** Developer shortcut: a clean full rescue, whatever this attempt has already lost, settled as usual. */
@@ -256,6 +288,7 @@ export class RescueMiniGame {
         grant.set(this.best.amount).sub(previous);
         this.credited.add(grant);
         this.attemptCredited.add(grant);
+        this.resultReward.credit(grant);
       }
     } finally { previous.free(); grant.free(); }
   }
@@ -282,6 +315,9 @@ export class RescueMiniGame {
         else if (saved !== this.puzzle.rescued || lost !== this.puzzle.lost) this.redraw();
       } else if (this.screen === 'result') this.puzzle.update(dt);
       this.scene.pose(this.puzzle);
+      this.coupling.pose(this.puzzle);
+      this.delayedDrive.pose(this.puzzle);
+      this.decoy.pose(this.puzzle, this.scene);
       this.resultContent.update(dt);
     }
     if (this.language !== localeRevision()) this.redraw();
@@ -302,8 +338,13 @@ export class RescueMiniGame {
     const style = getComputedStyle(this.host);
     this.top = parseFloat(style.getPropertyValue('--hud-top')) / scale || 0;
     this.bottom = hudBottomInset(style, scale);
-    this.scene.frame(390, this.viewHeight, this.top + 160, this.bottom + 110, this.puzzle);
-    this.exitButton.layout(this.viewHeight - this.bottom - 67);
+    this.scene.frame(390, this.viewHeight, this.top + 112,
+      this.bottom + (this.puzzle.layout.delayedDrives?.length ? 210 : this.puzzle.layout.crankDecoy ? 200 : 180), this.puzzle);
+    this.safeZone.frame(this.scene, this.puzzle.layout);
+    this.coupling.frame(this.scene.regions, this.viewHeight - this.bottom - 138);
+    this.delayedDrive.frame(this.scene.regions, this.viewHeight - this.bottom - 160);
+    this.decoy.frame(this.scene.regions, this.viewHeight - this.bottom - 138);
+    this.exitButton.layout(this.viewHeight - this.bottom - 81);
     this.drag.layout();
     this.redraw();
   }
@@ -320,20 +361,21 @@ export class RescueMiniGame {
   }
 
   private button(id: string, text: string, x: number, y: number, width: number, color: ClayColor,
-    activate: () => void, panel = false, height = 46, ad = false, cornerScale = 1) {
+    activate: () => void, panel = false, height = 46, cornerScale = 1, ticket = false) {
     const face = (panel ? this.panelFace : this.face).addChild(new Container());
     const plate = this.kit.clay(face, color, x, y, width / cornerScale, height / cornerScale);
     plate.scale.set(cornerScale);
-    if (ad) {
-      const content = face.addChild(new Container({ eventMode: 'none' }));
-      const icon = this.kit.icon(content, 'boost-video', 0, 0, 28, 0xffffff);
-      const label = this.kit.label(content, text, 0, 0, 18, ink, true);
-      const span = placeInline([icon, label], 0, 0, 9, .5);
-      content.scale.set(Math.min(1, (width - 24) / span));
+    if (ticket) {
+      const content = face.addChild(new Container());
+      const title = this.kit.label(content, t('Retry'), 0, 0, 17, ink, true);
+      const icon = this.kit.icon(content, 'rescue-ticket', 0, 0, 28, 0xffffff);
+      const cost = this.kit.label(content, '1', 0, 0, 18, ink, true);
+      const contentWidth = placeInline([title, icon, cost], 0, 0, 9, .5);
+      content.scale.set(Math.min(1, (width - 24) / contentWidth));
       content.position.set(x + width / 2, y + height / 2 - 2);
     } else this.label(face, text, x + width / 2, y + height / 2 - 2, 17, ink, width - 14);
     (panel ? this.panelInput : this.input).set(id, { x, y, width, height }, {
-      label: ad ? t('Watch an ad to retry') : text, activate,
+      label: text, activate,
       press: down => { face.y = down ? 2 : 0; plate.tint = down ? 0xe4e0dc : 0xffffff; },
     });
   }
@@ -344,6 +386,14 @@ export class RescueMiniGame {
     this.input.begin(); this.panelInput.begin();
     const { puzzle, kit, top } = this;
     const playing = this.screen === 'playing';
+    this.safeZone.refreshCopy();
+    this.coupling.show(playing);
+    this.delayedDrive.refreshCopy();
+    this.delayedDrive.show(playing);
+    this.delayedDrive.pose(puzzle);
+    this.decoy.refreshCopy();
+    this.decoy.show(playing);
+    this.decoy.pose(puzzle, this.scene);
     this.drag.root.visible = playing;
     this.exitButton.root.visible = playing;
     this.exitButton.refresh(puzzle);
@@ -356,16 +406,22 @@ export class RescueMiniGame {
     this.panel.scale.set(fit);
     this.panel.position.set((390 - 390 * fit) / 2,
       this.top + (this.viewHeight - this.top - this.bottom - panelHeight * fit) / 2);
-    this.label(this.face, t('Rescue'), 195, top + 23, 12, muted);
-    this.label(this.face, t('Puzzle {id}', { id: puzzle.layout.id }), 195, top + 48, 28);
+    this.label(this.face, t('Puzzle {id}', { id: puzzle.layout.id }), 195, top + 32, 28);
     this.label(this.face, t('Rescued {saved}/{total}', { saved: puzzle.rescued, total: puzzle.survivors.length }),
-      195, top + 88, 17);
+      195, top + 72, 17);
     if (playing) {
-      this.button('replay', t('Replay'), 137.5, top + 112, 115, 'yellow', () => this.replay(), false, 36, false, .55);
-      const y = this.viewHeight - this.bottom - 96;
-      const hint = kit.label(this.face, puzzle.layout.wheels[0].outlets
-        ? t('Drag the doors. People and zombies follow the arrows.')
-        : t('Drag a door to turn it. Guide people to the blue rescue area.'), 195, y, 13, muted, false, .5);
+      const delayed = puzzle.layout.delayedDrives?.[0];
+      const y = this.viewHeight - this.bottom - (delayed ? 194 : puzzle.layout.crankDecoy ? 174 : puzzle.layout.counterRotationPairs?.length ? 172 : 158);
+      const hint = kit.label(this.face, puzzle.layout.crankDecoy
+        ? t('Turn wheels to lure nearby zombies. A marked target holds for {seconds}s.', { seconds: puzzle.layout.crankDecoy.commitSeconds })
+        : delayed
+        ? t('Only {driver} drives {follower}: opposite turns, {seconds}s later.', {
+          driver: String.fromCharCode(65 + delayed.driver), follower: String.fromCharCode(65 + delayed.follower), seconds: delayed.delay })
+        : puzzle.layout.counterRotationPairs?.length
+          ? t('Linked doors turn in opposite directions.')
+          : puzzle.layout.wheels[0].outlets
+            ? t('Drag the doors. People and zombies follow the arrows.')
+            : t('Drag a door to turn it. Guide people to the blue rescue area.'), 195, y, 13, muted, false, .5);
       hint.style.wordWrap = true; hint.style.wordWrapWidth = 340; hint.style.lineHeight = 16; hint.style.align = 'center';
     } else this.drawPanel();
     this.input.end(); this.panelInput.end();
@@ -377,14 +433,21 @@ export class RescueMiniGame {
     kit.panel(face, 'panel', 25, 0, 340, summary ? this.resultPanelHeight : 360);
     if (this.screen === 'result' || this.screen === 'exit') {
       const exiting = this.screen === 'exit';
-      this.resultContent.show(this.puzzle, this.best, this.width / 390 * this.panel.scale.x, this.screen);
-      if (this.canResume) this.button('exit', t('Exit'), 53, 333, 284, 'yellow', () => this.confirmExit(), true, 44);
-      else if (!exiting && this.puzzle.lost) this.button('retry', t('Retry'), 53, 333, 284, 'yellow', () => this.replay(), true, 44);
+      const amount = BigNumber.pool(), paid = BigNumber.pool();
+      try {
+        if (exiting) this.resultReward.preview(this.puzzle.reward, this.best.amount,
+          this.rewards.best(this.puzzle.layout.id, paid), amount);
+        else amount.set(this.resultReward.added);
+        this.resultContent.show(this.puzzle, this.resultReward.previous, amount,
+          this.width / 390 * this.panel.scale.x, this.screen);
+      } finally { amount.free(); paid.free(); }
+      if (this.canResume) this.button('exit', t('Exit'), 53, 423, 284, 'yellow', () => this.confirmExit(), true, 44);
+      else if (!exiting && this.puzzle.lost) this.button('retry', t('Retry · 1 ticket'), 53, 423, 284, 'yellow', () => this.replay(), true, 44, 1, true);
       this.button('continue', t('Continue'), 53, this.resultPanelHeight - 61, 284, 'blue',
         () => this.canResume ? this.resume() : this.dismiss(), true, 44);
     }
-    this.label(face, t('Gems are added when you finish or exit.'), 195,
-      summary ? this.resultPanelHeight + 21 : 381, 12, muted, 340);
+    if (this.screen === 'exit') this.label(face, t('Gems are added when you finish or exit.'), 195,
+      this.resultPanelHeight + 21, 12, muted, 340);
   }
 
   destroy() {
@@ -394,6 +457,9 @@ export class RescueMiniGame {
     if (this.active) { this.screen = 'playing'; this.dismiss(); }
     this.drag.destroy();
     this.exitButton.destroy();
+    this.coupling.destroy();
+    this.delayedDrive.destroy();
+    this.decoy.destroy();
     this.resultContent.destroy();
     this.intro?.destroy();
     this.modal.destroy(); this.input.destroy(); this.panelInput.destroy();

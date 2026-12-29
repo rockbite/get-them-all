@@ -1,0 +1,16 @@
+{
+  "existing12Unchanged": true,
+  "existingProofsUnchanged": true,
+  "approvedCandidatePreserved": true,
+  "newId": 13,
+  "pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      3,
+      4
+    ]
+  ]
+}

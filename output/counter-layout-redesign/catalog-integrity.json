@@ -1,0 +1,77 @@
+{
+  "existing1Through13Unchanged": true,
+  "otherCatalogSettingsUnchanged": true,
+  "existingProofs1Through13Unchanged": true,
+  "runtimeCodeUnchanged": {
+    "src/game/minigame/RescuePuzzle.ts": true,
+    "src/game/minigame/RescueLayout.ts": true,
+    "src/ui/minigame/RescueMiniGame.ts": true,
+    "src/ui/minigame/RescueCouplingHud.ts": true,
+    "src/storage/RescueSave.ts": true
+  },
+  "layoutAudit": {
+    "original13": "5|1,2;2,3;4;0,5;0",
+    "distinctRouteGraphs": true,
+    "results": [
+      {
+        "id": 14,
+        "graph": "4|1,2;0;3;1,4",
+        "wheels": 4,
+        "columns": 2,
+        "width": 18.4,
+        "height": 25.6,
+        "survivors": 12,
+        "pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "paths": 6,
+        "issues": []
+      },
+      {
+        "id": 15,
+        "graph": "5|1,2;2;3,4;0,5;3",
+        "wheels": 5,
+        "columns": 3,
+        "width": 20.2,
+        "height": 24.900000000000002,
+        "survivors": 12,
+        "pairs": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "paths": 8,
+        "issues": []
+      },
+      {
+        "id": 16,
+        "graph": "5|1,2;0;3;4;1,5",
+        "wheels": 5,
+        "columns": 3,
+        "width": 20.200000000000003,
+        "height": 29.3,
+        "survivors": 16,
+        "pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "paths": 7,
+        "issues": []
+      }
+    ]
+  }
+}

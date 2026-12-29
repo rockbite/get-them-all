@@ -1,0 +1,8 @@
+import{readFileSync,writeFileSync}from'node:fs';import assert from'node:assert/strict';import{replay}from'./replay';import{CoupledPuzzle}from'../src/CoupledPuzzle';import{PAIRS}from'./model';
+const l=JSON.parse(readFileSync(new URL('./candidate.json',import.meta.url),'utf8')),p=JSON.parse(readFileSync(new URL('./proof.json',import.meta.url),'utf8')),audit=JSON.parse(readFileSync(new URL('./audit.json',import.meta.url),'utf8'));const s=p.proof.solution;
+const matrix=[];for(const hz of[30,60,120])for(const speed of[.7,1.2,2.25]){const r=replay(l,s,1/hz,6,speed);assert(r.passed);matrix.push({hz,speed,...r});}
+const pause=replay(l,s,1/60,60,1.2,120);assert(pause.passed);
+const partnerInput=s.map(([w,d]:number[])=>w===0?[1,-d]:w===3?[4,-d]:[w,d]);const mirror=replay(l,partnerInput,1/60,6);assert(mirror.passed);
+const delayedFailures=[];for(const f of[audit.failures[0],audit.failures.find((f:any)=>f.at===4&&f.type==='reverse')]){const r=replay(l,f.solution,1/60,6);assert(r.lost);delayedFailures.push({at:f.at,type:f.type,delay:f.delay,...r});}
+const stop=new CoupledPuzzle(l,PAIRS);stop.beginDrag(0);stop.drag(.1,1/60);stop.update(1/60);const angles=stop.wheels.map(w=>w.angle);assert(Math.abs(angles[0]+angles[1])<1e-12);stop.endDrag();for(let i=0;i<120;i++)stop.update(1/60);assert.deepEqual(stop.wheels.map(w=>w.angle),angles);assert(stop.wheels.every(w=>w.angularSpeed===0));
+const result={matrix,pause,mirror,delayedFailures,stopOnRelease:{passed:true,angles},passed:true};writeFileSync(new URL('./wrapper-verification.json',import.meta.url),JSON.stringify(result,null,2)+'\n');console.log('PASS: exact preview wrapper; 9 speed/cadence proofs,120s idle+60s pauses, opposite-member input, delayed failures, and stop-on-release.');

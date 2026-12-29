@@ -1,0 +1,672 @@
+{
+  "correct": [
+    {
+      "step": {
+        "wheel": 0,
+        "degrees": 90
+      },
+      "rescued": 0,
+      "lost": 0,
+      "angles": [
+        90,
+        0,
+        0,
+        0,
+        0
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:walking:wheel:1:2": 4,
+        "H:walking:wheel:4:1": 4,
+        "Z:walking:wheel:2:0": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:3:0": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 4,
+        "degrees": -90
+      },
+      "rescued": 0,
+      "lost": 0,
+      "angles": [
+        90,
+        0,
+        0,
+        0,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:walking:wheel:1:2": 4,
+        "H:walking:holding:5": 4,
+        "Z:walking:wheel:2:0": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:3:0": 1
+      }
+    },
+    {
+      "step": {
+        "wait": 12
+      },
+      "rescued": 0,
+      "lost": 0,
+      "angles": [
+        90,
+        0,
+        0,
+        0,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:walking:wheel:1:2": 4,
+        "H:walking:wheel:0:2": 4,
+        "Z:walking:wheel:2:0": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:3:0": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 2,
+        "degrees": -90
+      },
+      "rescued": 0,
+      "lost": 0,
+      "angles": [
+        90,
+        0,
+        -90,
+        0,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:walking:wheel:1:2": 4,
+        "H:walking:wheel:0:2": 4,
+        "Z:walking:holding:3": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:3:0": 1
+      }
+    },
+    {
+      "step": {
+        "wait": 8
+      },
+      "rescued": 0,
+      "lost": 0,
+      "angles": [
+        90,
+        0,
+        -90,
+        0,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:walking:wheel:1:2": 4,
+        "H:walking:wheel:0:2": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:3:0": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 1,
+        "degrees": 90
+      },
+      "rescued": 0,
+      "lost": 0,
+      "angles": [
+        90,
+        90,
+        -90,
+        0,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:walking:holding:1": 4,
+        "H:walking:wheel:0:2": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:3:0": 1
+      }
+    },
+    {
+      "step": {
+        "wait": 8
+      },
+      "rescued": 0,
+      "lost": 0,
+      "angles": [
+        90,
+        90,
+        -90,
+        0,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:walking:wheel:2:2": 4,
+        "H:walking:wheel:0:2": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:3:0": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 3,
+        "degrees": 90
+      },
+      "rescued": 0,
+      "lost": 0,
+      "angles": [
+        90,
+        90,
+        -90,
+        90,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:walking:wheel:2:2": 4,
+        "H:walking:wheel:0:2": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:holding:4": 1
+      }
+    },
+    {
+      "step": {
+        "wait": 12
+      },
+      "rescued": 0,
+      "lost": 0,
+      "angles": [
+        90,
+        90,
+        -90,
+        90,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:walking:wheel:2:2": 4,
+        "H:walking:wheel:0:2": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 1,
+        "degrees": -90
+      },
+      "rescued": 0,
+      "lost": 0,
+      "angles": [
+        90,
+        0,
+        -90,
+        90,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:walking:wheel:2:2": 4,
+        "H:walking:wheel:0:2": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 2,
+        "degrees": 90
+      },
+      "rescued": 0,
+      "lost": 0,
+      "angles": [
+        90,
+        0,
+        0,
+        90,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:walking:holding:2": 4,
+        "H:walking:wheel:0:2": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wait": 8
+      },
+      "rescued": 0,
+      "lost": 0,
+      "angles": [
+        90,
+        0,
+        0,
+        90,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:walking:wheel:3:3": 4,
+        "H:walking:wheel:0:2": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 3,
+        "degrees": -180
+      },
+      "rescued": 0,
+      "lost": 0,
+      "angles": [
+        90,
+        0,
+        0,
+        -90,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:walking:exit:-1": 4,
+        "H:walking:wheel:0:2": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wait": 8
+      },
+      "rescued": 4,
+      "lost": 0,
+      "angles": [
+        90,
+        0,
+        0,
+        -90,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:rescued:exit:-1": 4,
+        "H:walking:wheel:0:2": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 0,
+        "degrees": -90
+      },
+      "rescued": 4,
+      "lost": 0,
+      "angles": [
+        0,
+        0,
+        0,
+        -90,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:rescued:exit:-1": 4,
+        "H:walking:holding:0": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wait": 8
+      },
+      "rescued": 4,
+      "lost": 0,
+      "angles": [
+        0,
+        0,
+        0,
+        -90,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:rescued:exit:-1": 4,
+        "H:walking:wheel:2:0": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:2:1": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 2,
+        "degrees": 90
+      },
+      "rescued": 4,
+      "lost": 0,
+      "angles": [
+        0,
+        0,
+        90,
+        -90,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:rescued:exit:-1": 4,
+        "H:walking:wheel:2:0": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:holding:2": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wait": 8
+      },
+      "rescued": 4,
+      "lost": 0,
+      "angles": [
+        0,
+        0,
+        90,
+        -90,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:rescued:exit:-1": 4,
+        "H:walking:wheel:2:0": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:3:1": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 3,
+        "degrees": 90
+      },
+      "rescued": 4,
+      "lost": 0,
+      "angles": [
+        0,
+        0,
+        90,
+        0,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:rescued:exit:-1": 4,
+        "H:walking:wheel:2:0": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:holding:4": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wait": 12
+      },
+      "rescued": 4,
+      "lost": 0,
+      "angles": [
+        0,
+        0,
+        90,
+        0,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:rescued:exit:-1": 4,
+        "H:walking:wheel:2:0": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:1:2": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 2,
+        "degrees": 90
+      },
+      "rescued": 4,
+      "lost": 0,
+      "angles": [
+        0,
+        0,
+        180,
+        0,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:rescued:exit:-1": 4,
+        "H:walking:holding:2": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:1:2": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wait": 8
+      },
+      "rescued": 4,
+      "lost": 0,
+      "angles": [
+        0,
+        0,
+        180,
+        0,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:rescued:exit:-1": 4,
+        "H:walking:wheel:3:0": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:1:2": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 3,
+        "degrees": -180
+      },
+      "rescued": 4,
+      "lost": 0,
+      "angles": [
+        0,
+        0,
+        180,
+        -180,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:rescued:exit:-1": 4,
+        "H:walking:exit:-1": 4,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:1:2": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wait": 8
+      },
+      "rescued": 8,
+      "lost": 0,
+      "angles": [
+        0,
+        0,
+        180,
+        -180,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:0:3": 4,
+        "H:rescued:exit:-1": 8,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:1:2": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 0,
+        "degrees": -90
+      },
+      "rescued": 8,
+      "lost": 0,
+      "angles": [
+        -90,
+        0,
+        180,
+        -180,
+        -90
+      ],
+      "groups": {
+        "H:walking:holding:0": 4,
+        "H:rescued:exit:-1": 8,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:1:2": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wait": 8
+      },
+      "rescued": 8,
+      "lost": 0,
+      "angles": [
+        -90,
+        0,
+        180,
+        -180,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:2:2": 4,
+        "H:rescued:exit:-1": 8,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:1:2": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 2,
+        "degrees": 180
+      },
+      "rescued": 8,
+      "lost": 0,
+      "angles": [
+        -90,
+        0,
+        360,
+        -180,
+        -90
+      ],
+      "groups": {
+        "H:walking:holding:2": 4,
+        "H:rescued:exit:-1": 8,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:1:2": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wait": 8
+      },
+      "rescued": 8,
+      "lost": 0,
+      "angles": [
+        -90,
+        0,
+        360,
+        -180,
+        -90
+      ],
+      "groups": {
+        "H:walking:wheel:3:2": 4,
+        "H:rescued:exit:-1": 8,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:1:2": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wheel": 3,
+        "degrees": -180
+      },
+      "rescued": 8,
+      "lost": 0,
+      "angles": [
+        -90,
+        0,
+        360,
+        -360,
+        -90
+      ],
+      "groups": {
+        "H:walking:exit:-1": 4,
+        "H:rescued:exit:-1": 8,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:1:2": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    },
+    {
+      "step": {
+        "wait": 12
+      },
+      "rescued": 12,
+      "lost": 0,
+      "angles": [
+        -90,
+        0,
+        360,
+        -360,
+        -90
+      ],
+      "groups": {
+        "H:rescued:exit:-1": 12,
+        "Z:walking:wheel:4:2": 1,
+        "Z:walking:wheel:1:2": 1,
+        "Z:walking:wheel:1:1": 1
+      }
+    }
+  ]
+}

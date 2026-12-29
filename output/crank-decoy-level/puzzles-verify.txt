@@ -1,0 +1,23 @@
+
+> get-them-out@0.1.0 puzzles:verify
+> node --import tsx tools/puzzles/verify.ts
+
+Puzzle 1: 12/12 rescued.
+Puzzle 2: 12/12 rescued.
+Puzzle 3: 12/12 rescued.
+Puzzle 4: 12/12 rescued.
+Puzzle 5: 12/12 rescued.
+Puzzle 6: 12/12 rescued.
+Puzzle 7: 16/16 rescued.
+Puzzle 8: 12/12 rescued.
+Puzzle 9: 12/12 rescued.
+Puzzle 10: 12/12 rescued.
+Puzzle 11: full rescue and 4 unsafe plans verified.
+Puzzle 12: full rescue and 3 unsafe plans verified.
+Puzzle 13: full rescue and 2 unsafe plans verified.
+Puzzle 14: full rescue and 3 unsafe plans verified.
+Puzzle 15: full rescue and 2 unsafe plans verified.
+Puzzle 16: full rescue and 3 unsafe plans verified.
+Puzzle 17: full rescue and 4 unsafe plans verified.
+Puzzle 18: full rescue and 4 unsafe plans verified.
+All 18 puzzles verified in the continuous gameplay simulation.

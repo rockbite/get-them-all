@@ -1,3 +1,4 @@
+import { RescueResultReward } from '../../src/ui/minigame/RescueResultReward';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { BigNumber } from '../../src/game-data/BigNumber';
@@ -138,9 +139,9 @@ test('the puzzle UI buffers retries and settles each session before returning to
   // Exercise the real flow methods without constructing GPU presentation objects.
   const flow = Object.assign(Object.create(RescueMiniGame.prototype), {
     puzzle: new RescuePuzzle(), best: new RescueBestReward(), rewards: progressPort(new RescueRewards(f.game.inventory)),
-    credited: new BigNumber(), attemptCredited: new BigNumber(), onReward: (amount: BigNumber) => flights.push(amount.toSaveString()),
-    ads: () => undefined, screen: 'playing', root: { visible: true }, hidden: [], modal: { close() {} },
-    drag: { cancel() {}, update() {} }, exitButton: { clear() {}, update() {} }, scene: { pose() {} },
+    credited: new BigNumber(), attemptCredited: new BigNumber(), resultReward: new RescueResultReward(), onReward: (amount: BigNumber) => flights.push(amount.toSaveString()),
+    enter: () => true, screen: 'playing', root: { visible: true }, hidden: [], modal: { close() {} },
+    drag: { cancel() {}, update() {} }, exitButton: { clear() {}, update() {} }, scene: { pose() {} }, coupling: { pose() {} }, delayedDrive: { pose() {} }, decoy: { pose() {} },
     resultContent: { update() {} }, layout() {}, redraw() {}, createPuzzle() { return new RescuePuzzle(); },
   });
   t.mock.getter(HudModal, 'top', () => flow.modal);
@@ -157,7 +158,7 @@ test('the puzzle UI buffers retries and settles each session before returning to
   assert.equal(flow.screen, 'playing');
   assert.equal(flow.root.visible, true);
   assert.equal(flow.puzzle.rescued, 0, 'the standalone replay starts a fresh attempt immediately');
-  assert.equal(f.persisted().gems, '0', 'free replay retains the buffered best without paying out');
+  assert.equal(f.persisted().gems, '0', 'an admitted replay retains the buffered best without paying out');
   flow.showExit();
   flow.resume();
   assert.equal(f.persisted().gems, '0', 'opening and cancelling exit do not pay out');
@@ -166,6 +167,8 @@ test('the puzzle UI buffers retries and settles each session before returning to
   flow.puzzle.reward.set(new BigNumber('3'));
   flow.finish();
   assert.equal(f.persisted().gems, '5e0', 'completion pays the buffered best even after a worse retry');
+  assert.equal(flow.root.visible, true);
+  flow.dismiss();
   assert.equal(flow.root.visible, false);
   flow.root.visible = true; flow.startAttempt();
   flow.puzzle.reward.set(new BigNumber('8'));
@@ -178,6 +181,8 @@ test('the puzzle UI buffers retries and settles each session before returning to
   flow.finish();
   flow.finish();
   assert.equal(f.persisted().gems, '8e0', 'improvement pays only three extra gems, once');
+  assert.equal(flow.root.visible, true);
+  flow.dismiss();
   assert.equal(flow.root.visible, false);
   flow.root.visible = true; flow.startAttempt();
   flow.puzzle.reward.set(new BigNumber('10'));
@@ -216,7 +221,7 @@ test('a historical paid best above a later catalog cap can be closed without pay
   assert.deepEqual(f.persisted().puzzleRewards, { 1: '2e1' });
 });
 
-test('automatic completion pays after the final gem flyout, returns immediately and cannot pay twice', async t => {
+test('completion pays after the last flyout and keeps the result visible until Continue without paying twice', async t => {
   const f = analyticsFixture(undefined, false);
   t.after(() => f.game.destroy());
   const { RescueMiniGame } = await import('../../src/ui/minigame/RescueMiniGame');
@@ -224,9 +229,9 @@ test('automatic completion pays after the final gem flyout, returns immediately 
   const flights: string[] = [];
   const flow = Object.assign(Object.create(RescueMiniGame.prototype), {
     puzzle: new RescuePuzzle(), best: new RescueBestReward(), rewards: progressPort(new RescueRewards(f.game.inventory)),
-    credited: new BigNumber(), attemptCredited: new BigNumber(), onReward: (amount: BigNumber) => flights.push(amount.toSaveString()),
+    credited: new BigNumber(), attemptCredited: new BigNumber(), resultReward: new RescueResultReward(), onReward: (amount: BigNumber) => flights.push(amount.toSaveString()),
     ads: () => undefined, screen: 'playing', root: { visible: true }, hidden: [], modal: { close() {} },
-    drag: { cancel() {}, update() {} }, exitButton: { flying: true, clear() {}, update() {} }, scene: { pose() {} },
+    drag: { cancel() {}, update() {} }, exitButton: { flying: true, clear() {}, update() {} }, scene: { pose() {} }, coupling: { pose() {} }, delayedDrive: { pose() {} }, decoy: { pose() {} },
     resultContent: { update() {} }, layout() {}, redraw() {},
   });
   t.mock.getter(HudModal, 'top', () => flow.modal);
@@ -242,11 +247,15 @@ test('automatic completion pays after the final gem flyout, returns immediately 
   flow.update(1 / 60);
   assert.equal(flow.screen, 'result');
   assert.equal(f.persisted().gems, '1.2e1');
-  assert.equal(flow.root.visible, false, 'a completed puzzle automatically returns to the park');
-  assert.deepEqual(flights, ['1.2e1']);
+  assert.equal(flow.root.visible, true, 'the result stays visible until the player continues');
+  assert.deepEqual(flights, [], 'return presentation waits for Continue');
+  flow.update(1);
+  assert.equal(flow.root.visible, true);
   flow.dismiss();
   assert.equal(flow.root.visible, false);
   assert.equal(f.persisted().gems, '1.2e1');
+  assert.deepEqual(flights, ['1.2e1']);
+  flow.dismiss();
   assert.deepEqual(flights, ['1.2e1']);
 });
 
@@ -261,7 +270,7 @@ for (const [paid, expected] of [['0', '1.2e1'], ['5', '7e0'], ['11', '1e0'], ['1
     let returned = false;
     const campaign = { visible: false };
     const flow = Object.assign(Object.create(RescueMiniGame.prototype), {
-      puzzle: new RescuePuzzle(), best: new RescueBestReward(), rewards: progressPort(rewards), credited: new BigNumber(), attemptCredited: new BigNumber(),
+      puzzle: new RescuePuzzle(), best: new RescueBestReward(), rewards: progressPort(rewards), credited: new BigNumber(), attemptCredited: new BigNumber(), resultReward: new RescueResultReward(),
       ads: () => undefined, screen: 'playing', root: { visible: true }, hidden: [campaign], modal: { close() {} },
       drag: { cancel() {} }, exitButton: { clear() {} }, panel: { scale: { x: 1 } }, width: 390,
       kit: { panel() {} }, resultContent: { show() {} }, label() {},

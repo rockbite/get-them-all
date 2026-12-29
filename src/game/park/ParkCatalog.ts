@@ -21,7 +21,7 @@ export interface ParkAttraction {
   readonly facing: number;
   readonly entry: Readonly<ParkPoint>;
   readonly exit: Readonly<ParkPoint>;
-  readonly queue: Readonly<{ origin: Readonly<ParkPoint>; columns: number; rows: number; overflowRows: number; spacing: number }>;
+  readonly queue: Readonly<{ origin: Readonly<ParkPoint>; columns: number; rows: number; overflowRows: number; spacing: number; vertical?: boolean; overflowX?: number }>;
   readonly capacity: number;
   readonly interactionDuration: number;
   readonly reward: BigNumber;
@@ -37,9 +37,12 @@ export const parkAttractions: readonly ParkAttraction[] = Object.freeze(source.a
     || !finitePoint(row.position) || !finitePoint(row.entry) || !finitePoint(row.exit)
     || !finitePoint(row.queue.origin) || !Number.isInteger(row.queue.columns) || row.queue.columns < 1
     || !Number.isInteger(row.queue.rows) || row.queue.rows < 1
+    || 'vertical' in row.queue && typeof row.queue.vertical !== 'boolean'
+    || 'overflowX' in row.queue && !Number.isFinite(row.queue.overflowX)
     || !Number.isInteger(row.queue.overflowRows) || row.queue.overflowRows < 1 || !Number.isFinite(row.facing)
     || row.queue.spacing < source.layout.visitorRadius * 4 + .1 || row.footprint.width <= 0 || row.footprint.depth <= 0
     || !Number.isInteger(row.capacity) || row.capacity < 1 || row.interactionDuration <= 0
+    || row.key === 'swings' && row.capacity % 2 !== 0
     || !/^[1-9]\d*$/.test(row.happiness) || !/^(0|[1-9]\d*)$/.test(row.cost)
     || row.currency !== 'gems' && row.currency !== 'happiness') throw Error('Invalid park attraction config: ' + row.id);
   const ids = new Set<string>(), visuals = new Set<string>(), total = new BigNumber();

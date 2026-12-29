@@ -7,6 +7,8 @@ import { pulse } from '../../platform/native/GameHaptics';
 import type { WebGPURenderer } from 'three/webgpu';
 import type { Sprite } from 'pixi.js';
 import type { HudKit } from '../HudKit';
+import { HudModal } from '../HudModal';
+import { ParkArrivalIntro } from '../../tutorial/ParkArrivalIntro';
 import { BuildScreen } from './BuildScreen';
 import type { HomeFrame } from './HomeLayout';
 import type { HomeCallbacks, HomeModel } from './HomeModel';
@@ -25,6 +27,7 @@ export class HomeBuild {
   private readonly happinessFx: ParkHappinessFx;
   private readonly constructionFx: ParkConstructionFx;
   private readonly gateHint: ParkGateHint;
+  private readonly arrivalIntro: ParkArrivalIntro;
   private readonly markerPoint = { x: 0, y: 0, visible: false };
   private stageRevision = -1;
   private buildingId = 0;
@@ -36,12 +39,10 @@ export class HomeBuild {
   private savedCount = -1;
   private construction = 0;
   private nextReveal = 0;
-  private modalWasOpen = false;
   private saveClock = 0;
   private soundClock = 0;
   private blocked = false;
   private wasVisible = false;
-  private modalShown = false;
   private debugPopulation: number | null = null;
   private frame?: HomeFrame;
   get root() { return this.screen.root; }
@@ -52,6 +53,7 @@ export class HomeBuild {
       this.happinessFx.emit(id, this.simulation.visitors[visitorId]);
     } }, settings);
     this.scene = new ParkWorld(settings, this.simulation.gate);
+    this.arrivalIntro = new ParkArrivalIntro(this.simulation, this.scene);
     // Each piece lands one step higher on a major pentatonic run, so a build plays its own little tune.
     const scale = [0, 2, 4, 7, 9];
     this.scene.onLand = (index, total, radius) => {
@@ -69,10 +71,6 @@ export class HomeBuild {
     this.screen = new BuildScreen(kit, model, {
       build: (id, part) => this.start(id, part),
       rescue,
-      focusNext: () => {
-        const next = parkAttractions.find(ride => !model.parkUnlocked.includes(ride.id));
-        if (next) this.scene.closeUp(next.id);
-      },
     });
     const headHeight = .335 * settings.legLength + .565 * settings.bodyHeight + .45 * settings.headSize;
     this.happinessFx = new ParkHappinessFx(kit, this.scene.view, headHeight, () => {
@@ -84,9 +82,9 @@ export class HomeBuild {
     this.root.addChildAt(this.happinessFx.root, 1);
     this.root.addChildAt(this.constructionFx.root, 2);
     this.gestures = new ParkInput(host, this.screen.surface, this.scene, {
-      active: () => this.root.visible && !!this.root.parent?.visible && !this.screen.modalOpen,
+      active: () => this.root.visible && !!this.root.parent?.visible && !this.screen.modalOpen && this.model.parkBuildTutorial !== 'arriving',
       rotate: (delta, seconds) => !this.blocked && this.simulation.rotateGate(delta, seconds),
-      attraction: id => { this.scene.closeUp(id); this.screen.openConstruction(id); },
+      attraction: id => this.screen.openConstruction(id),
     });
     document.addEventListener('visibilitychange', () => {
       if (document.hidden) { this.checkpoint(); this.happinessFx.clear(); }
@@ -106,8 +104,7 @@ export class HomeBuild {
   private resizeWorld() {
     const frame = this.frame;
     if (!frame) return;
-    const bottom = this.screen.modalOpen && !this.construction ? Math.max(frame.contentTop + 80, frame.height - frame.bottom - 484) : frame.navigationY - 12;
-    this.scene.resize(390, frame.height, frame.contentTop, bottom);
+    this.scene.resize(390, frame.height, frame.contentTop, frame.navigationY - 12);
   }
 
   private sync() {
@@ -158,9 +155,11 @@ export class HomeBuild {
     this.saveClock = 0;
     this.simulation.consumeHappiness(this.reward);
     if (this.reward.compareTo(BigNumber.ZERO) > 0) this.pending.add(this.reward);
-    if (this.pending.compareTo(BigNumber.ZERO) <= 0) return;
-    this.callbacks.grantParkHappiness(this.pending);
-    this.pending.set(BigNumber.ZERO);
+    if (this.pending.compareTo(BigNumber.ZERO) > 0) {
+      this.callbacks.grantParkHappiness(this.pending);
+      this.pending.set(BigNumber.ZERO);
+    }
+    if (this.arrivalIntro.ready && this.model.parkBuildTutorial === 'arriving') this.callbacks.completeParkArrival();
   }
 
   /** Called before leaving Build, opening a puzzle, backgrounding or tearing down. */
@@ -180,16 +179,16 @@ export class HomeBuild {
     this.wasVisible = visible;
     if (!visible) { this.gestures.cancel(); this.screen.closePopup(); this.happinessFx.clear(); this.constructionFx.clear(); this.gateHint.clear(); return; }
     this.sync();
-    if (this.modalShown !== this.screen.modalOpen) {
-      this.modalShown = this.screen.modalOpen; this.resizeWorld();
-    }
+    const arriving = this.model.parkBuildTutorial === 'arriving';
+    if (arriving && (document.hidden || HudModal.active)) dt = 0;
+    if (arriving && !this.blocked) this.arrivalIntro.update(dt);
     // A failed income save pauses visitors, but must not strand a paid reveal behind a disabled retry.
     if (this.construction > 0) {
       this.construction = Math.max(0, this.construction - dt);
       if (!this.construction) {
         this.sync(); this.screen.setSceneBusy(false);
+        this.scene.endCloseUp();
         if (this.finalPart) {
-          this.scene.endCloseUp();
           // Stay for the first riders, then glide up to the freshly dropped padlock.
           this.nextReveal = 2.6;
         } else { this.screen.openConstruction(this.buildingId); this.resizeWorld(); }
@@ -202,18 +201,16 @@ export class HomeBuild {
       if (this.gestures.touched || this.screen.modalOpen) this.nextReveal = 0;
       else if (!this.nextReveal && next) this.scene.focusAttraction(next.id);
     }
-    if (this.modalWasOpen && !this.screen.modalOpen && !this.construction) this.scene.endCloseUp();
-    this.modalWasOpen = this.screen.modalOpen || this.construction > 0;
     if (!this.blocked) {
       this.simulation.update(dt);
       this.saveClock += dt; this.soundClock = Math.max(0, this.soundClock - dt);
-      if (this.saveClock >= 1) this.checkpoint();
+      if (this.saveClock >= 1 || arriving && this.arrivalIntro.ready) this.checkpoint();
     }
     this.scene.update(dt, this.simulation);
     this.happinessFx.update(dt);
     this.constructionFx.update(dt);
     this.gateHint.update(dt, this.simulation.waitingAtGate > 0 && !this.simulation.gateTurning
-      && !this.gestures.touched && !this.screen.modalOpen && !this.construction && !this.blocked);
+      && !this.gestures.touched && !this.screen.modalOpen && !this.screen.tutorialActive && !this.construction && !this.blocked);
     const next = parkAttractions[this.screen.upcomingId - 1];
     if (next) {
       this.scene.project(next.position.x, this.model.parkParts(next.id) ? 1.7 : 2.9, next.position.z + .3, this.markerPoint);

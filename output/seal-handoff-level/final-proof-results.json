@@ -1,0 +1,194 @@
+{
+  "testedEngine": "Real RescuePuzzle; no state mutation or adapter",
+  "tests": [
+    {
+      "name": "correct",
+      "dt": 0.03333333333333333,
+      "speed": 0.7,
+      "rescued": 4,
+      "lost": 0,
+      "time": 21.133333333333542
+    },
+    {
+      "name": "correct",
+      "dt": 0.03333333333333333,
+      "speed": 1.2,
+      "rescued": 4,
+      "lost": 0,
+      "time": 16.933333333333334
+    },
+    {
+      "name": "correct",
+      "dt": 0.03333333333333333,
+      "speed": 2.25,
+      "rescued": 4,
+      "lost": 0,
+      "time": 14.166666666666627
+    },
+    {
+      "name": "correct",
+      "dt": 0.016666666666666666,
+      "speed": 0.7,
+      "rescued": 4,
+      "lost": 0,
+      "time": 21.133333333333415
+    },
+    {
+      "name": "correct",
+      "dt": 0.016666666666666666,
+      "speed": 1.2,
+      "rescued": 4,
+      "lost": 0,
+      "time": 16.933333333333653
+    },
+    {
+      "name": "correct",
+      "dt": 0.016666666666666666,
+      "speed": 2.25,
+      "rescued": 4,
+      "lost": 0,
+      "time": 14.150000000000283
+    },
+    {
+      "name": "correct",
+      "dt": 0.008333333333333333,
+      "speed": 0.7,
+      "rescued": 4,
+      "lost": 0,
+      "time": 21.10833333333259
+    },
+    {
+      "name": "correct",
+      "dt": 0.008333333333333333,
+      "speed": 1.2,
+      "rescued": 4,
+      "lost": 0,
+      "time": 16.90833333333283
+    },
+    {
+      "name": "correct",
+      "dt": 0.008333333333333333,
+      "speed": 2.25,
+      "rescued": 4,
+      "lost": 0,
+      "time": 14.14999999999965
+    },
+    {
+      "name": "late",
+      "dt": 0.03333333333333333,
+      "speed": 1.2,
+      "rescued": 0,
+      "lost": 4,
+      "time": 19.366666666666788
+    },
+    {
+      "name": "closed",
+      "dt": 0.03333333333333333,
+      "speed": 1.2,
+      "rescued": 0,
+      "lost": 4,
+      "time": 20.300000000000168
+    },
+    {
+      "name": "early",
+      "dt": 0.03333333333333333,
+      "speed": 1.2,
+      "rescued": 0,
+      "lost": 1,
+      "time": 14.433333333333293
+    },
+    {
+      "name": "late",
+      "dt": 0.016666666666666666,
+      "speed": 1.2,
+      "rescued": 0,
+      "lost": 4,
+      "time": 19.350000000000183
+    },
+    {
+      "name": "closed",
+      "dt": 0.016666666666666666,
+      "speed": 1.2,
+      "rescued": 0,
+      "lost": 4,
+      "time": 20.30000000000013
+    },
+    {
+      "name": "early",
+      "dt": 0.016666666666666666,
+      "speed": 1.2,
+      "rescued": 0,
+      "lost": 1,
+      "time": 14.43333333333363
+    },
+    {
+      "name": "late",
+      "dt": 0.008333333333333333,
+      "speed": 1.2,
+      "rescued": 0,
+      "lost": 4,
+      "time": 19.34999999999927
+    },
+    {
+      "name": "closed",
+      "dt": 0.008333333333333333,
+      "speed": 1.2,
+      "rescued": 0,
+      "lost": 4,
+      "time": 20.28333333333255
+    },
+    {
+      "name": "early",
+      "dt": 0.008333333333333333,
+      "speed": 1.2,
+      "rescued": 0,
+      "lost": 1,
+      "time": 14.408333333332969
+    },
+    {
+      "name": "idle120s",
+      "lost": 0,
+      "pursuerMotion": "waiting"
+    },
+    {
+      "name": "correctAfter60sIdle",
+      "rescued": 4,
+      "lost": 0
+    },
+    {
+      "name": "zeroTimePausePreservesHandoff"
+    }
+  ],
+  "windows": [
+    {
+      "speed": 0.7,
+      "from": 1.25,
+      "to": 4.125,
+      "width": 2.875
+    },
+    {
+      "speed": 1,
+      "from": 1.75,
+      "to": 4.625,
+      "width": 2.875
+    },
+    {
+      "speed": 1.2,
+      "from": 1.875,
+      "to": 4.75,
+      "width": 2.875
+    },
+    {
+      "speed": 1.6,
+      "from": 2.125,
+      "to": 5,
+      "width": 2.875
+    },
+    {
+      "speed": 2.25,
+      "from": 2.375,
+      "to": 5.25,
+      "width": 2.875
+    }
+  ]
+}

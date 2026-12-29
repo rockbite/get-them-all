@@ -1,0 +1,123 @@
+{
+  "input": "Real CDP touch events through the normal Pixi door drag handler",
+  "fullRescue": {
+    "level": 18,
+    "rescued": 12,
+    "lost": 0,
+    "referenceQuarterTurns": 18,
+    "evidence": "touch-playthrough.json"
+  },
+  "longPlanningPause": {
+    "initialIdle": true,
+    "afterQuarantineSeconds": 30,
+    "quarantineStable": true
+  },
+  "lure": {
+    "competingTurnCannotSteal": true,
+    "pauseFreezesActorsAndCommitment": true,
+    "resumeClearsCompletedCommitment": true,
+    "cleanReplay": true
+  },
+  "wrongOpening": {
+    "firstLossAtTurn": 6,
+    "lost": 4,
+    "evidence": "browser-wrong-plan.json"
+  },
+  "campaign": {
+    "continueReturnsToPark": true,
+    "gate18CompletedVisible": true,
+    "mapReplayFresh": true,
+    "bankAfterFullRescue": "216"
+  },
+  "viewports": {
+    "mobile": {
+      "inner": [
+        390,
+        844
+      ],
+      "scroll": [
+        390,
+        844
+      ]
+    },
+    "smallPhone": {
+      "inner": [
+        375,
+        667
+      ],
+      "client": [
+        375,
+        667
+      ],
+      "scroll": [
+        375,
+        667
+      ],
+      "canvases": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 667
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 667
+        }
+      ]
+    },
+    "desktop": {
+      "inner": [
+        1440,
+        1000
+      ],
+      "scroll": [
+        1440,
+        1000
+      ],
+      "canvases": [
+        {
+          "x": 488.953125,
+          "y": 0,
+          "width": 462.078125,
+          "height": 1000
+        },
+        {
+          "x": 488.953125,
+          "y": 0,
+          "width": 462.078125,
+          "height": 1000
+        }
+      ]
+    }
+  },
+  "visualReview": {
+    "boardAndControlsFit": true,
+    "threeColumnsVisible": true,
+    "targetCountdownVisible": true,
+    "initialQuarantineHandoffsResultAndMapReviewed": true,
+    "latestDevResultReceiptReadable": true,
+    "note": "The early isolated build showed a dark shared reward-row highlight. The current development-server receipt was rechecked and is legible (live-result.png). No unrelated receipt code was edited by this task."
+  },
+  "pageErrors": [],
+  "latestDeveloperSolve": {
+    "level": 18,
+    "rescued": 12,
+    "lost": 0,
+    "evidence": "live-result.png",
+    "purpose": "Current-server smoke check, separate from real touch signoff"
+  },
+  "screenshots": [
+    "mobile-initial.png",
+    "mobile-active-lure.png",
+    "mobile-quarantine.png",
+    "mobile-handoff-9.png",
+    "mobile-handoff-15.png",
+    "phone-small.png",
+    "desktop-initial.png",
+    "map-gate18.png",
+    "live-result.png"
+  ]
+}

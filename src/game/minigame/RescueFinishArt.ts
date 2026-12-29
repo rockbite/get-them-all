@@ -1,18 +1,18 @@
-import { Color, Group, RingGeometry } from 'three/webgpu';
+import { Color, Group } from 'three/webgpu';
 import { ClayShapes } from '../arrivals/ClayShapes';
 import type { SceneArt } from '../batch/SceneArt';
-import { radialDecal } from '../batch/DecalBatch';
 import { BarrierRun } from '../gate/BarrierGeometry';
 import { ContactShadowGeometry } from '../gate/ContactShadow';
 import type { SceneSettings } from '../settings';
 import type { RescueLayout, RescuePuzzle } from './RescuePuzzle';
+import { rescueSafePad } from './RescueSafePad';
 
 /** A walk-through rescue arch and a marked gathering area, all in the scene's existing batches. */
 export class RescueFinishArt {
   readonly root = new Group();
   private readonly geometries: { dispose(): void }[] = [];
   private readonly boundary;
-  private readonly halo;
+  private readonly pad;
   private readonly signal;
   private readonly idleBlue = new Color(0x508bd0);
   private readonly brightBlue = new Color(0xc1e4ff);
@@ -57,25 +57,19 @@ export class RescueFinishArt {
     shadow.opacity = .28 * settings.shadowStrength; shadow.position.y = .012;
     this.root.add(shadow); this.geometries.push(shade);
 
-    const padGeometry = radialDecal(radius, radius, [0.9, 1], () => 1);
-    const pad = art.ground.part(padGeometry);
-    pad.color.set(0x9acbed); pad.opacity = .2; pad.position.y = .02;
-    this.root.add(pad); this.geometries.push(padGeometry);
-    const ring = new RingGeometry(radius - .09, radius, 64).rotateX(-Math.PI / 2);
-    ring.deleteAttribute('uv');
-    this.boundary = art.ground.part(ring, 1);
+    const { fill, border } = rescueSafePad(radius);
+    this.pad = art.ground.part(fill);
+    this.pad.color.set(0xd1e5f1); this.pad.opacity = .72; this.pad.position.y = .02;
+    this.root.add(this.pad); this.geometries.push(fill);
+    this.boundary = art.ground.part(border, 1);
     this.boundary.color.set(0x528ec4); this.boundary.position.y = .025;
-    this.root.add(this.boundary); this.geometries.push(ring);
-    const haloGeometry = radialDecal(radius * 1.16, radius * 1.16, [.78, .87, 1], t => t < .78 ? 0 : Math.max(0, 1 - t) * 3);
-    this.halo = art.ground.part(haloGeometry);
-    this.halo.color.set(0x88c7ff); this.halo.position.y = .023; this.halo.opacity = 0;
-    this.root.add(this.halo); this.geometries.push(haloGeometry);
+    this.root.add(this.boundary); this.geometries.push(border);
   }
 
   pose(puzzle: RescuePuzzle) {
     let pulse = 0;
     for (const person of puzzle.survivors) pulse = Math.max(pulse, Math.sin(person.celebration * Math.PI));
-    this.halo.opacity = pulse * .5;
+    this.pad.opacity = .72 + pulse * .16;
     this.boundary.opacity = .8 + pulse * .2;
     this.signal.color.copy(this.idleBlue).lerp(this.brightBlue, pulse);
   }

@@ -1,0 +1,177 @@
+{
+  "results": [
+    {
+      "name": "correct",
+      "speed": 0.7,
+      "dt": 0.03333333333333333,
+      "rescued": 4,
+      "lost": 0,
+      "time": 40.333333333333606
+    },
+    {
+      "name": "correct",
+      "speed": 0.7,
+      "dt": 0.016666666666666666,
+      "rescued": 4,
+      "lost": 0,
+      "time": 40.28333333333215
+    },
+    {
+      "name": "correct",
+      "speed": 0.7,
+      "dt": 0.008333333333333333,
+      "rescued": 4,
+      "lost": 0,
+      "time": 40.241666666665026
+    },
+    {
+      "name": "correct",
+      "speed": 1.2,
+      "dt": 0.03333333333333333,
+      "rescued": 4,
+      "lost": 0,
+      "time": 32.2666666666674
+    },
+    {
+      "name": "correct",
+      "speed": 1.2,
+      "dt": 0.016666666666666666,
+      "rescued": 4,
+      "lost": 0,
+      "time": 32.216666666665944
+    },
+    {
+      "name": "correct",
+      "speed": 1.2,
+      "dt": 0.008333333333333333,
+      "rescued": 4,
+      "lost": 0,
+      "time": 32.18333333333215
+    },
+    {
+      "name": "correct",
+      "speed": 2.25,
+      "dt": 0.03333333333333333,
+      "rescued": 4,
+      "lost": 0,
+      "time": 27.000000000000497
+    },
+    {
+      "name": "correct",
+      "speed": 2.25,
+      "dt": 0.016666666666666666,
+      "rescued": 4,
+      "lost": 0,
+      "time": 26.949999999999577
+    },
+    {
+      "name": "correct",
+      "speed": 2.25,
+      "dt": 0.008333333333333333,
+      "rescued": 4,
+      "lost": 0,
+      "time": 26.94999999999911
+    },
+    {
+      "name": "waitAfterClear",
+      "wait": 0,
+      "rescued": 4,
+      "lost": 0,
+      "time": 20.2166666666668
+    },
+    {
+      "name": "waitAfterClear",
+      "wait": 2,
+      "rescued": 4,
+      "lost": 0,
+      "time": 22.216666666666686
+    },
+    {
+      "name": "waitAfterClear",
+      "wait": 4,
+      "rescued": 4,
+      "lost": 0,
+      "time": 24.216666666666573
+    },
+    {
+      "name": "waitAfterClear",
+      "wait": 6,
+      "rescued": 4,
+      "lost": 0,
+      "time": 26.21666666666646
+    },
+    {
+      "name": "waitAfterClear",
+      "wait": 8,
+      "rescued": 4,
+      "lost": 0,
+      "time": 28.216666666666345
+    },
+    {
+      "name": "waitAfterClear",
+      "wait": 10,
+      "rescued": 4,
+      "lost": 0,
+      "time": 30.216666666666157
+    },
+    {
+      "name": "waitAfterClear",
+      "wait": 12,
+      "rescued": 4,
+      "lost": 0,
+      "time": 32.216666666665944
+    },
+    {
+      "name": "waitAfterClear",
+      "wait": 30,
+      "rescued": 4,
+      "lost": 0,
+      "time": 50.2166666666651
+    },
+    {
+      "name": "waitAfterClear",
+      "wait": 120,
+      "rescued": 4,
+      "lost": 0,
+      "time": 140.2166666666704
+    },
+    {
+      "name": "earlyReleaseSpeed",
+      "speed": 0.7,
+      "rescued": 4,
+      "lost": 0,
+      "time": 28.283333333333008
+    },
+    {
+      "name": "earlyReleaseSpeed",
+      "speed": 1.2,
+      "rescued": 4,
+      "lost": 0,
+      "time": 20.2166666666668
+    },
+    {
+      "name": "earlyReleaseSpeed",
+      "speed": 2.25,
+      "rescued": 4,
+      "lost": 0,
+      "time": 14.950000000000323
+    }
+  ],
+  "windows": [
+    {
+      "speed": 0.7,
+      "from": 1.25,
+      "to": 4
+    },
+    {
+      "speed": 1.2,
+      "from": 2,
+      "to": 4.75
+    },
+    {
+      "speed": 2.25,
+      "from": 2.5,
+      "to": 5.25
+    }
+  ]
+}

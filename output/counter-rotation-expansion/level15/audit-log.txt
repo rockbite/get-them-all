@@ -1,0 +1,14 @@
+model {"first":{"won":false,"depth":7,"firstDepth":7,"path":[[1,-1],[1,-1],[2,1],[0,-1],[0,-1],[1,-1],[0,1]],"states":2609,"capped":false},"without":[{"control":0,"won":false,"states":33,"capped":false},{"control":1,"won":false,"states":74,"capped":false},{"control":2,"won":false,"states":167,"capped":false}]}
+matrix 30 0.7 true
+matrix 30 1.2 true
+matrix 30 2.25 true
+matrix 60 0.7 true
+matrix 60 1.2 true
+matrix 60 2.25 true
+matrix 120 0.7 true
+matrix 120 1.2 true
+matrix 120 2.25 true
+pause 4 true
+pause 8 true
+pause 60 true
+failures [{"at":1,"kind":"reverse","delay":10,"lossAt":11,"lost":1},{"at":1,"kind":"omit","delay":9,"lossAt":10,"lost":1}]

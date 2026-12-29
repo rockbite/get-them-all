@@ -1,0 +1,299 @@
+{
+  "id": 11,
+  "bounds": [
+    -13.1,
+    -13.1,
+    13.1,
+    17.8
+  ],
+  "wheels": [
+    {
+      "center": [
+        0,
+        -10
+      ],
+      "radius": 2.5,
+      "ports": [
+        2,
+        3
+      ],
+      "nextRoom": 0,
+      "outlets": [
+        {
+          "port": 2,
+          "room": 0
+        }
+      ]
+    },
+    {
+      "center": [
+        10,
+        0
+      ],
+      "radius": 2.5,
+      "ports": [
+        2,
+        3
+      ],
+      "nextRoom": 1,
+      "outlets": [
+        {
+          "port": 3,
+          "room": 1
+        }
+      ]
+    },
+    {
+      "center": [
+        0,
+        0
+      ],
+      "radius": 2.5,
+      "ports": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "nextRoom": 2,
+      "outlets": [
+        {
+          "port": 2,
+          "room": 2
+        },
+        {
+          "port": 3,
+          "room": 3
+        }
+      ]
+    },
+    {
+      "center": [
+        0,
+        10
+      ],
+      "radius": 2.5,
+      "ports": [
+        0,
+        1,
+        2
+      ],
+      "nextRoom": -1,
+      "outlets": [
+        {
+          "port": 1,
+          "room": 4
+        },
+        {
+          "port": 2,
+          "room": -1
+        }
+      ]
+    },
+    {
+      "center": [
+        -10,
+        0
+      ],
+      "radius": 2.5,
+      "ports": [
+        0,
+        1
+      ],
+      "nextRoom": 5,
+      "outlets": [
+        {
+          "port": 0,
+          "room": 5
+        }
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "kind": "holding",
+      "wheel": 2,
+      "port": 0,
+      "floor": [
+        [
+          -0.97355,
+          -7.69735,
+          0.97355,
+          -2.30265
+        ]
+      ],
+      "spawn": [
+        0,
+        -3.8
+      ],
+      "count": 0,
+      "columns": 2
+    },
+    {
+      "kind": "holding",
+      "wheel": 2,
+      "port": 1,
+      "floor": [
+        [
+          2.30265,
+          -0.97355,
+          7.69735,
+          0.97355
+        ]
+      ],
+      "spawn": [
+        3.8,
+        0
+      ],
+      "count": 0,
+      "columns": 2
+    },
+    {
+      "kind": "holding",
+      "wheel": 3,
+      "port": 0,
+      "floor": [
+        [
+          -0.97355,
+          2.30265,
+          0.97355,
+          7.69735
+        ]
+      ],
+      "spawn": [
+        0,
+        6.2
+      ],
+      "count": 0,
+      "columns": 2
+    },
+    {
+      "kind": "holding",
+      "wheel": 4,
+      "port": 1,
+      "floor": [
+        [
+          -7.69735,
+          -0.97355,
+          -2.30265,
+          0.97355
+        ]
+      ],
+      "spawn": [
+        -6.2,
+        0
+      ],
+      "count": 0,
+      "columns": 2
+    },
+    {
+      "kind": "holding",
+      "wheel": 1,
+      "port": 2,
+      "floor": [
+        [
+          2.30265,
+          9.02645,
+          10.97355,
+          10.97355
+        ],
+        [
+          9.02645,
+          2.30265,
+          10.97355,
+          10.97355
+        ]
+      ],
+      "spawn": [
+        10,
+        3.8
+      ],
+      "count": 0,
+      "columns": 2,
+      "corners": [
+        [
+          10,
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "holding",
+      "wheel": 0,
+      "port": 3,
+      "floor": [
+        [
+          -10.97355,
+          -10.97355,
+          -9.02645,
+          -2.30265
+        ],
+        [
+          -10.97355,
+          -10.97355,
+          -2.30265,
+          -9.02645
+        ]
+      ],
+      "spawn": [
+        -3.8,
+        -10
+      ],
+      "count": 0,
+      "columns": 2,
+      "corners": [
+        [
+          -10,
+          -10
+        ]
+      ]
+    }
+  ],
+  "wheelPassengers": [
+    {
+      "wheel": 0,
+      "pocket": 3,
+      "kind": "people",
+      "count": 4
+    },
+    {
+      "wheel": 1,
+      "pocket": 2,
+      "kind": "people",
+      "count": 4
+    },
+    {
+      "wheel": 4,
+      "pocket": 1,
+      "kind": "people",
+      "count": 4
+    },
+    {
+      "wheel": 2,
+      "pocket": 0,
+      "kind": "zombies",
+      "count": 1
+    },
+    {
+      "wheel": 2,
+      "pocket": 1,
+      "kind": "zombies",
+      "count": 1
+    },
+    {
+      "wheel": 3,
+      "pocket": 0,
+      "kind": "zombies",
+      "count": 1
+    }
+  ],
+  "exit": [
+    0,
+    15.5
+  ],
+  "safeRadius": 1.7,
+  "capacity": 4,
+  "walkSpeed": 2.4,
+  "maxAngularSpeed": 2.25,
+  "rewardPerSurvivor": "1"
+}

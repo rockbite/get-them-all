@@ -1,0 +1,84 @@
+{
+  "catalog": {
+    "existing13Unchanged": true,
+    "catalogMetadataUnchanged": true,
+    "existingProofsUnchanged": true,
+    "newIds": [
+      14,
+      15,
+      16
+    ],
+    "runtimeFilesUnchanged": {
+      "src/game/minigame/RescuePuzzle.ts": true,
+      "src/game/minigame/RescueLayout.ts": true,
+      "src/ui/minigame/RescueMiniGame.ts": true,
+      "src/ui/minigame/RescueCouplingHud.ts": true,
+      "src/storage/RescueSave.ts": true,
+      "src/ui/home/RescueMapScreen.ts": true
+    }
+  },
+  "puzzleProofs": {
+    "passed": 16,
+    "includesMirroredInputAndUnsafePlans": true
+  },
+  "typecheck": "passed",
+  "assetsBuild": "passed",
+  "releaseBuild": "passed",
+  "initialFullGameSuite": {
+    "passed": 1170,
+    "failed": 2,
+    "failureCause": "Outdated catalog assertions: ID 14 was considered unknown and Puzzle 16 reward assumed 12."
+  },
+  "focusedFollowUp": {
+    "passed": 56,
+    "failed": 0,
+    "covers": "Corrected assertions, all three new puzzle controls/solutions/save progression, catalog and expanded map"
+  },
+  "knownFailuresResolved": true,
+  "browser": "passed",
+  "verifiedDesigns": [
+    {
+      "id": 14,
+      "turns": 19,
+      "survivors": 12,
+      "linkedPairs": 1,
+      "cadenceSpeedCasesPassed": 9,
+      "longPauseAndOppositeHandlePassed": true
+    },
+    {
+      "id": 15,
+      "turns": 18,
+      "survivors": 12,
+      "linkedPairs": 2,
+      "cadenceSpeedCasesPassed": 9,
+      "longPauseAndOppositeHandlePassed": true
+    },
+    {
+      "id": 16,
+      "turns": 24,
+      "survivors": 16,
+      "linkedPairs": 2,
+      "cadenceSpeedCasesPassed": 9,
+      "longPauseAndOppositeHandlePassed": true
+    }
+  ],
+  "debugBuild": "passed",
+  "browserAcceptance": {
+    "allThreeTouchWins": true,
+    "all61TurnsRecorded": true,
+    "normalSequentialUnlocks": true,
+    "rewardsCorrect": true,
+    "oldSavedBestsPreserved": true,
+    "allSavedComplete": true,
+    "reloadBalance": true,
+    "replayNoDuplicateReward": true,
+    "parkPopulation": true,
+    "exitAndResume": true,
+    "delayedWrongPlan": true,
+    "freshAttemptAfterLoss": true,
+    "shortPhoneFit": true,
+    "oppositeHandleInputs": true,
+    "mapTextureWithinBudget": true,
+    "consoleClean": true
+  }
+}

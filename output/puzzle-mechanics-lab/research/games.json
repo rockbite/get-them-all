@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Cut the Rope",
+    "url": "https://apps.apple.com/us/app/cut-the-rope-physics-puzzle/id1024506959",
+    "sourceTitle": "ZeptoLab publisher description — Cut the Rope: Physics Puzzle",
+    "mechanic": "Cut ropes to route candy; bubbles, air cushions, valves, teleporting hats and gravity switches change its motion. Stars add an optional collection objective.",
+    "depth": "The useful decision is which future motion to create before releasing support. A successful chain feels earned because the player predicted where the object would go.",
+    "progression": "The publisher describes themed boxes introducing different gadgets. Design lesson: introduce one transformation, then combine it with a familiar constraint.",
+    "adaptation": "Keep a group protected inside an existing wheel pocket while preparing the receiving wheel. Open the donor mouth only when the entire upcoming journey is safe; wheel rotation remains the release action.",
+    "risk": "An insight should not become a precision drag test. Show broad mouth-clearance windows and travel forecasts; let the reviewer pause or advance time deliberately."
+  },
+  {
+    "name": "Where's My Water?",
+    "url": "https://play.google.com/store/apps/details?hl=en-US&id=com.disney.WMW",
+    "sourceTitle": "Disney publisher description — Where's My Water?",
+    "mechanic": "Dig channels to guide water, dirty water, toxic water, steam and ooze. Different stories require different substances; purple water clears algae for Cranky.",
+    "depth": "Connectivity is insufficient: the player must consider what moves through a channel and how that material changes the next obstacle.",
+    "progression": "Different substances and destinations reuse the same digging action. Design lesson: vary interactions before adding more tools.",
+    "adaptation": "The same wheel pockets and corridors carry both people and zombies. Their contents change whether a transfer is safe, and a marked occupied pocket can act as a mechanical load. Use the same geometric routing rule for both species.",
+    "risk": "Content-dependent consequences must be visible and consistent. Do not secretly give people and zombies different exits from an otherwise identical pocket."
+  },
+  {
+    "name": "Portal",
+    "url": "https://store.steampowered.com/app/400/Portal/",
+    "sourceTitle": "Valve publisher description — Portal",
+    "mechanic": "Players open portals to move themselves and objects through space while solving physical puzzles.",
+    "depth": "An apparent distance or barrier becomes a connection the player can change. The same connection serves transport, setup and access, so its role matters more than its existence.",
+    "progression": "Transferable learning sequence: demonstrate one spatial relation safely, require a useful placement, then require that connection to serve two purposes. This is design analysis, not a chapter-by-chapter audit.",
+    "adaptation": "Keep the familiar four-pocket wheel as the movable connection. Use a safe staging room before turning a mechanically linked wheel, so one group can wait while the same wheel arrangement serves a different transfer.",
+    "risk": "Ordinary transport through a rotating wheel already exists in this game. The new challenge must come from coupled connections or reuse of safe space, not renaming the existing motion as a new mechanic."
+  },
+  {
+    "name": "Baba Is You",
+    "url": "https://www.nintendo.com/us/store/products/baba-is-you-switch/",
+    "sourceTitle": "Hempuli publisher description on Nintendo — Baba Is You",
+    "mechanic": "Pushable word blocks define active rules. Rearranging them changes object properties, player identity or the goal.",
+    "depth": "The aha is revising an assumption: an obstacle or objective is only behaving that way because the current rule says so.",
+    "progression": "Transferable learning sequence: teach one property, expose one editable relationship, then combine two properties. Keep the active rule set small enough to reason about.",
+    "adaptation": "Reinterpret a familiar wheel occupant as a mechanical load: a marked occupied pocket engages a clutch on another wheel. The player changes that relationship by rotating the same wheel, without word blocks, badges or a new control type.",
+    "risk": "An implicit exception feels arbitrary. Mark the contributing pocket and mechanical linkage, show the engaged state, and keep the load rule consistent before combining it with other consequences."
+  },
+  {
+    "name": "Lemmings",
+    "url": "https://www.dosdays.co.uk/media/games/lemmings/Lemmings%20-%20Manual.pdf",
+    "sourceTitle": "Original Lemmings manual, English pages 5–10 — archival scan",
+    "mechanic": "Autonomous walkers receive limited skills such as blocker, builder or digger. Levels vary the skill inventory, rescue requirement and time allowance; pause permits planning.",
+    "depth": "Choose which individual temporarily changes the route for everyone else. Resource placement and group flow interact; an early helper may need its own eventual escape.",
+    "progression": "The manual describes introductory categories teaching skills before harder environments. A useful extension is solving related layouts with different inventories.",
+    "adaptation": "A group remains inside a marked wheel pocket to keep another wheel's clutch engaged. Rotate the dependent wheel to secure their eventual release, then turn the helper's own wheel toward rescue. No individual-selection or hold button is needed.",
+    "risk": "The helper must not become an invisible disposable resource. Show every remaining group and make its own escape a meaningful part of the solution."
+  },
+  {
+    "name": "The Incredible Machine",
+    "url": "https://pexy.io/wp-content/uploads/2025/06/the-incredible-machine-2-manual.pdf",
+    "sourceTitle": "The Incredible Machine 2 original manual, pages 9, 14–16 and 43–48 — archival scan",
+    "mechanic": "Place and connect parts, then run a machine against a stated goal. Ropes, pulleys, belts, power sources and programmable parts propagate effects through a construction.",
+    "depth": "Work backward from the desired effect, then assemble a causal chain. The run reveals which link failed and supports a revised hypothesis.",
+    "progression": "The manual provides tutorials for individual parts and a guided construction workflow. Recombining known parts expands possible chains without requiring a new rule every level.",
+    "adaptation": "Connect two existing wheel doors with a visible transmission. Turning one can counter-rotate the other or produce a clearly queued delayed rotation. Every consequence still moves real wheel pockets and changes actual mouth access.",
+    "risk": "Hidden transmission direction, delay or queued motion creates bookkeeping. Animate the link, preview both wheel states and keep early chains short."
+  },
+  {
+    "name": "Monument Valley",
+    "url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.ustwo.monumentvalley",
+    "sourceTitle": "ustwo games publisher description — Monument Valley",
+    "mechanic": "Twist and drag architecture to reveal paths through impossible geometry and optical illusions, guiding Ida past obstacles and Crow People.",
+    "depth": "A path is something to construct by changing a relationship between structures. The satisfying moment is seeing a connection that was absent from the previous arrangement.",
+    "progression": "Transferable learning sequence: teach one movable section, require a temporary stopping point, then reuse that section from a new position.",
+    "adaptation": "Use wheel angle and a visible wheel-driven linkage to change which physical connection is useful. A group may need to wait in a safe compartment while another wheel is repositioned; a marked ratchet can make a later route change irreversible.",
+    "risk": "Keep the original ground plane and camera readable. Show the connection that changes and any irreversible ratchet before commitment; avoid optical tricks or independently draggable architecture."
+  },
+  {
+    "name": "Into the Breach",
+    "url": "https://www.subsetgames.com/itb.html",
+    "sourceTitle": "Subset Games — Into the Breach official game page",
+    "mechanic": "Turn-based combat exposes enemy attacks in advance. Players choose counters while protecting civilian buildings that power their mechs.",
+    "depth": "Full information makes a threatening situation a forecast the player can solve. Several simultaneous consequences compete for a limited intervention.",
+    "progression": "Transferable learning sequence: predict one threat, resolve two competing threats, then find one intervention that solves both. This is a design adaptation, not a claim about fixed campaign chapters.",
+    "adaptation": "Preview a zombie's next crossing and any linked wheel movement. The player still solves the scene by turning, holding or waiting with the existing wheels, choosing a departure that remains safe when the group actually arrives.",
+    "risk": "A separate tactical command system would dilute the interaction. Keep forecasting passive and retain drag/stop/select-wheel as the entire in-world control vocabulary."
+  }
+]

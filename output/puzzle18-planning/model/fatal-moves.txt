@@ -1,0 +1,138 @@
+== 1 min 28.0 states 42842007 dead 0.636
+turn 1 B- ok +1.0
+turn 1 B+ ok +1.0
+turn 1 D+ ok +2.0
+turn 1 E- ok +2.0
+turn 1 E+ ok +2.0
+turn 2 B- ok +4.0
+turn 2 D+ ok +2.0
+turn 2 E- ok +4.0
+turn 2 E+ ok +4.0
+turn 3 A- ok +0.0
+turn 3 B- ok +2.0
+turn 3 D+ ok +3.0
+turn 4 A- ok +1.0
+turn 4 FATAL A+ rescued 1 after 15 :: D- B+ A+ A+ A+ D+ D+ B+ D- E- E- B+ B+ E- B+ E- E- E- | next loses B+,D-,
+turn 4 D+ ok +3.0
+turn 5 A- ok +1.0
+turn 5 D+ ok +0.0
+turn 5 E- ok +1.0
+turn 5 E+ ok +1.0
+turn 6 A- ok +1.0
+turn 6 A+ ok +0.0
+turn 6 B- ok +2.0
+turn 7 A- ok +1.0
+turn 7 A+ ok +0.0
+turn 7 B- ok +2.0
+turn 8 A- ok +1.0
+turn 8 A+ ok +0.0
+turn 8 B- ok +2.0
+turn 8 D- ok +2.0
+turn 9 A- ok +2.0
+turn 9 A+ ok +1.0
+turn 9 B- ok +1.0
+turn 9 B+ ok +1.0
+turn 9 E- ok +0.0
+turn 9 E+ ok +0.0
+turn 10 A- ok +2.0
+turn 10 A+ ok +1.0
+turn 10 B- ok +1.0
+turn 10 B+ ok +1.0
+turn 10 D+ ok +0.0
+turn 10 E- ok +0.0
+turn 11 A- ok +2.0
+turn 11 FATAL A+ rescued 2 after 7 :: D- B+ A+ B- B+ D+ D+ B+ D- E+ A+ B+ E+ B+ A+ E- E- | next loses B-,B+,D-,E-,
+turn 11 B- ok +0.0
+turn 11 FATAL B+ rescued 2 after 8 :: D- B+ A+ B- B+ D+ D+ B+ D- E+ B+ A+ B+ E+ B+ A+ E- E- | next loses B-,B+,D-,E-,
+turn 11 D+ ok +0.0
+turn 11 E- ok +1.0
+turn 12 A- ok +2.0
+turn 12 FATAL A+ rescued 2 after 6 :: D- B+ A+ B- B+ D+ D+ B+ D- E+ E+ A+ B+ B+ A+ E- E- | next loses B-,B+,D-,E-,
+turn 12 FATAL B+ rescued 2 after 7 :: D- B+ A+ B- B+ D+ D+ B+ D- E+ E+ B+ A+ B+ B+ A+ E- E- | next loses B-,B+,D-,E-,
+turn 12 D+ ok +0.0
+turn 12 E- ok +2.0
+turn 12 E+ ok +2.0
+turn 13 A- ok +2.0
+turn 13 FATAL A+ rescued 2 after 6 :: D- B+ A+ B- B+ D+ D+ B+ D- E+ E+ B- A+ B+ B+ A+ E- E- | next loses B-,B+,D-,E-,
+turn 13 FATAL B+ rescued 2 after 7 :: D- B+ A+ B- B+ D+ D+ B+ D- E+ E+ B- B+ A+ B+ B+ A+ E- E- | next loses B-,B+,D-,E-,
+turn 13 D+ ok +0.0
+turn 13 E- ok +2.0
+turn 13 E+ ok +2.0
+turn 14 A- ok +1.0
+turn 14 FATAL A+ rescued 2 after 6 :: D- B+ A+ B- B+ D+ D+ B+ D- E+ E+ B- B- A+ B+ B+ A+ E- E- | next loses A+,B-,B+,D-,E-,
+turn 14 B+ ok +2.0
+turn 14 D+ ok +0.0
+turn 14 E- ok +2.0
+turn 14 E+ ok +2.0
+turn 15 B- ok +1.0
+turn 15 B+ ok +1.0
+turn 15 D+ ok +0.0
+turn 15 E- ok +2.0
+turn 15 E+ ok +3.0
+turn 16 A+ ok +0.0
+turn 16 B+ ok +0.0
+turn 16 E- ok +2.0
+turn 16 FATAL E+ rescued 2 after 6 :: D- B+ A+ B- B+ D+ D+ B+ D- E+ E+ B- B- B- A+ E+ B+ B+ A+ E- E- | next loses A+,B-,B+,D-,
+turn 17 B+ ok +0.0
+turn 17 D- ok +2.0
+turn 17 E- ok +2.0
+turn 17 FATAL E+ rescued 2 after 6 :: D- B+ A+ B- B+ D+ D+ B+ D- E+ E+ B- B- B- A+ D+ E+ B+ B+ A+ E- E- | next loses A+,B-,B+,D-,D+,
+turn 18 A- ok +1.0
+turn 18 D- ok +2.0
+turn 18 E- ok +2.0
+turn 18 FATAL E+ rescued 2 after 7 :: D- B+ A+ B- B+ D+ D+ B+ D- E+ E+ B- B- B- A+ D+ A+ E+ B+ B+ B+ E- E- E- | next loses B+,D-,D+,
+turn 19 A- ok +1.0
+turn 19 D- ok +2.0
+turn 19 E- ok +2.0
+turn 19 FATAL E+ rescued 2 after 6 :: D- B+ A+ B- B+ D+ D+ B+ D- E+ E+ B- B- B- A+ D+ A+ B+ E+ B+ B+ E- E- E- | next loses B+,D-,D+,
+turn 20 A- ok +1.0
+turn 20 A+ ok +1.0
+turn 20 B- ok +2.0
+turn 20 B+ ok +2.0
+turn 20 D- ok +2.0
+turn 20 FATAL E+ rescued 3 after 8 :: D- B+ A+ B- B+ D+ D+ B+ D- E+ E+ B- B- B- A+ D+ A+ B+ B+ E+ B- E+ B+ D- B+ E- E- | next loses B+,D-,
+turn 21 A- ok +1.0
+turn 21 A+ ok +1.0
+turn 21 B- ok +2.0
+turn 21 D- ok +2.0
+turn 21 E+ ok +2.0
+turn 22 A- ok +1.0
+turn 22 A+ ok +1.0
+turn 22 B- ok +2.0
+turn 22 D- ok +2.0
+turn 22 E+ ok +2.0
+turn 23 A- ok +1.0
+turn 23 A+ ok +1.0
+turn 23 B- ok +1.0
+turn 23 B+ ok +1.0
+turn 23 E- ok +1.0
+turn 23 E+ ok +0.0
+turn 24 A- ok +1.0
+turn 24 A+ ok +1.0
+turn 24 B- ok +1.0
+turn 24 B+ ok +1.0
+turn 24 E- ok +1.0
+turn 24 E+ ok +0.0
+turn 25 A- ok +1.0
+turn 25 A+ ok +1.0
+turn 25 B- ok +1.0
+turn 25 B+ ok +1.0
+turn 25 D- ok +2.0
+turn 25 E- ok +1.0
+turn 26 A- ok +1.0
+turn 26 A+ ok +1.0
+turn 26 B- ok +1.0
+turn 26 B+ ok +1.0
+turn 26 D- ok +2.0
+turn 26 E- ok +2.0
+turn 27 A- ok +1.0
+turn 27 A+ ok +1.0
+turn 27 B- ok +2.0
+turn 27 D- ok +2.0
+turn 27 E- ok +1.0
+turn 28 A- ok +1.0
+turn 28 A+ ok +1.0
+turn 28 B- ok +1.0
+turn 28 B+ ok +1.0
+turn 28 E- ok +1.0
+turn 28 E+ ok +1.0

@@ -1,0 +1,16 @@
+{
+  "build": "passed",
+  "puzzleProofs": 11,
+  "originalTenLayouts": "identical to HEAD",
+  "gameTests": 1059,
+  "platformTests": 226,
+  "gameFailures": 0,
+  "platformFailures": 0,
+  "releasePlaytestHooks": "excluded",
+  "hudAtlas": {
+    "width": 2048,
+    "height": 4015,
+    "maximumDimension": 4096,
+    "density": 2
+  }
+}

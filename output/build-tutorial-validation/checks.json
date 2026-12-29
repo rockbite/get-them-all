@@ -1,0 +1,55 @@
+{
+  "viewports": [
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "reducedMotion": true
+    }
+  ],
+  "postponed": {
+    "gems": "0",
+    "tab": "rescue",
+    "tutorial": {
+      "step": "waiting",
+      "target": null
+    }
+  },
+  "funded": {
+    "gems": "1.2000000000000002e1",
+    "tab": "build",
+    "tutorial": {
+      "step": "ready",
+      "target": "marker"
+    }
+  },
+  "dialog": {
+    "gems": "1.2000000000000002e1",
+    "tutorial": {
+      "step": "ready",
+      "target": "purchase"
+    },
+    "action": "Build Supports and stairs: 6 Gems"
+  },
+  "dismissalResumes": true,
+  "reloadResumes": true,
+  "handTapPurchases": true,
+  "purchased": {
+    "gems": "6.000000000000001e0",
+    "tutorial": {
+      "step": "complete",
+      "target": null
+    }
+  },
+  "reloadAfterPurchase": {
+    "tutorial": {
+      "step": "complete",
+      "target": null
+    },
+    "parts": 1
+  },
+  "pageErrors": []
+}

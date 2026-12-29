@@ -1,0 +1,87 @@
+{
+  "url": "http://127.0.0.1:5193/?puzzle=14&webgl",
+  "state": {
+    "active": true,
+    "screen": "playing",
+    "level": 14,
+    "rescued": 0,
+    "lost": 0,
+    "total": 12,
+    "moves": 0,
+    "angles": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "gems": "1.5200000000000005e2",
+    "levels": [
+      {
+        "id": 1,
+        "status": "completed"
+      },
+      {
+        "id": 2,
+        "status": "completed"
+      },
+      {
+        "id": 3,
+        "status": "completed"
+      },
+      {
+        "id": 4,
+        "status": "completed"
+      },
+      {
+        "id": 5,
+        "status": "completed"
+      },
+      {
+        "id": 6,
+        "status": "completed"
+      },
+      {
+        "id": 7,
+        "status": "completed"
+      },
+      {
+        "id": 8,
+        "status": "completed"
+      },
+      {
+        "id": 9,
+        "status": "completed"
+      },
+      {
+        "id": 10,
+        "status": "completed"
+      },
+      {
+        "id": 11,
+        "status": "completed"
+      },
+      {
+        "id": 12,
+        "status": "completed"
+      },
+      {
+        "id": 13,
+        "status": "completed"
+      },
+      {
+        "id": 14,
+        "status": "available"
+      },
+      {
+        "id": 15,
+        "status": "locked"
+      },
+      {
+        "id": 16,
+        "status": "locked"
+      }
+    ],
+    "population": 152
+  },
+  "passed": true
+}

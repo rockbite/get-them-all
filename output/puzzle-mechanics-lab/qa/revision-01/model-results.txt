@@ -1,0 +1,80 @@
+PASS relay: correct replay has its declared consequence
+PASS relay: wrong replay has its declared consequence
+PASS relay: action and beat undo restore complete state; reset clears history
+PASS relay: unknown actions cannot change state or consume undo
+PASS relay: finished replay refuses additional actions and beats
+PASS rotor: correct replay has its declared consequence
+PASS rotor: wrong replay has its declared consequence
+PASS rotor: action and beat undo restore complete state; reset clears history
+PASS rotor: unknown actions cannot change state or consume undo
+PASS rotor: finished replay refuses additional actions and beats
+PASS lure: correct replay has its declared consequence
+PASS lure: wrong replay has its declared consequence
+PASS lure: action and beat undo restore complete state; reset clears history
+PASS lure: unknown actions cannot change state or consume undo
+PASS lure: finished replay refuses additional actions and beats
+PASS rhythm: correct replay has its declared consequence
+PASS rhythm: wrong replay has its declared consequence
+PASS rhythm: action and beat undo restore complete state; reset clears history
+PASS rhythm: unknown actions cannot change state or consume undo
+PASS rhythm: finished replay refuses additional actions and beats
+PASS battery: correct replay has its declared consequence
+PASS battery: wrong replay has its declared consequence
+PASS battery: action and beat undo restore complete state; reset clears history
+PASS battery: unknown actions cannot change state or consume undo
+PASS battery: finished replay refuses additional actions and beats
+PASS linked: correct replay has its declared consequence
+PASS linked: wrong replay has its declared consequence
+PASS linked: action and beat undo restore complete state; reset clears history
+PASS linked: unknown actions cannot change state or consume undo
+PASS linked: finished replay refuses additional actions and beats
+PASS balance: correct replay has its declared consequence
+PASS balance: wrong replay has its declared consequence
+PASS balance: action and beat undo restore complete state; reset clears history
+PASS balance: unknown actions cannot change state or consume undo
+PASS balance: finished replay refuses additional actions and beats
+PASS flood: correct replay has its declared consequence
+PASS flood: wrong replay has its declared consequence
+PASS flood: action and beat undo restore complete state; reset clears history
+PASS flood: unknown actions cannot change state or consume undo
+PASS flood: finished replay refuses additional actions and beats
+PASS key: correct replay has its declared consequence
+PASS key: wrong replay has its declared consequence
+PASS key: action and beat undo restore complete state; reset clears history
+PASS key: unknown actions cannot change state or consume undo
+PASS key: finished replay refuses additional actions and beats
+PASS echo: correct replay has its declared consequence
+PASS echo: wrong replay has its declared consequence
+PASS echo: action and beat undo restore complete state; reset clears history
+PASS echo: unknown actions cannot change state or consume undo
+PASS echo: finished replay refuses additional actions and beats
+PASS combo: correct replay has its declared consequence
+PASS combo: wrong replay has its declared consequence
+PASS combo: action and beat undo restore complete state; reset clears history
+PASS combo: unknown actions cannot change state or consume undo
+PASS combo: finished replay refuses additional actions and beats
+PASS balance: 1 upper / 2 lower is a valid alternative
+PASS balance: 2 upper / 1 lower is a valid alternative
+PASS balance: 0 upper is blocked but recoverable without reset
+PASS balance: 3 upper is blocked but recoverable without reset
+PASS rhythm: release beat 1 preserves the entire phase solution
+PASS rhythm: release beat 4 preserves the entire phase solution
+PASS rhythm: release beat 7 preserves the entire phase solution
+PASS rhythm: shifted release beat 0 hits a closed shutter
+PASS rhythm: shifted release beat 2 hits a closed shutter
+PASS rhythm: shifted release beat 3 hits a closed shutter
+PASS rhythm: shifted release beat 5 hits a closed shutter
+PASS battery: removing live bridge power loses its occupant, undo restores that occupant
+PASS battery: reselecting current power never drops its occupant
+PASS linked: blocked parity attempt can be repaired using the same pair controls
+PASS key: remote unlock and handoff cannot bypass the rendezvous
+PASS lure: the one-shot beacon refuses reuse without consuming undo
+PASS lure: delayed activation keeps the moving threat on the visible traversable floor
+PASS combo: omitting corridor rotation cannot send a person out of the playable world
+PASS flood: split water is an explicit dead end; undo repairs the causal diversion
+PASS echo: undo restores the pending delayed event before its due beat
+PASS rotor: early rotation stalls safely and can be repaired through direct controls
+PASS combo: the correct replay keeps the zombie on real corridor tiles after the beacon expires
+PASS lure: the correct replay leaves its zombie outside the human rescue pad
+
+78/78 concept model checks passed.

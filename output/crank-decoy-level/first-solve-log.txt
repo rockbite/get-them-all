@@ -1,0 +1,19 @@
+{
+  moves: 18,
+  proof: {
+    solution: [
+      [Array], [Array], [Array],
+      [Array], [Array], [Array],
+      [Array], [Array], [Array],
+      [Array], [Array], [Array],
+      [Array], [Array], [Array],
+      [Array]
+    ],
+    explored: 124999,
+    rejected: 101746,
+    tested: 1187380
+  },
+  rescued: 12,
+  lost: 0,
+  stopped: 18
+}

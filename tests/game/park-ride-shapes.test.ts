@@ -1,10 +1,13 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { Mesh, TSL, Vector3 } from 'three/webgpu';
-import { ParkMaterials } from '../../src/ui/home/park/ParkGeometry';
-import { ferrisModel } from '../../src/ui/home/park/ParkTallRides';
-import { bumper, bumperCar, bumperHits, chairs, chairSeat, slideChute, slideHillHeight, slideStairs, plotTop } from '../../src/game/park/ParkRideShapes';
+import { disposeParkGeometry, ParkMaterials } from '../../src/ui/home/park/ParkGeometry';
+import { ferrisModel, swingsModel } from '../../src/ui/home/park/ParkTallRides';
+import { bumper, bumperCar, bumperHits, chairAnchor, chairPositions, chairs, chairSeat, slideChute, slideHillHeight, slideStairs, plotTop } from '../../src/game/park/ParkRideShapes';
 import { parkAttractions } from '../../src/game/park/ParkCatalog';
+import { ParkSimulation } from '../../src/game/park/ParkSimulation';
+import { ParkRideMotion } from '../../src/ui/home/park/ParkRideMotion';
+import type { ParkPuffs } from '../../src/ui/home/park/ParkPuffs';
 
 const spot = () => ({ x: 0, y: 0, z: 0, yaw: 0 });
 
@@ -32,17 +35,43 @@ test('slide hill stays under the steps and the chute', () => {
   }
 });
 
-test('flying chairs start and finish on their boarding mats', () => {
+test('paired flying chairs start and finish below their hangers', () => {
   const capacity = parkAttractions.find(a => a.key === 'swings')!.capacity;
   for (let i = 0; i < capacity; i++) {
-    const from = chairSeat(i, capacity, 0, spot()), to = chairSeat(i, capacity, 1, spot());
+    const from = chairSeat(i, capacity, 0, spot()), to = chairSeat(i, capacity, 1, spot()), anchor = chairAnchor(i, capacity, 0, spot());
     assert.ok(Math.hypot(from.x - to.x, from.y - to.y, from.z - to.z) < .01);
-    assert.ok(Math.abs(Math.hypot(from.x, from.z) - chairs.ring) < .01);
+    assert.ok(Math.hypot(from.x - anchor.x, from.z - anchor.z) < 1e-8);
+    assert.ok(Math.abs(anchor.y - from.y - chairs.chain) < 1e-8);
   }
 });
 
+test('paired chairs, chains and rider sockets stay aligned throughout the swing cycle', () => {
+  const a = parkAttractions.find(a => a.key === 'swings')!, materials = new ParkMaterials(TSL.output);
+  const model = swingsModel(materials, a.capacity), sim = new ParkSimulation();
+  const motion = new ParkRideMotion(a, model, {} as ParkPuffs), end = new Vector3(), seat = new Vector3();
+  const ride = sim.rides[a.id - 1], pairs = chairPositions(a.capacity);
+  try {
+    for (let tick = 0; tick <= 120; tick++) {
+      ride.progress = tick / 120;
+      motion.update(ride, [], .01); model.root.updateMatrixWorld(true);
+      for (let i = 0; i < a.capacity; i++) {
+        const socket = chairSeat(i, a.capacity, ride.progress, spot());
+        model.parts.seats[i].getWorldPosition(seat);
+        end.set(0, -chairs.chain, 0).applyMatrix4(model.parts.chains[i].matrixWorld);
+        assert.ok(end.distanceTo(seat) < 1e-8, 'chain reaches chair ' + i);
+        assert.ok(seat.distanceTo(end.set(socket.x, socket.y, socket.z)) < 1e-8, 'rider socket follows chair ' + i);
+        if (i < pairs) {
+          const partner = chairSeat(i + pairs, a.capacity, ride.progress, spot());
+          assert.equal(socket.yaw, partner.yaw, 'two chairs share a station and facing');
+          assert.ok(Math.abs(Math.hypot(socket.x - partner.x, socket.z - partner.z) - chairs.pairSpacing) < 1e-8);
+        }
+      }
+    }
+  } finally { disposeParkGeometry(model.root); materials.dispose(); sim.destroy(); }
+});
+
 test('Ferris baskets hang clear of the rim and spokes', () => {
-  const materials = new ParkMaterials(TSL.output), model = ferrisModel(materials, 8), at = new Vector3();
+  const materials = new ParkMaterials(TSL.output), model = ferrisModel(materials, parkAttractions.find(a => a.key === 'ferris')!.capacity), at = new Vector3();
   model.root.updateMatrixWorld(true);
   const rotor = model.parts.wheel[0].parent!;
   let closest = Infinity;
