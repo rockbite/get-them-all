@@ -305,6 +305,18 @@
       "gain": 1,
       "semitones": 0
     },
+    "rustTurn": {
+      "gain": 1,
+      "semitones": 0
+    },
+    "rustJam": {
+      "gain": 1,
+      "semitones": 0
+    },
+    "rustStuck": {
+      "gain": 1,
+      "semitones": 0
+    },
     "balloonFan": {
       "gain": 0,
       "semitones": 0

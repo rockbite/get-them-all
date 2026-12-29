@@ -79,6 +79,12 @@ export function attachRescueDebug(options: DebugOptions) {
         progress.resetEnergyIntro();
         context.print('The door energy introduction plays the next time you open level 31.');
       } });
+    registry.register({ name: 'reset-rusty-door', args: '', help: 'Show the rusty door introduction again. Keeps levels and gems.',
+      button: { label: 'Reset rusty door' }, execute(args, context) {
+        if (args.length) throw Error('Use reset-rusty-door on its own.');
+        progress.resetRustIntro();
+        context.print('The rusty door introduction plays the next time you open level 37.');
+      } });
     registry.register({ name: 'win', args: '', help: 'Complete the current stage: the open puzzle, the next puzzle on the Rescue map, or the next attraction part in the park (free).',
       button: { label: 'Win stage' }, execute(args, context) {
         if (args.length) throw Error('Use win without arguments.');
@@ -142,7 +148,7 @@ export function attachRescueDebug(options: DebugOptions) {
     const puzzle = mini.currentPuzzle;
     return { active: mini.active, screen: mini.currentScreen, level: puzzle.layout.id,
       rescued: puzzle.rescued, lost: puzzle.lost, total: puzzle.survivors.length,
-      moves: puzzle.moveCount, energy: puzzle.energy?.remaining, angles: puzzle.wheels.map(wheel => wheel.angle),
+      moves: puzzle.moveCount, energy: puzzle.energy?.remaining, rust: puzzle.wheels.map(wheel => wheel.rust?.remaining), trapped: puzzle.trapped, angles: puzzle.wheels.map(wheel => wheel.angle),
       levels: rescueLayouts.map(level => ({ id: level.id, status: progress.status(level.id) })),
       gems: progress.gems.toSaveString(), labels, stats: stats(), map: options.inspectMap(), build: options.inspectBuild(),
       buffer: { width: view.renderer.domElement.width, height: view.renderer.domElement.height },

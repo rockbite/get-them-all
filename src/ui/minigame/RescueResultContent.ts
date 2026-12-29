@@ -46,10 +46,11 @@ export class RescueResultContent {
     this.target = puzzle.rescued / puzzle.survivors.length;
     this.maximum.set(puzzle.survivors.length).mul(puzzle.rewardPerSurvivor);
     this.missing.set(this.maximum).sub(puzzle.reward);
-    const outOfEnergy = mode === 'result' && puzzle.stranded;
-    this.kit.setIcon(this.icon, outOfEnergy ? 'energy' : 'gem', 38);
-    this.label(this.title, mode === 'exit' ? t('Exit') : outOfEnergy ? t('Out of energy!') : t(puzzle.lost ? 'Rescue complete' : 'All survivors rescued!'), 302);
-    this.label(this.attempt, t(outOfEnergy ? 'Find a way with fewer turns.' : 'This attempt'), 290);
+    const stranded = mode === 'result' && puzzle.stranded, outOfEnergy = stranded && !!puzzle.energy;
+    this.kit.setIcon(this.icon, outOfEnergy ? 'energy' : stranded ? 'lock' : 'gem', 38);
+    this.icon.tint = stranded && !outOfEnergy ? muted : 0xffffff;
+    this.label(this.title, mode === 'exit' ? t('Exit') : outOfEnergy ? t('Out of energy!') : stranded ? t('Rusted shut!') : t(puzzle.lost ? 'Rescue complete' : 'All survivors rescued!'), 302);
+    this.label(this.attempt, t(outOfEnergy ? 'Find a way with fewer turns.' : stranded ? 'Plan where each rusty door stops!' : 'This attempt'), 290);
     this.label(this.count, t('{saved}/{total}', { saved: formatRings(puzzle.reward), total: formatRings(this.maximum) }), 110);
     this.label(this.missed, puzzle.rescued < puzzle.survivors.length
       ? t('Gems missed: {amount}', { amount: formatRings(this.missing) }) : t('All gems collected!'), 294);

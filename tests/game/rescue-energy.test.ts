@@ -49,7 +49,7 @@ test('energy pays for the angle turned, in either direction, and shows whole uni
 });
 
 test('only levels 31 to 36 have an energy budget, and a budget must be a positive whole number', () => {
-  for (const layout of rescueLayouts) assert.equal(!!new RescuePuzzle(layout).energy, layout.id >= 31, `Puzzle ${layout.id}`);
+  for (const layout of rescueLayouts) assert.equal(!!new RescuePuzzle(layout).energy, layout.id >= 31 && layout.id <= 36, `Puzzle ${layout.id}`);
   for (const energy of [0, -1, 1.5, NaN]) assert.throws(() => validateRescueLayout({ ...level, energy }));
 });
 
@@ -63,7 +63,7 @@ test('the stored solution rescues everyone with two energy to spare', () => {
 });
 
 test('every energy level leaves two units after its best known plan', () => {
-  for (const { id, solution } of proofs.filter(row => row.id >= 31)) {
+  for (const { id, solution } of proofs.filter(row => row.id >= 31 && row.id <= 36)) {
     const puzzle = new RescuePuzzle(rescueLayout(id));
     settle(puzzle, 1);
     for (const [wheel, direction] of solution) { assert.ok(turn(puzzle, wheel, direction * quarter), `Puzzle ${id}`); settle(puzzle, 3); }

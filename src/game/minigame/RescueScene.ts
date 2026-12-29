@@ -19,6 +19,9 @@ function doorCharge(emptyFor: number) {
   return (1 - emptyFor / .6) * (Math.sin(emptyFor * 32) < -.2 ? .35 : 1);
 }
 
+/** Seconds and radians of a jammed door shuddering when it is pulled or when it seizes. */
+const rattleTime = .38, rattleAngle = .055;
+
 export interface RescueWheelRegion { x: number; y: number; rx: number; ry: number; }
 
 /** Uses the campaign camera, floor, lighting, retained art batches and instanced walker geometry. */
@@ -42,6 +45,7 @@ export class RescueScene {
   private readonly projected = new Vector3();
   private readonly screenCenter = new Vector2();
   private readonly geometries: { dispose(): void }[] = [];
+  private readonly rattles: number[] = [];
   private width = 0;
   private height = 0;
 
@@ -141,13 +145,19 @@ export class RescueScene {
   pose(puzzle: RescuePuzzle) {
     const charge = puzzle.energy ? doorCharge(puzzle.energy.emptyFor) : 1;
     for (let i = 0; i < this.wheels.length; i++) {
-      this.wheels[i].pose(puzzle.wheels[i].angle);
+      const { angle, rust } = puzzle.wheels[i], rattle = this.rattles[i] ?? 0;
+      this.wheels[i].pose(angle + Math.sin(rattle * Math.PI * 7) * rattleAngle * rattle);
       this.wheels[i].power(charge);
+      if (rust) this.wheels[i].rust(rust.jammed ? 1 : .55 * (1 - rust.remaining / rust.turns));
     }
     this.crowd.pose(puzzle.actors);
     this.finish.pose(puzzle);
     this.flow.pose(puzzle);
   }
+
+  /** Shakes a door that cannot turn. */
+  rattle(wheel: number) { this.rattles[wheel] = 1; }
+  update(dt: number) { for (const i of this.rattles.keys()) this.rattles[i] = Math.max(0, (this.rattles[i] ?? 0) - dt / rattleTime); }
 
   selectDoor(wheel: number) { this.flow.select(wheel); }
 

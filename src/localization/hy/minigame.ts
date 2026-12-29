@@ -1,4 +1,11 @@
 export default {
+  "Rusty doors": "Ժանգոտ դռներ",
+  "A rusty door makes only 3 turns, in any direction.": "Ժանգոտ դուռը պտտվում է միայն 3 անգամ՝ ցանկացած ուղղությամբ։",
+  "Then it jams and stays there for good.": "Հետո այն խրվում է և այդպես էլ մնում։",
+  "Plan where each rusty door stops!": "Պլանավորիր, թե որտեղ կկանգնի ամեն ժանգոտ դուռը։",
+  "Rusty doors jam after a few turns. Choose their last stop well.": "Ժանգոտ դռները մի քանի պտույտից հետո խրվում են։ Ճիշտ ընտրիր նրանց վերջին դիրքը։",
+  "A jammed door has cut people off. Replay to save everyone.": "Խրված դուռը փակել է մարդկանց ճանապարհը։ Կրկնիր՝ բոլորին փրկելու համար։",
+  "Rusted shut!": "Դռները խրվեցին",
   "Door energy": "Դռների էներգիան",
   "The more you turn a door, the more energy you spend.": "Որքան շատ ես պտտում դուռը, այնքան շատ էներգիա ես ծախսում։",
   "One turn can move two groups.": "Մեկ պտույտը կարող է տեղափոխել երկու խումբ։",

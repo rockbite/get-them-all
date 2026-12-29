@@ -8,10 +8,11 @@ import { referenceSettings } from '../settings';
 import { RescueTraffic } from './RescueTraffic';
 import { RescueEncounters } from './RescueEncounters';
 import { RescueEnergy } from './RescueEnergy';
+import { rescueTrapped, RescueRust, rescueWaysOut } from './RescueRust';
 
 // Count a drag once the door itself has turned one detent (22.5°) from the grip point.
 const moveThreshold = 2 * Math.PI / 16;
-/** With no energy left, people already on their way may still get out. The attempt ends once everyone has stood still this long. */
+/** With no energy left or every way out rusted shut, people already on their way may still get out. The attempt ends once everyone has stood still this long. */
 const strandedDelay = 1.1;
 const strandedLimit = 10;
 
@@ -59,6 +60,8 @@ export interface RescueWheel {
   previousAngle: number;
   angularSpeed: number;
   readonly drive: HandCrankDrive;
+  /** Present on a rusty door. */
+  readonly rust?: RescueRust;
 }
 
 /** Each door and passenger advances continuously; an open mouth, never a completed turn, permits passage. */
@@ -77,8 +80,14 @@ export class RescuePuzzle {
   private dragStartAngle = 0;
   private dragCounted = false;
   private still = 0;
-  /** The doors ran out of energy with people still inside. */
+  /** The doors can no longer save the people still inside: no energy, or rusted shut. */
   stranded = false;
+  /** People still inside whom the rusty doors have cut off from the exit. */
+  trapped = 0;
+  private readonly rusty: boolean;
+  private trappedFor = 0;
+  private ways: boolean[][] = [];
+  private waysFor = -1;
   moveCount = 0;
   rescued = 0;
   lost = 0;
@@ -88,7 +97,9 @@ export class RescuePuzzle {
       rating: ratedAngularSpeed(0, referenceSettings.radius) },
     wingThickness = .29, wallThickness = .23) {
     this.validate();
-    this.wheels = layout.wheels.map(() => ({ angle: 0, previousAngle: 0, angularSpeed: 0, drive: new HandCrankDrive() }));
+    this.wheels = layout.wheels.map(({ rust }) => ({ angle: 0, previousAngle: 0, angularSpeed: 0, drive: new HandCrankDrive(),
+      ...(rust ? { rust: new RescueRust(rust) } : {}) }));
+    this.rusty = this.wheels.some(wheel => wheel.rust);
     this.rewardPerSurvivor = new BigNumber(layout.rewardPerSurvivor);
     if (layout.energy) this.energy = new RescueEnergy(layout.energy);
     layout.rooms.forEach((room, i) => this.spawn(room, i));
@@ -155,7 +166,8 @@ export class RescuePuzzle {
   }
 
   beginDrag(wheel: number) {
-    if (this.draggingWheel >= 0 || this.finished || this.energy?.empty || !Number.isInteger(wheel) || wheel < 0 || wheel >= this.wheels.length) return false;
+    if (this.draggingWheel >= 0 || this.finished || this.energy?.empty || !Number.isInteger(wheel) || wheel < 0 || wheel >= this.wheels.length
+      || this.wheels[wheel].rust?.remaining === 0) return false;
     this.draggingWheel = wheel;
     this.dragStartAngle = this.wheels[wheel].angle;
     this.dragCounted = false;
@@ -201,7 +213,8 @@ export class RescuePuzzle {
         // Only sampled drag input turns a puzzle door, with no flywheel buildup or coasting.
         wheel.angularSpeed = wheel.drive.step(dt, 0, Math.min(this.crank.rating, this.layout.maxAngularSpeed ?? Infinity), 0, false);
         const turn = wheel.angularSpeed * dt;
-        wheel.angle += this.energy ? this.energy.spend(turn) : turn;
+        if (wheel.rust) this.turnRusty(wheel, wheel.rust, turn, dt);
+        else wheel.angle += this.energy ? this.energy.spend(turn) : turn;
       }
       if (this.draggingWheel >= 0 && !this.dragCounted &&
         Math.abs(this.wheels[this.draggingWheel].angle - this.dragStartAngle) >= moveThreshold) {
@@ -212,17 +225,45 @@ export class RescuePuzzle {
       this.resolve();
       if (this.finished) this.stopDoors();
       else if (this.energy?.empty) this.runDown(this.energy, dt);
+      else if (this.rusty) this.checkTrapped(dt);
     }
+  }
+
+  private turnRusty(wheel: RescueWheel, rust: RescueRust, turn: number, dt: number) {
+    const before = wheel.angle;
+    wheel.angle = rust.advance(before, turn, dt);
+    if (rust.remaining > 0) return;
+    // The last turn slips from the hand; the door swings to its final stop by itself.
+    wheel.drive.reset();
+    wheel.angularSpeed = (wheel.angle - before) / dt;
+    if (this.draggingWheel >= 0 && this.wheels[this.draggingWheel] === wheel) {
+      if (!this.dragCounted) this.moveCount++;
+      this.draggingWheel = -1;
+    }
+  }
+
+  private checkTrapped(dt: number) {
+    const turnsLeft = this.wheels.reduce((sum, wheel) => sum + (wheel.rust?.remaining ?? 0), 0);
+    if (turnsLeft !== this.waysFor) { this.waysFor = turnsLeft; this.ways = rescueWaysOut(this.layout, this.wheels.map(wheel => wheel.rust)); }
+    this.trapped = rescueTrapped(this, this.ways);
+    // Someone who can still get out keeps the attempt going, even when others are cut off.
+    if (!this.trapped || this.trapped < this.survivors.length - this.rescued - this.lost) { this.trappedFor = this.still = 0; return; }
+    this.trappedFor += dt;
+    this.awaitStillness(dt, this.trappedFor);
   }
 
   private runDown(energy: RescueEnergy, dt: number) {
     if (!energy.emptyFor) this.stopDoors();
     energy.emptyFor += dt;
+    this.awaitStillness(dt, energy.emptyFor);
+  }
+
+  private awaitStillness(dt: number, elapsed: number) {
     // Someone past the last door is as good as out, even while the others make room for them.
     const underway = this.encounters.active || this.actors.some(actor => actor.moving
       || !actor.zombie && actor.state === 'walking' && actor.area === 'exit');
     this.still = underway ? 0 : this.still + dt;
-    if (this.still >= strandedDelay || energy.emptyFor >= strandedLimit) this.stranded = true;
+    if (this.still >= strandedDelay || elapsed >= strandedLimit) this.stranded = true;
   }
 
   private stopDoors() {

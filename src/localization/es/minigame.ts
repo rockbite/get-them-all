@@ -1,4 +1,11 @@
 export default {
+  "Rusty doors": "Puertas oxidadas",
+  "A rusty door makes only 3 turns, in any direction.": "Una puerta oxidada solo da 3 giros, en cualquier dirección.",
+  "Then it jams and stays there for good.": "Después se atasca y se queda así para siempre.",
+  "Plan where each rusty door stops!": "¡Planifica dónde se detendrá cada puerta oxidada!",
+  "Rusty doors jam after a few turns. Choose their last stop well.": "Las puertas oxidadas se atascan tras unos giros. Elige bien su última posición.",
+  "A jammed door has cut people off. Replay to save everyone.": "Una puerta atascada ha dejado a gente sin salida. Repite para salvar a todos.",
+  "Rusted shut!": "¡Puertas atascadas!",
   "Door energy": "Energía de las puertas",
   "The more you turn a door, the more energy you spend.": "Cuanto más giras una puerta, más energía gastas.",
   "One turn can move two groups.": "Un solo giro puede mover a dos grupos.",

@@ -18,6 +18,8 @@ import { RescueExitButton } from './RescueExitButton';
 import { RescueResultContent } from './RescueResultContent';
 import { RescueIntroDialog } from './RescueIntroDialog';
 import { EnergyIntroDialog } from './EnergyIntroDialog';
+import { RustIntroDialog } from './RustIntroDialog';
+import { RescueRustBadges } from './RescueRustBadges';
 import { energyMeterWidth, RescueEnergyMeter } from './RescueEnergyMeter';
 
 type Screen = 'playing' | 'result' | 'exit';
@@ -31,6 +33,8 @@ export interface RescueIntroProgress {
   recordRescueIntro(): void;
   readonly needsEnergyIntro: boolean;
   recordEnergyIntro(): void;
+  readonly needsRustIntro: boolean;
+  recordRustIntro(): void;
 }
 
 /** Buffer rescued gems across attempts; credit the standalone wallet on completion or exit. */
@@ -49,7 +53,9 @@ export class RescueMiniGame {
   private readonly resultContent: RescueResultContent;
   private intro?: RescueIntroDialog;
   private energyIntro?: EnergyIntroDialog;
+  private rustIntro?: RustIntroDialog;
   private readonly energyMeter: RescueEnergyMeter;
+  private readonly rustBadges: RescueRustBadges;
   private trial = false;
   private analytics?: PuzzleAnalytics;
   private readonly hidden: Container[] = [];
@@ -74,10 +80,11 @@ export class RescueMiniGame {
     private readonly rewards: RescueProgressPort, private readonly onReward: (amount: BigNumber) => void) {
     this.scene = new RescueScene(world, settings, this.puzzle);
     this.drag = new RescueDoorDrag(this.scene, () => this.puzzle,
-      () => this.active && this.screen === 'playing' && HudModal.top === this.modal && !document.hidden);
+      () => this.active && this.screen === 'playing' && HudModal.top === this.modal && !document.hidden, this.refuseDoor);
     this.root.addChild(this.drag.root);
     this.root.addChild(this.face);
     this.energyMeter = new RescueEnergyMeter(kit, this.root);
+    this.rustBadges = new RescueRustBadges(kit, this.root);
     this.input = new HudInput(this.root);
     this.exitButton = new RescueExitButton(kit, rescueSurvivorCapacity, () => this.showExit());
     this.root.addChild(this.exitButton.root);
@@ -105,6 +112,7 @@ export class RescueMiniGame {
   render(renderer: WebGPURenderer) {
     this.intro?.render(renderer);
     this.energyIntro?.render(renderer);
+    this.rustIntro?.render(renderer);
     this.scene.render(renderer);
     return true;
   }
@@ -125,9 +133,10 @@ export class RescueMiniGame {
     this.puzzle = this.createPuzzle(layout.id);
     this.scene = new RescueScene(this.world, this.settings, this.puzzle);
     this.drag = new RescueDoorDrag(this.scene, () => this.puzzle,
-      () => this.active && this.screen === 'playing' && HudModal.top === this.modal && !document.hidden);
+      () => this.active && this.screen === 'playing' && HudModal.top === this.modal && !document.hidden, this.refuseDoor);
     this.root.addChildAt(this.drag.root, this.root.getChildIndex(this.face));
     this.energyMeter?.watch(this.puzzle.energy);
+    this.rustBadges?.reset();
     this.exitButton.clear();
     this.best = new RescueBestReward();
     this.credited.set(0);
@@ -142,7 +151,7 @@ export class RescueMiniGame {
       stage.setChildIndex(this.root, stage.children.length - 1);
     }
     this.root.visible = true;
-    this.modal.showModal(!this.needsEnergyIntro && !this.tutorial.needsRescueIntro);
+    this.modal.showModal(!this.needsEnergyIntro && !this.needsRustIntro && !this.tutorial.needsRescueIntro);
     this.screen = 'playing';
     this.width = 0;
     this.layout();
@@ -154,14 +163,25 @@ export class RescueMiniGame {
   /** The first level whose doors cost energy explains the battery before anything else. */
   private get needsEnergyIntro() { return !!this.puzzle.energy && this.tutorial.needsEnergyIntro; }
 
+  private get needsRustIntro() { return this.rusty && this.tutorial.needsRustIntro; }
+  private get rusty() { return this.puzzle.wheels.some(wheel => wheel.rust); }
+
+  private readonly refuseDoor = (wheel: number) => { this.scene.rattle(wheel); playSound('rustStuck'); };
+
   private showIntro() {
-    let intro: RescueIntroDialog | EnergyIntroDialog;
+    let intro: RescueIntroDialog | EnergyIntroDialog | RustIntroDialog;
     if (this.needsEnergyIntro) {
       if (!this.energyIntro) {
         this.energyIntro = new EnergyIntroDialog(this.kit, this.world, this.settings, () => this.tutorial.recordEnergyIntro());
         this.root.addChild(this.energyIntro.dialog.root);
       }
       intro = this.energyIntro;
+    } else if (this.needsRustIntro) {
+      if (!this.rustIntro) {
+        this.rustIntro = new RustIntroDialog(this.kit, this.world, this.settings, () => this.tutorial.recordRustIntro());
+        this.root.addChild(this.rustIntro.dialog.root);
+      }
+      intro = this.rustIntro;
     } else if (this.tutorial.needsRescueIntro) {
       if (!this.intro) {
         this.intro = new RescueIntroDialog(this.kit, this.world, this.settings, () => this.tutorial.recordRescueIntro());
@@ -180,6 +200,7 @@ export class RescueMiniGame {
     this.analytics = undefined;
     this.intro?.close();
     this.energyIntro?.close();
+    this.rustIntro?.close();
     this.drag.cancel();
     this.exitButton.clear();
     this.root.visible = false;
@@ -204,6 +225,7 @@ export class RescueMiniGame {
     this.attemptCredited.set(0);
     this.puzzle = this.createPuzzle();
     this.energyMeter?.watch(this.puzzle.energy);
+    this.rustBadges?.reset();
     this.exitButton.clear();
     this.screen = 'playing';
     this.scene.pose(this.puzzle);
@@ -304,14 +326,17 @@ export class RescueMiniGame {
     if (!this.active) return;
     this.intro?.update(dt, this.viewHeight, this.top, this.bottom);
     this.energyIntro?.update(dt, this.viewHeight, this.top, this.bottom);
+    this.rustIntro?.update(dt, this.viewHeight, this.top, this.bottom);
     if (!dt) this.drag.cancel();
     this.drag.update(this.screen === 'playing');
     if (!document.hidden && HudModal.top === this.modal) {
       if (this.screen === 'playing') {
         const saved = this.puzzle.rescued, lost = this.puzzle.lost, moves = this.puzzle.moveCount;
         if (!this.puzzle.finished) this.analytics?.play(dt);
-        const held = this.puzzle.heldWheel;
+        const held = this.puzzle.heldWheel, trapped = this.puzzle.trapped;
         this.puzzle.update(dt);
+        // A rusty door slips out of the player's hand on its last turn.
+        if (held >= 0 && this.puzzle.heldWheel < 0) this.drag.cancel();
         if (this.puzzle.energy) this.updateEnergy(dt, held);
         if (moves === 0 && this.puzzle.moveCount > 0) this.analytics?.firstMove();
         // Flyouts update the temporary best; only completion or leaving credits the wallet.
@@ -321,9 +346,13 @@ export class RescueMiniGame {
         // Let the last bite/fade and gem arrival finish before the results cover the board.
         if (this.puzzle.finished && !this.puzzle.encountersAnimating && !this.exitButton.flying) this.finish();
         else if (this.puzzle.stranded && !this.puzzle.encountersAnimating && !this.exitButton.flying) this.runOut();
-        else if (saved !== this.puzzle.rescued || lost !== this.puzzle.lost) this.redraw();
+        else if (trapped !== this.puzzle.trapped || saved !== this.puzzle.rescued || lost !== this.puzzle.lost) this.redraw();
       } else if (this.screen === 'result') this.puzzle.update(dt);
       this.scene.pose(this.puzzle);
+      if (this.rusty) {
+        this.scene.update(dt);
+        this.rustBadges.update(dt, this.puzzle.wheels.map(wheel => wheel.rust), this.scene.regions);
+      }
       this.resultContent.update(dt);
     }
     if (this.language !== localeRevision()) this.redraw();
@@ -397,6 +426,7 @@ export class RescueMiniGame {
     this.drag.root.visible = playing;
     this.exitButton.root.visible = playing;
     if (this.energyMeter) this.energyMeter.root.visible = playing && !!this.puzzle.energy;
+    if (this.rustBadges) this.rustBadges.root.visible = playing;
     this.exitButton.refresh(puzzle);
     this.drag.refreshCopy();
     const summary = this.screen === 'result' || this.screen === 'exit';
@@ -415,6 +445,7 @@ export class RescueMiniGame {
       this.button('replay', t('Replay'), 137.5, top + 112, 115, 'yellow', () => this.replay(), false, 36, false, .55);
       const y = this.viewHeight - this.bottom - 96;
       const hint = kit.label(this.face, puzzle.energy ? t('Every turn uses energy. Get everyone out before it runs out.')
+        : this.rusty ? t(puzzle.trapped ? 'A jammed door has cut people off. Replay to save everyone.' : 'Rusty doors jam after a few turns. Choose their last stop well.')
         : puzzle.layout.wheels[0].outlets
         ? t('Drag the doors. People and zombies follow the arrows.')
         : t('Drag a door to turn it. Guide people to the blue rescue area.'), 195, y, 13, muted, false, .5);
@@ -450,6 +481,8 @@ export class RescueMiniGame {
     this.intro?.destroy();
     this.energyIntro?.destroy();
     this.energyMeter.destroy();
+    this.rustIntro?.destroy();
+    this.rustBadges.destroy();
     this.modal.destroy(); this.input.destroy(); this.panelInput.destroy();
     this.scene.destroy(); this.root.destroy({ children: true });
   }
