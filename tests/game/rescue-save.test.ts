@@ -23,28 +23,28 @@ class MemoryStorage implements Storage {
   clear() { this.values.clear(); }
 }
 
-test('first run exposes only level one and all ten full rescues persist their sequential unlocks', () => {
+test('first run exposes only level one and all full rescues persist their sequential unlocks', () => {
   const storage = new MemoryStorage(), total = new BigNumber();
   let save = new RescueSave(storage);
   assert.equal(storage.length, 0, 'reading first run does not write or adopt campaign data');
   assert.equal(save.completedCount, 0);
   assert.equal(save.gems.compareTo(BigNumber.ZERO), 0);
-  for (const level of rescueLayouts) {
+  for (const [index, level] of rescueLayouts.entries()) {
     assert.equal(save.status(level.id), 'available');
     for (const next of rescueLayouts) if (next.id > level.id) assert.equal(save.status(next.id), 'locked');
     const maximum = rescueMaximumReward(level);
     assert.equal(save.settle(level.id, maximum, true), true);
     total.add(maximum);
     assert.equal(save.status(level.id), 'completed');
-    assert.equal(save.completedCount, level.id);
+    assert.equal(save.completedCount, index + 1);
     save = new RescueSave(storage);
     assert.equal(save.status(level.id), 'completed');
-    assert.equal(save.completedCount, level.id);
+    assert.equal(save.completedCount, index + 1);
     assert.equal(save.gems.compareTo(total), 0);
   }
-  assert.equal(save.completedCount, 10);
-  assert.equal(save.gems.compareTo(new BigNumber('124')), 0);
-  assert.equal(storage.writes, 10, 'one atomic write per result');
+  assert.equal(save.completedCount, 20);
+  assert.equal(save.gems.compareTo(new BigNumber('284')), 0);
+  assert.equal(storage.writes, 20, 'one atomic write per result');
 });
 
 test('partial exits and replays grant only the improvement and never unlock the next level', () => {
@@ -84,9 +84,9 @@ test('best rescued distinguishes unplayed and zero-rescue attempts, survives rel
   assert.equal(new RescueSave(storage).bestRescued(1), 10);
   for (const level of rescueLayouts) {
     save.settle(level.id, rescueMaximumReward(level), true);
-    assert.equal(save.bestRescued(level.id), level.id === 7 ? 16 : 12);
+    assert.equal(save.bestRescued(level.id), level.id === 7 || level.id >= 31 ? 16 : 12);
   }
-  assert.equal(save.gems.toNativeInt(), 124);
+  assert.equal(save.gems.toNativeInt(), 284);
 });
 
 test('completion is an explicit full-rescue result, independent of whether more gems are paid', () => {
@@ -311,5 +311,5 @@ test('the developer win settles every board as an ordinary full rescue', () => {
     assert.equal(save.settle(level.id, puzzle.reward, true), true);
     assert.equal(save.status(level.id), 'completed');
   }
-  assert.equal(save.gems.compareTo(new BigNumber('124')), 0);
+  assert.equal(save.gems.compareTo(new BigNumber('284')), 0);
 });

@@ -11,6 +11,7 @@ import { RingMesh } from '../RingMesh';
 export class RescueResultContent {
   readonly root = new Container({ eventMode: 'none', visible: false });
   private readonly ring = new RingMesh('progress', 17);
+  private readonly icon;
   private readonly title: GameLabel;
   private readonly attempt: GameLabel;
   private readonly count: GameLabel;
@@ -23,8 +24,8 @@ export class RescueResultContent {
   private target = 0;
   private elapsed = 0;
 
-  constructor(kit: HudKit) {
-    kit.icon(this.root, 'gem', 195, 30, 38, 0xffffff);
+  constructor(private readonly kit: HudKit) {
+    this.icon = kit.icon(this.root, 'gem', 195, 30, 38, 0xffffff);
     this.title = kit.label(this.root, '', 195, 66, 23, ink, 'black', .5);
     this.attempt = kit.label(this.root, '', 195, 98, 15, muted, true, .5);
     this.ring.position.set(195, 184);
@@ -45,8 +46,11 @@ export class RescueResultContent {
     this.target = puzzle.rescued / puzzle.survivors.length;
     this.maximum.set(puzzle.survivors.length).mul(puzzle.rewardPerSurvivor);
     this.missing.set(this.maximum).sub(puzzle.reward);
-    this.label(this.title, mode === 'exit' ? t('Exit') : t(puzzle.lost ? 'Rescue complete' : 'All survivors rescued!'), 302);
-    this.label(this.attempt, t('This attempt'), 290);
+    const stranded = mode === 'result' && puzzle.stranded, outOfEnergy = stranded && !!puzzle.energy;
+    this.kit.setIcon(this.icon, outOfEnergy ? 'energy' : stranded ? 'lock' : 'gem', 38);
+    this.icon.tint = stranded && !outOfEnergy ? muted : 0xffffff;
+    this.label(this.title, mode === 'exit' ? t('Exit') : outOfEnergy ? t('Out of energy!') : stranded ? t('Rusted shut!') : t(puzzle.lost ? 'Rescue complete' : 'All survivors rescued!'), 302);
+    this.label(this.attempt, t(outOfEnergy ? 'Find a way with fewer turns.' : stranded ? 'Plan where each rusty door stops!' : 'This attempt'), 290);
     this.label(this.count, t('{saved}/{total}', { saved: formatRings(puzzle.reward), total: formatRings(this.maximum) }), 110);
     this.label(this.missed, puzzle.rescued < puzzle.survivors.length
       ? t('Gems missed: {amount}', { amount: formatRings(this.missing) }) : t('All gems collected!'), 294);

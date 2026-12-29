@@ -1,7 +1,8 @@
 export const cueIds = ['button', 'tab', 'open', 'close', 'upgrade', 'maxUpgrade', 'managerUpgrade', 'slotReveal', 'slotReady', 'short', 'finish',
   'ringFlyout', 'coins', 'cashDrop', 'cashCollect', 'gemDrop', 'gemCollect', 'blueCashDrop', 'blueCashCollect',
   'managerCardDrop', 'managerCardCollect', 'stationCardDrop', 'stationCardCollect', 'boxDrop', 'boxCollect',
-  'ticketDrop', 'ticketCollect', 'boxRustle', 'boxFlap', 'boxSettle', 'rewardLift', 'questClaim', 'confetti', 'completionConfetti'] as const;
+  'ticketDrop', 'ticketCollect', 'boxRustle', 'boxFlap', 'boxSettle', 'rewardLift', 'questClaim', 'confetti', 'completionConfetti', 'energyLow', 'energyOut',
+  'rustTurn', 'rustJam', 'rustStuck'] as const;
 export type Cue = typeof cueIds[number];
 
 export interface SynthTone {
@@ -91,6 +92,21 @@ export const cues: Readonly<Record<Cue, SynthCue>> = {
   boxSettle: { label: 'Box · settle', tones: [tone(196, 130.81, 65, .019, 0, 'triangle'), air(850, 350, 50, .024)] },
   rewardLift: { label: 'Box · item reveal chime', tones: [
     tone(523.25, 523.25, 245, .024), tone(1046.5, 1046.5, 104, .007),
+  ] },
+  energyLow: { label: 'Door energy · low', intervalMs: 200, tones: [
+    tone(740, 740, 70, .03, 0, 'triangle'), tone(587.33, 587.33, 110, .026, 95, 'triangle'),
+  ] },
+  energyOut: { label: 'Door energy · power down', tones: [
+    tone(440, 82.41, 620, .042, 0, 'triangle'), tone(220, 55, 700, .026, 30), air(900, 180, 420, .012, 60),
+  ] },
+  rustTurn: { label: 'Rusty door · creak', intervalMs: 120, tones: [
+    tone(310, 205, 190, .02, 0, 'triangle'), tone(233, 296, 150, .013, 90, 'triangle'), air(2600, 1300, 170, .02, 20),
+  ] },
+  rustJam: { label: 'Rusty door · jammed', tones: [
+    tone(150, 58, 260, .06, 0, 'triangle'), tone(92, 48, 340, .04, 45), air(1700, 380, 150, .05), air(3100, 1500, 260, .014, 110),
+  ] },
+  rustStuck: { label: 'Rusty door · will not move', intervalMs: 180, tones: [
+    tone(128, 92, 90, .04, 0, 'triangle'), tone(118, 84, 110, .032, 105, 'triangle'), air(1500, 700, 70, .02),
   ] },
   confetti: { label: 'Confetti sparkle', intervalMs: 240, tones: [
     air(4800, 1800, 95, .006, 80), air(2800, 900, 190, .004, 125),

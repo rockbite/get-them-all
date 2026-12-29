@@ -26,7 +26,7 @@ export class RescueDoorDrag {
   private time = 0;
 
   constructor(private readonly scene: RescueScene, private readonly puzzle: () => RescuePuzzle,
-    private readonly enabled: () => boolean) {
+    private readonly enabled: () => boolean, private readonly stuck: (wheel: number) => void = () => {}) {
     for (let i = 0; i < scene.wheels.length; i++) {
       const area = new Ellipse();
       const node = this.root.addChild(new Container({ label: `Rescue door ${i}`, eventMode: 'static', hitArea: area, cursor: 'grab' }));
@@ -59,8 +59,9 @@ export class RescueDoorDrag {
   }
 
   private start(wheel: number, event: FederatedPointerEvent) {
-    if (event.button !== 0 || !event.isPrimary || this.pointer !== undefined || !this.enabled()
-      || !this.puzzle().beginDrag(wheel)) return;
+    if (event.button !== 0 || !event.isPrimary || this.pointer !== undefined || !this.enabled()) return;
+    if (this.puzzle().wheels[wheel].rust?.jammed) { this.stuck(wheel); return; }
+    if (!this.puzzle().beginDrag(wheel)) return;
     this.pointer = event.pointerId; this.wheel = wheel;
     this.angle = this.pointerAngle(event); this.time = event.timeStamp;
     this.teeth.begin(this.time);

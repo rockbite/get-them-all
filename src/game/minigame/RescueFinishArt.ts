@@ -17,7 +17,7 @@ export class RescueFinishArt {
   private readonly idleBlue = new Color(0x508bd0);
   private readonly brightBlue = new Color(0xc1e4ff);
 
-  constructor(art: SceneArt, settings: SceneSettings, layout: RescueLayout) {
+  constructor(art: SceneArt, settings: SceneSettings, layout: Pick<RescueLayout, 'safeRadius' | 'exit'>) {
     const radius = layout.safeRadius;
     this.root.position.set(layout.exit[0], 0, layout.exit[1]);
     const archZ = -radius - .05, ivory = new Color(settings.wallColor).getHex();
@@ -75,6 +75,11 @@ export class RescueFinishArt {
   pose(puzzle: RescuePuzzle) {
     let pulse = 0;
     for (const person of puzzle.survivors) pulse = Math.max(pulse, Math.sin(person.celebration * Math.PI));
+    this.glow(pulse);
+  }
+
+  /** 1 is the peak of a rescue. */
+  glow(pulse: number) {
     this.halo.opacity = pulse * .5;
     this.boundary.opacity = .8 + pulse * .2;
     this.signal.color.copy(this.idleBlue).lerp(this.brightBlue, pulse);

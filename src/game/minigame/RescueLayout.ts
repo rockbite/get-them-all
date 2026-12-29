@@ -10,6 +10,8 @@ export interface RescueWheelLayout {
   nextRoom: number;
   /** Authored crossing puzzles can use other mouths and revisit passages. */
   outlets?: readonly RescueOutlet[];
+  /** Quarter turns this rusty door makes before it jams for good; an ordinary door when absent. */
+  rust?: number;
 }
 export interface RescueRoomLayout {
   kind: 'people' | 'zombies' | 'holding';
@@ -38,6 +40,8 @@ export interface RescueLayout {
   walkSpeed: number;
   /** Optional authored shaft limit, independent of campaign door upgrades. */
   maxAngularSpeed?: number;
+  /** Quarter turns all doors can make together before they lose power; unlimited when absent. */
+  energy?: number;
   rewardPerSurvivor: string;
 }
 
@@ -86,6 +90,10 @@ export function validateRescueLayout(d: RescueLayout) {
     || !d.wheels.some(rescueExitWheel)
     || ![d.safeRadius, d.walkSpeed].every(n => Number.isFinite(n) && n > 0)
     || d.maxAngularSpeed !== undefined && (!Number.isFinite(d.maxAngularSpeed) || d.maxAngularSpeed <= 0)
+    || d.energy !== undefined && (!Number.isInteger(d.energy) || d.energy < 1)
+    || d.wheels.some(w => w.rust !== undefined && (!Number.isInteger(w.rust) || w.rust < 1 || !w.outlets))
+    // One limit per level: two ways to run out would hide why an attempt ended.
+    || d.energy !== undefined && d.wheels.some(w => w.rust !== undefined)
     || !/^\d+(\.\d+)?$/.test(d.rewardPerSurvivor)) throw Error('Invalid revolving rescue layout');
   for (let i = 0; i < d.wheels.length; i++) {
     const wheel = d.wheels[i];
