@@ -52,7 +52,7 @@ for (const proof of solutions) {
 }
 
 test('new route boards expose connected walls, shared arrow routes and individual cheat commands', () => {
-  assert.deepEqual(solutions.map(proof => proof.id), [5, 6, 7, 8, 9, 10, 31, 32, 33, 34, 35, 36, 37]);
+  assert.deepEqual(solutions.map(proof => proof.id), [5, 6, 7, 8, 9, 10, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]);
   const registry = new CheatCommandRegistry(), opened: number[] = [];
   registerRescueCheats(registry, id => opened.push(id));
   const context = { print() {}, resetSave() {}, toggleFpsOverlay: () => false };
@@ -77,6 +77,6 @@ test('new route boards expose connected walls, shared arrow routes and individua
     }
     registry.execute(`mini${id}`, [], context);
   }
-  assert.equal(connections.size, 13, 'The new boards change connections, not just crowd counts');
-  assert.deepEqual(opened, [5, 6, 7, 8, 9, 10, 31, 32, 33, 34, 35, 36, 37]);
+  assert.equal(connections.size, 16, 'The new boards change connections, not just crowd counts');
+  assert.deepEqual(opened, [5, 6, 7, 8, 9, 10, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]);
 });

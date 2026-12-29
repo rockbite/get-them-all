@@ -15,10 +15,10 @@ import { replaySolution } from '../../tools/puzzles/replay';
 import proofs from '../../tools/puzzles/solutions.json';
 
 test('only the selected puzzles are playable, with the requested renumbering', () => {
-  assert.deepEqual(rescueLayouts.map(layout => layout.id), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 31, 32, 33, 34, 35, 36, 37]);
+  assert.deepEqual(rescueLayouts.map(layout => layout.id), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]);
   assert.deepEqual(proofs.slice(0, 9).map(proof => proof.previousId), [1, 4, 91, 101, 102, 103, 104, 105, 106]);
   for (const layout of rescueLayouts) validateRescueLayout(layout);
-  for (const id of [0, 11, 30, 38, 91, 100, 101, 102, 103, 104, 105, 106, 1.5, NaN])
+  for (const id of [0, 11, 30, 41, 91, 100, 101, 102, 103, 104, 105, 106, 1.5, NaN])
     assert.throws(() => rescueLayout(id), /Unknown rescue puzzle/);
 });
 
@@ -125,9 +125,9 @@ test('Puzzle lab is the only puzzle shortcut, while commands retain all playable
   assert.deepEqual(registry.list().filter(command => command.button).map(command => command.name),
     ['puzzles']);
   for (const { id } of rescueLayouts) registry.execute(`mini${id}`, [], context);
-  assert.deepEqual(opened, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 31, 32, 33, 34, 35, 36, 37]);
+  assert.deepEqual(opened, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]);
   registry.execute('mini', ['10'], context); assert.equal(opened.at(-1), 10);
-  registry.execute('mini', ['101'], context); assert.equal(opened.length, 18);
+  registry.execute('mini', ['101'], context); assert.equal(opened.length, 21);
   registry.execute('puzzles', [], context); assert.equal(browsed, 1);
   registry.execute('puzzles', ['10'], context); assert.equal(browsed, 1);
   assert.equal(messages.length, 2);

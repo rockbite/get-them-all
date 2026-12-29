@@ -18,7 +18,7 @@ class MemoryStorage implements Storage {
 }
 
 const quarter = Math.PI / 2, dt = 1 / 60, degree = Math.PI / 180;
-const level = rescueLayout(37), proof = proofs.find(row => row.id === 37)!;
+const level = rescueLayout(37);
 
 function settle(puzzle: RescuePuzzle, seconds: number) {
   for (let i = 0; i < seconds / dt && !puzzle.finished && !puzzle.stranded; i++) puzzle.update(dt);
@@ -55,20 +55,26 @@ test('the last turn finishes by itself and the door jams exactly at a stop', () 
   assert.equal(rust.advance(angle, -1, dt), quarter);
 });
 
-test('only level 37 has rusty doors, and a rust count must be a positive whole number without an energy budget', () => {
-  for (const layout of rescueLayouts) assert.equal(layout.wheels.some(wheel => wheel.rust), layout.id === 37, `Puzzle ${layout.id}`);
+test('only levels 37 to 40 have rusty doors, and a rust count must be a positive whole number without an energy budget', () => {
+  for (const layout of rescueLayouts) assert.equal(layout.wheels.some(wheel => wheel.rust), layout.id >= 37, `Puzzle ${layout.id}`);
   assert.deepEqual(level.wheels.map(wheel => wheel.rust), [3, 3, undefined, 3, undefined]);
   for (const rust of [0, -1, 1.5, NaN])
     assert.throws(() => validateRescueLayout({ ...level, wheels: level.wheels.map(wheel => ({ ...wheel, rust })) }));
   assert.throws(() => validateRescueLayout({ ...level, energy: 20 }));
 });
 
-test('the stored solution rescues everyone', () => {
-  const puzzle = new RescuePuzzle(level);
-  settle(puzzle, 1);
-  for (const [wheel, direction] of proof.solution) { assert.ok(turn(puzzle, wheel, direction * quarter)); settle(puzzle, 3); }
-  settle(puzzle, 4);
-  assert.equal(puzzle.rescued, 16); assert.equal(puzzle.lost, 0); assert.equal(puzzle.stranded, false); assert.equal(puzzle.trapped, 0);
+test('the stored solutions rescue everyone, turn every door and never cut anyone off', () => {
+  for (const { id, solution } of proofs.filter(row => row.id >= 37)) {
+    const puzzle = new RescuePuzzle(rescueLayout(id));
+    settle(puzzle, 1);
+    for (const [wheel, direction] of solution) {
+      assert.ok(turn(puzzle, wheel, direction * quarter), `Puzzle ${id}`); settle(puzzle, 3);
+      assert.equal(puzzle.trapped, 0, `Puzzle ${id}`);
+    }
+    settle(puzzle, 4);
+    assert.equal(puzzle.rescued, 16, `Puzzle ${id}`); assert.equal(puzzle.lost, 0); assert.equal(puzzle.stranded, false);
+    assert.equal(new Set(solution.map(([wheel]) => wheel)).size, puzzle.wheels.length, `Puzzle ${id}`);
+  }
 });
 
 test('a jammed door slips from the hand, ignores further drags and leaves the others free', () => {

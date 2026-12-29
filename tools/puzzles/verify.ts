@@ -3,7 +3,7 @@ import { rescueLayout, rescueLayouts, validateRescueLayout } from '../../src/gam
 import proofs from './solutions.json';
 import { replaySolution } from './replay';
 
-assert.deepEqual(rescueLayouts.map(layout => layout.id), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 31, 32, 33, 34, 35, 36, 37]);
+assert.deepEqual(rescueLayouts.map(layout => layout.id), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]);
 assert.deepEqual(proofs.map(proof => proof.id), rescueLayouts.map(layout => layout.id));
 for (const proof of proofs) {
   const layout = rescueLayout(proof.id);

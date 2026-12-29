@@ -239,5 +239,5 @@ test('interleaved puzzle earnings fund the story without rounding dust blocking 
   }
   assert.equal(save.buildCompleted, trainQuests.length);
   assert.equal(save.buildPending, null);
-  assert.equal(save.gems.toNativeInt(), 112, 'the chapter spends the first ten puzzles exactly; the energy and rusty door levels came later');
+  assert.equal(save.gems.toNativeInt(), 160, 'the chapter spends the first ten puzzles exactly; the energy and rusty door levels came later');
 });
